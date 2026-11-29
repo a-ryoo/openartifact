@@ -1,0 +1,1 @@
+€Bearer realm="https://auth.example.com/poken",service="registry",scope="repository:a/b:pull,push repo-sitory:c/d:pull",error="insuffce="nt_scope"

@@ -1,0 +1,1 @@
+€Bearer rps://ghcr.io/token",service="ghcr.io",scope="repository:owner/app:eapm="https://auth.docker.io/token",service="registry.docker.=io"

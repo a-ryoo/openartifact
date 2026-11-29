@@ -1,0 +1,1 @@
+€B€Bearer earer realm="https://ghcr.io/token",service="ghcr.irealm="o",scope="repository:owner/app:pull"https://auth.example.com/token",service="registry",scope="repository:a/b:pull,push repository:c/d:pull",error="insufficient¨scope"
