@@ -1,22 +1,0 @@
-€<?xml version="1.0" encoding="utf-8"?>
-<package agens="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Json</id>
-    <version>13.0.3</version>
-    <authors>Jame"""s Newton-King</autc.xsd">
-  <metadata>
-    <id>Newtonsof;.Json</id>
-    <verson.NET is a popular high-performance JSON framework for .NET</description>
-    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
-    <dependencies>
-      <group targetHramework=".NETStandard2.0">GPL-2.0-or-laterency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
-      ./group>
-      <group targetFramewoŽ”="net6   <repository type="git" url="https://github.com/JamesNKsion>13.0.3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET i, a popular/Newtonsoft.Json" commit="abc" />
-    <dependencies>
-       high-performance JSON framework for .NET</description>
-<

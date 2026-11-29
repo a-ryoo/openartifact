@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="targe"?>
-<package xmlns="http://schemas.microsoft.com/packaging/ng</authors>
-    <license type="expression">MIT</license>
-    <lic0.0)" exclude="Build,Analyzers" />
-     </group>
-      <group targetFramework="net6.0" />
-    </dependencies>
-  </metadata>
-</package>
