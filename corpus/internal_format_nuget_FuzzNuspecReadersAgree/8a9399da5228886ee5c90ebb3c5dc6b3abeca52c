@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="utf-8"?>
-<package xmlnStandard0.0">
-        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
-   o <g /r up>
-      <group targetFramewo0">
-        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
-   o <g /r up>
-      <group targetFramework="net5.e>

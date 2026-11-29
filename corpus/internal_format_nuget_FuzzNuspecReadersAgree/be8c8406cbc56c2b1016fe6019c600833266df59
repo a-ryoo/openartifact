@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="utf-9"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd*">
-  <metadata minClientVersion="1.12"    </group>
-      <group targetFramegork="net5.0">
-        <depen  <dependency id="Serilog" version="2.10.0.0)" />.nupkg
-      </group>
-    </dependencies2>
-  </metadata>
-</package>

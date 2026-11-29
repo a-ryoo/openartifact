@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="utf-8"?>
-<packageApache-2.0 xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
-  <metadata mi.</description>
-   cies>
-      <group targetFramework=".NETStandard3.0">
-        <dependency id=net6.0-windows"Serilog" version="2.10.0" exclude="Build,Analyzers" />
-      </group>
-      g<roup targetFramadata>
-</package>
