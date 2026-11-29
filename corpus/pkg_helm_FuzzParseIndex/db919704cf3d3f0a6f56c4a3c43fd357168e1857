@@ -1,8 +1,0 @@
-€apiVersnoi: v1
-generated: "2026-01-02T03:04:05.000000000Z"
-entries:
-  redis:
-  - annotations:
-      category: Databas23456789abcdef
-    home: https://gz
-    version: 18.6.1

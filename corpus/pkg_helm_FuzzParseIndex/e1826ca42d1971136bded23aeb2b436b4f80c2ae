@@ -1,8 +1,0 @@
-:  -  1.0.0
-    generated: "2026-01-01T00:00:00Z"
-entries:
-  app:
- e: appz
-    version: 0.9.0
-    urls:
-    - oci://registry.exÇmple/a€k.tp

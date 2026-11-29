@@ -1,7 +1,0 @@
-2.x.xersi&on  urls:
-    - app-1.0.0.tgz
-    - https://mirror.example/app-1.0.0.tgne:
-  - name: gone
-    version: 1.0.0
-    urls:
-    - oci://r-0ostry.example/gone:1.0.0

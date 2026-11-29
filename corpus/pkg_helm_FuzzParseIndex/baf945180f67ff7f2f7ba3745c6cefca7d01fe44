@@ -1,12 +1,0 @@
-€apiVersion: v1~gen02T03:04:05.000000000Z"
-%ntries:
-  redis:
-00Z"
-entries:
-  redis:
-  - annotaed: "2026-01-02T03:0400:00:00Z"
-    description:2.x.x Redis
-    digestps://github.com/example/redis
-    type: application
-    urls:
-    - https://charts.example.org/redi6.1

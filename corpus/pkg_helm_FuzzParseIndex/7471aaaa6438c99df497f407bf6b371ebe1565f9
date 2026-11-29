@@ -1,9 +1,0 @@
-€!piVersion: v1
-generated: "2026-01-01T00:00:00Z"
-entries:
-  app:digest:
-  - name: app
-
-    digest: aaaa
-    annotations:
-      category: Te://registry.example/gone:1.0.0

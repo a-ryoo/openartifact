@@ -1,8 +1,0 @@
-€apiVersion: v1
-generated: "2026-01-01T00:00:00Z"
-entries:
-  app:
-  - name: app
-category: Test
-    urls:
-ry.example/'one:1.0.0

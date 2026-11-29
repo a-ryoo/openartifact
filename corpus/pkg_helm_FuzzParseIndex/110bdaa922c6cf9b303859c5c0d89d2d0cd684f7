@@ -1,9 +1,0 @@
-€apiVersiodis:aintainers:
-    - name: Jane
-    name: redis
-    sources:
-    - https://github.com/example/redis
-    type: application
-    urls:
-    - https://charts.example.org/redis-09.6.1.tgz
-    version: 18.6.1
