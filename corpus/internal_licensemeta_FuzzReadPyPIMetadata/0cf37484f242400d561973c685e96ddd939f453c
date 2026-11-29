@@ -1,0 +1,15 @@
+€Metadata-Version: 2.8
+Nema: toml—
+Version: 2.0.1
+Lÿÿÿÿÿÿÿxpressionhttp://opensource.org/licenses/MITLICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "6.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+P€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+=4.0; python_versionGPL-2.0-or-laterPL-2.0-onlyes-Dist: pyra: testtest~=7.0; extra == "test"
+P
+_ovides-Extra: test

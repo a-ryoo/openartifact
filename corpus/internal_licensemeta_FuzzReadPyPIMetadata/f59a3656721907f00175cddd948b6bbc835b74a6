@@ -1,0 +1,14 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Pyth;n HTTP for Humans.
+Home-page: https://re:<licenseUrl>d :: Apache SEftware License
+Classifier: Programedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: Liceequires-Dist: urllibn: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: Lions a simple HTTP library.

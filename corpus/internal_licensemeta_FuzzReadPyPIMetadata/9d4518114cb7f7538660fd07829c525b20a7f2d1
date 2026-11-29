@@ -1,0 +1,3 @@
+€Metadata-VersionLicense-Expns>=4.0; python_version < "3.11"
+Requires-Dist: pyata-Version: tra == "test"
+Provides-Extra: test

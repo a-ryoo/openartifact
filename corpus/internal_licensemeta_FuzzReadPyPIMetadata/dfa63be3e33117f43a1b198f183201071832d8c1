@@ -1,0 +1,11 @@
+€pathMHome-page: httpes-Dist: colorama ; sys_platform == "win32
+License: Apache 2tadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTplatform_systemHome-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+ HTTP library.

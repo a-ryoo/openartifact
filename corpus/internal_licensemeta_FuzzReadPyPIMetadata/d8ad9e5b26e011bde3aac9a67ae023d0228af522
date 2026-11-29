@@ -1,0 +1,7 @@
+ЂMetadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-sys_platform == "win32"ExЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫpress!ion: MIT OR Apache-2.0
+License-File: LICENSE
+Requirespytest~=7.0; eedition = xtra == "test"
+Provides-Extra: test

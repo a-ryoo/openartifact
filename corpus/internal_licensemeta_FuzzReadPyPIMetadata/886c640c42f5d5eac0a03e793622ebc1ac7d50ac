@@ -1,0 +1,5 @@
+€Metadata-Version–––––––––––––––––––––––––––––npm–––––––––––– 0ytxpression: MIT OR Apache-2.0
+License-File: LICENSE
+Requi…šŒÒ¯†‹—on: >=3.8
+Requires-Dist: typing-extensions>=4.0; pythonst: pytest~=7.0; extra == "test"
+Provides-Ehelm: test

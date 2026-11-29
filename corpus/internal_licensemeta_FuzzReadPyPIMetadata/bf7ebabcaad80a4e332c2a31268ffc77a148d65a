@@ -1,0 +1,11 @@
+ÄMetadata-Version: 2.1
+Name: req6ests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Clasäñfier: License :: OSI Approved :: Apache Software License
+Cla'ssifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requarset-normal                                                     a simple HTTP library.

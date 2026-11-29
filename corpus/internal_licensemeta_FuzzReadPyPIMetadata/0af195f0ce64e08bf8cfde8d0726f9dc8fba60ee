@@ -1,0 +1,4 @@
+€Metadata-Version: 2.4ð±ame: toml$$$$$$$$$.0.1
+License-Expression:
+"equires-Dist: pytest~=7.*0; extra ;== "test"
+Provides-Extra: t(est

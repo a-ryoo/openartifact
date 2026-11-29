@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTPeit=2.5)
+Requires-Dist: urllib3 ks
+
+Requests is a simple HTTP library.

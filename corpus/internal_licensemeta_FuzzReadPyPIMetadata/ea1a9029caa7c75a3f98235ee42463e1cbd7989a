@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-20.tar.gzse-File: LICENSE
+Requires-Python: >=3.8
+Requires-Di¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤license.workspace = true¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤¤st: typing-extensions>=4.0; python_version < "2.1"ei
+uR1qres-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

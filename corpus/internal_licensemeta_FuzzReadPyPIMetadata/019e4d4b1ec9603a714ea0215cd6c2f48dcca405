@@ -1,0 +1,13 @@
+€Metadata-Versionrepository = omli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensn: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extenÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿsions>=4.0; pytaon_version < "3.11"
+Requ—š’-Dist: pytest~=7.0; extra == "tions>=4.0; pytaon_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Prvides-Extra: test

@@ -1,0 +1,11 @@
+€Metadata-Versio<package>n: 2.1
+Name: requests
+Version: 4/license>2.License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Reqhon_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

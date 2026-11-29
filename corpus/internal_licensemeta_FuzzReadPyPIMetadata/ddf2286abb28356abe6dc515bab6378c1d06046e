@@ -1,0 +1,17 @@
+€Metadata-Versi 2.4
+Name: toml_
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: ton: 2.4
+Name: toml_
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

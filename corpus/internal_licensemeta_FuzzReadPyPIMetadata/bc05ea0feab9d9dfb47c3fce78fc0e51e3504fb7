@@ -1,0 +1,4 @@
+€Metadata-" version="Version: 2.4
+Name: tomli
+Ver typing-extension#s7.0; extra == "test"
+Provides-Extra: test

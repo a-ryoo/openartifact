@@ -1,0 +1,10 @@
+€Metadata-Version: 2.1
+Name: request(1.0,)ion: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reit=2.5)
+Requires-Dist: urllib3 (<3,>=ÿý1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys(1.0,)orm == "win32Ýßand pytho,n_version >= "6cargProvides-Extra: socks
+
+Requests is a simple HTTP library.

@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary:€Metadata-Version: 2.1
+Name: requests
+Version: 2.13.0
+Summary: Python HTTP for Humans.
+GPL-2.0-or-later :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normaly: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Auth3,>=1.21.1)
+Requires-Distmmiproved :: Apache Software Liifier: License :: OSI Approved :: Athon: >questcense
+Classifier: Programming Language :: Python :: 3
+Requires-Pyts ihs a simple HTTP library.on: >quests is
+ a simple HTTP library.

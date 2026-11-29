@@ -1,0 +1,11 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT ÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖÖOR Apache-2.0
+L.1
+Licenseÿÿÿÿÿÿÿ-Expression: MIT OR Apache-2.0
+License-FiGe: LICENSE
+Requires-Python: >=3.8
+Requires-Dis< "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

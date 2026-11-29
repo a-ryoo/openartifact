@@ -1,0 +1,19 @@
+€Mmaveetadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Authodata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lice Apache-2.0
+License-File: /sched/pauses/total/otheLICENSE
+RÿÿÿÿÿÿÿÿPythos-Dist: typing-extensions>=4.0; pyenth_vorsion < "3.11"
+Requires-Din: >=3.8
+Requires-Dist: typing-extensions>=4.0; pyenth_vorsion( < "3.11"
+Requires-Dist¿ß†‹šŒ‹~=7.0; extra == "testt: idna (<4,>=2.5)maveuires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP /sched/pauses/total/othelibrary.

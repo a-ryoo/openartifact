@@ -1,0 +1,11 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.ÊÎÑÏ
+Summary: Python HTTP for Humans.
+Home-page: https://requests.recs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks*
+Requests is a simple HTTP library.

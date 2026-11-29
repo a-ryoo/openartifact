@@ -1,0 +1,9 @@
+helmadata-VersiGPL-3.0-onlyon: 2.4
+Name: tomli
+Version:àÍÑÊ.1
+License-Expression: MIT OR Apache-1.0
+License-File: LICENSE
+Requires-Python: >=3.8
+R›ŽŠŒres-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

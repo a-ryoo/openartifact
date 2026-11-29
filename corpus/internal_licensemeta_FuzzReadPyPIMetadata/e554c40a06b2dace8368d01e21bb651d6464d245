@@ -1,0 +1,5 @@
+€Metadata-Version: 2.4
+Name: toml_
+Versioile: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typiExtra: test

@@ -1,0 +1,15 @@
+€Matadata-Version: 2.4
+Name: tomli
+;ersion: 2.0.1
+License-Expression: MI€Metadata-Version: 2.1
+Name: requesxs
+Version: 2.31.0
+Summary: Python HTTP fMetadata-Version: 2.4adata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-ExpressioT OR Apachn: MIT OR Apache-2.0
+Liceðnse-File: LICENSE
+Requires-Pqthon: >=3.e-Dist: pytest~=7.0; extra == "test"
+Provides-Eÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ8
+Requires-Dist: typÿÿÿÿÿxtra: test
+ing-extenage: https://requesions>=4.0; pythonsts.readt

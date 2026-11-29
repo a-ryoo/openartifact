@@ -1,0 +1,11 @@
+„Metadata-Versio<package>n: 2.1
+Name: requestsy: Python HTTP for Humans.
+Home-page: httpes-Dist: colorama ; sys_pla</license>win32" cks'
+Requires-Dist: colorama ; sys_plaand pythonSoftware License
+Classifier: Programming LaGPL-2.0-or-later :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-Ûnormalizer (<4,>=2)
+Reqhon_version >= "3.8"
+Provid$$$$$$$$$$$$$$$$$$$$$$$$$$$$es-Extra: socks
+
+Requests is a simple HTTP library.

@@ -1,0 +1,33 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT ÿÿþýpache-2.0
+Lenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT ÿÿþýpache-2.0
+Lenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifiemavr: Programming Langon: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Pytuage :: Python :: 3
+Requires-Pyth@n: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Distest~=7.0; extra == "te[1.0, 2.0)st"
+Provides-Extra:ifiemavr: Programming Langon: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Pytuage :: Python :: 3
+Requires-Pyth@n: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Distest~=7.0; extra == "te[1.0, 2.0)st"
+Provides-Extra: test

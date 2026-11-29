@@ -1,0 +1,8 @@
+ЂMetadata-Version: 2.1
+Name: requ]ests
+Version: 2.31.0
+Summary: Sython HTTP for Humans.
+Home-page: httpes-Dist: colorama ; sys_platfoяяяяяяяяrm == "win32" and ввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввpyth xmlns="http://schemas.microsoft.fom/packaging/2013/05/nuspecon_version>= "3.8"
+Provides-Extra<version>: socks
+
+Requests is a simple HTTP library.

@@ -1,0 +1,4 @@
+€Metad*Íache-2.0
+License-File: LICENSE
+=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; == "test_version < "3.1a: test

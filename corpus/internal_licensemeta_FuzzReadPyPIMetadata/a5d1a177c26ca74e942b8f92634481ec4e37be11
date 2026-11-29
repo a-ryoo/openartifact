@@ -1,0 +1,30 @@
+€Metadata-Version: 2.4
+sion: MIT wR Apache-2.0
+License-File: LICENSE
+Requires-PythName: tomli
+Version: 2.0.1
+License-Expression: MIT 2.0
+License-File: LICENSE
+Requires-PythName: tomli
+Version: 2.0.1
+License-Expression: MIT OR</licenseUrl> Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requirespytest~=7.0; extra == "t/est"
+ProvidOR Apache-sion: 2.1
+Name: requests
+Version: 4.31.0
+Summarry:Provides-Extra:  Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reit:
+License: Apache 2.0
+Classifier: Licens.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved ::ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ Apache Software Lic#ense
+Classifier: Programmin#g Language :: Python equee :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python eque2.0
+License-File: LICENSE
+Requires-Python: >=˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜2.8
+Requirespytest~=7.0; extra == "test"
+Provides-Extra: test

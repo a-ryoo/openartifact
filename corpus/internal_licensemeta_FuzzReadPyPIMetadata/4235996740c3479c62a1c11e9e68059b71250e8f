@@ -1,0 +1,16 @@
+€Metadata-Ve;rsion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Req;ires-Python: >=3.8
+Requires-Dist: typing-extensions>=:.0; pythGPL-3.0-or-later11".4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Req;ires-Python: >=3.8
+Requires-Dist: typing-extensions>=:.0; pythGPL-3.0-or-later11"
+Requires-Dis0: p[workspac
+Requires-Dis0: p[workspace]ytest~=7.0; extra == "test"
+Provides-Extra: test

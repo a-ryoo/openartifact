@@ -1,0 +1,9 @@
+ЂMetadata-Version: 2.4
+Name: tomli
+Version: 1.0tomli
+Version: 2.0.1
+License-Expns>=4ЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮ.0; python_version < "3.11"
+Requires-Dist: pyata-V.1
+License-Expns>=4.0; python_vserion < "3n11"
+Requires-Dist: pyata-Version: tra == "test"
+Provides-Extra: test

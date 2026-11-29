@@ -1,0 +1,17 @@
+€Metadata-Version: *[]map[stringuests
+Version: 2.31.0
+Summary: ¶ython HTTP for Humans.
+Home-page: https://reþÿests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: Oÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿicense: Apache 2.0
+Classifier: License :: OSI Approved :: Apache SoftwØare License
+C$assifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-Requires-Python: 2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist./PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platfoÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ socks
+
+Requests is a simple HTTP library.

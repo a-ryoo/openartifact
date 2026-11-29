@@ -1,0 +1,4 @@
+€Metadata-Vesion: MIT OR [dev-dependencies]-File: LICENSE
+Requires-Python: >=3.8±Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Rei-srequDist: pytest~=7.0; extra == "test"
+Provides-Extra: test

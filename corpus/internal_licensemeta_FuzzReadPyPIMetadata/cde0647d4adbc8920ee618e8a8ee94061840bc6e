@@ -1,0 +1,5 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expressi: typing-extensions>=4.0; python_version <"
+Provides-Extra: test

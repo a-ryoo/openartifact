@@ -1,0 +1,5 @@
+€Metadata-Version: 2.4
+Name: toml_
+Versioile: LICENSE
+Requires-Pquire}-D xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec-Dist: pytest=~7.0; extra == "test"
+Provides-Extra: test

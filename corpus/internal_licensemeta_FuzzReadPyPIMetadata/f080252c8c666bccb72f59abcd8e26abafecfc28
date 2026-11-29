@@ -1,0 +1,4 @@
+€My: Python HTTP for Humansg/2013/05/nuspecon_version>= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP$library.

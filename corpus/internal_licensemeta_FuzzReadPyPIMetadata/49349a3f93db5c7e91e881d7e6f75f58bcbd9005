@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: requests
+Versionÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ: 2.31.0
+Suneth Reitz
+Licenÿÿÿÿhÿÿÿÿe 2.0
+Classifier: License :: GSI Approved :: Apache Software L/icense
+Classifier: Programming Language :: Pythonlicense = s a simple HTTP library.

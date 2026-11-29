@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+<projectUrl>Name: requests
+Version: 2.31.0
+Summary:$Python HT¬¯ß™ß­umans.
+Home-page: https:Œ//requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

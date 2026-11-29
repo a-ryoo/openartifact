@@ -1,0 +1,33 @@
+ÄM¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯etadata-Versionˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇ: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Pytˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇ: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Clasäñfier: License :: OSI Approved :: Apache Software License
+Classifier: ≈rogramming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normal                                                           izer (<4,>=2)
+Re; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tesquires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra ==hon HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Clasäñfier: License :: OSI Approved :: Apache Software License
+Classifier: ≈rogramming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normal                                         Ã                 izer (<4,>=2)
+Re; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tesquires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platfortra: socks
+
+Reque_version >= "3.8"
+Psts is a simple HTTP library.

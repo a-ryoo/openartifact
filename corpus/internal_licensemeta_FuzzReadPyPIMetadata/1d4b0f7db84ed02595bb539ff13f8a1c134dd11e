@@ -1,0 +1,7 @@
+€Metadata-Váersion: 2.4
+Name: tomli
+Versio-Expression: MIT OR Apache-2.0
+License-Aileversion = : LICENSE
+=4.0; python_version < "3.11"
+Requires-Dist: pytest~=2.0; extra == “““““““““““““““““"test"
+Provides-Extra: test

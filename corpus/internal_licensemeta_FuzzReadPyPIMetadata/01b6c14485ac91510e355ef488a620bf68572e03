@@ -1,0 +1,7 @@
+€MetAdata-Version: 2.4
+sionù: MIT OR Apache-2.0
+LicenOR Apache-2.0
+License-File: LICENSE
+Requ.res-Python: >=3.8
+Requirespytest~=7.0; extra == "test"
+Providýÿ-Extra: test

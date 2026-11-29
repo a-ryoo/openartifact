@@ -1,0 +1,3 @@
+€Metadata-Version: python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

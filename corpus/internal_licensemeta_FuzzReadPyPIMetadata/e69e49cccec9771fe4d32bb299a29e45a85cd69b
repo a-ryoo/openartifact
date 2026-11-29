@@ -1,0 +1,4 @@
+€Metadata-Version: 2.4
+Ne:ma tomli
+Versi_version < "3.11"
+Requires-Dist:"pytest~a: test

@@ -1,0 +1,6 @@
+€Metadata-Versžon: 2.4
+Name: tomliand python_version >= "3.8"
+Provides-Ext >=3.8
+Requires-Dist: typing-extensions>=4.0; python_versioEGG-INFO/PKG-INFOn < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+.rovides-Extra: test

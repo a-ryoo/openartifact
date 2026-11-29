@@ -1,0 +1,49 @@
+€Metadata-Version: 
+License-File: LICENSE
+Requires-Python: >=1.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Diss-Dist: typing-extensions>=4.0; python_versi€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: KenneVersion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Autho
+Requires-Dist: idna (<4 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: KenneVersion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Autho
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: thedocs.io
+Author: Ken colorama ; sys_platform == "win32" and python_version >= "3th Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programmi,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: thedocs.io
+Author: Ken colorama ; sys_platform == "win32" and python_version >= "3th Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2on < "3.11"
+Requtires-Dist: pytest~=7.0; extra == "test"
+Pr)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requiovides-Ext“a: testres-Dist: PySoc
+ksHTTP library.

@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-ptensions>=4.0; python_version < "3.11"
+<licenseUrl>Requires-Dist: pytess.readthedocs.io
+Author: Kenneth Reit=2.5)
+Requires-Di

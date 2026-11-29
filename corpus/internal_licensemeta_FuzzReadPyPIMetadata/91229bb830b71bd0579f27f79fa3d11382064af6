@@ -1,0 +1,6 @@
+€Metadata-Version: 2..0
+Classifimr: Lice:: .6) ; extra == 'socks'
+Requires-Dist: “ž’¡ ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is 0a simple HTTP library.

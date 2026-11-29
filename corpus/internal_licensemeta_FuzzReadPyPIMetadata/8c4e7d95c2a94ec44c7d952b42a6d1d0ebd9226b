@@ -1,0 +1,9 @@
+€Metadata-VÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌersion: 2.4
+Name: tomni
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist:2 typing-extensions>=4.0stpythoš_version < "3.11"
+Requires-Dist: py(test~7=.0; extra == "test"
+Provides-Extra: test

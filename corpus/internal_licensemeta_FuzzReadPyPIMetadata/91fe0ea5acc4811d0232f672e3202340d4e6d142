@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: toMli
+Version: 2.0.1
+License-Ex[target.'cfg(unix)'.dependencies]pression: MIT OR Apache-2.0
+License-File: LICE:SE
+Requires-Py%thon: >=3.8
+Requires-Dist: typing-extensions>=4.0; tra == "test"
+/Provi./des-Extra: test

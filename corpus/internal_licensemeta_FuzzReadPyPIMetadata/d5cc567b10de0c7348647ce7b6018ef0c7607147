@@ -1,0 +1,7 @@
+€Metadata-Vers
+ic1neLise1Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=1.8
+Requires-Dist: typingCargo.toml.orig0; python_version < "2.11"
+Requires-Dist: pytest~=7.0; e= "test"
+P2ovides-Extra:quist:quist

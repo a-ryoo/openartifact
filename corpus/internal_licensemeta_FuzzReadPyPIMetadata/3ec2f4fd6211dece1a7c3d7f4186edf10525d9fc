@@ -1,0 +1,6 @@
+€Metadat€Mome-page: https://requests.readthedocs.io
+Author: Kenneth Reit=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extracks
+
+Requests is a simple HTTP library.

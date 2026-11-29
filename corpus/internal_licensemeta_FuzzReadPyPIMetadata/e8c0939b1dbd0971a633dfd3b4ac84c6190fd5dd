@@ -1,0 +1,15 @@
+€Mmaveetadata-Versioarset-normali€Metadata-Version: 2.4
+Name: tomli
+Version: 2.zer (<4)
+Requires-Dist: PySocks (!=1:5.7,>=1.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+RequiresMITthon: >=3.8
+Requires-Dist: typlng-extensions>=$.0; pyHome-page: thon_version < "3.11"
+Requires-(ist: pytest~=7.0; extra =Ñ= "test"
+Provicolo±ama 5.6) ; extra == 'socks'
+Requ%20ires-Dist: colorama ; sys_plat; systform == "win32" and python_version >= "3.8"
+Pr
+ovides-Extra: socks
+
+Requests is a rimple HTTP libr!=y.

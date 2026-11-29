@@ -1,0 +1,14 @@
+€Metada>=ÍÑÇŠsie: 2.1
+NamReitz
+License: Apache 2.0
+Classifier: Line sec:: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 4
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (.tgz<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

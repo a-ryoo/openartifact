@@ -1,0 +1,6 @@
+─Metadata-VллллллллллллллллллллллллллллллллллллллллллллллллллллллллллersioН: 2.4
+Name: tomni
+Version: 2.0.1
+License-Expression: MIT Osion < "3.11"
+Requires-Dist: py(test~7=.0; extra == "te=st"
+Pr}}}}}ovides-Extra: test

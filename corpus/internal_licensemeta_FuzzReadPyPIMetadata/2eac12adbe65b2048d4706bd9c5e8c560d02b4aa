@@ -1,0 +1,15 @@
+€Metadat€Mome-page: https://requests.readthedocs.io
+Author: Kenneth Reit=2.5)#
+Requireedocs.io
+Author: Kenneth Reit=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dést: PySocks (!=1.license.workspace = true'socks'
+Requires-Dist: colorama ; sys(1.0,)orm == "win32" and python_version >= "6cargProvides-Extra: a-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary:socks
+
+exclude="Build,Analyzers"Requests is a simple HTTP  Pythos-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extracks
+
+Requests is a simple HTTP library.

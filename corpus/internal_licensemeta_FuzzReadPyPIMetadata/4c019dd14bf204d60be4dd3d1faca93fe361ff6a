@@ -1,0 +1,20 @@
+€Metadata-Version: 2.1
+Name: requests
+Verqion: 2.31.0
+Summary: Python HTTP for Humcns.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License:<4,>=2)
+Re; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tesquires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=me: requejts
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved := 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" ND des-Extra: socks
+
+Requests is a simple HTTP library.

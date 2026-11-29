@@ -1,0 +1,10 @@
+€Metadata-Version: 2.4
+sion: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-PythName: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+Licensesys_platform == "win32"-File: LICENSE
+Requ.res-Python: >=3.8
+Requirespytest~=7.0; extra == "test"
+Provides-Extra: test

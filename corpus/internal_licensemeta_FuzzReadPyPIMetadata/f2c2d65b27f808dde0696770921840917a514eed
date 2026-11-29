@@ -1,0 +1,4 @@
+�Metadata-Ver种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种种s謎on: 1.4
+Name: tomli
+Version:teruires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

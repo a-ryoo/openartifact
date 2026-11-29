@@ -1,0 +1,8 @@
+ЂMetadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humaоs.
+Home-page: httpes-Dist: colorama ; sys_platform == "win32ШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШ" and pyth xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspecon_version>= "3.8"
+Provides-Extra<version>: socks
+
+Requests is a simple HTTP library.

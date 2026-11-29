@@ -1,0 +1,4 @@
+€Metadata-Version: 1.4
+Name: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist:$pytest~=7.0; extra == "test"
+Provides-Extra:Ntest

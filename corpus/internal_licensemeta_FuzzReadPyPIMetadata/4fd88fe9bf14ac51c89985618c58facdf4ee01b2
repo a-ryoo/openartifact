@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1cs.io
+Author: Kenneth Reidz
+License: Apache 2.0
+lib3 (<3ÿý=1.21.1)
+Requires-Dist: PySocks (!=1ys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

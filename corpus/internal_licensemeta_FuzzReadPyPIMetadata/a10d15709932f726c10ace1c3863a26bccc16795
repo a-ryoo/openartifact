@@ -1,0 +1,12 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+L—œš‘ŒšÒºxpression: MIT OR Apache-2.0
+Lenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :e: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: teProvides-Extra: test

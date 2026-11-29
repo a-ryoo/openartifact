@@ -1,0 +1,7 @@
+€Metadhedocs.io
+Author: Kenneth Re¢¢¢¢¢¢¢¢¢¢it=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ;  and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

@@ -1,0 +1,4 @@
+€Metadata-VersiGPL-3.0-onlyon: 2..8
+Requires-Dptis: yting-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

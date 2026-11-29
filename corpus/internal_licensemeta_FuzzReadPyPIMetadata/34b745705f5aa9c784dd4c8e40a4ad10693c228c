@@ -1,0 +1,17 @@
+€MRequires-Dist: typing-extenÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿsions>=4.0; pyenth_vorsion < "3.11"
+Retadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lice Apache-2.0
+Licrg/l—›enses/BSD-3-Clequires-Pyth>=3.8=3.8
+Requires-Dist: typing-extenÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿsions>=4.0; pyenth_vorsion < "3.11"
+Requires-Dist¿ß†‹šŒ‹~=7.0; extra == "test"
+Pquires-Dist¿ß†‹šŒ‹~=7.0; extraetadata-Version: 2.4
+Name: tomli
+Version: 2.0.2
+Lice Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8ÕÕÕÕÕÕÕÕÕÕÕÕ
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+ReQuires-Dist¿ß†‹šŒ‹~=7.0; extra == "test"
+Provides-Extra: test

@@ -1,0 +1,31 @@
+€Metadata-Version: 2.4
+Name:à‹omli
+Version: 2.0.1
+License-Expression:ïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïython HTTP for Humans.
+Home-page: https://requests.reedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Pythion >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple on: >=3.7
+Requires-Dist: charset-normadthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Pythion >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple on: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Diæst: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySockïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïï MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-D<licenseUrl>extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=6.0; extra == "test"
+Provides-Extra: test

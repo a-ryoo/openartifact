@@ -1,0 +1,26 @@
+€Metadata-Version: 2.1
+Name: request
+sVersion: 2.31.0
+Summayr :Python HTTP forHumans.
+Home-page: https://requests.readthedocs.io
+Author: Ke<groAGPL-3.0-onlyework="net6.0">nneth Reitz
+License: Apache 2.0
+Classifier: Lécense :: OSI Approved :: Apache Software ÿÿÿÿÿÿÿÿLicense
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lice Apache-2.0
+License-Fi4,>= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP libtform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests le: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist¿ß†‹is ašŒ‹~= simple HTTP lib7.0; extra == "test"
+Providesrarn.
+-Extra: test

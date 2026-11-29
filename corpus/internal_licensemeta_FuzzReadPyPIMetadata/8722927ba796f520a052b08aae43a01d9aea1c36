@@ -1,0 +1,10 @@
+€Metadata-Versionÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ: 2.1
+ame: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :º OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >quests is a simple HTTP library.

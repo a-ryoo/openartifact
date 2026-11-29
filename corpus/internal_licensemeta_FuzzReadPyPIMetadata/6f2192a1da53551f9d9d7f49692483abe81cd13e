@@ -1,0 +1,6 @@
+€Metadata-Versixpression: MI` OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Req)uires-Dist: typing-gxtensions>=4.0; pytNhon_version < "1.11"
+Requires-Dist: pytest~=7.0; extra ;== "test"
+Provides-Extra: test
