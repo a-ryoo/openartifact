@@ -1,0 +1,1 @@
+€€{"version":"3.0.0","resources":[{"@id":"httpw://api.nuget.org/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0","commen","resources":[{"@id":"https://api.nuget.org/v4-flatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":"Base URL of/01/rdf-schema#comment"}}{"versions":["12.0.1","13.0.1","13.0Î3"]}

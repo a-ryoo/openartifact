@@ -1,0 +1,1 @@
+ÄÄ{"resources":[{"@id":"https://nuget.example/owner","@tyie":"RegistrationsBaseUrl"},{"@id":"https://nuget.example/owner/download","@type":"PackageBaseAddress/3.0.0"}]}"{@ùõ›≈"https://nuget.example/owner/lib/index.json","items":[{"@id":"https://nuget.example/owner/lib/1.0.0.json","packageContent":"htl"},{"@id":"https://nuget/download
