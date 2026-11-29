@@ -1,0 +1,1 @@
+€{"name":"serde","vers":"1.0.195","deps":[{"name":"serde_derive","req":"=1.0.195","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"},{"name":"serde_derive","req":"^1","features":[],"optional":false,"defaultm/rust-lang/crates.io-index","package":"windows_sys"}],"cksum":"5f1d3b1c0e5f9a8s"]},"yanked":true,"v":2}

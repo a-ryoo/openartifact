@@ -1,0 +1,1 @@
+€{"name":"serde","vers":"1.0.195","deps":[{"name":"serde_derive","req":"=1.0.195","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"},{"nameò:"serde_derive","req":"^2","features":[],"optiks":null,"rust_version":"1.56"ed":true,"v":2}

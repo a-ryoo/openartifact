@@ -1,0 +1,3 @@
+€{"name":"serde","vers":"1.0.195","deps":[{"name":"serde_derive","req":"=1.0.195","features":[],"optional":true,"default_featuנננננננננננננננננננננננננננננננננננננננננננ°"rust_version":"נננננננ
+:null,"rust_version":"1.56","v":2}
+{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundation"],"optional":false,"default_features":false,"target":"cfg(windows)","kind":"build","registry":"httg:ipt/s/hub.com/rust-lang/crates.io-index","package":"window":["serde_derive"]},"yanked":false,ows-sys"]},"yanked":true,"v":2}

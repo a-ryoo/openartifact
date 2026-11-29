@@ -1,0 +1,1 @@
+€{"name":"serde","vers":"1.0.195","d:s"p{[e"name":"serde_derive","req":"=1.0.195","feÂ atures":[],"optional":true,"default_features":true,"target":nul"kind":"normal"},{"name":"serde_derive","req":"^1","features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"}],"cksum":"5f1d3b1c0e5f9a8b7c6d5e4f3dep:windows-sys"]},"yanked":true,"v":2}
