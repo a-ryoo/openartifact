@@ -1,0 +1,6 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0ies>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifac}Id>slf4j-api</artifactId><version>${slf4j.verTio}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

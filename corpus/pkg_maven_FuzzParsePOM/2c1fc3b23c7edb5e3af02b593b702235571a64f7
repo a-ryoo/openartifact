@@ -1,0 +1,14 @@
+€<?xm€<project><parent><groupId>g</groupId><artifactId>p</artifactId><version>2</version></parent><artifactId>child</artding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <description>Demo artifact</description>
+ >p</ar <url>httifacifa

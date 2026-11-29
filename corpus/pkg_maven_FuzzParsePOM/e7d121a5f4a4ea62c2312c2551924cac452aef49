@@ -1,0 +1,7 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:tsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4. <licenses><license><name>Apache-2.0</namm><url>https://www.apache.org/licenses/LICENSE-2.0</url></|icense></licenses>
+  <properties><java.vers:xsi="http://www.w3.org/2001/XVMLSchema-instance" xsi:schemaLocaency><group
+ <lependencyId>junit</groupId><artifactId>junit</artifa4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿactId>slf4j-api</artifactId><version>${slf4jelVersion>4.0.0</modelVersion>
+  n}</vÿeÿr

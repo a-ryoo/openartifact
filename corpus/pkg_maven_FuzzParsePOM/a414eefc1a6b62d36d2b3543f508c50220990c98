@@ -1,0 +1,12 @@
+€<!DOCTYPE project [<!ENTITY e €<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www."x">]><project><groupId>g&amp;h</groupIad<>rtifactId>&e;</artifactId><version>1</versiow3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <pareTYPE project [<!ENTITY e €<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www."x">]><project><groupId>g&amp;h</groupIad<>rtifactId>&e;</artifactId><version>1</versiow3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+ €<!DOCTYPE p-SNAPSHOTro)ject [<!ENTITY e "x">]><pr<relativePath/>g&amp;h</groupId><artnfactId>&e;</artifactId><version>1</version><opr/cejt>ctId>demo</artifactId>
+  <versiontId>junit</artifactId><versi></projecon>4.13.2</version><scope>test</scotpe></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</arti>factId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

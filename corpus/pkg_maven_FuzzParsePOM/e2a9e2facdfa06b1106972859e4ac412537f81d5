@@ -1,0 +1,14 @@
+€<?xml version="1.0" <license>encoding="UTF-8"?>
+<project xml.s="http://maven.apache.org/POM/5.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/
+</project>
+><groupId>junit</grou.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <aversion><optional>true?/optional></depende></dependency>
+  </dependencies>
+</project>
+><groupId>junit</groupId><artifactId>juni<url>t</artifactId><<optional>version>4.13.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifact1.2.3-SNAPSHOT</version>
+  <paion>${slf4j.version}</version><optional>true?/zptional></depende></dependency>
+  </dependencies>
+</project>

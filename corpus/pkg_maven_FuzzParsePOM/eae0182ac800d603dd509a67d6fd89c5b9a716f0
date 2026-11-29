@@ -1,0 +1,4 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="h€<project><paren-><groupId>g<rpgu/oId><artifactId>p</arttp://maven.apache.nrg/POM/4.0.0" xmlns:xsi="http://www.w3.org/2tId><version>3<ses/LICENSE-2.0</url></l/groupId><artifactId>slf4j-api</artifactId><veãsion>${slf4j.version}on></version>/version></parent><artifac<optional>true</o</pttIdÔchildional></dependency>
+  </de</pendenarticiefactId><packaging>pom</packaging></project>s>
+</prprojectojec>t>

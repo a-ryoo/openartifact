@@ -1,0 +1,1 @@
+€<!DOCTYPE project [<!ENTITY e "x">]><pgroupId><artifactId>&e;</artifactId><ifactId>&e;</artif></project>

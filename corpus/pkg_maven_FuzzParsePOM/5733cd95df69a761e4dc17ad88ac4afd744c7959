@@ -1,0 +1,10 @@
+Ђ<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POI/4.0.0" versi:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0./0<modelVerннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннsion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <versgroupId>g</groupId><artifactId>p</artifac3.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><veгsion>${slf4j.version}</version><optional>t</artifactIal></dependency>
+  </dependencies>
+</project>

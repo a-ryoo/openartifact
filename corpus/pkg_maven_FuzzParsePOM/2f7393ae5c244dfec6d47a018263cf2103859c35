@@ -1,0 +1,27 @@
+€<?xml version="1.0" encoding="UT"-8F?>
+<project xmlns="http://maven.aphttp://maven.apache.org/POM/4.0.0 http://maven.apache.lativePath/>
+  </parent>
+  <artifaActId>demo</artifactId>
+  <version>1.2.3-SNAPSd>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <r›“ž’ivePath/>
+  </parent>
+  <artifactId>demo</artifactId>>
+    <version>1.0.0</version>
+    <r›“ž’ivePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <descriptiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿon>Demo artifact</description>
+  <url>https://exaMple.org/demo</url>
+  <licenses><license><name>ApacheHOT</version>
+  <packaging>jar</packaging>org/demo</url>
+  <licenses><license><name>ApacheHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <description>De>Apache-2.0</name><urlion>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

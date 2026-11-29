@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="UTf-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"<type> xmlns:xsi="http://ww.w3.org/2001/XÿlM</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+à <versorg.slf8j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</opti!onal></dependency>
+  </dependencies>
+</project>

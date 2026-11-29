@@ -1,0 +1,1 @@
+€<!DOCTYPE project [<!ENTITY e "x">]><project><grouupId><artifactId>&e;</aron></project>

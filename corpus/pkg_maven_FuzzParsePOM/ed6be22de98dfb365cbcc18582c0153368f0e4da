@@ -1,0 +1,15 @@
+€ï»¿<project><groupId>g</groupId><artifactId>a</artifactId><version>2</version></pr€<?xml version="1  <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</arti<release> <version>1.2.3-SNAPSHOT</vojectersion>
+  <packaging>jar</packaging>
+  <1.2.3-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <description>Demo ar>tifact</description>
+  <url>https://example.org/demo</url>
+  <licenses><license><name>Apache-2.0</name><url>https://www.apacy>
+  </dependencies>
+</project>

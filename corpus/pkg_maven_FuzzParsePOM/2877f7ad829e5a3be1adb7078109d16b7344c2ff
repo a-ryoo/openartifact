@@ -1,0 +1,8 @@
+€<?xml version="×××1.0" encoding="UTF-8"?>
+<project xmlns="htt</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId<extension>ion>//maven.a0ache.org/POM/4.0.0 http://maven.apache.org/xsd/ma,ven-4.0.0.xsd">
+  <modelVersion>4va.version>17</java.version></pr><optional>tru<>optional>true?/optional></depende></dependency>
+  </dependencies>
+</project>

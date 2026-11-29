@@ -1,0 +1,6 @@
+€<?xml version="1.0" encoding="UTf-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XÿlMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/mave<project><groupId>g</groupId><artifactId>a</artifactId><ver<licenses>sion>1</version><n-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>perties><java.version>17</java.roject xmlns="http://maven.apache.-gaorg/POM/ver4.0.s0i" 

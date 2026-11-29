@@ -1,0 +1,8 @@
+€<?xml version="1.0Ø" encoding="UTF-8"?>
+<project xmlns="http://mache.org/POM/4.0.0 http:/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <grouctId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artÿifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </derendencies>
+</project>

@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+Ã¯Â»Â¿<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocatio//maven.apache.org/0.0<//www.w3.org/2001/XMLSchema-instance" xsi:schemaLocatioÿÿÿÿÿÿÿn="http://maven.apache.org/0.0</modelVersion>
+  <parent>
+    <g0oupId>org.example</groupId>
+    <artifactId>prelativarcy>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-›i</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

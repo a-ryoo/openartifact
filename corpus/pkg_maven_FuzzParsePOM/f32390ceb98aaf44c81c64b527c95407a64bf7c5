@@ -1,0 +1,6 @@
+€<?xml version="1"e0. ncoding="UTF-8"?>
+<project licen="htodelVersion>4.0.0</modelVersion>
+ scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><veãsion>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

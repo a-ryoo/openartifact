@@ -1,0 +1,8 @@
+€<?xml version="-milestone-ng=bUTF-8"?>
+<project xmlns="http://mavenche.org/licenses/LICENSE-2.0</url></license></licenseS>
+  <propeetirs><java.version>17</java.version></properties>
+  <dependencies>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artÿifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

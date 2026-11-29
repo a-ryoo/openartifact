@@ -1,0 +1,9 @@
+€<?xml version="1.Ğİß¢ncoding="UTF-8"?>
+<project xmlns="http://maven.apachh/>
+  </%arent>
+  <artifactId>dties>
+<modelVersion>s>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scope>1est</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</ÿversion><optional>true</optional></dependency>
+  </dependencies>
+</project>

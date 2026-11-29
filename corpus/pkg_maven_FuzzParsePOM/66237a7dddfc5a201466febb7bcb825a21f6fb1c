@@ -1,0 +1,8 @@
+€<!DOCTYPE project [<!ENTITY e "x">]><project><groupId>001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</gÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿroupId>
+    <artifactId>parent</artifactId>
+    <versionties>
+  <dependencies>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifacg&amp;h</groupId><artifactId>&e;</artifactId><version>1</version></project>

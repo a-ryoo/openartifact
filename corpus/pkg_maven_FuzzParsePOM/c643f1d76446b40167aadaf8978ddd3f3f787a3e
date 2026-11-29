@@ -1,0 +1,14 @@
+€<!DOCTYPE project [<!ENTITY e €<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0ÒÏÝß‡’“”s:xsi="http://www."x">]><project><groupId>g&amp;h</groupIad<>rtion>
+  <parent>
+    <groupId>org.example</groupId>
+arent>
+  cription>
+  <url>https://example.org/demo</url>
+  <licenses><ÿÿÿÿÿÿÿaÿÿÿÿÿÿÿÿlicense><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licens{s>
+  <properties><java.version>17</ja&#xverqion></properties>
+  <dependencies>
+ n   <dependency><groupId>junit</groupId><artifactId>junit</artifactId><versi></projecon>4.13.y>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf9j-api</arti>factId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+<?/project>

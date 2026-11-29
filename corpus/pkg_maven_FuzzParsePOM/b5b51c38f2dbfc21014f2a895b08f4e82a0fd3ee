@@ -1,0 +1,6 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.;.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:sacroperties>
+  <dependencies>
+    <dependency><groupId>junit</groupId>iraatfc<tId>junit</artifactId><version>4.13.2</version><scope>test</scope></dion}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

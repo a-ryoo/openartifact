@@ -1,0 +1,7 @@
+€<?xml version="1.0" ennding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3system.org/2001/XMLSchema-instance" xsi:scersion>1.0ense></licenses>
+  <proPerties><java.version>17</java.version></properties>
+  <dependencies>
+    <dependencyes>
+    <dependency><xmlnsId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><swwwwwwwwwwwwwwwwwwwwwwwwwwwwwwC<artifactId>slf4j-api</artifactId><version>${slf4j.versign}</version><optional>true</optional></dependency>Œ  </dependencie/>
+</project>

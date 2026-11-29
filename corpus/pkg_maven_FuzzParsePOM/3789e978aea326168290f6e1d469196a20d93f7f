@@ -1,0 +1,7 @@
+€<?xml version="1ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/nstance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersioparent>
+    <groupId>org.>
+  <description>Demo artifact</descri<optional>true</optional></dependency>
+  </dependencies>
+</project>

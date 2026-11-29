@@ -1,0 +1,18 @@
+€<?xml version="1.0" enchding="UTF-8"?>
+<project xmlns="htt</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>//maven.a0ache.org/POM/4.0.0 http://maven.apache.org/xsd/ma,ven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</grodescription>
+  <url>https://example.org>
+  <licenses><license><namename>
+  <description>Demo artifact</description>
+  <url>https://example.org>
+  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></lartifactId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
+    <depenoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2rsion.jar><optional>true?/optional></depende></dependency>
+  </dependencies>
+</project>

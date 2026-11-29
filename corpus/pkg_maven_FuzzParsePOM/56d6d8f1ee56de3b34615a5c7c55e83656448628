@@ -1,0 +1,18 @@
+€<?xml version="1.0" encoding="icenses>
+  <properties><java.version>17</java.versarent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+  <packagin€<project><ÿÿupId>g</groupId><artifactId>p</artifactId><version>2</versioarent><artifactId>child</artifactId><packaging>ttp://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+  <packagin€<project><ÿÿupId>g</groupId><artifactId>p</artifactId><version>2</versioarent><arturl></license></licenses>
+  <properties><java.version>17</java.version></properties>
+  <dependencies>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>etadata.xm4.13.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artÿifactIdÂ¼version>${slf4j.version}</version><optional>true<</parent>/optUTF-8"?>
+<project xmlnsl/præ.0.0 http://maven.apache.org/xsd/maven-4.0.0

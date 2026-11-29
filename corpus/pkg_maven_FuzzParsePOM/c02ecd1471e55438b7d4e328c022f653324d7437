@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="UTF-8"ersion>1.2.3-SNAPSHd><version>${slf4j.€<?xml version="1.0" encoding="Užpache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+ "?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:scname>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
+  <properties><javersion}</version><va.version>17</java.version></propertie.Finaldependenkies>
+    <dependency><groupId>junit</groupId><artifactId>jl>true?/optionoptional>true</optional></dependency>
+ X </dependenalÅ><:/dependency>
+  cies>
+</projec<t/dependencies>
+</proje>ct
+>

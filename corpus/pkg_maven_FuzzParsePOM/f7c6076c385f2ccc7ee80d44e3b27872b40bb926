@@ -1,0 +1,16 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.-gaorg/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSjhema-instance" xsÃ¯Â»Â¿i:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsdhe.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.ÿ	0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</v'ersion>
+  <pack/packaging>
+  <name>Demo</name>
+  <description>Demo artifact</d!DOCTYPE proupId>g</groupId><artifactId>p</artifactId><version>2</version></parent>actId><version>${slf4j.version}</verµion><optional>true</optional></dependency>
+  </dependencies>
+</project>

@@ -1,0 +1,4 @@
+€<?xml version="1.0Ø" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.od>org.slf4j</groupId>i</artÿifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

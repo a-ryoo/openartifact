@@ -1,0 +1,6 @@
+€<?xmM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XLMSchema-instance" xsi:SchemaLocation="http://marent</artifactId>
+    <version>1.0.0</version>
+    <relatiAPSHOT</version>
+ nase><name>Apache-2.0</name><urlion>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

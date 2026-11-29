@@ -1,0 +1,7 @@
+€<?xml version="1.0" enc http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelicenses/LICENSE-2.0</url></license></licenses>
+  <properties><java.version>16</java.version></properties>
+  <de/endencies>
+    </sco`e></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>tr </dependencies>
+</project>

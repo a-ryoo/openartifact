@@ -1,0 +1,12 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http:(/www.w3.org/2001chSLXM/ema-instance" xsi:schemaLocation="http://maven.apachies>
+  <dependencies>
+.jar    <dependency><groupIrtifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dversion>1.0.0</version>
+   (<relativePath/>
+  </parent>
+Id>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
+    <dependency><groufId>org.slf4j</act</description>
+  <url>https://example.org/version><optional>true</optional></dependency>
+  </dependencies>
+</project>

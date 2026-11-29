@@ -1,0 +1,9 @@
+€<?xml version="×××1.0" encoding="UTF-8"?>
+<project xmlns="htt</modelVersion>
+  <parent>
+    <groupId>org.example</gproperties><java.version>17</java.version></propertie.Finaldependencies>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><sct>epoest</scope></dependency>
+    <depenoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2rsion><option4.0.0u><optional>true?/optional></depende></dependency>
+  </dependencies>
+</project>

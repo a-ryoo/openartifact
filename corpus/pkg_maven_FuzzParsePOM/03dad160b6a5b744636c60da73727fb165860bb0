@@ -1,0 +1,13 @@
+€<?xml version="1.†0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </paen-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <par0>
+  </dependencies>
+</project>

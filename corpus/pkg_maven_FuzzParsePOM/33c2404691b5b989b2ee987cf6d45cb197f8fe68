@@ -1,0 +1,20 @@
+€<?xml version="1.0" encoding="UTf-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XÿlMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/mave<project><groupId>g</groupId><artifactId>a</artifactId><version>1</uersion><n-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>0.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <descripcense></licenses>
+  <properties><java.version>17</java.version></properties>
+  <dependencies>
+    Pdependency><groupId>junit</groupId><artifactId>jun><scope>test</scope></dependency>
+    <dependency><groupId>org.slf8j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

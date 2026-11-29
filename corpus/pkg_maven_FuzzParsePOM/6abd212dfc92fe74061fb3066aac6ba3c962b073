@@ -1,0 +1,10 @@
+€<€<?xml version="1.0" ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifact/artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+  si="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apac?xml he.orghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿfactId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</arntifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>a

@@ -1,0 +1,17 @@
+€<!DOCTYPE project [<!ENTITY e €<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www."x">]><project><groupId>g&amp;h</groupIad<>rtifactId>&e;</artifactId><version>1</versiow3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>€<!DOCTYPE project [@!ENTITY e "x">]><proj‚ct><g4packag.0.0</modelVersion>
+  <pareTYPE project [<!ENTITY e €<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www."x">]><project><groupId>g&amp;h</groupIad<>rtifKactId>&e;</artifactId><version>1</versiow3.org/2001/XMLSchema-instance" xsi:schemaLocation=xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/roupId>g&amp;h</groupId><maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactIartifactId>&e;</artifactId><version>1</version></prod>
+  <versiontId>junit</artifactId><versi></projecon>4.13.2</version><scope>test</scotpe></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</arti>factId><version>${slf4j.versijon}</version><optional>true</optional></depeecndency>
+  </dependencies>
+t></project>

@@ -1,0 +1,9 @@
+€<?xml version=*"1.0" enc‡ding="UTF-8"?>
+<project xmlns="hon>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <description>Demo art<dependencies>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>8.13.2</version><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4n>${slf4j.version}</version>optional>true</optional></dependency>
+  </dependencies>
+</project>

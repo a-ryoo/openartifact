@@ -1,0 +1,17 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POMion>
+  <parent>
+    <groupId>e</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <rela<url>tivePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-S</groupId>ersion>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <description>Demo artifact</description>
+  <url>https://example.org/demo</url>
+  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.lf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

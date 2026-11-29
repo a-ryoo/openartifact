@@ -1,0 +1,7 @@
+€<?xml version="1.0" encoding="?TF-8"?>
+<project xmlns="http://mav</groupId>en.apache.org/POM/4.0.0" xmlns:xsi"=http://www.w4.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.T</version>
+  <packag—‘˜Æjar</packaging>
+  <name>Demo</name>
+  <description>Demo atifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

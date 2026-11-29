@@ -1,0 +1,8 @@
+€<?xml version="1.0Ø" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/200Ã¯Â»Â¿1/XMLSchema-instance" xsi:schema0.xsd">
+  <modelVersion>4.0.0</modelVerpackagingsion>
+  <parent>
+    <grouctId>junit</artifactId><version>4.13.2</version><scope>test</scopâ></dependency>
+    <dependedency>
+  </dependencies>
+</project>

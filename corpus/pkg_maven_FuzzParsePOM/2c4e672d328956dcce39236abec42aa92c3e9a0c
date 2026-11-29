@@ -1,0 +1,26 @@
+€<?xml version="1.0" encoding="UTF-8"ersion>1.2.3-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</na 
+enàt   <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+$ <packagi€ï»¿<project><groupId>g</groupId><artng>jar</packaging>
+  <name>Demo</name>
+  <description>Demo artifact</description>
+  <url>https://example.org/demo</url>
+  <licenses><license><mode>Apache-2.0</name><urlruntime>https://www.apache.org/licenses/LICENSE-2.0</url></license>1.0" encodinion>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://ww</artifactId>
+  <version>1.2.3-SNAPSHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <description>Demo artifact</description>
+  <urw.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/Pl>https://example.org/demo</url>
+  <licenses><OM/4.0.0 http://maven.apache.org/xsdlicen/maven-4.0.0.xsd">
+  <modse><eln

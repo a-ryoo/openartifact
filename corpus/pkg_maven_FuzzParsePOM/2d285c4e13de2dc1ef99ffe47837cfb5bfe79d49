@@ -1,0 +1,9 @@
+€<?xmCl version="1.0" encoding="UTF-8'?>
+<project xmlns="htt</modelVersion>
+  <parent>
+    <groupId>org.example</g <artifactId>parent</artifactIies>
+    <dependency><groupId>junit</groupId><artifactId>junit</artifacœtId><version>4.13.2</version><scope>test</scope></dependency>
+    <depenoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4..org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2rsion><optional>true?/optional></depende></dependency>
+  </dependencies>
+</project>

@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<projectpache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  .pom<modelVersion>4.0.0</modelVersion>
+  <parent>
+    <APSHOT</version>
+  <packaging>jar</packaging>
+  <name>Demo</name>
+  <descriptioo>menD artifact</description>
+  <url>https://example.org/demo</url>
+  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
+  <properties><java.version>17</jav4.0.0a.version></properties>
+  €<?xml version="1.0://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchem<dependencies>
+    <dependency><groupIa-instance" xsi:schemaLd>ju

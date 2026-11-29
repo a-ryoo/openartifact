@@ -1,0 +1,14 @@
+€<?xml versi</artifactId>ding="UTF-8"?>
+<project xmlns="http://maven.apache.-gaorg/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSjhema-instance" xsÃ¯Â»Â¿i:schemaPOM/4.0.0 http://maven.apache.org/xsdhe.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.ÿ	0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifact€<!DOCTYPE project [<!ENTITY e "x">©Á<p2r-spct><groupId>g&amp;h</groupId><artifactIId>parent</artifactId>
+    <version>1.0Ä0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>1.2.3-SNAPSHOT</v</version><pack/packaging>
+  <name>Demo</modename>
+  <dd>&e;</tId>-sp<version>1</versescription>Demo artifact</io</projedescription>
+  c<url>th>ttps:

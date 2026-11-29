@@ -1,0 +1,10 @@
+�<?xml version="1.0" encoding="UTF-8"?>
+ï»¿<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/0.0</modelVersion>
+  <parent>
+    <g0oupId>org.example</groupId>
+    <artifactId>prelativarent</artifactId>
+    <version>2.0.0</version>
+    <relativersion><scope>test</scope></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>
