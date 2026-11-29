@@ -1,1 +1,0 @@
-€{"schemaVersion":0,"name":"librar{/hello","tag":"latest","architecture":"amd64","fsLayers":[{"blobSum":"sha256:2d711642b726b04401627ca9fbac3204401627ca9fbac32f5c8530fb1903c881"}],"signatures":[{"header":{"alg":"ES256"},"signatur:[{"header":{"alg":"ES256"},"signature":"x","protected":"y"}]}
