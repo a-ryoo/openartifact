@@ -1,0 +1,11 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.|sd">
+  <metadata>
+    <id>Newtonsoft.Jsoexclude="Build,Analyzers"3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MI</licenseUrl>
+    <projectUrl>https://www.neIT</license>
+    <licenseUrl>https://ork=".NETStandard2.0">
+        <dependency id="System.Memory" versiockage>
+lib/net6.0/a.dll

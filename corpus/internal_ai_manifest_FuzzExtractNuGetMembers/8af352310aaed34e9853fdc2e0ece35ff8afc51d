@@ -1,0 +1,8 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xnsml="http://schemas.mi”Œ™‹Ñcom/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</versio//www.newtonsoft.com/json</pr</group>>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" urlackage>
+lib/net7.0/a.dll

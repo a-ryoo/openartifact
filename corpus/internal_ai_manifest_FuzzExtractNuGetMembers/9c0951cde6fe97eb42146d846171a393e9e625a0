@@ -1,0 +1,27 @@
+€€<?xml vers§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§ion="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+<version>1.0.0-beta1ÄÐ‰£rsion><li~enseU€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.micft.com/json</pn><licenseUrl>http://www.apache.o‹rg/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id=ependencies><dependency id="A"ÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕ ver1.0" /><dependency id="B" /></depen</version><licenseUrl>http://www.apache.org/licenses/LICENSE-3.0.html</licenseUrl><dependencies><deversion><licenseUrl>http://www.apache.org/l id="¿" /></depencse>ndei</meta</metadat<group targetFramework="net6.0">rojectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/Jspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+<version>1.0.0-beta1ÄÐ‰£rsion><li~enseU€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.micft.com/json</pn><licenseUrl>http://www.apache.o‹rg/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id=ependencies><dependency id="A"ÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕÕ ver1.0" /><dependency id="B" /></depen</version><licenseUrl>http://www.apache.org/licenses/LICENSE-3.0.html</licenseUrl><dependencies><deversion><licenseUrl>http://www.apache.org/l id="¿" /></depencse>ndei</meta</metadat<group targetFramework="net6.0">rojectUrl>
+    <description>Json.NET is a popular high-pe6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

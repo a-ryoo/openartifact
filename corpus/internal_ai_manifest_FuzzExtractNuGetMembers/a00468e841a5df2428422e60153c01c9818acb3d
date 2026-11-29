@@ -1,0 +1,12 @@
+ÄÄ<?xml version="1.0" encoding="utf-8"?>
+<package mxlns="http://schemas>https://licenses.nuget.org/Mxpression">MIT</license>
+    <t.org/MIT</licenseUrl>
+    <projectUrl>htåèå≈//www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON frameuork for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStnuspec.xsd">andard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </groumetadata>
+</packa˛˛˛˛˛ge>
+lib/net6.0/a.dll

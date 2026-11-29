@@ -1,0 +1,12 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.cN framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard1.0">
+        <dependency /id><version>1.0.0/beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version=id="System.Me<version>mory" version="+[4"1.0" /><dependency id="B" /></dependencies></metadata></pa.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" 4>
+    </dependencies>
+  </metadata>
+</package>
+li"/net6.0/ackage>Other.nuspe.dlcl

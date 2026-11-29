@@ -1,0 +1,17 @@
+€€<?xml versio<license type="file">-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/4554NewtogKn<i-n/authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET~ is a popular high-performance JSON framework for .NET</descriptiotory type="git"    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>JnseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <descriptype="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" [xclude="Build,Analyzers" />
+      </group>
+      <group tarhttp://www.apache.org/licenses/LICENSE-2.0.html-2.0.hdata>
+</package>
+lib/net6.0/a.dll

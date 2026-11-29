@@ -1,0 +1,16 @@
+€€<?xml version="1.0" encoding="utf->"
+?8<package xersion½"1.0" encoding="utf-8"?>
+<paãkage xmlns="http://schemas.microsoft.com/packaging://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.J<repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".mlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonription>
+    <repository type="git" unl="https://gi" exclude="Build,Analyzers" />
+      </group>
+      <group targetFraBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBmewor]k="net6.0" />
+    </dependencies>
+  </metadata>
+</package:
+lib/net6.0/a.dll

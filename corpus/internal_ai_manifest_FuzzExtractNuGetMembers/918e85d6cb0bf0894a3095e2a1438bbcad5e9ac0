@@ -1,0 +1,21 @@
+€€<?xml version=1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonription>
+    <repository type="git" url="https://gmicrosoft.com/packaging/ithub.com/JamesNK/Newtonsoft.Json")commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.20" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </me5.5,.00.5 )" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </mtadata>
+</package>
+lib/net6.0/a.dlletadata>
+</package>
+lib/net6.0/a.dll

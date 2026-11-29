@@ -1,0 +1,41 @@
+€€<?xml ver•–on="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonription>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.J€€<?xml version="1.0" encodicenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET~ is a popular high-performance JSON framework for .NET</descriptiotory type="git" unl="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandark=".NETStandard2.0">
+        <dependenc/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James NewtogKn<i-n/authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET~ is a popular high-performance JSON framework for .NET</descriptiotory type="git" unl="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandark=".NETStandard1.0">
+        <dependency id="System.Memory" version="A[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="ning="utf-8"?>
+<package xmlns <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5,.00.5 )" exclude="Build,Analyzers" />
+      </groupson" commitseuur> />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency _>
+      <group targetFramework="net6.0id="Sy;tem.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramewor£”Âßnet6.0" />
+    </dependencies>
+  <" />
+    </dependencies>
+  </metadata>
+</package/metadata>
+</package>
+lib/net6.0/a.dl>
+lib/net6.0l/a.dll

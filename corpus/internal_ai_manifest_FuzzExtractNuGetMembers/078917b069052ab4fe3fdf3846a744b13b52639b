@@ -1,0 +1,16 @@
+€€<?xml) version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsof[Content_Types].xmlto.cm/packaging/2013/05/nuspec-.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authorÙÙÙÙÙÙÙÙÙÙÙÙÙs>James Newton-King</authors>
+    <license type="expression">MIT</licLICENSE.txtense>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc& />
+   net6.0" />
+    </dependencies>
+  </metadatj>
+</package>
+lib/net6.0/a.dll

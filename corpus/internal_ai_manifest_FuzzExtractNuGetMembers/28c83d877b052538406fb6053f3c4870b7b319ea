@@ -1,0 +1,10 @@
+</depende</autho<license type="file">="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency  type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="ab€€<?xml version="1.0" en </metadata>
+</package>
+lIb/net6.0/a<ve.rsion>1.0.0-nciedls>l

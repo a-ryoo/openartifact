@@ -1,0 +1,13 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microson</id>
+    <veular high-performance JSON framework for .NET</description>
+    <repository type="git" urlÿÿÿÿÿÿÿ="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" versioÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿn="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+exclude="Build,Analyzers"      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll
