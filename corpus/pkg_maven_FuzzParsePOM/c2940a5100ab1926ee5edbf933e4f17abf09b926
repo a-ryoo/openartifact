@@ -1,9 +1,0 @@
-Ä<?xml version="1.0" encoding="UTf-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XˇlMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache an m.
-<e>Demo</name>
-  <description>Demo a${project.version}on>
- ‡√äçì¡óîtps://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <properties><java.version>17</java.version></properties>
-  <dependencies>
-    <dependency><groupI/project>

@@ -1,6 +1,0 @@
-€<?xml version="1.0" encoding="UTF˜8"?>
-<project xmlns="http://marsion>4.0.0</modelVersion>
-  <parent>
-    <gr/maven.apache.org/POM/4.0.0" xmlns:xsi<version>1</version></project><apache4org/licenses/LICENscope></dependency>
-    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artÿifactId><version>${slf4j.ver}ion}</version><optional>true</optional></dep<modelVersion>epprovidedendencies>
-</project>

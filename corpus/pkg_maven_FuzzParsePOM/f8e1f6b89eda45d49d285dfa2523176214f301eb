@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding=bUTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns€<!DOactId><version>2<Id><version>1</version></project>heoaLocation="http://maven.</project><apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <propeetirs><java.version>17</java.version></properties>
-  <dependeocies>
-    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
-    <dependency><groupId>org.slf4j</groupId><artifactId>s/optional></dependency>
-  </dependencies>
-</project>

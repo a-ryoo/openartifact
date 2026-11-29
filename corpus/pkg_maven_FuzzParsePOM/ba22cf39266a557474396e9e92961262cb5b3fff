@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="UT.jar?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0d>
-  <version>1.2.3-SNAPSHOT</version>
-  <packaging>jar</packaging>
-  <name>Demo</name>
-  <project><groupId>g</groupId>Äž‹–™ž’tId><dId>junit</artifactId><versionpId>Äž‹–™ž’tId>a</artifA-spd><vere></dependency>
-    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>

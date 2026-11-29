@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="UT.jar?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-insact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <properties><java.version>17</java.version></properties>
-  Id>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><{cope>test</scope></dependency>
-    <dependence</optional></dependency>
-  </dependencies>
-</project>

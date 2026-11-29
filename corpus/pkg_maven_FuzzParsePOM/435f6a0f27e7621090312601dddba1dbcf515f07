@@ -1,6 +1,0 @@
-€<?xml version="1.0" enOM/4.0.0" xmlns:xsi="http://www.w3.org</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <properties><java.version>17</java.version></properties>
-  <dependencies>
-    <dependency><groupId>junit</actId><version>2</version></parent><artifactId>child</artifactID>/version><optional>true</optional></dependency>
-  </dependencies>
-</project>

@@ -1,12 +1,0 @@
-€<?xml version="1.ÐÝß¢ncoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.orgtion>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0an/<m-2.0</url></license></licenses>
-  <properties><java.version>17</java.version></properties>
-<modelVersion>s>
-    <dependency><groupId>junit</groupId><artifactId>jun.0</modelVersion>
-  <parent>
-    <groupId>org.example</groupId>
-    <artifactId>parent</artifactxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxId>
-    <version>1.0.0</version>cies>
-</project>

@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/PO/4.0.0" xmlns:xsi="htckaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <properties><java.versi    <dependency><gŒoupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>

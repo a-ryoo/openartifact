@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/:001/XMLSchema-instance" xsi:schemaLocationlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="h>junit</artifactId><version>4.13.2</version><sco="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  <parent>
-    <groud>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
-    <dependency><groupmodelVersion="1.1.0"d><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>

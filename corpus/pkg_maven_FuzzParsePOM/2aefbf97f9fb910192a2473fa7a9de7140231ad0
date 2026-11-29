@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="UTf-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XÿlMLSchema-instance" xsi:schemaLocation="http://mapache.org/xsd/mave<project><groupId>g</groupId><artifactId>a</artifactId><version>1</version><n-4.0.0</properties>
-  <dependencies>
-    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scope>test</sco/pepd<>eendency>
-    <dependency><groupId>od<>eendency>
-    <dependency><groupId>org.slf8j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>

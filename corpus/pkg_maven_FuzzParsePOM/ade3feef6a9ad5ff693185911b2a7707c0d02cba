@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?>
-<project xm-SNAPSHOTlns="http://maven.apache.org/POM<project>mlns:xsi="http://www.w3.org/200&lt;1/XMLSchema-instammmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmnce" xsi:schemaLocaLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <mfactId>
-  <version>1.2.3-SNAPSHOT</version>
-  <packaging>jar</packaging>
-  <name>Demo</name>
-  <descrupId>juniion>4.13.2</version><scope>test</scope></dependstance" xsi:schemaLocation="http://maven.apache.org/POifactId>slf4j-api</artifactId><version>${slf4j.version}</version></version><optionaÿmtrpendencies>
-</project>

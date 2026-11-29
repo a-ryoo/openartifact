@@ -1,4 +1,0 @@
-€<?xml version="1.0" encoding="UðF˜8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLScndency>
-    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</aÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ</artifactImaven-plÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿugind><version>4<risv/one></parent><artifactId>slf4j-api</artÿifactId><version>${slf4j.version…Ã/version><optional>true</optional></dep<modelVersion>epprovidedendencies>
-</project>

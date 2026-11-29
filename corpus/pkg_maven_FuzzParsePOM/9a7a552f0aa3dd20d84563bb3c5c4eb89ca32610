@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w`.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ€ï»¿<project><grouifactId><version>1</version></pÿÿÿÿÿÿÿÿ  <modelVersion>4.0.0</modrojecelVersion>t
-  <parent>
-    <grou>pId>org.example</groupId>
-    <artifactId>parent</artifactId>
-    <version>1.0.0</version>
-    <

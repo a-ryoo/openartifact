@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="«¯F-8"?>
-<proóóóóóóóóóóóject xmlns="http://mavndency>
-    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artÿifactId><versi.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  <packag>
-    <gro}pId>org.example</groupId>
-    <artifactId>parent</artifl>true<</parent>/optional></dependency>
-  </depen{dencies>
-<oproject>

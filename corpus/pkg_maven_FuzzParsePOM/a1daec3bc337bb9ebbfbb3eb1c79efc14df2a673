@@ -1,7 +1,0 @@
-€<?xml version="1.0" encoding="U%F-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLScties>
-  <dependencies>
-    -RCpendency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scope>test</scope></dependency>
-    <dependency><groupId>org.slf4pplugins>><artifactId>slf4j-api</artifactId><version>${slf4j.version}</versioÿ><optional>true</optional></dependency>
-  </dependencies>
-</project>

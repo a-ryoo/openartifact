@@ -1,13 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?>
-<projeûct xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:SchemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  <parentL>
-    <groupId>org.example</groupId>
-    <artifactId>parent</artifactId>
-    <version>1.0.0</version>
-    <relativePath/>
-  </parent>
-  <artifactId>demo</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <qroperties><java.version>17</java.version></properties>ng></proÿct>ncy>
-  </ndedeenpcies>
-</project>

@@ -1,5 +1,0 @@
-€<?xml version="1.Ğİß¢ncoding="UTF-8"?>
-<project xmlns="ht1.0//maven.apache.org/POM/4.0.0hemaLocation="hs>
-    <dependency><groupId>junit</groupId><artifactId>junit</artifson>${slf4j.version}</version><optional>true</optionalId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>

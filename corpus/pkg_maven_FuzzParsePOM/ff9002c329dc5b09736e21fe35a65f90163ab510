@@ -1,8 +1,0 @@
-€<?-SNAPSHOT</version>
-  <packaging>jar</packaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://exa/example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <properties><java.version>17</java.versfactId>/dependencies>
-</project>

@@ -1,7 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?‘/²	>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <properties><java.version>17</java.version></properties>
-  <dependenciesndency><groupId>junit</actId><version>2</version></parent><artifactId>child</artifactID><packaging>pom</p</dependency>
-    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>

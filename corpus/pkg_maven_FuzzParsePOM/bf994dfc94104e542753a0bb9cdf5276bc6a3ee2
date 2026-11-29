@@ -1,8 +1,0 @@
-€<?xml version= 1.0" encoding="UTF-8"?>
-<proj etcartifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/lic><artifactId>escription>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apacfe-2.0</name><url>https://www.apache.org/lic><artifactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</o1ptional></dependency>
-  </dependencies>
-</project>

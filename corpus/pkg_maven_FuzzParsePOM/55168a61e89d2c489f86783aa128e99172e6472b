@@ -1,9 +1,0 @@
-Ђ<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POI/4.0.0" versi:xsi="http://www.w3.org/2001/XMLschema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVerннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннsion>
-  <parent>
-    <groupId>org.example</groupId>
-    <artiћactId>parent</artifactId>
-nal></dependency>
-  </dependencies>
-</project>

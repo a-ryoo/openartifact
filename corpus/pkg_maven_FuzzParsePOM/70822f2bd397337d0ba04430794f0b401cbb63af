@@ -1,6 +1,0 @@
-€<?xml version="1.0" encoding="UTF˜8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instancÚ" xsi:schemaLocation="http://maven.apache.org/POM/rsion>
-  <parent>
-    <gr/maven.apache.org/POM/4.0.0" xmlns:xsi<version>1</version></project><apache4org/licenses/LICENscope></dependency>
-    <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artÿifactId><version>${slf4j.version}</version><optional>true</optional></dep<modelVersion>epprovidedendencies>
-</project>

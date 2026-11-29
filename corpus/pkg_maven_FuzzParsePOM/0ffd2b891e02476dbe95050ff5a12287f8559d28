@@ -1,1 +1,0 @@
-€<project><parearent><groupId>g</groupId><artifactId>p</artifactId><version>2</version></parent><artifactId>child</artifactId><packaging>pom</packaging></projectnt><groupId>g</groupId><artifactId>p</artifactId><version>2/parent><artifactId>child</artifactId><packaging>pom</packaging></project>

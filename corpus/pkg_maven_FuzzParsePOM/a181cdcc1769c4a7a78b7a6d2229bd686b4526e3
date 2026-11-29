@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding=bUTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.delVersion>
-  <parent>
-    <gr€ï»¿<project><groupId>g</groupId><arÿ<version>1</version></project><apache.org/licenses/LICENSE-2.0</url></license></licenses>
-  <propeetirs><java.version>17</java.version></properties>
-  <dependencies>
-    <dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</vers${project.version}ion><scope>test</scope></dependency>
-    <dependency><groupId>org.slf4j</groupId><artifacdency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13.2</version><scopendencies>
-</project>

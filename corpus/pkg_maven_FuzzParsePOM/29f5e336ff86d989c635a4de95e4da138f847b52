@@ -1,26 +1,0 @@
-€<?xml version="1.0" encoding="icensd>
-    <artifactId>parent</artifactId>
-    <version>1.0.0</version>
-    <relativePath/>
-  </parent>
-  <artifactId>demo</artifactId>
-  <verwion>2.2.3-SNAPSHOT</version>
-  <packaging>jar</packaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></lic<artifactId>slf4j-api</artÿifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/o  <packaging>jar</packaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></lic<artifactId>slf4j-api</artÿifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/optUTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlpropertns:xsi="http://www.w3.org/2001/XMLSchema-inxsd/maven-4.0.0.sha1>
-  <modelVersion>4.0.0</modelVersion>
-  <packag>
-    <groupId>org.example</groupId>
-    <artifactId>parent</artifaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿctId>
-    <apache.org/licenses/LICENSE-2.0</url></license><Ô“–œš‘Œšs>
-  <properties>se></licenses>
-  <properties><java.version>tÿifactId><version>${slf4j.version}</version><optional>true<</parent>/optional></dependency>
-  </dependencies>
-</project>

@@ -1,7 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/38"?>
-<project xmlns="http://maven.apAche.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSc4j</groupId><artifactId>slf4j-api</artifactId><version>${slf4j.version}</ve.0.0" xmlns:xsi="http://www.w3.0.0 http://maven.apadependen>
-  <version>1.2.3-SNAPSHOT</version>
-  <packaging>jar</packagial></dependency>
-  </dependencies>
-</project>

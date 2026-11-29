@@ -1,8 +1,0 @@
-€<?xml version=*"1.0" enc‡ding="««¹È8"?>
-<project xmlns="hon>
-  <pa”žing>j&r</packaging>
-  <name>Demo</name>
-  ${revision}n>Demo art<dependencies>
-    <dependency><groupId>junit</groupId><artifac€<?xml version="1.0" encoding="UTF-8"?>
-<project xml:ns="http://maventId>junit.apache.org/POM/4.0.0" xm</artifactId><version>8.13.2</lns:xsi="http://www.w3version><scope>test</scope></dependency>
-    <d.

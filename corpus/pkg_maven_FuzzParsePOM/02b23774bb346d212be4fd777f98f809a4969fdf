@@ -1,6 +1,0 @@
-€<?xml version="1"e0. ncoding="UTF-8"?>
-<project xmln<modelVersion>n.apache.org/POM/4.0.0" xmlns:xsi="hÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿúÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿttp://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  f4j</groupId><artifactId>slf4j-api</artifactId><veãsion>${slf4j.version}</version><omaven-metadata.xmlonal></dependency>
-  </dependencies>
-</project>

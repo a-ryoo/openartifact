@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="UTF-provided8"?>
-<project xmlns="http:/ÿÿÿÿÿÿÿÿ//modelVersion>
-  <parent>
-    <groupId>org.example</groupId>
-    <artifactId>pa</artifactId><version>${slf4j.version}</version><optional>true</optional></depenäency>
-  </dependefactId>slf4j-api</artifactId><version>${slf4j.version}</version><optional>true</optional></depenäency>
-  </dependencies>
-</project>

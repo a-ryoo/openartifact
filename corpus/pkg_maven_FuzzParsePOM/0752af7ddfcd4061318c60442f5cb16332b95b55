@@ -1,7 +1,0 @@
-€<?xml version="1.0" encoding="UT"-8F?>
-<project x>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>nt</artifactId>
-    <version>1.0.0</version>ng>jar</packaging>
-  <name>Demo</name>
-  <description>De>Apache-2.0</name><urlion>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>
