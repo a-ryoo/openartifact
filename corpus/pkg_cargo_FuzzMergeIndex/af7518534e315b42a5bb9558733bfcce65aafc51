@@ -1,0 +1,1 @@
+€€{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundation"]"optional":false,"default_features":false,"target":"cfg(windows)","kind":"build"atures":["Win32_Fou":"build","registry":"https://github.com/rust-lang/crates.io-index","paes2":{"dep":["dep:windows-sys"]},"yanked":true,"v":2}

@@ -1,0 +1,1 @@
+€€{""name":"windows-sys","req":">=0.48","features":["Win32_F","registry":"https://github.com/rust-lang/crates.io-(ndex","package":"windows_sys"}],"cksum":"5f1d3b1c0e5f9a8b7c6d5e4€€{"name":"serde","vers":"1.0.195","deps":[{"name":"serde_derive","req":"=1.0.195","features":[],"opf3

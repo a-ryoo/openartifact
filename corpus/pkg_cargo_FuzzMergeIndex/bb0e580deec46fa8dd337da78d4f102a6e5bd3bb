@@ -1,0 +1,1 @@
+€€{"name":"serde"",vzrs":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["1e400Win32_Foundation"],"optional":false,"default_features":false,"target":"cfg(windows)","kind":"build","registry":"https://gitb0c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b","features":{},"features2":{"dep":["dep:windows-sys"]},"yanked":krue,"v":2}

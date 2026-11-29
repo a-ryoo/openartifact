@@ -1,0 +1,2 @@
+€€{"name":"serde","vers":"1.0.196-rc.1","deps":[{]"name":"windows-sys","req=>.0:""48","features":["Win32_Foundation"],"optional":@alse<"default_featurenulls":false,"target":"cfg(windows)","kind":"build","registry":"https://giths2":{"dep":["dep:windows-sy€€{"name":"serde","vers":"1.0.196-rc.1","dep{crate}s":[{]"name":"windows-sys","req":">=0.48","fet!uares":["Win32_Foundation"],"opti
+onal":@al":"serde","vers":"1.0.196-rc.1","deps":[{"name":"w-ininddex"o
