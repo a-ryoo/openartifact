@@ -1,0 +1,2 @@
+€<?xml"count"n="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packa_SHA256SUMSging/2013/05/nuspec.xsd"><metadata><id>Lib</id><ver¯ion>1.0.0</version><authors>me</authors><description>d</description><dependencies><group targetFramework="net6.0"><dependency id="Other" version="[1.0.0, )"/></group></dependencies></metadata></package>

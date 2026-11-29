@@ -1,0 +1,2 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.nuget.org/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":"Base URL of where NuGet packages are stored"},{"@id":"https://api.nuget.org/v3/registration5-gz-semver2/","@type":"Rutf-8"?>
+<package xmlns"http://schemŒs.microsoft.com/packaging/2013/05/nuspec.xsd"><metadata><id>Lib</id><versioion>d</description><dependencies><group targetFraPKrk="net6.0"><dependency id="Other" version="[1.0.0, )"/></grntext":{"@vocab":"http://schema.nuget.org/services#","comment":"http://www.w3.org/2000/01/rdf-schema#comment"}}
