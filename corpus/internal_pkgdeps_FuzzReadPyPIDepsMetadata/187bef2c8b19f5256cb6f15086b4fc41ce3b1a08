@@ -1,6 +1,0 @@
-€Metadata-Versio: License :: OSI Approvests.readthedocs.io
-Author: Kenneth Reitz
-License: Apache 2.0
-Classifier: License ::0 OSI Approved :: Apache Software Licenseÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿûÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿmalizer (<4,>=2)
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: ua simple HTTP library.

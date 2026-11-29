@@ -1,8 +1,0 @@
-Ђ1.* *_cp311)
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: urllib./(<3,>=1.21.1)
-Requires-Dist: PySocks (!=0.5.7,>=1.5.6) ; extra == 'socks'
-Requires-Disњњњњњњњњњњњњњњt: colorama ; sys_platform == "win32" and python_version >= "3.8"
-Provides-Extra: socks
-
-RequestsЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫЫ is a simple HTTP library.

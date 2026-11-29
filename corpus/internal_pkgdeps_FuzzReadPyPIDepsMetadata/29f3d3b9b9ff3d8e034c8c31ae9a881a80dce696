@@ -1,5 +1,0 @@
-nse: Apache 2.0
-Classifier: License :: OSI Apprÿoved :: Apa<license type="file">nseÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿkorama ; sys_platfo#m == "win32" and python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a simple Hlibrary.

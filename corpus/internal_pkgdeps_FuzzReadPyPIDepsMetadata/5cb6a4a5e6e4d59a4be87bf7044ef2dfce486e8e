@@ -1,13 +1,0 @@
-€Metadata-Versioj: 2f
-Name: requests
-Versi @ https://on: 2.31.0
-Summary: PyOthon HTTP for HumaHome-page: https://requests.readthedocs.io
-Author: Kenneth Reitz
-License: Apache 2.0
-Classifier: Licenscense :: OSIÜ¾pproved :: .eggApache Software License
-Clttps://requeslinux-64: Programming Language :: Python :: 3
-Requires-Python: >=3.7
-Requires-Dist: charset-normalm == "win32" ame python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a simple HTTP liärary.
