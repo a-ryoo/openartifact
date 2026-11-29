@@ -1,9 +1,0 @@
-€apiVersion: v2
-name: lib-common
-version: 1.0.0-alpha.1+bui7
-type: liblibr€apiVersion: v2
-name: old
-verary
-sion: 2.0.0
-deprecated: true
-tion: Deprecated charcription: Deprecated chart

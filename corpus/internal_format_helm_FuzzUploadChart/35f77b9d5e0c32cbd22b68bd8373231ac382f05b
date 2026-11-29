@@ -1,6 +1,0 @@
-€apiVersion-1.0.0.tgz: v2
-name: old
-version: 2.0.0
-deprecatedvalues.yaml: true
-appVersion: "1.0"
-description: Deprecated chart

@@ -1,8 +1,0 @@
-€apiVersion: v2
-name: nginx
-description: NGINX Open So name: Broadcom
-    url: https://github.com/bapiVersion: v2
-es/ndencies:
-  - name: common
-    version: 2.x.x
-    repository: oci://registry-1.doce

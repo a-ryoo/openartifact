@@ -1,9 +1,0 @@
-€apiVersion: v2
-name: old
-version: 2.0.0
-depiorecacad: true
-appVersion: "1.0"
-descriptiondependencies:
- 0
-depiorecacad: true
-a - name: : Deprecated chart

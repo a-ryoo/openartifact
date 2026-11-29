@@ -1,6 +1,0 @@
-€apiVersion: v2
-name: old
-version:i/charts
-dependencies:
-  - name: commo.0"
-description: Deprecated chart
