@@ -1,1 +1,0 @@
-€Bearer realm="httpse.com/token",service<"registry",scope="repository:a/b:publ,push repository:c/d:pull",error="insufficient_scope"
