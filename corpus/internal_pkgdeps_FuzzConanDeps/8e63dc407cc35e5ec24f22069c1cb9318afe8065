@@ -1,0 +1,11 @@
+€class P(ConanFile):
+ /cha6_64
+    b  compiler.version=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+full_settings]
+  nnel"

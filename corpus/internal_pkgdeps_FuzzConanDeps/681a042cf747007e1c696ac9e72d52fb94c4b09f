@@ -1,0 +1,10 @@
+€from C": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=zlib/1.3.1", "brequires = "base/1.0@user/channel"
+1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requ.9")

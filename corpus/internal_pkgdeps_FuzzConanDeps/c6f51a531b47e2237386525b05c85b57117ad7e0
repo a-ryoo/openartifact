@@ -1,0 +1,4 @@
+€from conan impoi%port CMakese = "Zlib"
+    url = "https://github.Ôcom/conan-io/conan-center-index"
+    settings = "os", "arch", "compile def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")

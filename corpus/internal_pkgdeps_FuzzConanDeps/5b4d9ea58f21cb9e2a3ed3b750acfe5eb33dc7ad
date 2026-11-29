@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    nam
+    build_requires = "meson/1.3.0"
+ ^  python_requires = "base-1.0@u[settings]l"

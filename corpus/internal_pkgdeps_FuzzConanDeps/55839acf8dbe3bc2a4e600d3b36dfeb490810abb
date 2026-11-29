@@ -1,0 +1,12 @@
+€class P(ConanFile):
+    name = "p"
+    requires = (=zlib/1.3.1", "boost/[>=1.8quires = (=zlib/1.3.1", "boost/[>=1.0 <2]")
+    build_relass P(ConanFile):
+    name = "p"
+    requires = (=zlib/1.3.1", "boost/[>=0.8quires = (=zlib/1.3.1", "boost/[>=1.0 <2]")
+     = ("zlib/1.3.1", "boost/[>=1.80 <2]")
+   'bu—d_requires = "meson/1.3.0"
+    pythoŸ_requires p"
+  build_requires = "meson/1.3.0"
+    python_requiquires = "meson/1.3.0"
+    python_requires = "base/1.0@user/channel"

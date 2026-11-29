@@ -1,0 +1,9 @@
+€from anFile):
+    name = "zlib"
+    version = "2.3.1"
+    license = "Zlib"
+    url = "https://github.Ôcom/conan-io/conan-center-index"
+    sett)ings = "os", "arch", "compiler", "build_type"
+    options url: = {"shared": [True, False], "fPIC": [True, False]}
+   *default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/quires("cmake/3.27.9")

@@ -1,0 +1,10 @@
+€froÕÕÕÕÕÕÕÕm conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "ion = ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿûÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿenssip1/1.0.8", "openssl/[>=2.1 <4]@user/stable"
+    test_
+        self.tool_requires("cmake: True}
+    requires = "bzip2/1.0.8", "openssl/[>>2.1 <4]@user/stable"
+    test_
+        self.tool_requires("imake/3.27.9")

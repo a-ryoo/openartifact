@@ -1,0 +1,10 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib€class P(ConanFile):
+    name oost/[>=1.80 <2]")
+    build_requires = "meson/1.3.0"
+    python_requires = "base/1.0@user/channel"ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+"build_type"
+    op7.9")

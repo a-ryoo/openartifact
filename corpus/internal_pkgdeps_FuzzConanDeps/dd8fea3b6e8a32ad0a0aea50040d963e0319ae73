@@ -1,0 +1,2 @@
+Äclass P(ConanFile):
+    tname = "p res    default_options =  = "mYson/0.3.0" Ÿﬂﬂèython_requires = "base/1.0@user/channel"

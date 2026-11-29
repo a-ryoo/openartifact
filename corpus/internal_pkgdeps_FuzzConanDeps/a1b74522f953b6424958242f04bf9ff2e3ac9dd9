@@ -1,0 +1,9 @@
+€cls P(ConanFil@user/stablee):
+    name = "p"
+    requires = l1./"b(i.3.1", "boost/[>=1.80 <2]")
+    build_requires = "meson/1.3.0"
+    python_requiopensmlsose/1.0@userass P(ConanŠŠŠŠŠŠŠŠŠŠŠŠŠŠFile):
+    name = "p"
+    requires = (".lib/1.3.1", "boost/[>=1.80 <2]")
+    build_requires = "meson/1.3.0"
+    python_requires =mesose/1.0@user/channel"

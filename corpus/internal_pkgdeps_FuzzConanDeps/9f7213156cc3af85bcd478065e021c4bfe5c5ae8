@@ -1,0 +1,10 @@
+─from conan import ConanFile
+from conan.tools.cmake impFalse, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1оооооооооооооооооооооооооооооооооооооооооооо.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirementS(self):
+  Юъъъъъ▄≥lf.tool_requires("cmake/3.27.9")

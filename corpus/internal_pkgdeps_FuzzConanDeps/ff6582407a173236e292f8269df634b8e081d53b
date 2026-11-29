@@ -1,0 +1,22 @@
+€class P(ConanFile):
+     emna= "p"
+    requires = ("zlib/1.3.1", "boost/[>=1/1.3.1", "boost/[>=1.80 <2]")
+    build_requires = "meson/1.3.0"
+    python_resu
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+   gs = "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    ires = "bas ires = "base/1.0@user/c.80 [recipe_hash]ld_requires = "meson/1.3.0"
+    python_resu
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    ires = "base/1.0@user/channel"

@@ -1,0 +1,18 @@
+€class P(ConanFile):
+  12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipe_hash_requires =]
+    0123456789abcdef "base/1.0@user/chan
+nel"

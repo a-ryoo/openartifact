@@ -1,0 +1,83 @@
+€ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requ], "fPIC": [True, False]}
+    defaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires =~"gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.ir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@usere, "fPIC": True}
+    requ], "fPIC": [True, False]}
+    defaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requirÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿes =~"gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abpenssl/[>=1.1 <4]@user/stable"
+    test_requires =~"gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.c123")
+
+    def build_requirements(self):
+        self.ir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires(3/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires =~"gtest/1.14.0"
+
+    def reqfromle):
+    name = "zlib"
+", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    defaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requ], "fPIC": [True, False]}
+    defaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires =~"gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.ir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@usere, "fPIC": True}
+    requ], "fPIC": [True, False]}
+    defaÿÿÿÿÿ~ÿÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requirÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿes =~"gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.ir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires(3/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires =~"gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.ir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_iequires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.=")

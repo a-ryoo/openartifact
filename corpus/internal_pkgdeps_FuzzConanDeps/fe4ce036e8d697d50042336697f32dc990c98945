@@ -1,0 +1,13 @@
+ЂfroХХХХХХХХm rt CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = яяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяя"0.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-ires = "gtest/28888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requireme#ts(self):
+        self.tool_requires("cmake/3.27.9")

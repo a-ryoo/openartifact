@@ -1,0 +1,38 @@
+€from conan impodex"
+    settings = "os", "arch", "comphub.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compilayout
+
+clasCislZ bonan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "opensml/[>=1.1 <4]@user/stable test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmakeiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, .False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires    requires =  = "bzip2/1€class P(ConanFileÝ:
+    name = "p"
+    requi.0.8", "openssl/[>=1.1 <4]@userres = ("zlib/1.3.1", "boost/[>=1.80 <2]")
+    build_r)e  openssl/3.2.1
+
+[options]
+    fPIC=True
+    s.3.0"
+    python_requhared=False
+
+[fu        self.tool_requillires = "base/1.0@u_settings]
+  sÀer/channel"
+  arch=x86_64
+
+[recipe_hash]
+    0123456789abcdef
+res("cmake/3.27.9")

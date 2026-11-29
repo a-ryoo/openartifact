@@ -1,0 +1,6 @@
+€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/1.3.1", "boost/[>=1.YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY80 <2]")
+    build_requires = "meson/1.340"
+    python_requires = "base/1.0@user/channel"dddddidddddddddddddddddddddddme = "p"
+    requirbzip2es = ("zlib/1.3.1", "boost/[>=1ddddddddddddddddddddddddddddddddddddddddddddddddd

@@ -1,0 +1,4 @@
+€class P(ConanFiile):
+    name = ["p"
+    requires = (=zlib/1.3.1", "bo¡st/[>=1.80 <2]")
+ettings]l"

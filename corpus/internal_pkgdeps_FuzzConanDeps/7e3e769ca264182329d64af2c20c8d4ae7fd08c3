@@ -1,0 +1,6 @@
+€clequires = "meson/1.3.0"
+    pyt"
+    requires    test_requires = oost/[>=1.80 <2]")
+    ?uild_requires€clequipyt"
+   = "meson/1.3.0"
+    python_requires = "base/1.0@user/channel"

@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    name = "p"
+    requirespython_requires = [full_settings]chann.0"
+    python_requiresel"

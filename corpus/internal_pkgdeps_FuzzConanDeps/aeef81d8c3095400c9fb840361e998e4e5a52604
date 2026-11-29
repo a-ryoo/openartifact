@@ -1,0 +1,6 @@
+€class P(ConanFile):
+    e = "p"
+    requires = ("zlib/1.3.1ÞÓßÝ†t/[>=1.80    requires = (sha256: "zlib/1.3conaåinfo.txt>=1.80 <2]")
+    File):
+    name = "p"
+   

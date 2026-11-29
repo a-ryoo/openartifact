@@ -1,0 +1,19 @@
+€class P(ConanFile):
+   2name = "p"
+    requires = ("zlib/1.3.1" ",boo#abc123.40 <2]")
+      de€from conan import ConanFile
+from conanfauÿÿÿÿÿÿÿtools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = = "zlib"
+    version = "1.3/github.com/conan-io/conan-center-index"
+    set.tings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fP"fPIC": [True, False]}
+   r "Zl~b"
+  ú url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "comnanÓœšter-index"
+    settings = "os", "arch", "compiler", "ons = s  pthon_reqbuild_type"
+    options = {"shareuires = "'base/1.d"ke/3.27.90@us"er/)
+channel"

@@ -1,0 +1,48 @@
+€class P(ConanFile):
+  ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ#ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿmpiler=gcc
+    compiler.version=12
+  d_requirements(self):1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[er=gcc
+    compiler.version=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+¾options]
+    fPIC=True
+    s.3.0"
+    python_requhared=False
+
+[piler.version=12
+    osdef build_requirements(self):1.0.8
+    openssl/zlib/1.3.1tions]
+    fPIC=True
+    shared=False
+
+[er=gcc
+    compiler.version=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+¾options]
+    fPIC=True
+    s.3.0"
+    python_requhared=False
+
+[fullires = "base/1.0@u_settings]
+  ser/channel"
+  arch=x86_64
+
+[recipe_hash]
+    0123456789abcdef

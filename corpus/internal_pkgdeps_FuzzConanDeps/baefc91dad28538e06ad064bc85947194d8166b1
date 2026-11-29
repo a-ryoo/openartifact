@@ -1,0 +1,5 @@
+€from anFile):
+    name = "zlib"
+   patches:equires] {"shared": [True, False], "fPIC": [True, False]}
+    default_optIC": True}
+    requires = "bzip1/quires("cmake/3.27.9")

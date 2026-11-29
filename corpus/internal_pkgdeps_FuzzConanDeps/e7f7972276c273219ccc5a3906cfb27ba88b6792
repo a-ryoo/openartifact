@@ -1,0 +1,3 @@
+€class P(ConanF/[>=1.80 <2]")
+    build_requi'res = "meson/1.3.0"
+    pythOn_requires = "base«/1.0@user/channel"

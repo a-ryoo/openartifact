@@ -1,0 +1,32 @@
+€from conan import ConanFile
+from conan.tools.•make import CMake, cmake_layout
+
+class ZlibConaf(ConanFile):
+    name = "zlib"
+", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "€from conan import ConanFile
+from conan.tools.•make import CMake, cmake_layoufPIC": True}
+    requir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+    def build_requt
+
+class ZlibConaf(ConanFile):
+    name = "zlib"
+", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requir requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1conandata.yml.1#abc123")
+
+  irements(self):
+        self.tool_requires("cm  def build_requirements(self):
+        self.tool_requires("cmakeake//3.27.9")
+3.27.9")

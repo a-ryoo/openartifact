@@ -1,0 +1,4 @@
+€from conan import ConanFC[ ":True, False]}
+    default_options = {"sha8ed": False, "fPIC": True}
+    requireÃs = "bzip2/1.0.8", "openssl/[>=1.1 <4]@urements(self):
+        self.tool_req‰–res("cmake/3.27.9")

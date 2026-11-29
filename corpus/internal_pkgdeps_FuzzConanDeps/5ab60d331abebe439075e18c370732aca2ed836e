@@ -1,0 +1,83 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    vers CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"1.3.1"
+    license = "Zlib"
+    url =uires = "me <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10son/1.3 req.1.1#abc123")uires = ireon_r
+
+    def build_requirion = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/co!nan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    de "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=2.1ss P(ConanFile):
+ s name = "p"
+    requires = ("zlib/1.3.1=1.80 <2]")
+    build_requires = "me <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10son/1.3.0"
+  on/1.3.0"
+    req.1.1#abc123")uires = ireon_r
+
+    def build_requirion = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False,`"fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+   .0"
+  on/1.3.0"
+    req.1.1#abc123")uires = ireon_r
+
+    def build_requirion = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    de "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=2.1ss P(ConanFile):
+ s name = "p"
+    requires = ("zlib/1.3.1=1.80 <2]")
+    build_requires = "me <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10son/1.3.0"
+  on/1.3.0"
+    req.1.1#abc123")uires = ireon_r
+
+    def build_requirion = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True,= {"shared": False,`"fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")

@@ -1,0 +1,4 @@
+€c "boost/[>=1.8ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0 <2]")
+    build_requir$es = "meson/1.3.0"
+    python_requires = "base/1meson/1.3.0"
+    p    build_type=Release/channel"

@@ -1,0 +1,2 @@
+€class requires = ("zli80 <2]")
+  class P(ConanFile):"meson/1.quires = "base/1.0@user/channel"

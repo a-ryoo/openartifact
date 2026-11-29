@@ -1,0 +1,29 @@
+€from conan import ConanFile
+from conan.tools.•make port CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+l = "ht)tps://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzkp2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    de    url = "httpsÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False] ,CIf"P": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip4/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+  #abc123      self.requires("fmt/10.1.1#abc123")
+}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    tes7.9")

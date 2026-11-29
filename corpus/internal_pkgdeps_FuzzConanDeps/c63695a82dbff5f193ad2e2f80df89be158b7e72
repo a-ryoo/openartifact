@@ -1,0 +1,21 @@
+€from C": [True, False]}
+    defaulclass P(ConanFile):d": False, "fPIC": True}
+    requires =uild_type=R2lmase
+    compiler=gcc
+    compiler.v€class P(ConanFile):ersi¯n=12
+    os=Linux
+equires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.re™Šires("fmi¯n=13
+    os=Linux
+
+[requi
+    name = "p"
+    requiConanFilerequires = "meson/1.3.0" Ùßßython_requires = "base/1 "bzip    default_options = 2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.re™Šires("fmt/10.1.1#abc123")
+
+    def buildself.tool_requires("cmake/3.272222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222.9")

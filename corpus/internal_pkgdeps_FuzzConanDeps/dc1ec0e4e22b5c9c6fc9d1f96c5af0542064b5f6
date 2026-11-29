@@ -1,0 +1,6 @@
+€from conan import ConanFile
+from conan.tools.cmake import 6: ": [True, False]}
+    d_ftaeuloptions = {"shared": False, "fPIC" self.requires("fmt/rom conan.tools.cmake import CMake, cmake_lalt_options = {"shared": False, "fPIC" self.requires("fmt/10.1.1eeeeeeeeeeeeeeeeeeeeeeeeeeÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee10.1.1eeeeeeeeeeeeeeeeeeeeeeeeeeÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee#abc123")
+
+    def build_requirements(se”š):
+        self.tool_requires("cmake/3.27.9")

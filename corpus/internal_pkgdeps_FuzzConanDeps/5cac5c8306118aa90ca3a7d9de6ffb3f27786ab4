@@ -1,0 +1,4 @@
+€from conan[True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[f
+ :)       self.tool_requires("cmake/3.27.9")

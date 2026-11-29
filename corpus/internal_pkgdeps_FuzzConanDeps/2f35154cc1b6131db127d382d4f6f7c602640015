@@ -1,0 +1,11 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "0.3.1"
+    license = "Zl   options = {"shared": [True, Fağlsesha256: ": [True,ÿÿÿÿÿÿÿR
+    default_options = {"shared": False, "fP·¼İ×self.requires("fmt/10.1.1eeeeeeeeeeeeeeeeeeeeeeeeeeÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee#abc025")
+
+    def build_requirements(se”š):
+        self.tool_requires("cmake/3.27.9")

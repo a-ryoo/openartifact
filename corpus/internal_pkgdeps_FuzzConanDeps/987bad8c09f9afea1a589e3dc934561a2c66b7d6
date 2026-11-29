@@ -1,0 +1,4 @@
+€from cofan iconaninfo.txtle
+from conan.tools.cmake import CMake, cmake_layout
+    requires = 
+clasonaninfo.ts ZlibConan(ConanFile):#abcelf.tool_requires("cmake/3.27.9")

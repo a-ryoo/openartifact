@@ -1,0 +1,27 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": irements(self):
+        self.requires("fmt/10.[full_settings]nanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile€class P(ConanFilense = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "= "meson/1.3.0"
+    python_requires = "base/1.0@user/channel"
+d_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": irements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmak
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")

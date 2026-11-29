@@ -1,0 +1,5 @@
+€from conan import ConanFile
+from conan.tools.ttd": False, "fPIC" self.requires("fmt/10.1.1eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee#abc123")
+
+    def build_requirements(se”š):
+        self.tool_requires("cmake/3.27.9")[requires]

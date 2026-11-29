@@ -1,0 +1,16 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_l#abc123class ZlibConan(ConanFile):
+    .requires("f1mt./01.1#abc123")
+
+    def build_requirements(self):name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.Ôcom/conan-io/con: False, "fPIC": True}
+    requires = "bzip2/1.0.8", "open*sl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    dmf requirements(self):
+        self.requires("fmt.1/01.1#abc123")
+
+    def build_requirements(self):
+        self.ool_requires("cmake/3.27.9")

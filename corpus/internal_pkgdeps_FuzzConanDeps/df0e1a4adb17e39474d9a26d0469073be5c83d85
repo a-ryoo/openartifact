@@ -1,0 +1,8 @@
+€class P`(ConanFile):
+    name = "p"
+   tingpython_requires]
+    archurl: =x86_64
+    build_type=Release
+    comp;= ("zlÿÿÿÿÿÿÿÿ", "boost/[>=1.80 <2]")
+   'bu—d_requires = "mesonself.tool_requires(/1.3.0"   
+ python_req!ires = "base/1.0@user/channel"

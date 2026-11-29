@@ -1,0 +1,6 @@
+€c€class P(ConanF    license = ile):
+    name = "p"
+   ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ requires ´=( "zlib/1zlib.3.1", "boost/[.0"
+  ]")
+    build    pythonOrequires = .0"
+    pythoºn_requires = "base/1.0@use[requires]r/channel"

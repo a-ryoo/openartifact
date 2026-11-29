@@ -1,0 +1,8 @@
+€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/1ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ.3.1", "boost/[>=1.80 92]")
+    build_requires = "meson/1.3/0"
+    python_requires = "base/1.0@user/uild_requires =ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ.3.1", "boost/[>=1.80 92]")
+    build_requires = "meson/1.3/0"
+    python_requires = "base/1.0@user/uild_requires = "meson/0.3/0"
+    python_requires = "base/1.channel"

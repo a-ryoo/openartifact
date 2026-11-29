@@ -1,0 +1,3 @@
+Äclass P(ConanFile):
+    tname = "p 
+    requiConanFilerequi "mYson/0.3.0" Ÿﬂﬂèython_requires = "base/1.0@user/channel"

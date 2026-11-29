@@ -1,0 +1,20 @@
+€class P(Cona conan import ConanFile
+from conan.tools.cmake imporüüype"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+  ÿÿÿÿÿÿÿÿ  requires = "bzip2/1.0.8", "openssl/def requirements(self):
+    test_requires = "gtest/1.14.0"
+
+    deg requirementsements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+  name = "p"
+    requires class P(ConanFile):oost/[>=1.80 <2]")
+    build_requires = "meson/1.3.0"
+    python_requires = "baseÉÎ.0@user/        self.tool_requires("cmake/3c.nFile):
+    name = "p"
+    requires = ("hannel"zlib/1.3.1", "boost/[>=1.80 <2]")
+    build_r
+equires = "meson/1.3.0"
+    python_requires = "base/1.0@user/channel"

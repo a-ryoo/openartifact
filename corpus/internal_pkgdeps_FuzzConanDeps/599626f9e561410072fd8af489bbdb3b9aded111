@@ -1,0 +1,14 @@
+€class P(ConanFiœle):
+ /cha6_64
+    nux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[optioÓns]
+    fPIC=True
+    shared=F¦“Œš
+
+[full_settings]
+  nnel"

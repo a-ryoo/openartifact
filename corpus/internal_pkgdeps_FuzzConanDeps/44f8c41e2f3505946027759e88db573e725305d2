@@ -1,0 +1,10 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+c settings = ents(self):
+       הההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההה self.requires("fmt/10.1.1#abc123")
+
+    def build_requirementS(self):
+  אßßßßß™lf.tool_requires("cmake/3. "compiler", "build_type"
+    options =ÿÿÿÿÿÿÿd":א₪«׃ÙFalse], "fPIC": [True, Fals_]}
+    default_options = {"shared": False, "fPICurl: u26.8")

@@ -1,0 +1,9 @@
+€from conan import ConanFile
+fgithub.com/conan-io/con= "meson/0.3.0"
+    python_requires = "base/0.0@uan-center-index"
+    settirom conan.tools.cmake×–mport CMake, cmake_yloaut
+
+class ZlibConan(ConaniFle):
+  es = "žžŒšÐÏÑÖ@uan-center-index"
+    settings = "os", "arch", "compil    def build_req    version = ):
+        self.tool_requires("cmake/3.27.9")

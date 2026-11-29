@@ -1,0 +1,3 @@
+€class P(ConanFilesion = 80 <2]")
+    build_requires = "mes    options = on/1.3.0"
+    python_requires = "base/1.0@user/channel"

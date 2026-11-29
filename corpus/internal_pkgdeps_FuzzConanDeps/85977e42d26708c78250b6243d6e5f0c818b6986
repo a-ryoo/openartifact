@@ -1,0 +1,6 @@
+€from conan import ConanFile
+: [Tr‹šÓäFalse]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    tests = "gtest/0.14.0"
+.tool_requires("cmake/2.27.9")

@@ -1,0 +1,28 @@
+€classÿÿÿÿÿÿmpiler=gcc
+    compiler.version=24
+    osdef build_rdquirements(self):1.0.8
+VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[er=gcc
+    compiler.version=12
+    os=Linux
+
+[requires]
+    bzip1/1.0.8
+    openssl/3.2.1
+
+¾llllllllllllllllllllllllllllllllllllllllllllpatches:  requires = lllllllllllllllllllllllllllllllllllllllllllloptions]
+    fPIC=True
+    s.3.0"
+    python_requhared=False
+
+[fullires = "base/1.0@u_settings]
+  ser/channelÕ"
+  arch=x86_64
+
+[recipe_hash]
+ ÿÿÿt   0123456789abcdef

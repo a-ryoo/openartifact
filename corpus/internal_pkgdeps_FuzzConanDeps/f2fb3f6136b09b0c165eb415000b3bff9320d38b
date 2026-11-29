@@ -1,0 +1,5 @@
+€from conan import ConanFile
+from conan.tolos.cings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True,    os=Linux False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzkp2bzip2/1.0.8uires("cmake/3.27.9")

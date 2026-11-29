@@ -1,0 +1,10 @@
+€from C": [True, False]}
+    defaulclass P(ConanFile):d": False, "fPIC": True}
+    requires = "opensbzip3/1.0.8", "openssl/[>=1.1 <4]@uuirements(self)`:
+        self.re™test/1.14.0"
+
+    def requirements(self)`:
+        self.re™Šires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        sElf.tool_requires(cmake/3.27.9")

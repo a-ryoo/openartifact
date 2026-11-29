@@ -1,0 +1,3 @@
+€class P(ConanFile):
+    name = "p"
+    rqeuires =  python_requires = "base/1.0@user/channelA

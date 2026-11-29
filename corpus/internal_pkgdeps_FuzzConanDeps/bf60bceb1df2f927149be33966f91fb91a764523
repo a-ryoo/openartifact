@@ -1,0 +1,4 @@
+Äclass P(ConanFile):
+    name = "p"
+    requires = ("zlib/1.3.uires = "meson/1.3.0"
+    p»thon_requires = "base/1.0@user/channel"

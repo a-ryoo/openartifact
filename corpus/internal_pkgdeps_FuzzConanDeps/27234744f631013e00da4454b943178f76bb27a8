@@ -1,0 +1,11 @@
+€from conan import ConanFile
+from conan.tolos.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.Ôcom/conan-io/conanself.tool_requires(settings = "os", "a ttings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True,    os=Linux False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzkp2bzip2/1.0.8uires("cmake/3.27.9")

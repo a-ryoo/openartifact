@@ -1,0 +1,6 @@
+€from conan import ConanFile
+from conan.tools.cmAke import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    namquirementS(self):
+  àßßßßßŒ™lf.tool_requires("cmake/3.27.9")

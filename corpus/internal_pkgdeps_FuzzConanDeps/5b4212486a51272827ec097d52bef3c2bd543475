@@ -1,0 +1,41 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [Tru*, False]}
+    default_options = {"shared"bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtss ZlibConan(ConanFile):
+    name = "zlib"
+    vers CMakemkc, ea_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"1.3.1"
+    license = "Zlib"
+    url =uires = "me <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self) P(ConanFile):
+    name = "p"
+    requires = ("zlib777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777/1.3.1", "boost/[>=1.8 [True, False]}
+    defaultcmakeons = {"sharedires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_req.1#abc123"est/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirementsÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"1.3.1"
+    license = "Zlib"
+    url =uires = "me <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self) P(ConanFile):
+    name = "p"
+    requires = ("zlib7777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777777/1.3.1", "boost/[>=1.8 [True, False]}
+    defaultcmakeons = {"sharedires = "bzip2/1self):
+        self.tool_req‰–res("cmake/3.27.9")

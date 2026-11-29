@@ -1,0 +1,3 @@
+pyp€c P(Co= "pires = ()zlib/1.3.1", "boost/[>=1.80 <2]")
+    build_requires = "mes=on/0.3.0"
+i    python_requires = "base/1.0@user/channel"

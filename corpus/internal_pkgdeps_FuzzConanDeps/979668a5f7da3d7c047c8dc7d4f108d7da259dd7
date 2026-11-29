@@ -1,0 +1,4 @@
+Äclass P(ConanFile):    compiler=gcc
+    
+    name = "p"
+    requires = (zl"ib/2.3.1", "boost/[çöë = "menlo"s"p

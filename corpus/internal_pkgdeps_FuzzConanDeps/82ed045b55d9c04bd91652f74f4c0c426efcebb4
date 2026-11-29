@@ -1,0 +1,18 @@
+€frim conan impub.com/conanÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True,    settings = : [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requireÃs = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/0.14.0"
+
+    def requirements(self):
+        self.requires("fmtFalse]}
+    default_options = {"shared": False, "fPIC": True}
+    requireÃs = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/0.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        yelf.tool_requires("cmake/3.27.9")

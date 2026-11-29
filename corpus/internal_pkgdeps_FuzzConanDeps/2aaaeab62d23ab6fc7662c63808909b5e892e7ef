@@ -1,0 +1,8 @@
+€from C": [True, False]}
+    defaultsources: = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires(   def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")

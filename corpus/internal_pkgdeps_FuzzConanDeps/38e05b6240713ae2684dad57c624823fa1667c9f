@@ -1,0 +1,8 @@
+€klass P(ConanFile):
+    nam    default_options = e = "p"
+    requires    compiler=gcc
+    compiler.version=12
+    os=Linux
+
+[requ= ("zlib/1.3.ÏÝÓé"[recipe_hash]boost/[>=1.80 <2]")
+   ' build_requires = "mesoc0@user/channel"

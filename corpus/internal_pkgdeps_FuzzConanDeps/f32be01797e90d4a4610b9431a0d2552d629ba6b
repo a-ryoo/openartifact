@@ -1,0 +1,20 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+  €class P(ConanFile):
+    name =/1.3.1", "boost/[>=1.ÿ0 <2]")
+    ubild_requires = "meson/1.3.0"
+    python_requires = "base/1.0@user/channel"
+ = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", self.requires(1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")

@@ -1,0 +1,12 @@
+€class P(ConanFile):
+    name = "p"
+    rÿÿÿequires = ("zlib/1.3.1", "boost/[>=1.80 <2]")
+    buil name = "p"
+  Ùßšquires = ("zlib/1.3.1", "boost/[>=1.YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY   python_requires = "base/1.0ddddddddddddddddddddddddddddddd@usdddddddddddddddddder/ch€class Pconanfile.py(ConanFile):
+    name = "p"
+    requires = ("zlib/1.3.1", "boost/[>=1.YYYYYYYYYYYYYYYYYYYYYYYY80 <2]")
+    build_requires =an "meson/1.3.0"
+    python_requires = "base/1.0@udddddddddddddddddddddddser/chdddddddddddddddannel"dddddddddddddddddddddddddddddme = "p"
+    requires = ("zlib/1.3.ddddööööööööööööööööööööööööööööööööödnd1", "boost/del"d
+
+[>=1dddddddddddddddddddddddddddddddddddddddddddddddddddddddd[settings]dddddddddddddd

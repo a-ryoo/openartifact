@@ -1,0 +1,9 @@
+Äfrom conan import ConanFile
+from conan.toolˇ&s.cmake imesomport CMake, cLake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "0.3.1"
+    license ˇ&"Zlib"
+    url =‡‘https://github.c    python_requires = "base/1.0@user_requ/ires("cmake/2.27.9cÀa                                                                                            nnel""
+)

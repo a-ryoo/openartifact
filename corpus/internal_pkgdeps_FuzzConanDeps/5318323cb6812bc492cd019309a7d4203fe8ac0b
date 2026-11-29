@@ -1,0 +1,7 @@
+�f热热热热热热热热热热热热热热热onan.侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣侣tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+  quires("fmt/10.1.1#abc123")
+
+    def buil~d_requirements(self):
+        self.tool_requires("cmake/3.27.9")
