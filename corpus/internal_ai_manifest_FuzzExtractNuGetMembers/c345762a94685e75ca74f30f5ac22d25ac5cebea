@@ -1,6 +1,0 @@
-€€<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.J<repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
-    <d”pendencies>
-      <group targetFramework=".NETStandardnet6.0/a.dll

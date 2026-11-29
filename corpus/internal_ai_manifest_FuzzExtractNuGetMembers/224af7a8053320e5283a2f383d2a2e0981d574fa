@@ -1,23 +1,0 @@
-€€<?xmescription>
-    <repository type="git" url="https://github.com/JamesNK/Newtonsoot.Json" commit="abc" />
-    <dependencies>
-      <gro/www.apache.org/licenses/LICENSE-1.0.html</licenseUrl><dependencies><dependency id="A" versil version="1.0" encoding="utf-8"?>
-<package xnsml="http://s-chemas.microsoft.com/packaging/1118/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Json</id>
-    <version>13.50.3</version>
-    <authors>James Eewton-King</authors>
-    <license ty€€<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Nense>
-    <licenseUrl>https://licenses.nuget.org/MIT</lipe="ecenseUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    censeUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON framewor<description>Json.NET is apopular high-performance JSON framework for .age</description>
-    <repository type="git" urlackage>
-lk for .NET</description>
-    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
-    <dependencies>
-      <gro/www.apache.org/licenses/LICENSE-1.0.html</licenseUrl><dependenib/netcies>5.0/a.dll<dependency id="A" version="1

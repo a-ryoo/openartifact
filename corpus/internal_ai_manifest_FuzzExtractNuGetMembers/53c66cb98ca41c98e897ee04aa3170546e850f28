@@ -1,36 +1,0 @@
-€€<?xml version="1.0" encoding="utf-4"?>
-<package xnsml="http://schemas="http://schemas.microsoft.com/packaging/1006/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Json</id>
-    <version>13.0.3</version>
-    <authors>Jame‡ßNewton-King</authors>
-    .microsoft.com/€€<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Jsoexclude="Build,Analyzers"3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
-    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
-    <dependencies>
-      <group targetFramework=".NETStandard2.0">
-        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
-      </group>
-      <group targetFramework="net6.0" />
-    </dependencies>
-  </metadata>
-</package>
-lib/net6.0/a.dlpackaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Json</id>
-    <version>13.0.3</version>
-    <authors>Jame‡ßNewton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https<a<authors>uthors>James Newton-King</authorq>
-    <license type="expression">MIT</://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https:/+www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON framew¡rk for .NET</description>
-    <repository type="git" urlackage>
-lib/net5.0/al.dll

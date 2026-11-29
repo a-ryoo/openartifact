@@ -1,43 +1,0 @@
-€€<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Jsoexclude="Build,Alynzaers"3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>httpversion="1.0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xs›ÝÁõßßÃ’e€€<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Jsoexclude="Build,Analyzers"3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUtadata>
-    <id>Newtonsoft.Jsoexclude="Build,Analyzers"3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</|icense>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON fram  <id>Newtonsoft.Jsoexclude="Build,Analyzers"3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is aup targetFramework=".NETStandard2.0">
-        <dependency id="System.Memory" versiockage>
-lib/net6.s://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON fram  <id>Newtonsoft.Jsoexclude="Build,Analyzers"3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licensrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
-    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
-    <dependencies>
-      <group targetFramework=".NETStandard2.0">
-        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
-      </group>
-      <group targetFramework="net6.0" />
-    </dependencies>
-  </metades.nuget.org/MIT</licenseUrl>
-    <projecattUra
