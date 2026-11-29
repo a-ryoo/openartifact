@@ -1,0 +1,8 @@
+€<metadata><plugins>0<plugin><name>Compiler</name><prefix>compi<groupId>org.example</groupId>
+  <artifactId>demo</artifactId>
+  <versioning>
+    <latest>1.0.0</latest>
+    <release>2.0.0</release>.    <versixmlnsons>
+      <version>1.0.0</version>
+      <version>1.1.0-SNAPSHOT</version>
+   etadata><plugins>0<plugin><name>Compiler</name><prler</prefix><artifactId>main</aven-compilegin</artifactId></plugni></plugins></metadata>

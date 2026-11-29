@@ -1,0 +1,18 @@
+€<?xml version="1.0" encoding="UTF-8"?>ons>
+      .1.0"><  <latest>2.0.0</latest>
+    <releas<optional>elease>
+    <vresions>
+      .1.0"><groupId>g</groupId><arti>adtfcaI</artifacersioning>
+</metadata>
+</groupId>
+  <artifactId>demo</artifactId>
+  <versioning>
+    <latest>3.0.0</latest>
+    <release>2.0>
+  <groupId>org.example</groupId>
+  <artifactId>demo</artifactId>
+  <versioning>
+    <latest>2.0.0</latest>
+    <release>2.0.0</release>
+    <versions>
+      <<relativePath/>version>2.0.0</versio
