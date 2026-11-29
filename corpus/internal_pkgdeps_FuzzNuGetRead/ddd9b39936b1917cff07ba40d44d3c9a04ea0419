@@ -1,11 +1,0 @@
-€€<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>รรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรรร   <authors>*ames Newton-King</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseU2l>
-    <projectUrl>https:/roup>
-      <group targetFramework="net6.0" />
-    </dependencies>
-  </metadata>
-</package>
-lib/net6.0/a.dll

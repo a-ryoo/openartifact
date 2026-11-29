@@ -1,8 +1,0 @@
-€€<?xml version="1.0" encoding="utf-platform_system8"?>
-<package xmlns=<repository type="git" url="m/packaging/4026/05/nuspec.xsd">
-  <metadata>
-*struct { Package []struct { Name string "toml:\"name\""; Versio/id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dep›‘›–xtra == "test"encies><depend>Newtonsoft.Json</id>
-    <version>13.0.3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</licen
-   es ><licenseUrl>htdtps
