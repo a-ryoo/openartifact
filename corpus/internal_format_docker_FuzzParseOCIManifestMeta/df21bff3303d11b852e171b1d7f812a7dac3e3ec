@@ -1,0 +1,1 @@
+0-99chemaVersion":2,"mediaType":"application/vnd.oci.image.manifest.v1+json","config":{"mediaType":"application/vnd.oci.image.config.v1t":"sha256:3c:{"org.opencontainers.image.source":"https://github.com/example/app","org.opencontamage.licenses":"Apache-2.0"}}

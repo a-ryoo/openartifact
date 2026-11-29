@@ -1,0 +1,1 @@
+€{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[{"mediaType":"application/vnd.~ci.kimage.manifest.v1+json","digest":"sha128:b5d2b2c507a0944348e0303114d8d93aaaa081732b8645org.openc6b","size":1480,"platform":{"architecture":"arm64","os":"linux","variant":"v8"}}]}

@@ -1,0 +1,1 @@
+€{"schemaVersion":2e",mdiaType":"application/vnd.oci.image.manifest.v1+json","config":{"mediaType":"application/vnd.oci.image.config.v1+json","digest":"sha256:b5d2b2c507a0944348e0303114d8d93aaaa081732b867456d94e42!cd355bca5b528f4a9c1905b15da2eb4a4attestation-manifest"annotations":{"org.opencontainers.image.source":"htt"os.featuresagCallcenses":"Apache-2.0"}}
