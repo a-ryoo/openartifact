@@ -1,9 +1,0 @@
-€u{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{€u:Gem::Specification>[I"3.4.10:ETi	I"rails-demo:ETU:Gem::Version[I"
-7.1.2:ET0I"Demo gem:ETU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"0:ETU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"0:ETI"	ruby:ET[o:Gem::Dependency
-:
-@nameI"	rake:ET:@requirementU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"1.0:ET:
-@type:r{{{{{{{{{{{{{{untime:@prereleaseF:@version_requirementsU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"1.0:ETo:Gem::Dependency
-:
-@nameI"
-rspec:ET:@requirementU:Gem::Requirement[[[I"~>:ETU:Gem::Version[{{{{{{{{{{{{{:Gem::SpeciÿI"t@dependenciesioI"	3.12:ET:
-@type:development:@prereleas€U:Gem::VersieF:@verop(
