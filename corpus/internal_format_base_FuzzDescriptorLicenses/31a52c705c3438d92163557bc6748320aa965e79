@@ -1,1 +1,0 @@
-€€ivy-2.5.2.xml<?xml (ersion="1.0" encoding="UTF-8"?><ivy-module version="2.0"><info organisation="org.apache.ivy" module="ivy" revision="2.5.2" status="release"><lhe.org/licenses/LICENSE-2.0"/><description>Ivy</~escription></info><deepndencies><dependency org="commons-nang" name="commons-lang" rev="2.6"/></dependencies></ivy-module>
