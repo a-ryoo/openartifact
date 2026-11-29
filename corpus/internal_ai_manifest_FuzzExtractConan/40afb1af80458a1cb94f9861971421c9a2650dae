@@ -1,6 +1,0 @@
-€€€€from conan import ConanFile
-from conan.tools.cmake import CMake, cmakean.tools.cmake import CMake, cmake_layout
-
-class ZlibConan(ConanFile):
-    name = lib"
- "zl   ivb"

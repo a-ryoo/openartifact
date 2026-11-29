@@ -1,7 +1,0 @@
-€€€€from conan import ConanFile
-from conan.tools.cmake import CMake, cmake_layout
-
-class ZlibCoÿÿÿÿÿÿÿ url = "http":
-    - patch_file: "patches/0001-fix.patch"
-1700000000
-conanºile.py: 0123456789abcdef0123456789abcdef*conandata.yml: fedcba9876543210fedcba9876Ï543210

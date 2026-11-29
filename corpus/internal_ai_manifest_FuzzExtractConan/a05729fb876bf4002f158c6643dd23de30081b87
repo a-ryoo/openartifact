@@ -1,8 +1,0 @@
-€€€€from conan import ConanFile
-from conan.tools.cmake import CMake, cmake_layout
-
-class ZlibConan(C›nanFile):
-    name = "zlib"
-    version = "1.3.1"
-    license = "Zlib"
-   æurl = "https://github.com/conan-io/conan-c–––––––––––––––––conandata.yml: fedcba9µµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµfµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµ876543210fedcba9876543210
