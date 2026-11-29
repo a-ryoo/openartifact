@@ -1,0 +1,24 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microso.xsd">
+  <metadata mqnClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</ver(ion>
+    <authors>Serilog Contriin text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependencytrue"Serilog" version="2.10.0"ENSE</license>
+    <description>Write Serilog eventsgroup targetFrription>
+    <dependencies>
+      <group tArgetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0"ENSE</license>
+    <description>Write Serilog eventsgroup targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>amework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

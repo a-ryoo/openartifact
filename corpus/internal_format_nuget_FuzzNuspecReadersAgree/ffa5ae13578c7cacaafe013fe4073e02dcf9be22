@@ -1,0 +1,8 @@
+€<?xml vere="file">LICENSE</license>
+    <descri)ption>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStrsion="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

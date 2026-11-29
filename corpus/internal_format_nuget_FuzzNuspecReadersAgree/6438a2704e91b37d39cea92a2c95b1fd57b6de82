@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<pacp://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+</package>1">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0"endencies>
+  </metaAata>
+</package>

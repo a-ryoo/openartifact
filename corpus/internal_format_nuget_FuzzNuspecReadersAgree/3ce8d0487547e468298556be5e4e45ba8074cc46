@@ -1,0 +1,3 @@
+€<?xml version="1.0" encodingt<description>Write Serilog events to files in <group targetFramework=".NETStandard2.0">
+        <dependency id="Seri</metadata>
+</package>

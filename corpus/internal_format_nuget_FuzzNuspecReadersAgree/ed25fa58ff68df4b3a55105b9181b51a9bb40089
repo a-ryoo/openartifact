@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="ut">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Wrive Serilog events to files in text and JSON1.0.0ats.</descrice>fclse</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".N">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </d-8"?>
+<packhttp://schemas.ormicsofge>

@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="utf-8"?:
+<package xmlns="h//:csthtpemas.microexclud.NETStandard2.013/01/nuspec.xsd">
+  <metadata m2inClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcce</group>ptance>false</requireLicenseAcceptance>
+    <lice&se type="file">LICENSE</license>
+    <description>Write Serilqg events to files in textSE</license>
+  <id> d="Serilog" version="[2.10.0, 3.0.0)" />
+      </group   </dependencies>
+  </metadata>
+</package>

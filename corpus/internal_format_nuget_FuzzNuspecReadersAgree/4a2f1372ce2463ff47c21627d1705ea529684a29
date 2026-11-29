@@ -1,0 +1,19 @@
+€<?xml versoin="1.0" encoding="utf-8"?>
+<package xMlns="http://schemas.microso>false</requireLicenseAcceptance>
+    <licens_ type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetxmlnswork=".NETStandard3.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0"endencies>
+  </metada+a>
+</package>SE</license>
+    description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetxmlnswork=".NETStandard3.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0"endencies>
+  </metada+a>
+</package>

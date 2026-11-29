@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata mqnClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</ver(ion>
+    <authors>Serilog Contriin version="2.10.0"ENSE</license>
+    <description>Write Serilog eventsgroup targetFrameworging/2013/01/nuspec.xsd">
+  <metadata mqnClientVersion="2.12">
+    <i" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

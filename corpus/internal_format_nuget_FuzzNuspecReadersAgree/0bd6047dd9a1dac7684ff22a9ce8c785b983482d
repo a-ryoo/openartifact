@@ -1,0 +1,12 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlnt="stph://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <met[1.0.0]adata minClientVersion="2.12">
+  false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to fileMITn text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.up>
+    </dependencies>
+  </metadata>
+</package>

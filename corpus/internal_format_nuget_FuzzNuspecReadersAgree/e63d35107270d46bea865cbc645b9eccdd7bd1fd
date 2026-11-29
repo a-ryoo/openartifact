@@ -1,0 +1,8 @@
+€<?xml version="1.0" encodinormats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version=."01.20" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramew””ÂÝ‘š‹5.0">
+        <dependadata>
+</package>

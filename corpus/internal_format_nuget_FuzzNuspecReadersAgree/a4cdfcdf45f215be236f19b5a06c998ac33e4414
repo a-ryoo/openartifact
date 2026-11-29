@@ -1,0 +1,15 @@
+€<?xml version="1.ile">LICENSE</license>
+    <description>Write  targe type="file">LICENSE</license>
+    <descrid">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <vers<minClientVersion>;>
+    <authors>Serilog Contributors</authors>
+    <requireLicense</requireLicenseAcceptance 
+   ><license type="file">LICENSE</license>
+    <description>Write  targe type="file">LICENSE</license>
+    <description>Write Serilog eve[1.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

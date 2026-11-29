@@ -1,0 +1,21 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<packag  <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLic\nseAcceptance>
+    <license t;pe="file">LICENSE</lit5.0+>
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    8/dependenccense>
+    <description>Write Serilog events to files in text and J.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license t;pe="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+    </group>
+      <group targetFramework="net5.0+>
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    8/dependencies>
+  </metadata>
+</package>

@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01$/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sin/ks.File</id>
+<license type="file">    <version>5.0.0</version>
+    <authors>Serilog C]]]]]]]]]]]]]]]]<packageType name="]]]]]Y]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]ontributors</authors>
+    <r
+
+
+
+ependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+   g  < roup targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </>

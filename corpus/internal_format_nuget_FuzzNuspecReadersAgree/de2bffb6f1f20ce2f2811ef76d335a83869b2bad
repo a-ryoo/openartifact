@@ -1,0 +1,20 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="1.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <raquireLicenseAcceptance>false>
+    <description>Write Seri<repository type="git" url="and JSON formats.</description>
+    <deepdnencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFrameworclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog"$version="[2.10.0, 3.0.0)" />.nupkg
+      </group>
+    </dependencies>
+  </metadata>
+</package>

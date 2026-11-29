@@ -1,0 +1,14 @@
+€<?xml version="1.0" e   <dependencies>
+      <group targetFramework=".NETStandard1.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group     </group>
+      <group targetFramework="net5.0">
+     ncoding="utf-8"?>
+<package xmlns="http://schemas.micros targetFramework="net5.0">
+     ncoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.cdependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+   !    <dependency id="Serilog" version="[3.10.0, 3.0.0)" />
+      <package>

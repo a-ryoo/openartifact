@@ -1,0 +1,16 @@
+€<?xml version="1.0"?>
+<package xml-ns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.Fil(e</id>
+" encoding="utf-7"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.Fil(e</id>
+    <version>5.0.0</vers[on>
+    <authors>Serilog Contributors   <group targetFr </group>
+      <group taetadata minClientt5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

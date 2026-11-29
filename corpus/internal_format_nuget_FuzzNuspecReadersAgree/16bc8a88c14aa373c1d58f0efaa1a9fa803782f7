@@ -1,0 +1,10 @@
+€<?xml versipn="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packagSE</liceauthors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependente Serilog events to files in text and JSON formats.</descriptindencies>
+  </metadata>
+</package>

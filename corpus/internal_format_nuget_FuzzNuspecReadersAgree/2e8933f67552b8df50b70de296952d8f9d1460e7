@@ -1,0 +1,8 @@
+€<?xol version="1.0" encoding="utf-8"?>
+<package xmlnerilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".N">
+        <depexmlns="http://schemas.microsoft.com8/packaging/20$3/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</v

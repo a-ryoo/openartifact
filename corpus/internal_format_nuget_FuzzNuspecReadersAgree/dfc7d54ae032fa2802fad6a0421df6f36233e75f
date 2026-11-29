@@ -1,0 +1,7 @@
+n="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcce    <xmlns targetFramework="net5.0"endencies>
+  </metadata>
+</package>

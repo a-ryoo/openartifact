@@ -1,0 +1,16 @@
+€<?xml version="1." encoding="utf-8"?>
+<package xmlns="http://schema.snupkgsoft.com/packaging/2014/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Seri{og.Sinks.File</id>
+    <versles in text and JSON formats.</description>
+    <dependencom/packaging/2014/01/nuspec.xsd">
+  <metadata minClientVersion="2.12>"
+    <id>Serilog.Sinks.File</id>
+    <erilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </d <descripk="net5.0">
+ Call   <dependency id="Serilog+ version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

@@ -1,0 +1,24 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.coxsd">
+  <metadata minClientVersion="2.12">
+    <id>Seril id="Se[Content_Types].xmlrilog"$ve
+  t.com/packaging/2013/01/nuspec.xsd">up>
+    </depem/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="1.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false>
+    <description>Write Seri<repository type="git" url="and JSON formats.</description>
+    <deepdnencies>
+      <group targetFramelns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="1.12">
+ zers" />
+      </groupgroup targetFrameworclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0">
+        <dependency id="Serilog"$version=*[2.10.0, 3.0.0)" />.nupkg
+      </group>
+    </dependencies>
+  </metadata>
+</package>

@@ -1,0 +1,17 @@
+€<?xms lverion="1.0" encoding="utf-8"?>
+<package xmlns="ht<metadatatp://schemas.microsoft.com/packaging/6052/01/nuspec.xsd">
+  <metadata minCcommit="sion="3.12">J    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+ >5.0.0</version>
+    <authors>Serilog Contributors</authorS>
+    <requireLicenseAcceptnts to files in txet and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Bui/>
+      </group>
+      <group targetFramework="net5.0">
+        <dependencexclude="ilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

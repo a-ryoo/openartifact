@@ -1,0 +1,7 @@
+€<?xml version="1.0" enc <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON" />
+      </gro$up>
+    </dependencies>
+  </metadata>
+</package>

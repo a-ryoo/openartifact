@@ -1,0 +1,10 @@
+€<?xml version="1.0" encodingft8u"=-http://schemas.microsoft.com/pac
+    <licet senype="filsd">
+  <metadata minClientVersiothors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description[>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+ref/net6.0/        <dependency iependencies>
+  </metadataroup targge>

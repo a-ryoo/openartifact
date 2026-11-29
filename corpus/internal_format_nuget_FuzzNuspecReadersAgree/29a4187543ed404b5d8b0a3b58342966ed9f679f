@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/4026/01/nuspec.xsxt and JSON formats.</description>
+    <dependencies>
+      <group targ*etFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyz="2.12">
+    <id>Serilog.Sinks.File</id>ersion>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptagroup>
+    </dependencies>
+  </metadata>
+</package>

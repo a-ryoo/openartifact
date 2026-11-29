@@ -1,0 +1,10 @@
+€<?xml version="1.0" encoding="utf-8"?
+p<>ack×£e xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion      <dependency id="Serilog" version="[1.10.0, 3.0.0)" />
+      </group>
+roup>
+   [   <group targetFramework="net5.0">        <dependency id="Serilog" version="[1.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  e</metadata>
+</package>

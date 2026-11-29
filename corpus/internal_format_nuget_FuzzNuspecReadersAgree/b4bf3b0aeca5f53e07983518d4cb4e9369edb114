@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<packaginclude="e xmlns="http://schemas.microsoft.com/packaging/2013/e</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

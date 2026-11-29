@@ -1,0 +1,15 @@
+€<?xml version="nuspec.xsd">
+  <metadata minClientVersion="2.12"</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.ile">LICENSE</license>
+    <description>Write Serilog events to files in text and JS2ON formats0</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0"endencies>
+  </metadata>
+</package>

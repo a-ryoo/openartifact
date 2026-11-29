@@ -1,0 +1,10 @@
+€<?xml versio:n="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packag0i13n2g//01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+ <minClientVersion>ks.File</id>
+    <version>5.0.0</version>ñßßß <authors>Serilog%Contributors</authors>
+    <requireLicenseAcceptance>false>
+  œœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœ  <description>Write Seri</group>
+    </dependencies>
+  </metadata>
+</package>

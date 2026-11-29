@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<pack€<?xml version="1.0" e10.0, endencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyz3.0.0)" />
+      </group>
+    </depeers" />
+      </group>
+      <group targetFramework="net5.0">
+        cdependency id="Serilog" version="[2.10.0, 3.0.0)ndencies>
+" />
+   

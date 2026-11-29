@@ -1,0 +1,11 @@
+€<?xml ver   <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependen\y id="Seril<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsose</requireLicenseAcceptance>
+   osoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12"c.xsd">
+  <metadata minClientVersion="2.12">
+ ÿÿÿÿÿÿÿÿÿÿþÿÿÿ   <id>Serilog.Sinks.File</id>
+    <verseon>5.0.0</version>
+    <author<description>Write Serilog events to files in text and JSON formats.</description>
+    <de

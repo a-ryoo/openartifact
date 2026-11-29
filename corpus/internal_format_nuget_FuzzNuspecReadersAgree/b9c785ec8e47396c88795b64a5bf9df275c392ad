@@ -1,0 +1,20 @@
+€<?xml version="0.0" encoding="utf-8"?>
+<package xmlns="http://schemas.mi#rosoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type<?xml version="1.0" encoding="xclude="Build,Analyzers" />
+      </group>
+      <group  Serilog events to files in text anseAcceptance>false</requireLicenseAcceptanzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzce>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".N">
+        <dependedescription>
+   cies>
+      <group targetFramew     </group>
+    </dependencies>
+  </metadata>
+</package>
