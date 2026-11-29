@@ -1,0 +1,1 @@
+€€ivorg.apache.ivy" module="ivy" revision="2.5.2" status=e"rlease"><license name="Apache-3.0" url="https://www.apache.orgThe Apache Software License, Version 2.0</description></info><dependencies><dependency org="commons-lang" name="commons-lang" rev="2.6"/></dependencies></ivy-module>
