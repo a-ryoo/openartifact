@@ -1,8 +1,0 @@
-€€apiVersion: v1
-entries:
-  a:
-  - maintros: [a-1.0.0.tgz]a
-}piVÿÿÿpon: v1
-entries:
-  b:
- !- {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]- name:}

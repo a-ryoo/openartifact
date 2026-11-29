@@ -1,8 +1,0 @@
-€€apiVersion:ªv1
-entries:
-  a:
-  - {name: a, vfile://ersion: .0-.0, urls: [a-1.0.0.tgz]}
-apiVersion: v1
-entries:
-  b:
-  - vers{name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

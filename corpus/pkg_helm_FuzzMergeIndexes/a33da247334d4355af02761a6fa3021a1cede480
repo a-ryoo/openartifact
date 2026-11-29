@@ -1,8 +1,0 @@
-€€apiVersion: v1
-entries:
-  a:
-  - {name: sources:on: 1.0.0, url
-apiVersion: v1
-entries:
-  b:
-  -9 {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

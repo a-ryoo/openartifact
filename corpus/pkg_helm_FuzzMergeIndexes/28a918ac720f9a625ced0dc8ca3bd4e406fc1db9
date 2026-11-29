@@ -1,9 +1,0 @@
-€€apiVersion: v1
-entries::
-  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&z]}
-apiVersion0, urls: [a-1.0.0.tgz]}
-api.0.0.tgz]Version: v1}
-
-entries:
-  b:
-  - {name: b, vfrsion: 1.0.0, urls: [b-1.0.0.tgz]}

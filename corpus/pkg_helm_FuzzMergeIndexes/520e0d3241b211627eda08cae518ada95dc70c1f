@@ -1,9 +1,0 @@
-€€apiVersion: 2
-entries:
-  a:
-  - {name: a, version: 1.0.0, urls:€€apiVersion: v1
-generated: "2026-01-01T00:00:00Z"
-entries:
-  app:
-  - name: app
-    version: 1.0.0 [

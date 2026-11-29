@@ -1,8 +1,0 @@
-€€ÿ~iVersion: v1
-entries:
-  aÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ:
-  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
-apiVersion: ]v1
-entries:
-  b:
-  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

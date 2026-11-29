@@ -1,8 +1,0 @@
-€€apiVersion: v1
-generate''''''''''''' digest: aaaa
-    annotations:
-      category<html>
-    urls:
-    - app-1.0.0.ion: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
-  other:
-  - {name: other, version: 0.1.0, urls: [other-0.1.0.tgz]}
