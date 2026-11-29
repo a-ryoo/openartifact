@@ -1,0 +1,26 @@
+€€€[settings]
+    arch=x86_64
+    build_tsys_platform == "win32"r=gcc
+    compiler.versionsettings]
+    arch=x86_64
+    build_tsys_platform == "win32"r=gcc
+    compiler.version=12
+    !==Linux
+
+[requires]
+    bzip2/1=12
+    !==Linux
+
+[requires]
+    bzip2/1.0.8ÿÿÿÿÿÿÿV
+    openssl/3.2.1
+
+[‚pioons]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x86_64
+
+[rec_saihpeh]
+    01234+6789abcdef

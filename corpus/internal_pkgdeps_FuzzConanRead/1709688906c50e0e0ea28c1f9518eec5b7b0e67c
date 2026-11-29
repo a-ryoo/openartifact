@@ -1,0 +1,20 @@
+€€€[settin&s]
+    arch=x86_64
+   <id> build_type=Release
+    compiler=gcc
+    compiler.version=12
+    os=Linux
+
+,[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x816_64
+
+[rpe_hash]
+    0123456789abcdef

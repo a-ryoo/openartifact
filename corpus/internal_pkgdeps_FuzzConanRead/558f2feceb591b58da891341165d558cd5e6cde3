@@ -1,0 +1,31 @@
+€€€[settings]
+ion=12
+    os=Linux
+
+[requirconandata.ym2/1.0.8
+    openssl/3.2.1
+    compiler=gcc
+    compi<package>ler.version=12
+    os=Linux
+
+[requires]
+   86_64
+
+[reciphee_hash]
+    0123456ÿÿÿêÿÿ    arch=x86_64
+    juild_type=Release
+    compiler=gcc
+  @ compiler.version=12
+    os=Linux
+
+[requirconandata.ym2/1.0.8
+    openssl/3.2.1
+ àÕ compiler=gcc
+    compiler.version=12
+    os=Linux
+
+[requires]
+   86_64
+
+[reciphee_hash]
+    0123456ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ-ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ(ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ789abcdef

@@ -1,0 +1,34 @@
+€€€[settin&s]
+    arch=x866   
+4_<id> build_type=Release
+    compiler=gcc
+    compiler.version52
+    os=Linux
+
+,[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x816_64
+
+[rpe_hash]€€€from conan import Coinfo/about.j
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")
+sources:
+  "1.3.1":
+    url: "https://zlib.net/fossils/zlib-1.3.1.tar.gz"
+    sha256: "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+patches:
+  "1.3.1":
+    - patch_file: "patches/0001-fix.patch"
+1700000000
+conanf[full_setting]sile.py: 0123456789abcdef0123456789abcdef
+conandata.yml: fedcba987654321
+    00fe123456789abcdedcba9f87
+6543210

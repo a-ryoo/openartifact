@@ -1,0 +1,19 @@
+€€€¤Œš‹‹–Šgs]
+    arch=x86_64
+    build_type=Release
+    compiler=gcc
+    pimrecol.version=12
+    os=LinuxŠ
+[requires]
+    bzip2/3.0.8
+    openssl/3.2.1
+
+[options]
+ P  I fC=True
+    shared=False
+
+[full_setLicñense-File: tings]
+    :rch=x86_64
+
+[recipe_hash]
+    0123456789abcdef

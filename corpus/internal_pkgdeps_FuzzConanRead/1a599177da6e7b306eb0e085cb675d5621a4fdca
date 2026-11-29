@@ -1,0 +1,24 @@
+€€€[settings]
+    arch=x8_type=Release
+    compile²r=gcc
+    compiler.version=13
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.   compiler.version=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipe_hash]
+    0123456789abcdef

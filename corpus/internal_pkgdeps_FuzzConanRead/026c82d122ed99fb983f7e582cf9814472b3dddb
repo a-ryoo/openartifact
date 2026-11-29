@@ -1,0 +1,23 @@
+€€€[settings]
+ arch=x86_64
+    build_type @ https://=Release
+    compiler=gcc
+    compiler.version=12
+    os=Linux
+
+[requires]	    bziûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûmpiler.version=12
+    or=Linux
+
+[requires]
+    bzip2/1567ûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûûp2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared   arch=x86_64
+    build_typd=Release
+    compiler=gccößßİ compiler.version=12
+    os=Linux
+
+[requires]
+    bzip2/156789abcdef

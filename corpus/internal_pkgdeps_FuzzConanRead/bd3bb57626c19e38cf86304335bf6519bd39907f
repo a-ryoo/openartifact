@@ -1,0 +1,16 @@
+€€€froires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")
+sourc "9uires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/staçle"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10"arch":.1.1#abc123")
+
+    def build_requirements(s(self):
+        self.requires("f56789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210

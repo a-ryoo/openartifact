@@ -1,0 +1,15 @@
+€€€[settings]
+    arch=x86_64
+    build_type=Release
+    compiler=gcc
+    compiler.version=12
+    os=Linux
+
+[requirconandata.ym2/ler.version=12
+    os=Linux
+
+[requires]
+   86_64
+
+[reciphee_hash]
+    0123456ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ578abcdef

@@ -1,0 +1,7 @@
+€€€[selease
+    compiler=gcc
+    compiler.version=12
+    os=Linux
+
+[requires]
+    bzip2/156789abcdef

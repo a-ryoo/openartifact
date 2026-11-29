@@ -1,0 +1,17 @@
+ÄÄÄ[settings]
+    arch=x86_64
+    build_type=Release
+    cmavompiler=gcc
+    compiler.version=12
+      =  os=Linux
+
+[requçres]
+    û{ip2/1.0.8
+    openssl/3.2.1
+https://aka.ms/deprehared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipg_hash]
+    0 @ https:/5/32146789abcdef

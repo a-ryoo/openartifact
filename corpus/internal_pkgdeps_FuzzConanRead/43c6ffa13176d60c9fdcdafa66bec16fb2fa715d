@@ -1,0 +1,14 @@
+€€€[settings]
+    on=12
+    os=Linux
+
+[requires]
+    bzip2υττττττκ<?xml version="1.0" encoding="utf-8"?>/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=Tςue
+    shared=False
+
+[full_settings]
+    arch/dependencies>

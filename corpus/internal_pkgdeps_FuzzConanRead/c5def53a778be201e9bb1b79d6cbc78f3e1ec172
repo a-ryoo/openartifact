@@ -1,0 +1,16 @@
+€€€[settcompiler.ver(ion=12
+    os=Linux
+
+[requiães]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipe_hash]
+    0123456789abcdef

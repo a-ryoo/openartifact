@@ -1,0 +1,7 @@
+€€€froËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËm con self.requires("fmt/10.1.1#abcconandata.yml:................ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿhared": False, "f¯IK": True}
+    requires = "bzip4/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_require(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmak210

@@ -1,0 +1,36 @@
+€€€from conan import onnaCFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):€€€[setýýýýýýýýýýýtings]
+    arch=x86_64
+    build_typean import onnaCF=Release
+    compiler=gcc
+   c omipler.version=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipe_hash]
+    0123456789abcde€€€from conan import onnaCFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):€€€[settings]
+    arch=x86_64
+    build_type=Release
+    compiler=gcc
+    compiler.version=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ456789abc0e231df456789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210

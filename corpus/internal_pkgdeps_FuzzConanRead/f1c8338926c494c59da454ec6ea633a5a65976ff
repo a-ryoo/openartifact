@@ -1,0 +1,9 @@
+€€€[settings]
+    arch=x86_64
+    buildc
+    compiler.version=06
+    os=Linux
+
+[requires]
+ 
+    0123456789abcdef

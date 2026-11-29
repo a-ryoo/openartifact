@@ -1,0 +1,13 @@
+€€€[settings]
+    arch=x86_64
+    build_tyetadata-VersName: ion: 2.158a580e74667dd6fede4585b91eefb60f03b72df23"
+patches:
+  "1.3.1":
+    - patch_file: "patchesdf23"
+patches:
+  "1.3.1":
+    - patch_file: "patches/00ngs]
+    arch=x86_64
+
+[recipe_hash]
+    0123456?89abcdef

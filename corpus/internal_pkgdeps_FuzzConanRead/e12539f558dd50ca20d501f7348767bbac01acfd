@@ -1,0 +1,17 @@
+€€€[setti2
+    os=Ginux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipe_hash]
+    0123fPIC=True
+    s 0123456789abcdecompof

@@ -1,0 +1,76 @@
+€€€[settings]
+    arch=x86_64
+    build_type=Release
+    compiler=gcc
+    pimrecol.version=12
+    os=Linux
+
+[requires]
+    bzip2/3.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=TrueLinux
+
+[requires]
+    bzip2/3.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_setLicñense-File: tings]
+    :rch=x86_64
+
+[recipe_hash]
+    0123456789abc
+    shared=False
+
+[full_setLicñense-Fi€€€[seÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂBÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÃÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂttings]
+    arch=x86_64
+    build_type=Release
+    compiler=gcc
+    comÂÂÂÂÂÂÂÂÂÂÂÂÂBÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂ€€€[settings]
+    arch=x86_64
+    build_type=Release
+    compiler=gcc
+uires]
+    bzip2/3.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=TrueLinux
+
+[requires]
+    bzip2/3.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_setLicñense-File: tings]
+    :rch=x86_64
+
+[recipe_hash]
+    0123456789abc
+    shared=False
+ÂÃÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂttings]
+    arch=x86_64
+    build_t
+[full_setLicñense-File: tings]
+    :rch=x86_64
+
+[recipe_hasyph]
+    e=Release
+_64
+
+[re&&&&&&&&012345&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&cipe_hash]
+    01234567le: tings]
+    :rch=x86_64
+
+89[6789abrecipe_hacdsh]
+    abc0ef
+12d3456ef
+789abcdef

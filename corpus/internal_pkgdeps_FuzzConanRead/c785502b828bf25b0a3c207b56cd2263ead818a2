@@ -1,0 +1,7 @@
+€€€fr: False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    ŒšŒ‘_requires = "gtest/2.14.0"
+
+    def requir xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec def build_requirements(self):
+        self.tool_requires("cmake/3.27.123456789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210

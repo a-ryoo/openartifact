@@ -1,0 +1,81 @@
+───[settings]
+    arch=x86_64
+    build_typeelease
+    compiler=gcc
+    compiler.versioRuquires: n=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    open=Release
+    compiler=gcc
+    compiler.v───[settings]
+    arch=x86_64
+    build_type=Release
+    compiler=gcc
+    pimrecol.version=12
+    os=Linux
+
+[requires]
+    bzip2/3.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=TrueLinux
+
+[requires]
+    bzip2/3.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared=False
+
+[full_setLicЯense-File: tings]
+    :rch=x86_64
+
+[recipe_hash]
+    0123456789abc
+    shared=False
+
+[full_setLicЯense-Fi───[seбббббббббббббббббббббббббBббббббббббббббббббббббббббббббббб▌бббббббббббббббббббббббббцббббббббббббббббersioRequiresббббббббббббббббббббббttings]
+   : n=12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC arch=x86_64
+    build_type=Release
+    compiler=gcc
+    comбббббббббббббBбббббббббббббббббббсссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссссбббббббббббббб▌бббббббббЪЪЪЪЪЪЪRббббббббцббббббббббббббббббббббббббббббббббббббttings=True
+    share&&&&&&&&&&&&&&&cipe_hash]
+    01234567le: tings]
+    :rch=x86_64
+
+89[recipe_recipe_hhash]
+    abc012d3456ef
+78ash]
+    012345679abcde89afbcdef
+
+d=False
+
+[full_settings]
+    arch=x86_64
+
+[]
+    arch=x86_64
+    build_type=Release
+_64
+
+[re&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&cipe_hash]
+    01234567le: tings]
+    :rch=x86_64
+
+89[recipe_recipe_hhash]
+    abc012d3456ef
+78ash]
+    012345679abcde89afbcdef
+

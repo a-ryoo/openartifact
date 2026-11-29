@@ -1,0 +1,13 @@
+77777777777777777777777777	/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=Tòue
+    shared=False
+
+[/1.0.8
+    arch=x86_64
+
+[rce_siahpeh]
+    0123456789abcdef
+</dependencies>

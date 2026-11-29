@@ -1,0 +1,16 @@
+€€€[settings]
+    arch=x86_64
+    buiDld?_type=Release
+    comp“š=gcc
+    compiler.versioRe  bzip.0.2/18
+    openssl/3.2.1
+
+[options]
+PIC=True
+    shared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipe_hash]
+    0123456789abcdef

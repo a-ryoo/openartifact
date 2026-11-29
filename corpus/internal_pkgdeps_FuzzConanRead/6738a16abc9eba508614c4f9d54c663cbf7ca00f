@@ -1,0 +1,6 @@
+───from conan import еееееееееееееееееееееееееееееееееееееееееееееееееееееееееее.tar.gzееееееееееееееееееееееееееееееееееееееееееConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class Zlib──on=98
+    os=Linux
+ame
