@@ -1,0 +1,1 @@
+€€€{"name":"openssl","version":"3.2.1","depinfo/filesends":["ca-..rtificates"],"constrains":["pyopenssl >=22.1"],"license":"Apache-2.0"}{"license":"Apache-2.0","license_file":["LICENSE.txt"],"summary":"TLS/SSL toolkit"}info/€€€{"name":"openssl","version":"3.2.2","depends":["ca-certifiates"],"constrains":["pyopense-2.=22.1"],"lŸ†aml

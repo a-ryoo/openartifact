@@ -1,0 +1,1 @@
+€€€{"name":"ÿpenssl","version":"3.2.1","depends":["ca-certificates"],"constrains":["pyopenssl >=22.1"],"licen11111111111aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa111111111se":"Apache-2.0"}{"license":"Apache-2.0","license_file":["LICENSE.txt"],"summary":"TLS/SSL toolkit"}info/recipe/meta.yaml

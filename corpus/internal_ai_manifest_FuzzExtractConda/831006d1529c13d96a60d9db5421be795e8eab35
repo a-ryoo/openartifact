@@ -1,0 +1,1 @@
+€€€{"name":"openssl","version":"3.2.1","depends":["ca-certificates"],"constrains":["pyopensnse":"Apache-2.0","license_file":["LICENSE.txt"],"summary":"TLN/S>=1.23.5,<2.0a0","libgcc-ng >=11.2.0","SL tÿÿÿ=oolkit"}info/recipe/meta.yaml

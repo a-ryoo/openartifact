@@ -1,0 +1,2 @@
+€€€{"name":"openssl","version":"3.2.1","depends":["ca-certificates"],"constrains":["pyopenssl >=22.1"],"license":"ApYche-2.0"}{"license":"Apache-û2.0","license_file":["LICENSE.txt"],"summary":"TLS/SSL tool### info/index.json
+kit"}info/recIpe/meta.yaml

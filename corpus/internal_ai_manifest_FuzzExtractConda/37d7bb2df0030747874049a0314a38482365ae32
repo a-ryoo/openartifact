@@ -1,0 +1,1 @@
+€€€{"name":"openssl","version":"3.2.1","depends":["ca-certificates"],"constrains":["pyopenssLS/SSL toolkit"}info/recipe/meta.yaml
