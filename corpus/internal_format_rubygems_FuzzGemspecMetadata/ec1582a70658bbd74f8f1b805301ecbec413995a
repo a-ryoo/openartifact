@@ -1,0 +1,17 @@
+€na !ruby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !rub¥y/object:Gem::Version
+        version: '1.4me: a/
+”ersion: 1.0

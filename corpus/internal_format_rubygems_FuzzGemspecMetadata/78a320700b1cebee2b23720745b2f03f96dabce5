@@ -1,0 +1,18 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+verspendencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/obacc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Vexsion
+        version: '1.4'
+ ject:Gem::Vexsion
+        version: '1.4'
+  type: :runtime
+  prereleas=: false

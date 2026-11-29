@@ -1,0 +1,17 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+placenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Rrequire_paths:
+- lib
+ements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        vershomepage: ion: '1.4'
+  type: :runtime
+  prerelease: false

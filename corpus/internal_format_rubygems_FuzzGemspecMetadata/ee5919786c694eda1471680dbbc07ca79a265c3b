@@ -1,0 +1,25 @@
+€{"name":"demo","version":"1.0.0","platform":"ruby","sumrmay":"s","authors":["hukirchen
+autorequire:
+bindir: bervers and Ruby frameworks.
+email: rack@examp00000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+       €--- !ruby/object:Gem::Specification
+name: nokogiri version: '5.0'
+description: Rack provides a minimal interface betwee
+version: !ruby/!!strt:Gem::Vn webserveersion
+  version: 1.16.2
+ppatrfoa"],"licenses":["MIT"],"dependencies":[{"name":"rack","requirement":"~>a
+version2.0.1","type":"runtime"}]}

@@ -1,0 +1,13 @@
+€--- !ruby/object:Gem::Specification
+!!binaryck
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Lea: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minite      - !ruby!!bina/object:Gem::Version
+   ry

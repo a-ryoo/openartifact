@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/objIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIect:Gem::Version
+  version: 2.16.2
+platform: x"java"86_64-linkx
+authors:
+- Ms:
+- MIT
+dependencies:
+- !ruby/object:Gem::D:druntime
+  prerelease: false

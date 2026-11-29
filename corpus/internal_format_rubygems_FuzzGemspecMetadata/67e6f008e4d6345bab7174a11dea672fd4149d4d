@@ -1,0 +1,12 @@
+€--- !ruby/object:Jem::Specification
+namobject:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Daless  type: :developmirements:
+    - - "~>"
+      - !ruby/o`bject:Gem::Version
+        version: '0.4'
+  type: :runtime
+  prerelease: false
+"na

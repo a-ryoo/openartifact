@@ -1,0 +1,5 @@
+"1.0.0","pd:mo","version":"1.0.0","platfor0":"ruby","summary":,"version":"1.0.0","platform"":["MIT"]platform:œ ,"dependencies":[{"name":"rack","ron: 2.4.0
+required_ruby£gems_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Versioequirement":"~> 2.0, >= 2.0.1"../ype":"runtime"}]}

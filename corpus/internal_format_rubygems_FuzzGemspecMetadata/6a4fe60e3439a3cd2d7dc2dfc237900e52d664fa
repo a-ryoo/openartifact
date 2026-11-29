@@ -1,0 +1,143 @@
+€{"name":"a","version":"1","dependencies":"x","license.jsonIT16.2
+platform
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencie
+  requirement: !ruby/objecÍ:Gem::Requirement
+   €--- !ruby/object :Gem
+name: nokogiri
+version: !ru requirements:
+  descrject:Gem::Depeÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿndenc!rubyÑ•šœ‹ÈGem::Version
+        version: '1.4'
+  type: :runtime
+  prereleaby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+aut:[1,šœ‹ÈGem::Version
+"b"]}        version: '1.4'
+  type: :runtime
+  prerelease: false

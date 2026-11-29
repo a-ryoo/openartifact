@@ -1,0 +1,12 @@
+€--- !ruby/object:Gem::Spe"name"cification
+name: rack
+version: !ruby/object:Gem::Version
+  verion: 2.4.0
+required_rubygems_version:#!ruby/object:Gem::Requirement
+  requirementr:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []
+rubrver interface.
+test_files: []

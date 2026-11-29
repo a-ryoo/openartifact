@@ -1,0 +1,1 @@
+€{"name":"demo","veaarch64-linux","platform":"ruby",(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((("summary":"s","authors":["a"],"licenses":["MIT"],"dependencies":[{"name":"rack","requir,ment":"~> 2.0, >= 2.0.1","type":"runtime"}]}

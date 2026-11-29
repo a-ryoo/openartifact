@@ -1,0 +1,9 @@
+€--- !ruby/object:Gem::Specificaemail: me: nokogiri
+version: !rue: racc
+  requirement: !rUby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false

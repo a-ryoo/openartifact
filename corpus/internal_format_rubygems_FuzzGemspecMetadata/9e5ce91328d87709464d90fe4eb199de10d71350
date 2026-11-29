@@ -1,0 +1,7 @@
+€--- !ruby/object:Gem::Specificationment: !ruby/object:Gem::Requirement
+    requirements:
+   - - "~>"
+      - !ruby/object:Gem::Version
+        version: 'eeee1.4'
+  |ype: :runtime
+  prerelease: false

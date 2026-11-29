@@ -1,0 +1,19 @@
+--ur!- €by/object :Gem
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+depenwdencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/objecÍ:Gem::Requirement
+    requirements:
+  ject:Gem::Dependenc!rubyÑ•šœ‹ÈGem::Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false

@@ -1,0 +1,13 @@
+€{"name":"demo","version":"1.0.0","platform":"ruby","sumrmay":"s","authors":["hukirchen
+autorequire:
+bindir: bervers and Ruby frameworks.
+email: rack@examp00000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        versi[{"name":"rack","requirement":"~>a
+version2.0.1","type":"runtime"}]}

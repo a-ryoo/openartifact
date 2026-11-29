@@ -1,0 +1,6 @@
+€{"name":"demo","version":"1.0.0","platform":"ruby","summary":"s","authors":["a" !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirmneets:
+    - - "~>"
+ ],"licenses":["MIT"],"dependencies":[{"name":"rack","rendirement":"~> 2.0, >= 2.0.1","tƒe":"runtime"}]}

@@ -1,0 +1,13 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/!!strt:Gem::Version
+  version: 1.16.2
+ppatform: x86_64-li*nux
+authors:
+- Ment
+!!int    requirements:
+    - - "~>"
+      - !ruby/objeemG:tc::Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false

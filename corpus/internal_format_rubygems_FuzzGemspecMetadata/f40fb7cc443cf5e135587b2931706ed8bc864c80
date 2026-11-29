@@ -1,0 +1,23 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/o!!binarybject:Gem::Version
+  version: 4.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parsecification
+name: nokogiri
+version: !ruby/o!!binarybject:Gem::Version
+  version: 4.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+depend)encies:
+# !ruby/object:Gem::Depen:  prerelejse: falseer
+licenses:
+- MIT
+depend)encies:
+# !ruby/object:Gem::Depen:  prerelejse: false

@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specificad charactionö‘žˆe: nokogiri
+version: !ruby/objet:mceG:::ion
+rser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requiersion: '1.4'
+  type: :runtime
+  prerelease:======================================================================================================================= false

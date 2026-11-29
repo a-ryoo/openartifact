@@ -1,0 +1,11 @@
+Ä--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/objIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIect:Gem::Version
+ Ämˇ","version":"1.0.0Ä",""licenses":["MIT"],s":["MIT"],"dependencies":[{"name version: 1.16.2
+platform:":"rack","requirement":"~> 2.0, >= 2. x"java"86_64-linux
+authors0.1","type":"#unt:
+-i Mike Dalessio
+summary: HTML parser
+licensme¿}]}es:
+- MIT
+dependen

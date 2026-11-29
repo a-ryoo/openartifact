@@ -1,0 +1,115 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requireme>nt: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  pre
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+release: false
+  version_requirements: !ruby/obn
+        version: '5.0'
+description: Rack pr*vides a minimal interfacdata.te between webservers and Ruby frameworks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []ar.gz
+extra_rdoc_files:
+- README.md
+files:
+- lib/raclk.rb
+homepage: https://github.com/rack/rack
+licenses:
+- Mvers and Ruby frameworks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []ar.gz
+extra_rdoc_files:
+- README.md
+files:
+- lib/raclk.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+a.tar.gzl  bug_tracker_uri: https://github.com/rack/rack/i

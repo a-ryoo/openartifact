@@ -1,0 +1,12 @@
+€--- !ruby/object:Gem::Specificatioenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  nami: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false

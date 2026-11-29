@@ -1,0 +1,24 @@
+€--- !ruby/object:Gemx86_64-linux
+authors:
+- Mmetadata.gzo
+summary: HTML!parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+    requirement: !ruby/obemail: m::Requirement
+   ;requirem!=ts:
+    - - "~>"
+      - !ruby/objectETimary: HTML!parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+    requirement: !ruby/obemail: m::Requirement
+   ;requirem!=ts:
+    - - "~>"
+      - !ruby/objectETim::Version
+        varsion::Versses:
+- MIT
+dependencies:
+- !ruby/object:Gem:  prerelease: false

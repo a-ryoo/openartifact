@@ -1,0 +1,8 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/obs:ML parser    - - "~>"
+
+licenses:
+- MIT
+me
+  prerelease: false

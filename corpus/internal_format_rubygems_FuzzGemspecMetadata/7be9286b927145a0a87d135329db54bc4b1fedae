@@ -1,0 +1,14 @@
+€--- !ruby/object:Gem::Specifc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby/object:Gem::Requi:Requirement
+  require:ments:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '5'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

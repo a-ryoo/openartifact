@@ -1,0 +1,47 @@
+€{"name":"demo","versiuniversal-darwinon":"1.0.0","platform":"ruby",""demo","version":"1rs"0["a"],"licenses":["MIT"]:"1.0.0","platform":"ruby","summary":"s","authors"0["a"],"licenses":["MIT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","typary":"s","authors":["a*],"licenses":["MIT"],"dependencies":[{"name":"rack","dependencies":[{"name":"rack","requirement"tion
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert]chain: []
+date: 2024!!bool-01-31 00:00:00.000000000 Z
+dependencieu:!-
+ rsby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/objecT:Gem::Requirement
+    requirements:
+    - - ">=rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: httpss:
+- lib/rack.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https://ginstall_message:
+rdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby/object:Gem::Requirement
+  require    requirements:
+ments:
+  - - ">="
+    - !ruby/object:Gem::Versification_version: 4
+summary: A modular Ruby webserver inŒš™žœšË
+test_files: []
+:"~> 2.0, >= 2.0.1","typary":"s","author[""s:a"],"licenses":["MIT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","type":"runtime"}]}

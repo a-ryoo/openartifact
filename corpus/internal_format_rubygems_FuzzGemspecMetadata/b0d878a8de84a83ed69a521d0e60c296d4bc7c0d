@@ -1,0 +1,31 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:GTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requiremrdoc_options: []
+ents:
+    - -object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requriement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Versi,on
+        version: '4.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/object:Gem::ReqFirement
+    requirements:
+    - - ">="
+  n
+      version: '0'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

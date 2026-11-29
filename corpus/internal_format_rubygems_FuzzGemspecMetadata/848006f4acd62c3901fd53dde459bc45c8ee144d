@@ -1,0 +1,17 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platform: 
+summary: HTML parser
+&platform=- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  nami: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type: 'runtime
+  prerelease: false

@@ -1,0 +1,13 @@
+€-uby/object:Gem::Dependency
+  name: minitest
+  reion: '5.0'
+  type: :deve   version: '2.4'
+  type: :runtime
+object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version:>= 2.0, < 4 4
+summary: A modular Ruby webserver interface.
+test_files: []

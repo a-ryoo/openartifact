@@ -1,0 +1,37 @@
+€{"name":"demo","version":"1.0.0","platform":"rcificaפion
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Miמsigning_key:
+מממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממke Dalesnses":["MIT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","sio
+summary: HTML parser
+licensty"requirement"}]es:
+- MIT
+dependencies:
+- !rubsigning_key:
+y/object:Gem::Dependency
+  name: racc
+  requirement:uby","summary":"s","authors":["a"],"lice€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Miמsigning_key:
+מממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממממke Dalesnses":["MIT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","sio
+summary: HTML parser
+licensty"requirement"}]es:
+- MIT
+dependencies:
+- !rubsigning_key:
+y/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1}.4'
+  type: :runtime
+  prerelease: false

@@ -1,0 +1,6 @@
+€{"name":  version_requirements: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        versi€{"name":"a","version":"1","ncies":on: '5.0'
+description: Rack provides a minimal interface"x","licenses":"MIT"	,"al between websicTe

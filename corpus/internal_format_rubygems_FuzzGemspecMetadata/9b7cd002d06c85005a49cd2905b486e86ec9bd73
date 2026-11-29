@@ -1,0 +1,9 @@
+€--- !ruby/object:Gem::Specification
+name: nokt:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+   - "~>"
+ sion: '1.4'
+  type: :runtime
+  prerelease: false

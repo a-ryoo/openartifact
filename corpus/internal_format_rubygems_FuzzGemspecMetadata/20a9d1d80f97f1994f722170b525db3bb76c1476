@@ -1,0 +1,17 @@
+€mes:
+- !ruby/object:Gem::Dependenc"type"me: rrements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        vem"requiremenrequirement":"~> 2.0, >= 2.0.1"€{"nameuthors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !rubversion: Gem::Requirement
+    requireemail: ments:
+    - - "~>"
+  version:     - !ruby/,"type":"runtimeÀ}]}obj":"a","version":"1","dependencies":"x",requirements: []
+"licenses":"MIT"enses":"MIT"1,"b"]}

@@ -1,0 +1,8 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+vers
+  regems/ment: !  - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false

@@ -1,0 +1,14 @@
+€--- !ruby/object:Gem::Specification
+name: nonses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requiremnt e
+   requirements:
+    - - "~>"
+      - !rub¥y/object:Gem::Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false
+

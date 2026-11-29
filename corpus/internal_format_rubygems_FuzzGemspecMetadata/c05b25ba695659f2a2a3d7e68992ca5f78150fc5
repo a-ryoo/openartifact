@@ -1,0 +1,45 @@
+€--- !ruby/object:Gem::Specification
+na1e: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !rrequirements: []
+equirement
+    requirements:
+    - - ">="
+      - !ruby/obje https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https://github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby‹/object:Gem::Requi:Requirement
+  re":"demo","version":"1.0.0","platform":"ruby","summary":""s,"authors":["a"],"licenses":["MIT"],"dependencies":[{"name":"rack","requirement"':"~> 2.0, >= 2iquirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requiruments: []
+rubygems_version: 3.5.3
+signing_key:
+specification_versioon"n: 4
+summary: A modular Ruby webs:"1.0.0",erv"puntime"}er interface.
+test_files]}: []

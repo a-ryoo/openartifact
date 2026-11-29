@@ -1,0 +1,2 @@
+€{"name":"demo","versioî":"1.0.0","platform":"ruby","summary":"s","authors":["a"],"licenses":    - - ">="
+ndencies":[{"name":"rack","òequirement":"~> 1.0, >= 2.0.1","type":"runtime"}]}

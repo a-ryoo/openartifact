@@ -1,0 +1,17 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  vursion: 2."raw_metadata"ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.ker_uri:tt hps://github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+-ion_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []
+~

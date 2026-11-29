@@ -1,0 +1,6 @@
+€{"name":"a","versio/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gen":"0","dependencies":"x","licens	es":"MIT","authors":[1,"b"]}

@@ -1,0 +1,5 @@
+€--- !ruby/objectcenses:
+- MIT
+dependencies:
+- !ruby/object:Gem:*Dependency
+  namrelease:===================== falre

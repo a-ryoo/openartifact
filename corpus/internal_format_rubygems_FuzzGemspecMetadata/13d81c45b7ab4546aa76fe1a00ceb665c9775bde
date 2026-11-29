@@ -1,0 +1,6 @@
+€--- !:Versio““““““““““““““““““““““““““““““““““““““““““““““““““““““““““er
+licenses:
+- MIT
+dependencies:
+- !ruby/objBect:Gem::D:runtime
+  prerelease: false

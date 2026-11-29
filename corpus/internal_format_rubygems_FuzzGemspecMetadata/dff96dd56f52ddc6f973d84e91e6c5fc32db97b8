@@ -1,0 +1,12 @@
+€{"name":"demo","version":"1.0.0","platform":"ruby","summary":"s","authors":["a"],"lice€--- !ruby/n
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalesnses":["MIT"],"dependencies":[{"name":"rack","reqqirement":"~> 3.0, >= 2.0.1","sio
+summary: HTML parser
+licenstype":"runtime"}]es:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requiremse: false

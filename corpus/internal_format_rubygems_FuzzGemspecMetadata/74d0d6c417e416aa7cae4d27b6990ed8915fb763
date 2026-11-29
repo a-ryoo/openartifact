@@ -1,0 +1,133 @@
+€--- !ruby/object:Gem::Specificationîame: nokogirkogiri
+version: !ruby/object:Gem::Version
+  versiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿject:Gem::Specificationîame: nokogirkogiri
+version: !ruby/object:Gem::Version
+  versiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿon: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+-€{"name":"a","version":"1","dependencies":"x","licenses":"MIT","authors":[1,"b"]}by/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '14
+'.  type:.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML!
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type:.16.2
+platform: x86_6< linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    r :runtime
+  prÿÿÿÿÿÿßÿÿÿÿÿon: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+-€{"name":"a","version":"1","dependencies":"x","licenses":"MIT","authors":[1,"b"]}by/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '14
+'.  type:.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- i
+version: !ruby/object:Gem::Version
+  versiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- i
+version: !ruby/object:Gem::Version
+  versiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ parser
+licenses:
+- i
+version: !ruby/object:Gem::Version
+  versiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- i
+version: !ruby/object:Gem::Version
+  versiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿon: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !
+      - !ruby/object:Gem::Version
+        version: '2.4'
+  type:.16.2
+platform: x86_6< linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    r :runtime
+  prÿÿÿÿÿÿßÿÿÿÿÿon: 0.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+-€{"name":"a","version":"1","dependencies":"x","licenses":"MIT","authors":[1,"b"]}by/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '14
+'.  type:.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- i
+version: !ruby/object:Gem::Ve64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type:.16.2
+platform: x86_6< linux
+authors:
+- Mike Dalessio
+summary: pL TaHMrser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    r :runtime
+  prerelease: false

@@ -1,0 +1,12 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Versionependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+    encies":"x  - !ruby/object:Gem::Version
+        vers¶on: '1.4","licens'
+  type: :runtime
+  prerelease: faes":"MIT","autlshors":e[1,
+"b"]}

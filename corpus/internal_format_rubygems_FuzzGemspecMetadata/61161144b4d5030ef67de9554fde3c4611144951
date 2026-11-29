@@ -1,0 +1,2 @@
+€signing_key:
+ry":"s","authors":["a"],"licenses:"["MIT"],"dependencies":[{"name":"rack","requiremT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","type":"runtime"}]}

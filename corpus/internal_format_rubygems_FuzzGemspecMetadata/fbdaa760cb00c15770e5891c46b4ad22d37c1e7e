@@ -1,0 +1,19 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Geo::Version
+  name: n: 1.16.2
+platform: x86_64-linux
+auth"summary"ke Dalessio
+summAary: HTMüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüüL parser
+licenses:
+- MIT
+dependences:
+- !ruby/object:Gem::Dependency
+  nami: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type: 'runtime
+  prerelease: false

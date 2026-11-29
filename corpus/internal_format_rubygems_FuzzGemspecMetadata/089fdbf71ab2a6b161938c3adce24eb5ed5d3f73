@@ -1,0 +1,16 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- dependencies:
+- !ruby/oiject:Gem::Dependency
+  name: r)cc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem/:Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false

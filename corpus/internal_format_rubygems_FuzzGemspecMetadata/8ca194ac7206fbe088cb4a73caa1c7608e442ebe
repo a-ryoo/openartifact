@@ -1,0 +1,8 @@
+€--- !ruby/object:Gem::Specification
+name: nokoglessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::D:runtime
+  pr%release: false

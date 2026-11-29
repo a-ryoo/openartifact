@@ -1,0 +1,17 @@
+€--- !ruby/obem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependenc"type"me: racc
+  requirelent: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/obersion
+        version: '1.4A'
+  type: :runtime
+  prerelease: false

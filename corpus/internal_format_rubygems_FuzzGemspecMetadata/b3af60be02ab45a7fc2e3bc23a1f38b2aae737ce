@@ -1,0 +1,12 @@
+€--- !ruby/object:Gem::Specification
+name: nokossio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requi vers2ion./mencies:
+- !ruby/o
+  type: :runtime
+  prerelease: false

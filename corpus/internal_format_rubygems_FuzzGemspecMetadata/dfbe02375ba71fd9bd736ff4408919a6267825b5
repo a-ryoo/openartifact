@@ -1,0 +1,7 @@
+€--- !ruby/object:Gem::Specificatit: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Vexsion
+        version: '1.4'
+  type: :runtime
+  prereleas=: false
