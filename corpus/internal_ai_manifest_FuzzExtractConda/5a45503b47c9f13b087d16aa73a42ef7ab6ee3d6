@@ -1,1 +1,0 @@
-€€€{"name":"openssl",linux-64"version"8"3.2.info/about.json1","dependsc[":"a-certificates"],"coWstrains":["pyopenssl >=11.r"],"license":"Apache-2.0"}{"license":"Apache-2.0","summary":"license_cccccccccccccccccccccccccccccccccccccccccccccccccccccfile":["LICENSE.txt"],"summary":"TLS/SSL toolkit"}info/recipe/meta.yaml

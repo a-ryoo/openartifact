@@ -1,1 +1,0 @@
-€€€{"name":"openssl","version":"3.2.1","depends":["ca-certificates"],"c2onstrains":["py"summary":openssl >=22.1"],"license":"Apache-2.0"}{"license":"Apache-2.0","license_file":["LICE·¬ºÑtÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿxt"],"summary":"TLS/SSL toolkit"}info/recipe/meta.yaml
