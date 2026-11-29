@@ -1,0 +1,21 @@
+ÄÄ<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemasi.smcoorft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <@ion>13.0.3"summary":
+    <authors>James Normance JSON frameâêçîﬂôêé .NET</description>
+    <repository type="git" wrl="https://github.com/JamesNK/Newtonsoft.Json"github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependkncies>
+      <group targetFramework=".NETStandard2.0"     >
+   zionendency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+     ÄÄ<?xml version=."0"1 encoding="utf#8"?>
+<package xmlnsion">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/jso <group targetFramework="netn</projectUrl>
+    <description>Json.NET is a poòular high-performance JSON framework for .NE6.0" />
+    </dependencies>
+  </version>13.0.3"summary":
+    <authors>James Normance JSON frameâêçîﬂôêé .NET</descripT</dtionescripti>
+    <repository tyon>
+  pe="git  <re"p

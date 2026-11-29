@@ -1,0 +1,4 @@
+€€<?xml version="1.0"?>
+<package><metadata><id>L<repository type="git" url="-b1eta1</versioh><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</l    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.ec

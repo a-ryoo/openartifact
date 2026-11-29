@@ -1,0 +1,14 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlnsion">MIT</license>
+  i<l c enseUrlh>ttps://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <descriding="utf-8"?>
+<package xmlnsion">MIT</license>
+    <licenseUrlh>ttps://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandarata>
+<ëpackage>
+lib/net6.0/a.dll

@@ -1,0 +1,18 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <lããããããããããããããicenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framew€€<?xml version="1.0"?>
+<packaglinux-64e><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>@ttp://www.apache.org/licenses/LICENSE-2¦.0.html</libenseUrl><depexndencies><dependency B" /></dependencies></m€<?xml version="1.0"?>
+<packeclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

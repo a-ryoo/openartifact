@@ -1,0 +1,13 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+   etadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>@ttp://www.apache.org/licenses/LICENSE-2¦.0.html</licenseUrl><depexndencies><dependency B" /></dependencies></m€<?xml version="1.0"?>
+<packeclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

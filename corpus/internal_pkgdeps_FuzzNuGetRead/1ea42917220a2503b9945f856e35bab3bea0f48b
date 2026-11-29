@@ -1,0 +1,20 @@
+€€<?xml version="1.0"?>
+<package><metadata><id>€€<?xml version="1.0" encoding="utf2-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Normance JSON framework for .NET</description>
+    <repository type="git" url="https:g//ithub.com/JamesNK/Newtonsoft.Json"% commit="abc" />
+  $ <dependencw.newtonsovt.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStanLegacy.Lib</id><versin>0o1..0-beta1</version><licenseUrl>htdard1.0"     >
+   zdependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependetpÏÐ/www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="License: A" version="1.0" /><dependency id="B" /></dependencies></metadata></package>Othncies>
+  </metadaer.nuspeta>
+</package>
+lib/ncet6.0/a.dll

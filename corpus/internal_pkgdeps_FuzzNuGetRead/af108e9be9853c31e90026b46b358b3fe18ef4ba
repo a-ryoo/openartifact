@@ -1,0 +1,9 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="hSttp://schemas.microsofng/4026/05/nus(,1.0]pec.xsd">
+  <metadata>
+    <i€€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apacheX.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><depend>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>htdtps

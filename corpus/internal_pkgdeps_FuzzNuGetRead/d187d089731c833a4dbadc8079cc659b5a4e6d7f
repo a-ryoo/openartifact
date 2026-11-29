@@ -1,0 +1,24 @@
+��<?xml tersion="1.0" encoding="utf-8"?>
+<package xmlns="http:///license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+ ?     <group targetFramework=".NETStandard4.0">
+        <dependency id="System.Memory" version="[2.5.5www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commft="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependenc
+s热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热萯> e </m" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependenc
+si> e </metadata>
+</package>
+lib/net3.0/a.dll

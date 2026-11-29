@@ -1,0 +1,13 @@
+€€<?xml version="1.0" encoding="utf-8"?>þÃpackage xmlns="htþÿtp://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <v:rsion>14.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <y" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net3.0/a.dll

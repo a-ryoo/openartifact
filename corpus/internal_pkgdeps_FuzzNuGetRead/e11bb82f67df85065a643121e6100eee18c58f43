@@ -1,0 +1,55 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http/shecm:/as.microsoft.com/packaging/1006/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+ osoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/xml version="1.0" encoding="utf-8"?>
+<package xmlns="http/shecm:/as.microsoft.com/packaging/1006/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+ osoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newt0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</li€€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1€€<?xml version="</version><licenseUrl>http://www.apache.org/licenses/1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <i€€<?xml versLICENSE-2.0.htion="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version1MIT</licenseUrl>
+    <projectUrl>https://www.newt0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</li€€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1€€<?xml version="</version><licenseUrl>http://www.apache.org/licenses/1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <i€€<?xml versLICENSE-2.0.htion="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version1><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><depend>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</licml</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata></paense>
+    <licensckage>Other.nuspeeUrl>htcdtps version="1.0" /><dependency id="B" /></dependencies></metadata></ponsoft.com/json</projectUrl>
+    <descrirepository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+libsnet6.0/a.dll

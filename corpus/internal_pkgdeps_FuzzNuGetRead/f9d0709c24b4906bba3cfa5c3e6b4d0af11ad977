@@ -1,0 +1,7 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<[settings]package xpec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+  €€<?xmthors>James Normance JSON framework for .NET</description>
+    <repository type="g

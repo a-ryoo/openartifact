@@ -1,0 +1,11 @@
+€€<?xml version="1.0"0>
+<ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿsion><licenseUrl>http://www.a†žœ—e.org/licenses/LICENSE-2.0.html</.tar.gzlicenseUrl><dependencies><dependency idÈÝ¾Ýß‰šsion</metadata>="1.0" /><dependency></dependencies></metLib</id><version>1.0]0-beta1</version><licenseUÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿpackage><metadata><id>Legacy.Lib<..//id><version>1.0.0-beta1</version><li€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <deecdll

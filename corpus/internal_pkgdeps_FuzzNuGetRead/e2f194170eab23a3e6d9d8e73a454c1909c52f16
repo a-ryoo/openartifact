@@ -1,0 +1,14 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.cmo/packag€€<?xml version="1.zipinsecurepath0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-betaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿöþÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependenczipinsecurepathies></meing/2013/05/nuspec.xsd">
+  <metadata>
+    <id>NewtoDsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licens€€<?xml version=1".zipinsecurepath0"?>
+<package><metadata><id>Legachttps://licenses.nuget.org/y.Lib</id><versikn>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUr><desendencies><dependency id="A" version="1.0" /><dependencyèid=es.nuget.org/MIT</l"B" /></dependencies></meic”nseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</<description>    <repositortadata></packagy type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit=e>Other."abc"tadata></package>Other.nusp />
+    <dependencies>
+      <group targeetFramewc

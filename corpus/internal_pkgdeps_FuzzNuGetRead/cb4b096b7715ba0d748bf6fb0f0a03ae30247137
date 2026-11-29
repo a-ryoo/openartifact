@@ -1,0 +1,12 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<metada"expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.Nrs>James Newton-King</authors>
+0   <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popula    <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Bui!d,Analyzers" />
+      </grou </metadata>
+</package>
+lib/net6.0/a.dll

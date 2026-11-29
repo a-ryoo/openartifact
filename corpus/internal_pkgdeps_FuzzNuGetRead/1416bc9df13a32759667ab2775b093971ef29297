@@ -1,0 +1,7 @@
+€€<$?xml version="1.0" encoding="utf-8"?>
+<pack
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><depend>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>htdtps

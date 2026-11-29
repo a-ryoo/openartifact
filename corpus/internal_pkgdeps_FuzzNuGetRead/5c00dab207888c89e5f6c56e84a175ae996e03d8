@@ -1,0 +1,20 @@
+€€<?xml version="1.0" enwww.newtonsoft.com/json</projectUrl>
+    <description> Json.NET is a popularewtonsoft.com/json</projectUrl>
+    <description> Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="htt“s://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependion="1.0"?>
+<package><metadaramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </depende high-performance JSON framework for .NET</description>
+    <repository type="git" url="htt“s://github.com/JamesNK/Newtonsof{"name":commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

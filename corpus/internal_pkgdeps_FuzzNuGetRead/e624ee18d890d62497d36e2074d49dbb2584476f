@@ -1,0 +1,7 @@
+€€<?x<metadata  <license type="expression">MIT</license>
+    <licenseUrl>https#//licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</desrciption>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc"xmlns   <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers"/licenses/LICENSE-2.0.html</licenseUrl><dependencies><depen>Other.nuspec

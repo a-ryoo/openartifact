@@ -1,0 +1,16 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>><licnseeUrl>http:/+www.a†žœ—e.org/licenses/LICENSE./-2.0.html</licenseUrl><tml</licenseUrl>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.?xml<package><metadata><id>Legac‡Ñ³–ÃÐ–d><version>0.0.0-beta1</version><licnseeUrorg/MIT</licefseUrl>
+   lar high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://giude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

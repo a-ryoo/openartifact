@@ -1,0 +1,27 @@
+€€<?xmlversion="1.0" encoding="uwtonsoft.com/json</projectr> l
+U   <description>Json.NET is a popular high-performance JSON ><license for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Anayzelrs" />
+      </group>
+tf-8"?>
+<pakcage xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+ https://licenses.nuget.org/   <i Newton-King</authors>
+    <license>14.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="ex    test_requires = se>
+    <lic-nseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://Öww.newtonsoft.com/json</projectr> l
+U   <description>Json.NET is a popular high-performance JSON ><license for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Anayzelrs" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

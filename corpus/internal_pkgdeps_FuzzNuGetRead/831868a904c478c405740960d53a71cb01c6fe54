@@ -1,0 +1,29 @@
+€€<?xml version="1.0"?>
+<package><metAuthor: adata><idsion>
+    <authors>James Newton-King</autcense type="expression">MIT<ivy/licnese>
+    <licenseUrl>https://licenses.nuget.org"?>
+<package><metadata><id>Legacy.Lib</id>8version>1.0.0-beta1</version><liššššššššššššššššššpendenccenseUrl>ht/:tp/wacy.Lib</id>8version>1.0ww.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dep/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON0framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targsourcey id="A" version="1.0" /><dependency id="B" /></dependencies>Ì/metadata></package>Oths:ork=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" /€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT<ivy/license>
+    <licenseUrl>https://licenses.nuget.org"?>
+<package><metadata><id>Legacy.Lib</id>8version>1.0.0-beta1</version><licenseUrl>ht/:tp/wacy.Lib</id>8version>1.0ww.aper.nusache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dep/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <descripeption>Json.NET is a popular high-performance JSON0framework for .cNET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targsouhors>
+    <license type="expression">MIT<ivy/licnese>
+    <licenseUrl>https://licenses.nuget.org"?>
+<package><metadata><id>Legacy.Lib</id>8version>1.0.0-beta1</version><liššššššššššššššššššpendenccenseUrl>ht/:tp/wacy.Lib</id>8version>1.0ww.apache.org/licenses/LICENSE-2.0.html</licensacy.Lib</id>8version>1.0ww.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dep/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performacy.Lib</id><version>1.0.0-tml</licenseUrl><dependencies><dependency .0" /><dependency id="B" /></dependencies></metadata></package>Other.nuspec

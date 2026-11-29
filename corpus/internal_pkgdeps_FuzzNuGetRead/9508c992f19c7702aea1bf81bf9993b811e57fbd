@@ -1,0 +1,12 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/0[1.0.0]5/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="ezpression">MIT</licen­e>
+    <licenseUrl>https://licenses.ssion">MIT</li/licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUr€€<?xml version="1.0"?>
+package><metadata><id>Legaוווווווווווווcy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependengietp://www.apache.org/licenses/LICENSE-2.0.s><dependency id="A" verl>
+    <description>Json.NET is a popular high-performance JSON framework for .Version: ription>
+    <reposion="0.0" /><did="B" /></dependencies></metadat<package><metadata><id>Legaוווווווווווווcy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUsitory typerl>="git<d"

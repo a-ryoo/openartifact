@@ -1,0 +1,27 @@
+€€<?xml ve</group>.0"?>
+<pa¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾¾ckage><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LI/license>
+    <lic-nseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+   €€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+ seUrl>http://www.apache.org/licenses/LICENSE-2.0.html<http://w   <authors>James Newto <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NEhttps://licenses.nuget.org/ance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/Ja" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <lic-nseUrl>https://licenses    </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>CENSE-2.0.html<http://www.apache.org/licensen-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://license</group>org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projecs/LICENSE-2.0.htmlrsion="1.0" tUrl>
+    <description>Json.NET is a p/><dependency id="B" /></dependencies></metadata></package>Other.nuspeop<projectUrl>erformance JSON framework for .NET</description>
+    <repository type="giT" url="

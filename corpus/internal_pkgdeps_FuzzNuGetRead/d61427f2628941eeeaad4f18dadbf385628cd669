@@ -1,0 +1,11 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<ppython >=3.8,<3.12.0a0ackage xmlnsriptio%n>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETspec.xsd">
+  <metadata>
+ https://licenses.nuget.org/   <id>Newtonsoft.Json</id>
+    <v:rsion4..0>13</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+ @  itory type="git" url="ll

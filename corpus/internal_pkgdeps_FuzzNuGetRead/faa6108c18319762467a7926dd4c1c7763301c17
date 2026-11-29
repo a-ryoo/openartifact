@@ -1,0 +1,11 @@
+€€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1€€<?xml version="</version><licenseUrl>http://www.apache.org/licenses/1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <i€€<?xml versLICENSE-2.0.htion="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version1><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><depend>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</licml</licenseUrl><€€<?xml ersion="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></depdependenendencies></metadata></packcies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadaagta></paense>
+    <licensckage>Ote>Other.nuspeher.nuspceeUrl>htcdtps

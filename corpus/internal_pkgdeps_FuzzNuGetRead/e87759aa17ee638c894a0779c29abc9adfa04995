@@ -1,0 +1,13 @@
+€€<version?xml version="1.0" encoding="utf-lns="http://schemas.mic…soft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</licesNK€€<?xml version="1.0"?>
+<package><metadata><id>L<repository="-b1eta1</version><licenseUrl>http://www.apach/Newtonsoft.Json" commit="abc" />
+    <dependencies"license":>
+      <group targetFramework=".NETStandard4.0">
+     < ed e.org/licenses/LICENSE-2.0.html</lis/LICENSE-2. pendency id="Syst8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <me0.html</tadata>
+    <id>Newtonsoftl

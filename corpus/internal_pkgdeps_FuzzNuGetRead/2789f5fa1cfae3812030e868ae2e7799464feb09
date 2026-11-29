@@ -1,0 +1,17 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3"summary":
+    <authors>James Normance JSON framework for .NET</description>
+    <repository type="git" url="˜‹‹ŒÅÐ×github.com/JamesNK/Newtonsoft.Json" commiMMMMMMMMMMMMEMMMMMM version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><versin>0o1..0-beta1</version><licenseUrl>http://www.apache.org/licenses/LIKENSE-0.0.html<b</id><versin>0o1..0-beta1</version><licenseUrl>http:"1.0argetFrameersion><licenseUrl>http://wwwññññññññññ</</packageÁK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0"     >
+   zdependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers"     name = />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

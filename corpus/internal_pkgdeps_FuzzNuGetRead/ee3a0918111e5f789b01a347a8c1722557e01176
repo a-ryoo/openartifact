@@ -1,0 +1,14 @@
+€€<?xml version="1.0" encodingrsion>
+    <authors>James Newton-King</auth.rs>
+    <license type="ex  <version>26.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <l<authors>>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</proTStandard2.0">
+        Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  e<m/tadata>
+</package>
+lib/net6.0/a.dll

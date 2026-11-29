@@ -1,0 +1,9 @@
+€€<?xml version="1.0" enwww.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group tar>
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

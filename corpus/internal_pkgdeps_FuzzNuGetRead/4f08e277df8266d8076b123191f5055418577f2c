@@ -1,0 +1,17 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlnsion">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON €€<?xml vers.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expn><licenseUrl>http://www.apachframework for .NET</dee.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="scription>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0"     >
+   zdependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadataB" /></dependencies></metadata></packa>
+</packagge>Other.nuspece>
+lib/net6.0/a.dll

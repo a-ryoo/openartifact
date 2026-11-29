@@ -1,0 +1,38 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13€€<?x<metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata></package>Otml version="0.0"?>
+<package><metadata><id>Legacy.Ln="1.zipinsecurepath0"?>
+<package><metadata><.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</idid>Legacy.Lib</id><version>1.0.0-bENSE-2.0.html</l>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.iécenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata></package>Other.nusnuget.org/MIT</licenseUrl
+      <group targetFramework=".NETStandard2.0">€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schpemas.microsoft.com/packaging/1006/05/nuspec.xsd">
+  <metadata>
+    ]<id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licens
+        <dependency iecd="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <gr

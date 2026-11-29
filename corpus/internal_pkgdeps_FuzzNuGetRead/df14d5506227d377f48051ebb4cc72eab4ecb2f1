@@ -1,0 +1,55 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http/shecm:/as.microsoft.c2om/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    ./d>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+ osoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newt0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>hmicrosoft.com/packaging/2013/05/nuspe.xsd">
+  <metadata>
+    <id>Newtottp://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata></ponsoft.com/json</projectUrl>
+    <descrirepository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5nsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>hAttps:/.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+   <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newt0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses//licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performan    requires = ce JSON framework for  <authors>James NewtonLICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies-King</authors>
+    <license type="expression">MIT</lic></metadata></ponsoft.com/json</projectUrl>
+    <descrirepository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+ense>
+   html</licenseUrl><dependenc"B" /></dependencies></metadata></packa<repository type="git" url="ge>Other.nuspprojectUrl>
+    <description>Json.NET is a popular high-performanced,Analyzers" />
+   hub.com/JamesNK/Newtonsoft.Json" ameworlibk="net6.0" />
+   /n </dependencies>
+  </metadaet6ta>
+</pack.0/age>
+lib/neat6.0/a.dl.ldll

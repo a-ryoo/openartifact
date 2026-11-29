@@ -1,0 +1,15 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package a><id>Metadata-Version: 2.4Legacy.Lib</id><versin>0o1..0-beta1</version><licenseUrl>http://www.apache.ob.clicenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata>xmlnsion">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a ~popular high-performance JSON framework for .NET</description>
+    <repository type="glicense>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON  5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

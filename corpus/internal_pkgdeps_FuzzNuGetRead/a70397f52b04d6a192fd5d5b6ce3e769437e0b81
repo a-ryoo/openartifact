@@ -1,0 +1,8 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="ht/s/p:tchemas.microsoft.com/packaging/1006/05/nuspec.xsd">
+  <metadata>
+    ½–ÃÀ‡’l version="0.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licensÏUrl><dependencies><depend>NewtonsoftYJson</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>Provides-Extra: >htdtps

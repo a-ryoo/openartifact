@@ -1,0 +1,19 @@
+€€<?xml version="1.0" encoding=uspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <l>
+    <dependencies>tonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <l>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net1.0" />
+    </dependencies>
+  </aatdtema>
+</package>
+lib/net6.0/a.dll
