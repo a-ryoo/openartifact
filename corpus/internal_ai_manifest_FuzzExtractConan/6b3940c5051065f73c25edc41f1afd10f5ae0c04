@@ -1,0 +1,10 @@
+€€€€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(C›nanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+ conandata.yml   url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "ar€€ch", "compi€€from ler", "build_type"
+  co  optna

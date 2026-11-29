@@ -1,0 +1,12 @@
+€€€€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(C›nanF= "bzip1/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+      test_requires = : 0123456789abcdef0123456789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210

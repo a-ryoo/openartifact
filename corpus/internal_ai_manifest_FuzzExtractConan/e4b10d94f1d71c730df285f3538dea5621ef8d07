@@ -1,0 +1,8 @@
+€€€הההההההההההההההההההההההההההההההההההההההההההההההההההההההה[options]ההההההההההההההההההההההההההההההההההההההההההההההההההה€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(C›nanFile):
+    name = "zlib"
+ithub.com/conan-io/conan-center-ind‏def build_requirements(self):x"
+    settings = "os", "arch", "compiler", "bÿÿÿÿÿÿÿ:uilco": [nan import ConanFileTru
+from ec

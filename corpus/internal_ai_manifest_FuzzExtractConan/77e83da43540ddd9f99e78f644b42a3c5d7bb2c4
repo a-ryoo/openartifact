@@ -1,0 +1,7 @@
+=°€€€€from conan import ConanFile
+frotools.cmake import CMake, cmake_layout
+
+class Zlconan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared::::::::::::::::::": [nan import ConanFileTru
+from ec

@@ -1,0 +1,48 @@
+€€€€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConbn(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+#    settings = "os", "arc³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tooport CMake, cmake_layout
+
+class ZlibConbn(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+#    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_optionclass P(ConanFile):e, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+   nter-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@kser/stable"
+  iler.versio]n=12
+    os=Linux
+
+[requires]
+    bzip2/  test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        se
+    sha256: "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+patches:
+  "lf.requ1.3.1":
+    - patch_file: "patches/0001-fix.patch"
+1.yml: fedcba9876543210fedcba987654321ires("fmt/10.1.1#abc123"1.0.8
+ clas0s P
+(C)
+
+  onanFi

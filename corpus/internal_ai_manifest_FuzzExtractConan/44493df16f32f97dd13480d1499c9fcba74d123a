@@ -1,0 +1,7 @@
+€€€€from conan im    buil                                                                            ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ    settings = ÿÿÿÿÿÿÿÿÿÿd_type=Releasenan.tools.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿcmake import ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ    settings = ÿÿÿÿÿÿÿÿÿÿd_type=Releasenan.tools.cmake import CMake, cmake_layout
+
+class ZlibConannan-io/conan-center-index"
+    settings = "os", "arch", 2compiler", "build_type"
+    options = {"shared": [True
+    def build_requirements(self23456789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210

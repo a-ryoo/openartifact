@@ -1,0 +1,11 @@
+€€€ההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההה€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(C›nanFile):
+    name = "zlib"
+    version = "2.3.1"
+    license = "Zlib"
+    url = "https://==============================================github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "ÿPׁQûןÿÿ", "build_type"
+    options = {"shared:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::€€€€from co": [nan import ConanFileTru
+from ec

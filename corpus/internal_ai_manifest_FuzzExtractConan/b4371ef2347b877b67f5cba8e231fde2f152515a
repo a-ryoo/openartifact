@@ -1,0 +1,47 @@
+€€€€from cona@n importnanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConbn(Conan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nan-io/conan-center-index"
+#    set: F"https://github.com/conan-io/lier", "build_type"
+    options = {"shared¾: [True, False], "fPIC": [True, False]}
+    default_options = {"shared"cense = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+#    set: F"https://github.comconan-center-index"
+#    set: False, "fPIC": Trueting
