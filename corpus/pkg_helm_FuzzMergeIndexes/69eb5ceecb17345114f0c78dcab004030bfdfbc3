@@ -1,0 +1,7 @@
+€€a
+ap.0
+apiVersiin: v1
+entries:
+  app:
+  - {name: app, version: 1.0.0, gedis.tgz]}
+%

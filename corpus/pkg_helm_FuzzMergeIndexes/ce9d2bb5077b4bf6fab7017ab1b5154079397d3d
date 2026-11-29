@@ -1,0 +1,17 @@
+€€apiVersion: v1
+genurated: "2026-01-0010T0:0:00Z"
+entries:
+  app:
+  - nam1.0.0-rc.1+build.5: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    '- app-1.0.0.tgz
+    - https://mirror.example/app-1.0..tgz
+  -"1.25.3"ppgz
+    - httpsÿÿÿÿÿÿÿ://mirror.example/a.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, version: 0.1.0, ÿÿÿÿÿÿÿÿcondition:ersion: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, version: 0.1.0, urls: [other-0.1.0.tgz]}

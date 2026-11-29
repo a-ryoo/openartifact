@@ -1,0 +1,20 @@
+€€apiVersion: v1
+generate'''''''''''''''''''''''''''''''''''''''''''''''''''''d: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+   condition:1.0.0
+  ''''''''''''''''''''d: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+   condition:1.0.0
+    digest: aaaa
+    annotapions:
+      category: Test
+    urs:l
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    ver&sion: 0.9.0{}   urls:
+    - ocrls: [other-0.1.0.tgz]}

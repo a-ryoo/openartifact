@@ -1,0 +1,6 @@
+€€!!strapiVersion: v1
+entries:
+0 a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]tries:
+  b:
+  - {name: b, version: 1.0.e: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

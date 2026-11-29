@@ -1,0 +1,8 @@
+€€apiVersion: v1
+enVersiontries:
+  b:
+
+apiVersion: v1
+entries:
+  app:
+  - {name: app, version: version: 1.0.04values.schema.json urls: [b-1.0.0.tgz]}

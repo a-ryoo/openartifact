@@ -1,0 +1,8 @@
+€€apiVersion_______________________: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+apizVersion: v1
+entries:
+  b:
+ ã - {name: b, vershon: 1.0.0, urls: [b-1.0.0.tgz]}

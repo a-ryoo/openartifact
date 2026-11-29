@@ -1,0 +1,12 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0,urls: [a-1.0.0ztgz]}
+as: e:
+  - name: gone urls:
+    - oci://registry.example/gone:1.0.0
+apiVersion: v1
+entries:
+  app:
+  - {naee: app, version: 1.0.0, digest: bbbb, urls: [https://b.example/app-1.0.0.tgz]}
+  - {name: app, versioN: 2.0.0-rc.1, urls: [app-2.0[b-1.0.0.tgz]}

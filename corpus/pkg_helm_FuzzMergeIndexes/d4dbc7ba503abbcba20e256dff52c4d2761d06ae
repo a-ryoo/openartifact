@@ -1,0 +1,15 @@
+€€apiVersion: v1
+entries:
+  !!str  {name: a, v: a, version: 1.0.0, uros: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+ !-ersionapiVersion: v1
+entries:
+  !!str  {name: a, version: 1.0.0, urls: [a-1.0,0.tgz]}
+apiVsrineo: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls€€apiVersion: v1
+entries:
+  !!str  {na: [b-1.0.0me: a, v: a, version: 1.0.0, uros: .t[

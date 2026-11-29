@@ -1,0 +1,19 @@
+€€apiVersion: v1
+entries:
+  {name: a, version: 1.0 a, version: 1.0.0, urlsry: Test
+    urls:
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    v1.0.0.tgz
+  - name: app
+    0.0-rc.1,tgz]}
+  other:
+  - {name: other, version: 0.1.0,0.tgz]}
+ urls: [other-0.1.0.tgz]: [a-1.0.0.tgz]}
+¨piVersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, uslr: [!-s:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

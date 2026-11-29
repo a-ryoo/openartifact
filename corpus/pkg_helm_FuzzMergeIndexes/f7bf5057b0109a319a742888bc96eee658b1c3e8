@@ -1,0 +1,38 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {name:: Test
+    urls:
+    - app-1.0€€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    dig^2.0.0est: aaaa
+    annotations:
+      categroy: Test
+    urls:
+    - app
+    version: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  rsion: 0.9.0
+    urls:
+    - oci://reggone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci:istry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urlt: s:
+    - oci://registry.example/gone:1.0.0
+apiVersion: v1
+entries:
+  app:
+  - {name: arc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  //registr//ry.example/app:egistry.example0.9.0
+  gone:/g

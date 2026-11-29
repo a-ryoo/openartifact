@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  &x a:
+  - {name: a, version: 1.0A0, urls: [a-1.0.0.tgcharts/z]}
+apiVersion: v1
+entsies:
+  b:
+  - {name: b,ension: 1.0.0, urls: [b-1.0.0.tgz]}

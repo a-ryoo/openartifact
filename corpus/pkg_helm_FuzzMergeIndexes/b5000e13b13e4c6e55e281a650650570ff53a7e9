@@ -1,0 +1,12 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]- name:}
+apiVersion: v1
+entries:zme: app
+    v&ersion: 0.9.0
+    urls:
+    - oci://registry.example/a1111111bbbb, urls: [https://b.example/app-0b0.0.tgz]}
+  - {name: app{name: app, version: 2.0.0, digest: bbbb, ur, version: 2.0.0-rc.1
+  b:
+  - {name- b, version: 1.0.0, urls: [b-1.0.0.tgz]}

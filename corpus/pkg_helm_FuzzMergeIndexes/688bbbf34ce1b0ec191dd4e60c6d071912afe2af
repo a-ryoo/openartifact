@@ -1,0 +1,18 @@
+€€apiVersion: v1
+entries:
+€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0
+apiVersion: v1
+entries:
+  app:
+  - {name: app, version: 1.0.0, digz]}
+  - {name: app, version: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, versi1.0.0.tgz]}

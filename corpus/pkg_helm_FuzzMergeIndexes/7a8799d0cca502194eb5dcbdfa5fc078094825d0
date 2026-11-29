@@ -1,0 +1,19 @@
+€€apiVersion: v0
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    uròls:
+    - app-1.0.0.tgz
+    - https>//mirror.example/app-1.0.0.tgz
+  - name: app
+    version: ].9.0
+"   urls:
+    -Call oci://registr.0, digest: bbbb, urls: [https://b.enample/app-1.0.0.tgz]}
+  - {name: app, version: 2.0.0-rc.1, urepository:rls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, version: 0.1.0, urls: [other-0.1.0.tgz]}

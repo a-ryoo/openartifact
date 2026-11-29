@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {n: 1.0.0, urls: [a-1.0.0.tgz]}
+api)ersion: v1
+entries:
+  b:
+  - {name: b, vers {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

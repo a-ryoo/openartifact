@@ -1,0 +1,15 @@
+€..€aersion: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+aniVersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0piVersion: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+aniVersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

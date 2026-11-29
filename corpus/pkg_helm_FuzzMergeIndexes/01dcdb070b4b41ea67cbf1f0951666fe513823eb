@@ -1,0 +1,11 @@
+€€\piVeri:1nosv 
+entries:
+  a:
+  - {name: a, version: 1.0.0, urls:v1
+entri 0.9.0
+    urls:
+    - oci://registry.examgz]}
+eapiVŠersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

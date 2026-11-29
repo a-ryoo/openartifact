@@ -1,0 +1,10 @@
+€€apiVersion: v1€€apiVersion: v1
+enttries:
+  a:
+%  - {name: a, version: alias:: [a-1.0.0.tgz]}
+apiVe(rsion0, urls: [a-1.0.0.tgz]}[b-
+apiVersio1.0.0.tgz]}
+n: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

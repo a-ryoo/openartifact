@@ -1,0 +1,64 @@
+€€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    an:otations:
+      category: Test
+    urls:
+    '- app-0.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  email:-"1.25.3"pp
+    version: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:Test
+    urls:
+  rls:
+    - app-2.app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0
+apiVersion: v1
+entries:€€apiVersion: v1
+generated: "2026-01-€€apiVersion: v1
+netries:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0,0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}
+igest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - app-1.0.0.tgz
+    - https:
+  - {name: app, version: 1.0.0, digest: bbbb, urls: [https://b.example/app-1.0.0.tgz]}
+  - {name: app, version: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, version: 0.1.0, urls: [other-0//mirror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - n€€apiVersion: v1
+entries:
+   version: 2.0.0-rc.1,} urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {na  version: 1.0.0
+    digest: aaaa
+    anme: 
+other, version: 0.1.0,no0. urls: [o|her-0.1.0.tgz]tgz
+    - [b-1.0.0}.tgz
+]}

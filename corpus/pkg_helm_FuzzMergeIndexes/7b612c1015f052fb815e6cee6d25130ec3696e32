@@ -1,0 +1,21 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0generated:, urls: [a-1.0.08888888888888888888888888888888888888888888888888888888888888888888.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - app-1.0.0.tgz
+    - httpsc//mgenerated:irror.example/a.0.0
+    urlt: s:
+    - oci://regisAtry.example/gone:1.0.0
+apiVersion: 1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {n.0.0.tgz]}

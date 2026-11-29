@@ -1,0 +1,8 @@
+€€a,piVersion: v1
+entries:
+  a:
+ {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]
+}apiVersion: v2
+entries:
+  b:
+  - #x{name: b, version: 1.0.0, xrls: [b-01..0.tgz]}

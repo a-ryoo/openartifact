@@ -1,0 +1,7 @@
+€€aoci://piVersion: v1
+enVersion: v1
+entries:
+  b:
+  - {name: b, veries:
+  a:
+  - {name: a, version: 1.0.0, 1.0.~.tgz]}

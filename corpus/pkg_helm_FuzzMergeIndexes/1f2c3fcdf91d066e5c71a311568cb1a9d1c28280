@@ -1,0 +1,16 @@
+€€apiVersion: v1
+entries:
+  {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: b, version: 1.0.0,l[ s :rub-1 a:
+ v1
+entries:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1 a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entrieme: a, version: 1.0.0.e: b, versio+: 0.0.0, urls: [b-s:
+  b:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

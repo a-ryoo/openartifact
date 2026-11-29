@@ -1,0 +1,25 @@
+€€apiVersion: v1
+entries:
+  {naem: a, version: 1.0 a, version: 1.0.0, urls:apiVersion: v1
+entries:
+  b:
+  - {name:) b, ver<<on .0.0:1, url€€apiVersion: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: sources:on: 1.s:me: a, vers)on: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: sources:on: 1.s: [b-s:
+  b0.0, urls: [b-1.0.0.t  - {name: a, vers)on: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: sources:on: 1.s: [b-s:
+  b0.0, urls: [b-1.0.0.tgz:
+  - {name: b, version: 1.0.0,0.0, urls: []}
+b-1.0.0.tgz]}

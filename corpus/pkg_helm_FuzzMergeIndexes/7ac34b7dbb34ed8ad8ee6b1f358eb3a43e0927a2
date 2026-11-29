@@ -1,0 +1,12 @@
+€€apiVersion: vtype: application
+1
+entries:
+  a:
+  - {name:s:
+  a:
+  - {name: a, version: 1.0.0, null: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: b, version1.0.0, urls: [b: 1.0.0, -1.0.0.tgzurlse}: [b-1.0.0.tgz]}
+

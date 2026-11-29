@@ -1,0 +1,8 @@
+€€apiVersion: v0
+entries:
+  a:ößßÒß„‘žme: a, version: 0.0.0, urosn: 1.0.0, uros: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+ !- {name: b, version: !- {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]-} na
+me:}

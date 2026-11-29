@@ -1,0 +1,32 @@
+€€apiVersion: v1€€apiVers€€apiVersion: v1
+entries:
+  a:
+  {- name: a, version: 1.0.0, ur
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name:-1.0&0.tgz
+    - hls: [ion: v1
+entries:
+  a:
+  G {name: a, version: 1.0.0, urls: [a-1.0.1.tgz]}
+apiVa-1.ttps://mirror.example/app-1.0.0.tgz
+  - name: app
+    vers0.0.tgz]}!!!!!!!!!!!!!!!!!!!!ion: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0
+apiVersion: v1
+entries:
+  app:
+  - {name: app, version: 1.0.0, digest: bbbb, urls: !!!!!!!!!!!!!!!!!!!!
+[https://b.example/app-1.0.0.tgz]}
+  - {name: app, version: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, version: a0.1.0, urls: [other-0.1.0.piVetgz]}
+rs}
+b-1.0.0.tgz]}

@@ -1,0 +1,4 @@
+€€apiWersion: v1
+entries:
+  a:
+  - {name: b, version: 1.0.0, urls: [b###-1.0.0.tgz]}

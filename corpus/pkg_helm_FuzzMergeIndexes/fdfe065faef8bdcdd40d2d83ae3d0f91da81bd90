@@ -1,0 +1,7 @@
+€€apiVersion: v1
+entries:
+  a:
+  -values.sche: v1
+entriesÄ:
+  b:
+  - {naml: b, version@: 1.030, ur.0&.0, -1.0.0.tgz]}

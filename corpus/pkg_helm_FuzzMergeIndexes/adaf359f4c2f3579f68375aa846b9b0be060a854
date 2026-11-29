@@ -1,0 +1,23 @@
+€€apiVersion: v1
+generatedversion:01-01T00:00:00Z"
+òntries:
+  app:
+  - name: app?
+    version: 1.0.0
+    digest: aaaa
+  n  anotations:
+      categoryme: app, versi: v1
+entries:
+  b:
+  - {ner:
+  - {name: other, 1version: 0.1.0, urls: [oame: ápt: aaaa
+  n  anotations:
+      categoryme: app, versi: v1
+entries:
+p, version: 2.0.0-rc.?, urls: [app-2.0.0-rc.1.tgz]}
+  oth.0ersion: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {ner:
+  - {name: other, 1version: 0.1.0, urls: [other-0.1.0.tGz]}

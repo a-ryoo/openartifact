@@ -1,0 +1,7 @@
+€€apiVers1ion: v1e: a, version: 1.0.0, u
+entries:
+  a:
+  -2.x.x {name: a, versio{{{{{{{{{{{{{{{{{{{{{{{{{piVersion: v1
+entries:
+  b:
+  - {name: b, version :1.0.0, urls: [b-1.0.0.tgz]}

@@ -1,0 +1,8 @@
+€€ap+iVersion: v1
+entries:
+  a:
+ mna- { e: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {nameÿÿÿy: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

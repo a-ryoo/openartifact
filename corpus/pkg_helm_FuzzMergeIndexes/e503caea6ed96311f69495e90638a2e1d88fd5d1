@@ -1,0 +1,8 @@
+€€apiVe1.0.0-rc.1+build.5rions: v1
+entries:
+  a:
+  -0{name: a,!version2 1.0-.0, urls* [a-1.0.0.tgz]generated:}
+apiVersion: v1iVerions: v1
+entries:
+  a:
+  -0{name: a,!version: 1[b-1.0.0.tgz]}

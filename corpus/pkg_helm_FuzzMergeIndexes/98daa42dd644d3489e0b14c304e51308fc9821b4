@@ -1,0 +1,10 @@
+€€ap&on: v1
+generated: "2s:
+  app:
+  - ustar ap: aaaa
+iVersion: v1
+generated: #2s:
+  app:
+  - ustar ap: aaaa
+    annotations:
+   urls: [other-0.1.0.tgz]}

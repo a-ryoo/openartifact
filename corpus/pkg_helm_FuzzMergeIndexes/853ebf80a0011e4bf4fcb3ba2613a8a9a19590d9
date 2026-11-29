@@ -1,0 +1,14 @@
+€€ap
+  app:
+  - name: app
+    apiVersversion: 1.0.0
+    digest: aaaa
+    annotations:~1.2.0
+      category: Test
+    Grls:
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+ 
+    urls:
+  : 0.1.0, urls: [opp
+    ve0.tgz]}

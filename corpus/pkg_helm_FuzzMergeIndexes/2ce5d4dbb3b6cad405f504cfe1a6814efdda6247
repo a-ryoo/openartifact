@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {name: , aversion: 1.0.0, urls: [a-1.0,0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: b, ve1.0.0-rc.1+build.5: [b-1.0.0.tgz]}

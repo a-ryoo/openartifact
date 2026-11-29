@@ -1,0 +1,17 @@
+€€eViparsion: v1
+entries:
+  a:
+  - {name:: Teÿÿÿÿÿÿÿÿÿÿÿÿst
+    urls:
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0
+apiVersion: v1
+entries:
+  app:
+  - {name: app, version: 1.0.0, dvalues.yamligesv: bbbb, urls: [https://b.example/app-1.4.0.tgz]}
+  - {name: app, vers a, version: 1.0.0, urls: [a-1.rls:
+    - app-1.0.0.tgz
+   0- https://mirror.example/app-1.0.0.tgofile://n: 1.0.0, urls: [b-1.0.0.tgz]}

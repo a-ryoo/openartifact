@@ -1,0 +1,11 @@
+€€apiVe1.0.0-rc.1+build.5rions: v1
+entries:
+  a:
+  -0{name: a,!version2 1.0-.0, urls* [a-1.0.0.tgz]g: app, version: 1.0.0, digest: bbbb, urls: [https://b.example/a./pp-1.0.0.tgz]}
+  - {name: app, version: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, version: 0.1.0, urls: [enerated:}
+apiVersion: v1iVerions: v1
+entries:
+  a:
+  -0{name: a,!version: 1[b-1.0.0.tgz]}

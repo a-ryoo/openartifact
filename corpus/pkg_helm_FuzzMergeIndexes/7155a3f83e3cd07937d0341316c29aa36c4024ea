@@ -1,0 +1,18 @@
+€€apiVersion: 00;00:00Z"
+entries:
+  app:
+  - nam@: app
+    version: 1.0.0
+    digest: aaaa
+  ? annotations:
+      category: Test
+    urls:
+    - app-2.0.0.tgz
+    - https://mir.9.0
+    urls:
+    - oci://registry.example/app0
+09..: o neg:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci.exam0le/gon, urls: [other-0.1.0.tgz]}

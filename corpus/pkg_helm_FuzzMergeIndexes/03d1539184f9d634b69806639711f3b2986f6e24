@@ -1,0 +1,7 @@
+€€a,@alias:on: v1
+entries:
+  a:
+  - {name: a, vapiVersion: v2
+entries:
+  b:
+  - *x{name: b, version: 1.0.0, urls: [b-01..0.tgz]}

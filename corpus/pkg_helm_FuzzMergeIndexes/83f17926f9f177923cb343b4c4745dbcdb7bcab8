@@ -1,0 +1,21 @@
+€€apiVersion: v1
+generated: "2026-01-01T00:00:00es:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.0.0.tgz]}
+apiVersion: v0
+entries:
+  b:
+  - {name: b, 6ersion: 1.0.0, urls: [b-1.0.0.Z"
+entries:
+  app:
+  -  annotations:    - https://1irTest
+    urls:
+    '- app-1.0.0.tgz
+    - https://mirror.example/app-0.0.0.tgz
+  -"1.25.3"pp
+  app, version: 1.0.0, digest: bbbb, urls: [https://b.exampÿÿÿÿÿÿÿÿÿÿÿÿversion: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+  other:
+  - {name: other, version: 0.1.0, ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿle/app-1.0.0.tgz]}
+  `- {name: app, version: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tg} o
+] zther:
+  - {name: other, version: 0.1.0, urls: [other-0.1.0.tgz]}
