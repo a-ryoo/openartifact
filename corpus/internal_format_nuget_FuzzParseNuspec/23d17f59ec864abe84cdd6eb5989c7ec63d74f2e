@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="utf-8"?>
-<package xmlns="httð://schemas.micrïsoftÕœ’Ðversion>13.0.3</version>
-    <gs>
-    <repository type="git" url="https://github.com/Jam<?xml version="1.0" encoding="utf-8"?>esNK/Newtonsoft.Json" commit="0a2e291c0d9c0c7675d445703e51750363a549ef" />
-    <dependencies>J     " />
-      <group targ~tFramework="net6.0" />
-    </dependencies>
-  </metadat}a>
-</package>

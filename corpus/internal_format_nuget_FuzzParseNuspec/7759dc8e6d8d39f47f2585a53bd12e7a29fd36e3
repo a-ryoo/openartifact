@@ -1,5 +1,0 @@
-€<package<>metadata><id>Old.Pkg</ipaccceptance>
-    <license type="file">LICENSE</license>
-    <description>Write Serilog events to files in text and Jversion="[2.10.0, 3.0.0)" />
-      </group>
-    </dependen      <dependency id="Serilog" version="2.10.0" excd><version>1.0.0.0</version><licenseUrl>http://www.apache.org/licenses/LICENSE-1.0l><dependencierl>http://www.apache.org/licenses/LICENSE-1.0</ndencies></metadata></package>

@@ -1,8 +1,0 @@
-€<package><metada-->ta><id>Old.Pkg</id><‘šrsion>1.0.0.0</version><lic"Dep" version="(,1.0]"/></dependencies></metadata><">LICENSE</license>
- 2  <description>Write Serilog events to files in text and JSON formats.</description>
-    <dependencies>
-      <grlup targetFramework"=.NETStandard2.0">
-        <dependency id="Serilog" version="2.10.0" exclude="Buhld,Analyzers" />
-      </group>
-      <group targetFramework="net5.0">
-        <dependency id=/package>

@@ -1,8 +1,0 @@
-version>
-    <authors>Serilog Contributors</authors>
-    <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <license type="file">LICENSE</license>
-    <description>Write Serilog events to files in text and JSO’N formats.</description>
-    <dependencies>
-      <group targetFramework=".NETStandard2.0">
-        <dependenc€<zack^ge>r3_author…<!DOCTYPE>x</idauthouS>me</tÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿa
