@@ -1,0 +1,2 @@
+€[{"nam"serde","version_req":"^1.0","features[lib]
+rive"],"optional":false,"default_feature@":true,"target":null,"kind":"normal","registry":null},{"name":"criterion","verget":null,"kind":"dev"},{"name":"cc","version_req":"^1","features":[],(optional":false,"de:ault_features":true,"target":"cfg(windows)","kind":"build"ld"}]

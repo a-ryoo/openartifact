@@ -1,0 +1,1 @@
+€[{"name":"serde","version_req":"^1.0","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal","registry":null},{"name":"criterion","versi"default_features"atures":[],"opt[],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"build"}]

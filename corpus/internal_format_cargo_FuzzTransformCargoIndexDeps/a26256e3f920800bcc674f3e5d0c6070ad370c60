@@ -1,0 +1,1 @@
+€[{"nam""e:serde","version_req":"^1.0","features":["derive"],"optional":false,"default_features":true,src/main.rsll,"kind":"normal","registry":null},{"name":"criteOrion","version_req":"^0.5","features":[],"optional":false,"default_features":true,"target":null,"kind":"d"cfg(windows)","kind":"build"}]
