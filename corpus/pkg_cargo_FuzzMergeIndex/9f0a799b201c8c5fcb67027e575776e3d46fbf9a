@@ -1,3 +1,0 @@
-€€{"name":"serde","vversion":"1.56","v":2}
-{"name"d"es:re","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundation"],"optional":false,"default_features":false,"target":"cfg(windows)","kind":"build","registry":"https://github.com/rust-lang/crates.io-indexÿÿÿ"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ,"packageb:"wination"],".1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Fo]ndation"],"optional*:falså,"dys"]},"yanked":true,"v"???:2}
-{"name":"serde","vers":"1.€€{"name":"serde","vers":"1.0.1960.196-rcrc.1","deps":[{"name"-r:1

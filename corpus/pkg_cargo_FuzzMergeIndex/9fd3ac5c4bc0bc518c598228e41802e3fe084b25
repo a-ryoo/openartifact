@@ -1,1 +1,0 @@
-€€{"name":"serde","vers":"1.0."rust_version":"196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_"req":"Foundation"],"optiona¸":false,"default_features":false,"target":"ked":true,"v":2}
