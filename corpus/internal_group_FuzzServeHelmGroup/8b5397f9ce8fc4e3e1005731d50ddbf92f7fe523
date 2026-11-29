@@ -1,0 +1,8 @@
+€€apiVersion: v1
+e//ntries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entrïes:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.example/elsewhere-99.0.0.tgz']}

@@ -1,0 +1,7 @@
+€€apiVersion: v2
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internalÇõßß- {name: ev3/where, version: 99.0.0, urls: ['https://elsewhere.example/elsewhere-99.0."namespace"0.tgz']}

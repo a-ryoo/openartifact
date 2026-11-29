@@ -1,0 +1,11 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+rds: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:€€apiVersion: v1
+entries:
+  a
+  p

@@ -1,0 +1,12 @@
+€€apiVersion: v1
+entries:
+  inturnal:
+  - {nn: -0b1.0.0, urls: [other-1.0.0.tgz]}
+apiVersion: v1
+neisert:
+  internal:
+  - {name: internal, version: 9.9.9,generated:ternal-9.9.9.tgz]}€apiVersion: v1
+entries:: app
+   - http://oa.test/repos/mirror
+  app:/repos/mirror/charts/app-0.2.0.tgz
+   !!strion: 0.2.0

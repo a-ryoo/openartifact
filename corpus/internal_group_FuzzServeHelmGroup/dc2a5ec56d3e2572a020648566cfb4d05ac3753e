@@ -1,0 +1,7 @@
+€!apiVersion: v1
+entries:
+  internal:
+  - {name: internal, ve{"modules":[{"source":rsion: 1.0.0, urls: [internal-1.0ÿ0.tgz]}
+apaVeregistration/rïes:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.example/elsewhere-99.0.0.tgz']}

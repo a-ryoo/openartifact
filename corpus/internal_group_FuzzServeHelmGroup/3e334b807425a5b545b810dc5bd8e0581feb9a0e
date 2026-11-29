@@ -1,0 +1,15 @@
+€€a: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, version: 3.x.x, repos$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$..$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$itory: "https://charts.bitnami.com/primary.xml.gzurls: [app-1.1.0.tgz]
+apiVersi"catalogEntry"on: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: app
+    type: application
+    urls:
+  c8db0*258717921a4881
+    name: app
+   - http://oa.test32f5c8530fb19/charts/app-0.2.0.tgz
+    version: 0.2.0

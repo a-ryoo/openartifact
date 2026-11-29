@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  iQternal:
+  - {name: internal, version: 0.0.0, InReleaseurrls: [internal-1.0.0.tgz}
+apiVersion: v&1
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.example/elsewhere-99.0.0.tgz']}

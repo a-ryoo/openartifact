@@ -1,0 +1,17 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, version: 2
+.x.x, repository: "httpsher,i vesron: 1.0"tags".0, urls: [other-1.0.0.tgz]}
+apiVersion: v1
+generat:
+  internal:
+  - {name:: 1.0"tags".0, urls: [other-rls:81
+    name: app
+    ty.................................................................................  - {namion: 0.2.0

@@ -1,0 +1,8 @@
+€€apiVersion: ve1n
+tries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, htt+p]
+    maintainers:
+    - {name: dev, email: dev@e  version: 0.2.0

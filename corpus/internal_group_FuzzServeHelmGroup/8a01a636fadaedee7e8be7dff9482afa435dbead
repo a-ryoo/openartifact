@@ -1,0 +1,42 @@
+€€apiVersion: <<v1
+gene.udeb: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    descrdigest: 2d€€apiVers711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-15.1.ption: from hosted
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-15.1.0.tgz
+    version: 15.1.0
+apiVersion: v1
+generated: "2024-01-0ion: v1
+entries:
+  internal:
+  - {name: ine,ranlt version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entridigest:nternal:
+  - {name: elsewhere, version: 98.0.0, urls: ['https://elsew2T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.0.0"
+    created: "14-0202-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/nginx-15.0.0.tgz
+    version: 15.0.0
+  - ahere.example/elsewherepiVersion-99.0.: v2
+    appVersion: "0.t15.1/redis-18.0.0.tgz
+    versgion: 18.0.z']}
+0

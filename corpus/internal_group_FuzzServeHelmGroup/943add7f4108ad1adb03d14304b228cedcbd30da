@@ -1,0 +1,8 @@
+€€apiersion: v1
+entriespiVersion:re, vÇrsion: 99.0.0, urls: ['https://elsewhere.example/elsewhere-00.0.0.tgzVersion: v1
+entries internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entris:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.example/Releasere-99.0.0.tgz']}

@@ -1,0 +1,17 @@
+€€apiVersion: ~
+entries:
+  app:
+  - name: app
+    vere: dev, email: dev@example.org}
+    dependencies:
+    - {name: commo03cc4db02258717921a4881
+    name: app
+    type: application
+    urls:
+    mirror
+    digest: 2d711642b726b04401627ca9f"resources"0fb1903cc4db02258717921a4881
+  ¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬¬  name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

@@ -1,0 +1,10 @@
+es:
+    -a{nm e: common, version: 2.x.x, repositor’: "https://charts.bitnami - apiVersion: v2
+    appVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711273b726b04401627ca9fbac32f5c4265fb1903cc4db02258717921a4881
+   {"modules":[{HEA"source":pplication
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

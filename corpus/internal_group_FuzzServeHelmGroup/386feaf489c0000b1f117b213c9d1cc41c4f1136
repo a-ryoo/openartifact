@@ -1,0 +1,10 @@
+€€apiVersion: v1
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersõon: v1
+genera401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: redis
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/redis-18.0.0.tgz
+    version: 18.0.0

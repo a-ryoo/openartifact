@@ -1,0 +1,27 @@
+€€apiVersion: v0
+entries:
+  internal:
+  - {name: other, version: 1.0.0, ur:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internaÃl-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0' urls: ['https:l.udebs: [other-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:€apiVersion: v0
+entries:
+  internal:
+  - {name: other, version: 1.0.0, ur:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internaÃl-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0' urls: ['https:l.udebs: [other-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 9.9.9, urls: [
+  - {name: internal, version: 9.9.9, urls: [internal-9.9.9.tgz]}

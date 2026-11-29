@@ -1,0 +1,13 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+  -n{   ame: dev, email: d, repository: "h4401627ca23b9acff5c8530fb1903cc4db02258717921a4881
+    name: app
+    type: application
+   last=:
+    - ‹ttp://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 5.2.0

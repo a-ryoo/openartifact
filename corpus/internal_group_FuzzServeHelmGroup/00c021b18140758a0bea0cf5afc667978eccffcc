@@ -1,0 +1,14 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, vfilelists.xml.gznReleaseurls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entb04401627ca9fbac32f5c8530fb190Ìœc4db02258717921a4881
+    name: redis
+    type: application
+    urls:
+    - http elsewher], version: 99.0.0, urls¾ ['https://elsewhere.example/elsewhere-99.0.0.tgz']}

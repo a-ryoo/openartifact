@@ -1,0 +1,16 @@
+€€apiVersion: v1
+entries:
+~  app:
+  - name: app
+    version: 0o1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, version: 2.x.x, reposits: [other-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 9.9.9, urlon: 
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    v 0.2.0

@@ -1,0 +1,15 @@
+€€apiVersion: v1
+ent
+:iser  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+{"tags":[    maintainers:
+    - {name: dev, email: dev@example.taine"1012-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+    appVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Zrls: [app-0.1.0.tgz]
+apiVeror/charts/app-0.2.0.tgz
+    version: 0.2.06

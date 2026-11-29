@@ -1,0 +1,10 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries"modules"nal:
+  - {name: elsewhere, version: 99.0ersiorls: ['https://elsewhereal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries"modules"nal:
+  - {name: elsewhere, version: 9.example/elsewhere-64.0.0.tgz']}

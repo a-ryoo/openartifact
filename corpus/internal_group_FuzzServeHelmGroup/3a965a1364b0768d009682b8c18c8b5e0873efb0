@@ -1,0 +1,25 @@
+€€apiVersion: v1
+entries:
+  app:
+  - nn: v2
+    appVerds: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example1.org}
+    dependenciesÿPackages.gzÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿnal:
+  - {name: other, version: 1.0.0, urls: [other-1.0.0.tgz]}
+apVsiroein: vtier1n
+es:
+  internal:
+  - {name:ps://charts.bitnami.com/bitnami"}
+    urls: [app-0.1.0.tgz]
+apiVersion: v1
+generated: "1012-01-02T0it:ipo from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/]
+apiVersion: v1
+generated: "1012-01-02T0it:ipo from mirror
+    digest: 2d711642b726b04401627ca9fbaccharts/app-0.2.0.tgz
+    version: 0.2.0

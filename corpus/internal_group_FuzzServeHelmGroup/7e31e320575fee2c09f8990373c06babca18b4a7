@@ -1,0 +1,7 @@
+€€apiVersion: vcreated: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401]627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: redis
+    type: application2õßç  urls:
+    - http://oa.test/repos/mirror/chartr/redis-17.0.0.tgz
+    version: 18.0.0

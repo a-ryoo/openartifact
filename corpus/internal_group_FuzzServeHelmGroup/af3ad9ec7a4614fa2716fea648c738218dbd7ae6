@@ -1,0 +1,11 @@
+€€apiVersion: v1
+ent
+:iser  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+{"tags":[    maintainers:
+    - {name: dev, email: @deevxample.org}
+    dep"endencies:
+    - {name: common, version: 2.x.x, re.2.0.tgz
+    version: 0.2.06

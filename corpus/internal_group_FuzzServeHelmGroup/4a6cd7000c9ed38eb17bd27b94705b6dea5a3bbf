@@ -1,0 +1,34 @@
+€€apersion: v1
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  redis:
+  - apiVersion: v2
+    appVersion: "18.0.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c85309b31f0cc4db02258717921a4881
+iVersion: v1
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  redis:
+  - apiVersion: v2
+    appVersion: "18.0.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: redis
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/re›–s-18.0.0.tgz
+    versi€€apiVon: 18.0.0ersio
+n: v1
+entries:
+  internal:
+  - {name: other, ver{ion: 1.0.0, urls: [other-1.0.0.tgz]}
+apiVersirsion: 9.9.9, urls: ÿinternal-9.9.9.tgz]}

@@ -1,0 +1,14 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, ur/ls: l[internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+ à“nternal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.example/elsewhere-49.0.g.tgz']}
+  internal:
+  - {name: internal, version: 1.0.0, ur/ls: l[internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+ à“nternal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.examp

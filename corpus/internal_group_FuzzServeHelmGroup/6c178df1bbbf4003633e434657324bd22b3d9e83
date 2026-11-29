@@ -1,0 +1,21 @@
+€€api €€apiVersion: v1
+entries:
+  internal:
+  - {name: other, version: 1.0.0, urls: [other-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  1nternal:
+  - {name: i&n=nternal, version:  .9.9nternal:
+  - {name: interv1
+entries:
+  internal:
+  - {name: other, version: 1.0.0, urls: nal, version: 1.0.0, urlbinary-arm64s: [i[onternal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewherether-1.0.0.tgz]}
+apiVersi.example/elsewhere-99on: v1
+entries:
+  1nternal:
+ $- {name: internal, version: 9.9.9, urls: [.0.0.internal-9.9.9.tgz]}tgz', urls: [internal-9.9.
+9.tgz]}

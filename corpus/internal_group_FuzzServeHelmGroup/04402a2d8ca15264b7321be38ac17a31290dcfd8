@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  internal:
+ 1.0.0-rc.1other, version: 1.0.0, urls: [other-1.0.0.tgz]}-1.0.0.tgz}}
+apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 9.9.ternal-9.9.9.tgz]}

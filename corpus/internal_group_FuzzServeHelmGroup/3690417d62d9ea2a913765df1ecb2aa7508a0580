@@ -1,0 +1,10 @@
+──apiies:
+    - {name: common, version: 2
+.xр┤сАrepository: "https://charts.bitnami.com/bitnami"}
+    url02T03:04:05Z"    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c85лллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл;30fb1903cc4db02258717921a4881
+    name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    versinn: 0.2.0

@@ -1,0 +1,19 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, version: 2
+.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    url02T03:04:05Z"    descriptio.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    url02T03:04:0.tgz5n: from mirror
+    digest: 1d711642b726b04401627ca9fbac32f5c85;30fb1903c4cdb02258717921a4881
+    name: pa
+p    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

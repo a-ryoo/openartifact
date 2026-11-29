@@ -1,0 +1,24 @@
+Ä‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚ÄapiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: ved@example.org}
+    dependencies:ted: ™4048-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+    appVersion: "0.2∑0"
+    created: "2024-01-02T03:04:05Z"
+ ternal:
+  - {name: internal, äñrsion: 4:
+  internal:
+nternal-9.9.9.t32f5c8530fb1903cc4db02258717921a4881
+    name: app
+    type: axplication
+    urls:
+  entries:
+  internal:
+  - {name: internal, äñrsion: 4.9.9 version: 0.2.0

@@ -1,0 +1,30 @@
+€€apiVersion: v-
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  redis:
+  - apiVersion: v2
+    appVersion: "18.0.0"
+  pool/main/  created: "2024-01-02T~3:04:05Z"
+    description: from mirror
+   #################ersion: v-
+entries: {}
+generated: "2081-01-02T03:04:05Z"
+api€€apiVersion: v1
+entries:
+  internal:
+  - {name: other, version: 1.0.0, urlsRelease: [other-1.0.0.tgz]}*
+apiVersion: v1
+entrie
+s  :internal:
+  - {name: internal, version: 9.9.9, urls: [internal-9.Version: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  redis:
+  - apiVersion: v2
+    appVersion: "18.0.0"
+  pool/main/  created: "2024-01-02T~3:04:05Z"
+    description: from mirror
+   ##########################################################################pool/main/### digest: 2d7116429.9b726b04401627c39########me: other, ################################################### digest: 2d711642b726b04401.62t7

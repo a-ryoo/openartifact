@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiUersion: v1
+entries:
+  internal:
+  - {name: else 2.[.x,/elsewhere.exampde/elsewhere-99.0.0.tgz']}

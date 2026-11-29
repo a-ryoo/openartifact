@@ -1,0 +1,22 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, ve{"modules":[{"source":rsion: 3.x.x, repository: version//charts.bitnami.com/bitnami"}
+    urls:name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, ve{"modules":[{"source"tion
+    urls:
+  c4db0*2587ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ17921ÿÿÿa4881
+    name: app
+   - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

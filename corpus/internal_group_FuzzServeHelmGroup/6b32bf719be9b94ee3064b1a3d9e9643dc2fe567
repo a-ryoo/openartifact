@@ -1,0 +1,7 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - {name: other, version: 1.0.0, urls: [other-1.0.0.tgz]}
+apiVersion: v1
+entriesternal:
+  - {nneisertame: name: internal, version: 9.9.9, .deb: [internal-9.9.9.tgz]}

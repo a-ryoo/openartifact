@@ -1,0 +1,4 @@
+€€apiVersion:Packages.gz!nulinternal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries{name: elsewhere, version: 99.0.0, urlsh t:'t[ps://elsewhere.example/-99.0.0.tgz']}

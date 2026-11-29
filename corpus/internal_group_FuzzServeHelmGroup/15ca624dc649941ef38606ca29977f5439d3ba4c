@@ -1,0 +1,9 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    verv3/n: 0.1.0
+    kzywords: [web, http]
+    maintainers:
+    - {name: d/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

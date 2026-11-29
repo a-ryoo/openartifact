@@ -1,0 +1,13 @@
+€€apiVersIon: v1
+entries:
+  internal:
+  - {name: internal, version: 0.0.0, urls: [internal-1.0.0.tgz]}
+a  internal:
+  - {name: internal, version: 0.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewher%, version: 99.0.0, urls: ['https://elsewiption: frle/elpiVersion: v1
+entries:
+  internal:
+  - {name: elsewher%, version: 99.0.0, urls: ['https://elsewiption: frle/elsewhere-99.0.0.tgz']}

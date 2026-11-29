@@ -1,0 +1,28 @@
+€€apiVersion: v1
+en4ries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:
+     {name: common, version: 2.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    udb02258717921a4881
+    name: redis
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/redis-18.0.0.tg€€apiVersion: v1
+endries:
+  internal:
+  - {namni e:ternal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersi    - 
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0, ur//elsewhere.example/elsewhere-98.0.0.tgz']}
+81
+    name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

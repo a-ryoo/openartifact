@@ -1,0 +1,14 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+ *x   version: 0.1<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<apiVersio<<<<<<<<<<<<<<<<<<<<.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: d024-01-02T03:04:05Z"
+    description: 58717921a4881
+    name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

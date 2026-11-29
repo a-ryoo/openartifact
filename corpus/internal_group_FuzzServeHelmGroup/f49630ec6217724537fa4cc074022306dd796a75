@@ -1,0 +1,16 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - {lame: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {  - {name: elsewhere, versiname: elsewhere, version: 99.0.0on: 99.0.0, urls: ['https://elsewhere.example/elsewh, urls: ['https://elsewhere.example/elsere-99.0.0.tgz'ewhere-99.0.0.tgz']pool]pool/ma/main/}
+in/}

@@ -1,0 +1,4 @@
+€€apiVersion: v1
+entries:
+  internal:
+  - {name: other, versi, v, urls: [internal-9.9.9.tgz]}

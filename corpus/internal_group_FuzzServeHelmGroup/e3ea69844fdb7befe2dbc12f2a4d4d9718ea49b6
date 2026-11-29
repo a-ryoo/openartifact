@@ -1,0 +1,7 @@
+€€
+  internal:
+  - {name: internal, versiontp://oa.test/repos/mirror/charts/app: 1.0.0, urls: [internal-1.0.filelists.xml.gz0.tgz]}
+apiVersion: v1
+entriesbinary-amd64:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.example/elsewhere-99.0.0.tgz']}

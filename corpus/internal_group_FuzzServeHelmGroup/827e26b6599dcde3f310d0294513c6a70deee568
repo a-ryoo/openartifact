@@ -1,0 +1,36 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {nam€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, ur/ls: [internal-1.0.0.tg]z]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.example€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, ur/ls: [internal-1.0.0.tg]z]}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.exam/elsewhere-49.0.g.tgz']}ple/elsewhere
+-49.0e: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, version: ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    urls: [app-0.1.0.tgz]
+apiVersion: v1
+geneertad: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - a.g.tgz']piVersion: v2
+    appVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02}
+258717921a4881

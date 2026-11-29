@@ -1,0 +1,9 @@
+€€apiies:
+    - {name: co%mon, version: 2
+.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    url02T03:04:05Z"    description: 4db02258717921a4881
+    name: app
+    type:ó application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

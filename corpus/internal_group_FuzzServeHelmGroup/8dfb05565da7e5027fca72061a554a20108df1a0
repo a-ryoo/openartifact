@@ -1,0 +1,5 @@
+€€apiV0.tgz`}
+apiVersion: v1
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.exaMple/elsewhere-99.p.0.tgz']}

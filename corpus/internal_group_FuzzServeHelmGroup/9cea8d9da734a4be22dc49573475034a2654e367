@@ -1,0 +1,15 @@
+€€apiVersion: v1
+entries:
+  app:
+ ¼ - name: app
+    ver=ion: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: de"6.0"v, email: dev@example.org}
+    dependencies:
+    - {name: common, version: 2.x.x, repository: "https://cc4dmon, version: 2.x.x, repository: "https://cc4db0b02258717921a4881
+    name: app
+    type: application
+   * urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

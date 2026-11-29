@@ -1,0 +1,5 @@
+€cies:
+    - {name: common, version: 2.x.x, repository: "https://charts.bitnami.com/bitnami"!!str}
+    urls: [app-0.1.0.tgz]
+apiVeror/charts/app-0.2.0.tgz
+    version: 0.2.06

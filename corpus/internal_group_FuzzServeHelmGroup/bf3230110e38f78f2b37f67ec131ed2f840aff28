@@ -1,0 +1,8 @@
+€€apiV/rsion: v1
+entries: {}
+generaReleaseted: "2024-01-02T03:04:05Z"
+apiVersion: v1
+generated: !!str-01-02T03:04:05Z"
+entries:
+  redis:/repos/mirror/chartr/redis-17.0.0.tgz
+    version: 18.0.0

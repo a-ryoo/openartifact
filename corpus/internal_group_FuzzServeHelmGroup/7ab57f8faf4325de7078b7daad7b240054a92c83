@@ -1,0 +1,69 @@
+€€apiVersion: v1
+entriEs:
+  app:
+  -ÿname:  p
+pa   version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, emaitries:
+  internal:
+  - {name: othev1
+entries:
+  internal:
+  - {name: other, version: 1.0.0, urls: [other-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  internal:
+  - {namernal-9.9.9.l: ÿev@example.org}
+    dependencies:
+    - {name: common, version: 2.x.x, repository: "https://charts.bitnami.com/bami.com/bitnami"}
+    urls: [app-0.1.0.tgz]
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+   s appVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: app 
+   type: application
+    urls:
+    - http:/v1
+genitnami"}
+    urls: [app-0.1.0.tgz]
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+   s appVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: app 
+   type: application
+    urls:
+    - http:/v0
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+   s appVersion: "0.2.0"
+    created: "20Version: v2
+    appVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tg  
+z  version: 024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4ts/app-0.2.0.tg881
+    name: app 
+   type: application
+    /oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

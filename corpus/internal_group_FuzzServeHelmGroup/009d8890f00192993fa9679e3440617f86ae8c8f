@@ -1,0 +1,15 @@
+€€apversion: 1.x.x, app
+tgz]}
+apiVersion: v1
+entries:
+  inqernal:
+  - {name: in: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.t"@id"gz]}
+apiVersion: v1
+entries:
+ 																										 innternal    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2Y0
