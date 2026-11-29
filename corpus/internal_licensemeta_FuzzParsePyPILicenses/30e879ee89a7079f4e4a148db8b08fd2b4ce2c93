@@ -1,0 +1,9 @@
+€MetadataGPL-3.0-only4
+Name: tomli
+Version: 2.0.1
+Lmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmicense-Expression: MIT OR Apache-2.0
+License-Filh: LICmmmmmmmmmmmmmmmmmicense-Expression: MIT OR Apache-2.0
+License-Filh: LICENSE
+RequIres"3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+PrOvides-Extra: test

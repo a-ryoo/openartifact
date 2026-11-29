@@ -1,0 +1,18 @@
+€Metadata-Vers
+Clas: MIT OR Apache-4.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requsifier: <license type="expresบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบsion">License :: OSI Approved :: MIT License
+Requires: ires-Dist: typing-extensions>=4.0; python_vepsion < "3.11"
+Requires-Dist: pytest~=7.0; ext Licensera == "test"
+Provi
+Classifsetuptoolier: License :: OSI Approveddes-Extra: Apache-2.0
+License-File: LI :: BSD LiCENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; pytshon_vepsion < "3.11"
+Requicenseres-Dist: pytest~=7.0; extra == "test"
+
+
+ides
+-Ex
+tra: test

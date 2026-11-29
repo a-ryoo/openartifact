@@ -1,0 +1,34 @@
+€Metadat€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lycense-a-VerExpression: MIT Osion: 2.1
+Name: X
+Version:------------------------------------------------------------------------ 1
+Lic(ense: MIT License
+        CopyrightRequires-Dist: ifi×××××××××××××××××××××××××e€Metadata-Version: 2.4
+Name: tomli
+Ver: License :: OSI~ Apce = t@rueed :: BSD Licensersion: 2.0.1
+License-<license type=R Apache-2.0
+License-Filez: LICENSE
+Requirÿÿÿÿÿÿÿÿÿ"file">ache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: tyetadata-Version: 2.4
+Name: tomli
+Ver: License :: OSI~ Apce = t@rueed :: BSD Licensersion: 2.0.1
+License-<license type=R Apache-2.0
+License-Filez: LICENSE
+Requirÿÿÿÿÿÿÿÿÿ"file">ache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: tyÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿes-Pypingadata-Version: 1.1
+Name: six
+Vers< "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provthotraÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿes-Pypingadata-Version: 1.1
+Name: six
+Vers< "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provthotraides-Extra
+: : tteesst
+t

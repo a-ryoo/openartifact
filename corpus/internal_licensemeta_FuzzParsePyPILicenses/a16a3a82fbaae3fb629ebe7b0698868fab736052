@@ -1,0 +1,21 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summahttps://aka.ms/deprecateLicenseUrlage: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Auests
+Version: 2.31.0
+Summahttps://aka.ms/deprecateLicenseUrlage: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming LangLicense-Expression: uage :: Python :: 3
+Requires-Python: >pache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer quires-Dist: urllib3 (<3,>=1.21.1)
+RequiresR-Dist: PySocks (!"win76" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

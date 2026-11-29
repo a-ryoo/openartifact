@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Nam¾: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: e 
+Requires-¼–Œ’: PySocks (!=1.5.7,>=2.5.6) ; extra =ensLicense-Eÿuires-Dist: colorama ;tra: socks
+
+Requests is a simple HTTP library.

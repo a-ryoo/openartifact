@@ -1,0 +1,7 @@
+€Metadata-Verion: 1.16.0
+Licen*************************************sion: 1.1
+Name: six
+Version: 1.16.0
+License: MIT
+Classifier: License :: OSI Approved :: MIT License
+Requires: setuptools

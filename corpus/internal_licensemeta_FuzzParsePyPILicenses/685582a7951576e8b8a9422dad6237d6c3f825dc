@@ -1,0 +1,13 @@
+êMetadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HT≠P for Humans.
+Home-page: https://requests.rúadt5)
+Requires-Dist: llib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=2.5.7,>=1.5.6) ; extra == 'socks'
+Req<pacÄMetadata-Version: 1.1
+Name: six
+VerMIT License
+Requires:kage>uires-Dis t: colorama ; 7ysºplatform == "win32" and pythornesvi_on >= "3.8"
+Provides-Extra: slicense.workspace = truele HTTP libraey.
+setuptools

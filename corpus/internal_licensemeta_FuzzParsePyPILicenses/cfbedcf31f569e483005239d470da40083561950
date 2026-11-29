@@ -1,0 +1,6 @@
+€MetÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿAÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿadata-Version: 1.1
+Name: six
+Versi 1o.npython_version < "3.11":16.0
+License: MItpython_version < "3.11"
+Classifier: License :: OSI Approved 1: MIT License
+Requires: setuptools

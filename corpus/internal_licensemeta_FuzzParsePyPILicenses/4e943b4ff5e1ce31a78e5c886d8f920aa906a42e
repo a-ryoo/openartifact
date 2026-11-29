@@ -1,0 +1,30 @@
+€5Meicense~Requir: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+Licens€Metadata-Verออออออออออออออออออออออออออออออออออออออออออออออออออออออออsion: 2.1
+Na€Meta-Version: 1.1Name: six
+Version: 1.16.0
+License: MIT
+Class0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedoIT Liccs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: Licenst: charset-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1	
+Requires-Dist: PySocks (!=1.5.IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIe-File: LICENSE
+Requires-Python: >=3.IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII7,>=1.5.6) ; e			pyp																																																																											xts://requests.readcompothedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Softwarn: 1.1
+Name: six
+Version:;ra == 'ense
+Requiresocks: sets'
+Req3.8"
+P8
+Reqงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงงuires-Dist:rovides-Extra: socks
+
+Requests กs a s
+si typing-extensions>=4.0;mple HTTP library python_version < "3.1t

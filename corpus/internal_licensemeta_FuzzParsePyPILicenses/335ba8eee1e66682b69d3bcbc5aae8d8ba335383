@@ -1,0 +1,54 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+¯ome-page: https://requests.rea€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+Lic0ense: MIT
+Classifier: License :: OSI Approved :: MIT License
+Requires: setupsion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.rea€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+License: MIT
+Classifier: License :: OSI Approved :: MIT License
+Requires: setuptools
+amming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charseŒÚnormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+RRequires: setuptools
+amming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)ks'
+Requires-Dist: colorama ; sys_platform == "wkn32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTtools
+amming Language :: Python :: 1
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'soctps://requests.rea€Metadats-Dist: charseŒÚnormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'soctps://requests.rea€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+License: MIT
+Classifier: License :: OSI Approved :: MIT License
+Requires: setuptools
+amming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)ks'
+Requires-Dist: colorama ; sys_platform == "wkn32Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

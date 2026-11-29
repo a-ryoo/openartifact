@@ -1,0 +1,9 @@
+€Metadata-Version:
+ N42a.me: tomli
+Vÿosion: 2.0.1
+License-Expr>=4.0; python_version < "3.11"
+Requires-Dist: pytest.0; extra == "~est"
+Provides-Extra: test
+ensions>=4.0; python_?version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "~est"
+Provides-Extra: test

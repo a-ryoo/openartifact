@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Name: reftware License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Di‹: charset-normalizer (<4,>=2)
+Require>=2)
+Reqrovides-Extra: socks
+
+Requestsª is a s_mple HTTP library.

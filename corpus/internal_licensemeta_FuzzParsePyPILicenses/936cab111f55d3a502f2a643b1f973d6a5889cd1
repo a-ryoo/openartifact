@@ -1,0 +1,5 @@
+€Metadataÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ-Version: 2.4
+Name: tomli
+Version: thon_vmaversion < "3.11"
+Requires-Dist: pytest~=7.: 1.1
+Name

@@ -1,0 +1,6 @@
+€Metadat¦a-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression MIT Requires: 2.0
+License-Fil7.0; extra == "test"
+Provides-Extra: test

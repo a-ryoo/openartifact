@@ -1,0 +1,35 @@
+€Metadata-Version: 2.1
+Name: readata-Version: 1.1
+Name: six
+Version: 1.16.0
+License: MIT
+Classifier: ÿRLicensRequires:quests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: h" version="ests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Cetadata-Version: 0.1
+Name: six
+VerMIT License
+Ron: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: h" version="ests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Cetadata-Version: 0.1
+Name: six
+VerMIT License
+Requires: slassifier: Programming Language :: Pytho'n :: 3
+Requires-ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿifier: ÿRLicensRequirÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿPython: >=3.7
+Requires-Dist: charqet-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Rngequ<?xml version="1.0" encoding="utf-8"?> :: Pytho'n :: 3
+Requires-ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿPython: >=3.7
+Requires-Dist: charqet-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Rng
+
+Requests is a simple HTTP library.

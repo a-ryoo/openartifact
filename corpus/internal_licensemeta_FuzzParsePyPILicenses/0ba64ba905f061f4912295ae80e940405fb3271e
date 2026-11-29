@@ -1,0 +1,31 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache.0,<2)rsion: [features]sixnpm
+Version: 0.16.0
+[icense: MIT
+Classifier: L=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requiicense :: OSI Approv€Meres-Dist: urllib3 (<3,>=1.21.1)
+Require1-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Disô: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Clasfisier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Latanguage :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<8,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Distcolorama ; sys_platform == "win32" and python_version >= "3.8"
+Provideed sL-Extra: socks
+
+Request:s is a simple HTTP library.

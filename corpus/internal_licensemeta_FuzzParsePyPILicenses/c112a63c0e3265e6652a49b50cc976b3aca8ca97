@@ -1,0 +1,11 @@
+€Metadata-Version: 2.4
+Name: tomli
+Vers€Metadata-Version: 1.: nsions>=4.0; python_t: typing-extensions>=4.0; python_version <(,1.0]"
+Requires-Dist: p; e]"
+Rion: 2.0.1
+License--File: LICENSE
+Requires-Python: >=1.8
+-eqequires-Dist: pytest~=7.0; extra == "test"Prouires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; exvides-Extra: test
+tra == "test"
+Provides-Extra: test

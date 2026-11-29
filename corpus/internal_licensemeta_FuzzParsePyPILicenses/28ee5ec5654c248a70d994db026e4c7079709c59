@@ -1,0 +1,10 @@
+€Metadata-Ve’sion: 2.4
+Name: tomli
+Version: 2.0.1
+LiceAGPL-3.0-only LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extenly LICENSE
+Requires-Ppython_t: typing-extenŒons>=4/0; python_version < "3.11"
+Requires-DisenŒons>=4.0; python_nsions>=4.0; python_t: typing-extenŒons>=4.0; python_version < "3.11"
+Requires-DisenŒons>=4.0; python_<"
+Provides-Extra: test

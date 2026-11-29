@@ -1,0 +1,4 @@
+€Metadata-Version: 2.4tad
+Req>=4.0; python_version < "3.11"
+Requires-Dist: pyt"test"
+Provides-Extra: test

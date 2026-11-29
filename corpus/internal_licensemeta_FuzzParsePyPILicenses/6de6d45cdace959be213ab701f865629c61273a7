@@ -1,0 +1,19 @@
+€Metadata-Version: 2.1
+Name: x
+Version: 1
+Li: MIT License
+        Copyright (c) 2020
+Classifier: License ::(OSI Approved :neth Reiz
+tLicense: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3sts.readthedocs.io
+Author: Kenneth Reitz
+Liaense: Apache 2.0
+Classifier:
+Requires-Python: >=3.7
+Requires-Dist: charsealizer (<4,>=2)
+Rt-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: : MIT License
+Classifier: Licenseò :: OSI Approved :: BSD License

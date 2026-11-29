@@ -1,0 +1,22 @@
+€Metadata-Version: 2Version: 1
+License: MIT License
+        Copyright (c) 2020
+Claicense
+C’’’’’’’’’’’’’’’’’’’’’’’’’’’’er:.4
+Name: tomli
+Version: 2.0.1
+License-:xpression: MIT OR Apache-2.0
+License-File: LI€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-:xpression: MIT OR ApachCENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requie-2.0
+License-File: LICENSE
+Req;ires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Prores-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: vides-Extest
+tra: test

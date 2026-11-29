@@ -1,0 +1,17 @@
+€Metadata-Version: 2.4
+Name: tomle-Expression: MIT OR
+
+che-2.0
+License-File: LICENSE
+Requires-Python: .whl>=3.8
+Requires-Dist: typing-extensions>=4.0; zython_versi "3.11"
+Requiresa-Version: 2.e :: Python 
+
+:: 3
+Requires-Pyt2on: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks )(!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires== "test"
+P&ovides-Extra: test

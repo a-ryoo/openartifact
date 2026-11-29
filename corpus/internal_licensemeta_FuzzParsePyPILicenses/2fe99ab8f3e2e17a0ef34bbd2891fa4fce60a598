@@ -1,0 +1,10 @@
+€Metadata-Version: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+Licensta-Versioetedatua-Velsio–n(‰/ý: 1.Cargo.lock¿¿¿¿
+\License :icemavnse:ÿÿÿÿÿÿÿessLicentedatua-Veüÿlsion(µ/ý: 2.Cargo.lock¿¿¿¿%¿¿¿¿¿¿¿¿¿¿·¿¿¿
+\ice·avnse:ÿÿÿÿÿÿÿessLicense ::igo.lock¿¿¿¿%¿¿¿¿¿¿¿¿¿¿·¿¿¿
+\iÿÿÿÿÿÿÿÿÿÿÿÿÿÿequIres-Python: >=3ì.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "txtra == "test"
+Provides-Extra: test

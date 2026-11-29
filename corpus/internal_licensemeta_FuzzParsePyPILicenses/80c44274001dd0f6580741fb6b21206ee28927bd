@@ -1,0 +1,20 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: e Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Dist: charset-normalizer (data-Version: 2.1
+Name: x
+Version: 1
+License: MIT License
+   JJJJJJJJJJJJJJJJJJJJJJJJJJJApache Software License
+Classifier: Programming Language :: Pytuires-Dist: charset-nor3T License
+   JJJJJJJJJJJJJJJJJJJ 3
+Requage :: Python :: 3
+Requires-Python: >=3.7
+Requires-Distequires-Python: >=3.7
+Requires-Dist: charset-nor3.8"
+Provides-Extra: socks.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

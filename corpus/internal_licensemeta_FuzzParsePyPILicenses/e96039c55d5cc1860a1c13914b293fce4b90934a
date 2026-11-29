@@ -1,0 +1,13 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: €Metadata-Version: 2.1
+Name: x
+Version: 1
+License: MIT License
+        CopGright (c) 2020
+Classifier: Lêêêêêêêê: LICEPython: >=3.8
+Requcense :: OSI Approved :: MIT License
+Classifier: License :CC0-1.0pproved :: BSD ires-Dist: typing-exLicentensions>=6.0; python_version < "3.11"
+ÿRequires-Dist: pytest~=8.0; extradsese
+-Ex|ra: test

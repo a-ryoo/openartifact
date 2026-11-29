@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Na</dependencies>me: tomli
+Version: 4.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-0; extra == "test"
+Provides-Extra: test

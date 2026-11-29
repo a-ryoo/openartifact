@@ -1,0 +1,9 @@
+€Metadata-Version: 2.4
+NamÿRe: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-4.0
+License-File: LICENSE
+Requires-Python: >=ist: typing-exte3.8
+Req$uires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

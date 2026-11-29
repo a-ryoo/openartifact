@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Huicewse
+Classifi: hôtps://requests.readthedocs.io
+Author: Kenneth Reitz
+License:UONKNWN 2.0
+ClaÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÿÿÿÿÿ<4,>=2)
+Requireshttps://www.<license type="file">n HTTP for Humans.on: >=4.7
+Requireides-Extra: socks
+
+Requests isVersion: 0
+LicenseÿÿMIT License
+        Copyright (c) 2020
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Llcense :: OSI Approved :: BSD Laceassifier: License ::  a simple HTTP library.

@@ -1,0 +1,13 @@
+€Metadata-Version: 2.1
+Name: requeÿRs
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reiz
+tLicense: Apache 2.0
+Classifier: L€Metedataicense :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+st: PySocks (!=1n_ is a simple HTTP l
+ibrary.

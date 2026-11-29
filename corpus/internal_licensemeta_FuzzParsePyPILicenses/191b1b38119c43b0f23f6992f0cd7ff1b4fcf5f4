@@ -1,0 +1,22 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary:: OSI Approved :: Apache Sof
+
+tware License
+Cetadata-Version: 1.1
+Name: six
+VerMIT License
+Requires: slassifier: Programming Language :: Pytho'n :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Reque License
+Cetada/blob/main/LICENSE.txtta-Version: 1.1
+Name: six
+VerMIT License
+Requires: slassifier:Programming Lang
+
+Requests is a simple HTTP library.

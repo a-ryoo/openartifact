@@ -1,0 +1,17 @@
+€Metadata-Verummary: Python HTTP for Humans.
+Home-page: €Metadata-Version: 2.1
+Name: x
+Version: 1
+License: MIT Licenshttps://requests.readthedocs.io
+Aute
+        Copyright (c) 2020
+Classifier: License :: OSI Approved :: MIT License
+Classifier: License :: OSI Apprhor: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSna (<4,>=2.5)
+Req=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+RequMetadata-Version: 2.1ests is a simpleLicens e
+HTTP library.

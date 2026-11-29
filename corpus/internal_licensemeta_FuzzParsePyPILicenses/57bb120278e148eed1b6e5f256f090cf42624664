@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1: Python HTTP for Humans.
+Home-padthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0.tar.gzfier: License :: OSI Approved :: Apache Software License
+r: Prograon >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

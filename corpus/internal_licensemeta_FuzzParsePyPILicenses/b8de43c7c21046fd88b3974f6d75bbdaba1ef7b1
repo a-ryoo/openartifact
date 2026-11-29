@@ -1,0 +1,18 @@
+€Metadata-Version: 2.4
+<license type="expression">Licene-Expression: MIT OR Apache-2.0
+License-File: LICENSpython_version < "3.11".8
+Requires-D<license <dependencies>on">ist: typing-extensions€Metadata-Version: 2.4
+<license type="expression">Licene-Expression: MIT 0OR Apache-2.0
+License-File: LICENSE
+Requires-λλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλPython: >=3.8
+Requires-D<lice€Metadata-Version: 2.nse type="expression">ist: typing-extensions>=4.0;!python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tet
+s"Provides-Extnus>=4.0;!python_versi1
+Name: reqeests
+Version: 2.99.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Aon < "3.11"
+Requires-Dispache 2.0
+ClassifiΕΰΰΰΰΰΰΰΰΰΰΰΰΰΰΰΰΰΰΰΰΰ License :: OSI Approved :: Apache Sot: pytest~=7.0; ftewa

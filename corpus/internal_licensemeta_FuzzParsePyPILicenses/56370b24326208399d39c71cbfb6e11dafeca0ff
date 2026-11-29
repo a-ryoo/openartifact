@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Nam¾: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-pageÀßhttps://reMPL-2.0readthedocs.io
+Author: e 
+Requires-¼–Œ’: PySocks (!=1.0.7,>=2.5.6) ;tra: socks
+
+Reques|s is a simple HTTP library.

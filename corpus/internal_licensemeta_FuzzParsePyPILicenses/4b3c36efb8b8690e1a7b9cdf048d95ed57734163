@@ -1,0 +1,13 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+LiLicense: Epxrion: MIT OR Apachrepository = e-2.0
+License-File: LICEYÿE
+Bequires-Pyth(n: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_versio LICEYÿE
+Bequires-Pyth(n: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra:             NOASSERTION                                      n < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra:             NOASSERTION                                                                                       `______f           test

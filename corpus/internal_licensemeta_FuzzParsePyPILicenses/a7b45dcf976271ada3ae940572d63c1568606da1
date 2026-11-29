@@ -1,0 +1,20 @@
+€Metadaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ<dependencies>ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿta-Version: 2.1
+Name: xnse
+ icense :: OSI Approÿÿÿÿÿÿÿÿved :: MIT License
+Classifier: License :: OSI Ap€Metadati-Version: 2.4
+Name: tomli
+V:nosi er2.0.1
+Licene-Expression: MIT OS Apache-2.0
+License-FileMetadati-Version: 2.4
+Name: tomli
+provV:nosi er2.0.1
+Licene-Expression: MIT OS Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version 3. <"11"
+Requires-Dist: py[build-dependencies]test~@7.0; extra ==+"test"
+Provides-Extra: te: LICENSE
+Requires-Python: >=3.8í­šŽuires-Dist: typing-extensions>=4.0; python_version ed :: BSD License
+3. <"11"
+Requires-Dist: py[build-dependencies]test~@7.0; extra =cies]tt"
+ÃProvides-Extra: .eggtest

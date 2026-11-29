@@ -1,0 +1,38 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HT­P for Humans.
+Home-page: https://requests.rœadt5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist8 Phedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSna (<4,>=2.5)
+Requires-Disthttps://requesÞts.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2ftware€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+License: MIT
+Classifier: ÿRsion: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Cetadata License
+Cetadata-Version:: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Req<package>uires-Dist: colorama ; 7ys¼platform == "win32" and python_version >= "3.8"
+Provides-Extra: slicense.workspace = truel-Vee HTTP lirsion: 1.1
+Name: six
+VerMIT License
+Requires: slassifier: Programming Language :: Pytho'n :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extrabraey. == 's
+ocks'
+Reque License
+CetadatLicensRequires: setuptools

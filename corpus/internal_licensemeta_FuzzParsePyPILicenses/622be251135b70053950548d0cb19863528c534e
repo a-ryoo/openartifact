@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1
+Nam¾:  HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+LicensLicense-Eÿÿÿÿÿÿÿxpression: e: Apache 
+Requires-¼–Œ’: PySocks (!=1.5.7,>=2.5.6) ; extra =ensLicense-Eÿuires-Dist: colorama ;tra: socks
+
+Requests is a simple HTTP library.

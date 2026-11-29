@@ -1,0 +1,20 @@
+€Metadata-Version: 2Version: 1
+License: MIT License
+        Copyright (c) 2020
+Classifier: License :: OSI ApproveMetadata-Version: 2.1
+Name: x
+Version: 2
+License: MIT License
+        Copyright (c) 2020
+Classifier: License :: OSI Approved :: MIT Lid :: MIT Lifier: License: MIT
+Classifi’’’’€Metadata-Version: 2.1
+Name: x
+Version: 1
+License: MIT License
+        Copyright (c) 2020
+Classifier: License :: OSI Approved :: MIT License
+Classifier: License :: O’’’’’’’’ICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11*
+Requires-Dist: pytes?~=7.0; extra == "test"
+Provides-Extra: test

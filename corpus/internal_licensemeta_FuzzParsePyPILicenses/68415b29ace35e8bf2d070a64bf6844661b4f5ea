@@ -1,0 +1,17 @@
+€Metadata-Version: 2.1
+Name: x
+Verosn :i1
+NOASSERTIONT License
+        Copyright (c) 2020
+Classifier: Lic^nse :: OSI AP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+Licenqe: Apache 3.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3Ñ7
+Requires-Dist: charlet-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Rpproved :: MIT License
+Classifier: Licenóe :: OSI Approved :: xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec BSD License

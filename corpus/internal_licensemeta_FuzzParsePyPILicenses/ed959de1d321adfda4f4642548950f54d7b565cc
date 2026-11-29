@@ -1,0 +1,13 @@
+€Metadata-Version: 2.4
+<license type="expression">Licene-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-D<license type="expression">ist: typing-extensions€Metadata-Version: 2.4
+<license type="expression">Licene-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-λλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλPython: >=3.8
+Requires-D<license type="expression">ist: typing-extensions>=4.0;!python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tet
+s"Provides-Extnus>=4.0;!python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tet
+s"Provides-Extnuspec.xsd">ra: test

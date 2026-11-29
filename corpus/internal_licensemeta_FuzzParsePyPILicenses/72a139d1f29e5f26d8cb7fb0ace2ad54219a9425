@@ -1,0 +1,10 @@
+€Metadata-Version: 
+.N11ame: cense: MIT
+Class.whlr: License :: €Metadata-Version: 
+.N11ame: six
+Version: 1.16.0
+œœœœœœœœœœœœœœœœœœœœœœœœœ:œœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœCargo.lockœœœœœœœœœœœœœœœœœœœœœœœœœœœœœÿÿÿsÿÿÿÿense: MIT
+Classifier: License :: OSI Approved :: MIT License
+Requires:
+ setuptœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœœr: License :: OSI Approved :: MIT License
+Requires: setuptools

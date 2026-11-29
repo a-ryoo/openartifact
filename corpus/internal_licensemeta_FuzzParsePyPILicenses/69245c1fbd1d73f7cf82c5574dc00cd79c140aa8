@@ -1,0 +1,15 @@
+€Metadata-Version: 2.1
+Name: reqeests
+Version: 2.99.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier:àààààààààààààààààààààà License :: OSI Approved ::
+
+ Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=1.7
+Requires-assifier: LDocks
+
+Requests is a simple $TTP library.

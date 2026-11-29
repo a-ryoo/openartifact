@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+Liclicense = Tnse: Apache 2.0
+Classifier: License :: OSI Approveduires-Python: >=3.7
+Requiresme: sixìììììììììììì.tgzìììììììììììììììììRequires-P€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+Li)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.rsion >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP libr'ry.

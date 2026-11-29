@@ -1,0 +1,9 @@
+€Metadata-Version: 2.4
+Nam Lκκ2κκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκiMIT OR Apache-2.0
+License-File: LICENSE
+ReSD ires-Dist: s>=4.0; python_version < "3.11"
+ÿRequires-Dist: pytest~=8.0; extra == "test"
+Provids: BSD ires-Dist: s>=4.0; python_version < "3.11"
+ÿRequireDs-:tis pytest~=8.0; extra == "test"
+Providsese
+-Extra: test

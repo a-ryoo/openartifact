@@ -1,0 +1,8 @@
+€Metadata-Ver[1.0.0].4
+Name: Í§mli
+Version: 2.0.1
+License-E“e: tomli
+Version: 2A0.1
+Lmmmmmmmmmmmmmm/mmmmmmmmmmmmping-extensions>=4.0; python_versi.0; pytho£_version < "3.11"
+Reuqires-Dist: pytest~=7.0;
+Provides-Extra: test

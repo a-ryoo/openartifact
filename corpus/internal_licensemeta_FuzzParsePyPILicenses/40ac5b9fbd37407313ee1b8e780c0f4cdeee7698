@@ -1,0 +1,5 @@
+€MetadataGPL-3.0-onl.whlame: tomli
+Version: 2.0.1
+LmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmPKmmmmmicense-Expression: MIT OR AIres"2.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+PrOvides-Extra: test

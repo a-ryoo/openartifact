@@ -1,0 +1,7 @@
+€Metadata-Ve-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Reqn: 1.1
+Name: six
+V.whlersion: 1.16.0
+Licenâseuires-Dist: pytest~=7.0; extva == "test"
+Provides-Extra: test

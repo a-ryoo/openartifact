@@ -1,0 +1,7 @@
+€Metadata-Version: 2.4
+Name: Requires-PyPython: >=3.8
+R™equires-Dist: typing-extensions>=4.0;ÿÿÿÿÿÿÿ zython_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test_versithon: >=3.8
+R™equ‹s-Dist: typing-extensÿÿÿÿ>=4.0;ÿÿÿÿÿÿÿ zython_version < "3.11"
+Requires-Drsion < "3.11"
+Rest

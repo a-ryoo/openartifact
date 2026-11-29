@@ -1,0 +1,9 @@
+€Metadan: 2.0.1
+License-Expressio:n MIÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿT OR Apa-ceh2.0
+License-File: LICENSE
+Req"test"
+Provides-Extra: t extra == "test"
+Provides-ExtrA: test
+1.16.0
+License: MIT
+Classif

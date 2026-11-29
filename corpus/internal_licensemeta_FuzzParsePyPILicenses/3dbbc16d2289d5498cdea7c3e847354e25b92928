@@ -1,0 +1,9 @@
+€Metadata-Version: 1.4ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+Name:ญญญญญญญญญญญญญญญญญญญญญญญญon: ญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญ tomli
+Version: 2.0.1ู
+License-ExprFile: LICENSE
+Requires-Pythog/licenses/BSD-2-Clause0; extญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญญ tomli
+Version: 2.0.1ู
+License-ExprFile: LICENSE
+Requires-Pythog/licenses/BSD-2-Clause0; extra == "test"
+Provides-Extra: test

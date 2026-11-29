@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Name: requenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+ClÜ§assifier: Programming Langu~!e :: Python :: 3
+Requires8"
+Provides-Extra: socks
+
+Rÿÿuests is a simple HTTP library.

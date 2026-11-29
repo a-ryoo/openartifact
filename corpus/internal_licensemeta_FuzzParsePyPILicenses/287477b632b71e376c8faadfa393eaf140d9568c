@@ -1,0 +1,23 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.62.0
+Summary: Python HTTP for Humans.
+Home-pa<license type="expression">edocs.io
+Author: Kenneth Reitz
+Lin: 1.1
+Name: six
+Vÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿersion: 1.1cense: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (data-Version: 2.1
+Name: x
+Version: 1
+License: MIT License
+   JJJJJJJJJJJJJJJJJJJJJJJJJJJApache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-PythonŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸ: >=3.7
+Requires-Dist: charset-nor3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

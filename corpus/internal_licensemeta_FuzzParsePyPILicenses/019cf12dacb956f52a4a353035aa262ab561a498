@@ -1,0 +1,15 @@
+€Metadata-Version: 2.1
+Name:€Metadata-Version: 2.1
+Name: x
+Version: 1
+License: M
+ IT License
+        CopGright (c) 2020
+Classifier: Lκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκκ BSD License
+License
+Classifie(<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and pthyon_version >= "3.8"
+ProvidesL-Extra: socks
+
+Requests is a simple HTTP library.

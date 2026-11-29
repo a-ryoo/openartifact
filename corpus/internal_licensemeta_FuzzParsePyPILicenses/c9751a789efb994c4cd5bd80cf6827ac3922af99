@@ -1,0 +1,10 @@
+€Mete-File: LICENSE
+Requires­Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_vepsion < "3.11"
+Requires-Dist:
+
+est~=7.0; extra == "tdes-Extra: Apache-2.0
+License-File: LICENSE
+Requires-Python: >0=3.8io’Þ< "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

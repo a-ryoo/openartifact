@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+Name: x
+V@ersion: 1
+License: MIT License
+        Copyright requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kennethocks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Ext(c) 2020ÿÿÿÿÿÿÿier: License :: OSI Approved :: MIT Licelesan
+Cssifier: License :: OSI ApprovedÿéˆBSD 0icense

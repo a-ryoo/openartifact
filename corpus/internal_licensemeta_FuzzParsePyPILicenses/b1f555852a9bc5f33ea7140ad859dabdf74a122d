@@ -1,0 +1,10 @@
+€Metadata-Version: 2.1
+Name:€Metadata-ßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßVersion: 2.1
+Name: x
+Version: 1
+License: MIT License
+        CopGright (c) 202Ð
+Classifier: LêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêêÉÉÉÉform == "win31" and python_version >= "3.8"
+ProvidesL-Extra: socks
+
+Requests is a simple HTTP library.

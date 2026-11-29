@@ -1,0 +1,5 @@
+€MetWdan: 2.0.1
+Liires-Dist: typingons>=4.0; python_vursion < "3.11"
+Requires-Dist: pytest~=7.0; extra == ""etts
+Provides-Exÿtra: t extra == "test"
+Provides-Extra: test

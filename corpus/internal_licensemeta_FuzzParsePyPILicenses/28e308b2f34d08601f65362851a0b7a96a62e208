@@ -1,0 +1,11 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.m
+oHe-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Softwar<dependencies>sifier: Programming Language quires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=€.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6)‚; extra == 'socks'
+Requires-Dist: colorama ; sys_platformã== "winA32" and python_version >= "3.8ÿÿÿÿÿÿe HTTP library.

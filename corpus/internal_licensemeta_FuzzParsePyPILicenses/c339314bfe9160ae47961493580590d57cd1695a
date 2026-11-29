@@ -1,0 +1,26 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-P€Metadata-Version: 2.1
+Name: requests
+Rersion: 2.31.0
+Summary: Python HTTP foython: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.e"R1
+1quires-Dist: pytest~=7.0; extra == "test"
+Provides-Exr Humans.
+Home-padth=3.8
+Requires-Dist: typi=g-extensions>=4.0; python_version < "3.e"R1
+1quires-Dist: pytest~=7.0; extra == "test"
+Provides-Exr Humans.
+Home-padthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier:tra: tes Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-nortmalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extrbrary.

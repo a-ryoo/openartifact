@@ -1,0 +1,13 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.m
+oHe-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+ClÜ§assifier: Programming Langu~!e :: Python :: 3
+Requires8"
+Provides-Extra: socks
+
+Rÿÿuests is a simple HTTP library.

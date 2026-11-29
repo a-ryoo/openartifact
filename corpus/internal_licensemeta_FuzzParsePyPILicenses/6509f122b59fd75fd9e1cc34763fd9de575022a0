@@ -1,0 +1,15 @@
+€Metadata€MetadataGPL-3.0-onl.whlame: tomli¸Version: 2.0.1
+Lmmmmmmÿÿÿÿÿÿÿÿÿÿÿÿÿ0ÿÿÿÿÿ0000000000000000000000000000000Python: >=3.8
+Requires-DistMetadata-Ver[1.0.0]€Metadata-Ver[1.0.0].4
+Name: tomln < "3.11"
+Requiresÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿmmmmmmmmmmmmmmm-Version: 2.4
+Name: tomli
+Version: 2GPL-3.0-or-laterression: MIéˆT OR Apache-2.0
+License-mmmmmmmFile: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "ÐmmmmmmmmmmmmmmmPKmmmmmicense-Expression: MIT OR AIres"2.11"
+Reqÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿuires-Dist: py.11"
+Requires;Dist: pytest~=7.0; extra tes== "test"
+Provides-EŒ‹Cargo.toml.orig———————————~=7.0; extra == "test"
+PrOvides-Ea: testxtra
+: test~

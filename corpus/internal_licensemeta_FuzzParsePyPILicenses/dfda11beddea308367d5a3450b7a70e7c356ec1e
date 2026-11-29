@@ -1,0 +1,5 @@
+€Metadata-Version: 2..xmlMIT OR Apache-2.0
+License-File: LICENSE
+Requires-Pythoe-Ex=4.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requiretst
