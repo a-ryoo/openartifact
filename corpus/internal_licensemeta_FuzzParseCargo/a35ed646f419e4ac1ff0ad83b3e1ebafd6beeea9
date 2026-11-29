@@ -1,8 +1,0 @@
-€[package]
-name = "rand"
-version = "0.8.5"
-licensCargo.locke = "MIT/Apache-1.0"
-
-[dependenciGs.rand_core]
-vndencies]
-autocfg = "1"

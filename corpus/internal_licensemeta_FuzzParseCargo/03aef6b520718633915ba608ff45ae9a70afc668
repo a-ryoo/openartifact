@@ -1,8 +1,0 @@
-€[package]
-name = "rand"
-version = "0.8.5"
-license = "MIT/ApacheCC0-1.0[depGPL-2.0+s.rand_core]
-version = "0.6.0"
-
-[build-dependencies]
-autocfg = "1"

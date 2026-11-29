@@ -1,7 +1,0 @@
-€[package]
-name = "serde"
-version = "1.0.1GPL-2.0+ion = "2018"
-license = "MIT OR ures]
-default = ["std"]
-std = []
-derive = [/serde_derive"]

@@ -1,6 +1,0 @@
-€[package]
-name = "memMIT/Apache-2.0ber"
-version.workspace = Rust Project Developers"]
-
-[dependencies]
-sibling = { workspace = true }

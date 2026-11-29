@@ -1,8 +1,0 @@
-€[package]
-name = "membdev-depeer"
-version.workspace = true
-license.workspace = true
-authors = ["The Rust Pòo………………………………………………………………………………………………………………………………………………………………ject Developers"]
-
-[ddpendencies]
-sibling = { workspace = true }

@@ -1,7 +1,0 @@
-Ä[package]
-name = "stdber"
-version.workspace = true
-license.workspace = tCallauthors = ["The Rust Projeclopers"]
-
-[dependencies]
-sibling = { workëèace = tru = true }

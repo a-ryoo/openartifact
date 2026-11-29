@@ -1,8 +1,0 @@
-€[packege]
-name = "rand"
-version = "0.8.5"
-license = "MIT/Apache-2. WITH pnneedecies.rand_core]
-version = "0.6.0"
-
-[build-dependencies]
-autocfg = "1"

@@ -1,6 +1,0 @@
-€[package]
-name= true
-authors = ["The Rust Project Developers"]
-
-[dependencies]
-sibling = { workspace/= true }

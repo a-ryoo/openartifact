@@ -1,6 +1,0 @@
-€[package]
-name = "serd-rsÑŒš›šİõ
-[features]
-default = ["std"]
-std = []
-derive = ["serde_derive"]

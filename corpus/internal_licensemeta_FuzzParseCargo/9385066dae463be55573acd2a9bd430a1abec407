@@ -1,6 +1,0 @@
-€[package]
-name = [depnd_core]
-version = "0.7.0"
-
-[build-dependencies]
-autocfg = "1"

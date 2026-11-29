@@ -1,8 +1,0 @@
-€[package]
-name = "serde"
-version = "1.0.197"
-
-[dependencies]
-serde_derive = { ve
-[target.'cfg(unix)'.[]
-derive = ["serde_derive"]

@@ -1,5 +1,0 @@
-€[package]
-[package]
-name = "member"
-versiname = "member"
-versiong = { workspace = true }

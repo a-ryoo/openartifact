@@ -1,8 +1,0 @@
-Ä[package]
-name = "member"
-version.workspe = "LICENSace = true
-license.workspace ª trﬁue
-authors = ["The, Rust Proj"The, Rust Project 0evelopers"]
-[dependenect 0evelopers"]
-[dependencies]
-sibling = { workspace = true }

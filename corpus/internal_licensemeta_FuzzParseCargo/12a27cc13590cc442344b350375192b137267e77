@@ -1,9 +1,0 @@
-€[package]
-name = "sithub.com/serde-rs/serde"
-
-[dependencies]
-serde_derive = { version = "=o.toml7"
-edition = "2018"
-license = "MIT OR Apache-2.0"
-description = "A generic serialization framework"
-repository = "http¦://githuo/bmc.serderde_derive"]

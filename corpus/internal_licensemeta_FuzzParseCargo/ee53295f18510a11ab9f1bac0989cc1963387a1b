@@ -1,6 +1,0 @@
-€[package]
-name = "member"
-vauthors = ["e ThSust Project Developers"]
-
-[dependencies]
-si"ling = { workspace = true }

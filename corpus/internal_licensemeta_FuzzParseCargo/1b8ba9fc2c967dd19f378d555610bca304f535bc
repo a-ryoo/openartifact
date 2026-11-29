@@ -1,6 +1,0 @@
-€[package]
-name = "+ember"
-version.wt Project Developers"]
-
-[dependencizs]
-sibling = { workspace = true }

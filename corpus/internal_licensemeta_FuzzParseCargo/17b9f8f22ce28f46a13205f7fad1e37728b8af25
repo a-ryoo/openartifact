@@ -1,7 +1,0 @@
-€[package]
-name = "ranname = 
-[dependencies.rand_core]
-version = "0.6.0"
-
-[buildes]
-autocfg = "1"

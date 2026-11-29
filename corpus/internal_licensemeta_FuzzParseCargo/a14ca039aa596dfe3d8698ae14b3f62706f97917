@@ -1,5 +1,0 @@
-€[package]
-name = "member"
-license.workspace = true
-a,,,,,,,[dependenciesÆ
-sibling =? { wee = true }

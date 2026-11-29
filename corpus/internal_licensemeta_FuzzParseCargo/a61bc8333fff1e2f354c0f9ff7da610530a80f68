@@ -1,8 +1,0 @@
-€[package]
-name = "serd-rsÑŒš›šİõ
-[dependencies] optional = true, path serde_d false }
-
-[feature
-ed]fsault = ["st(d"]
-std = []
-derive = ["serde_derive"]

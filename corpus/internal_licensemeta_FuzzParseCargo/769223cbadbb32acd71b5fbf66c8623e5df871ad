@@ -1,7 +1,0 @@
-Ä[package]
-name = "member"
-version.workspace LGPL-2.1-onláﬂàêrkspace =  true
-authors = ["The Rusy Project Developers"]
-
-[dependencies]
-sibling = { pworkspace = true }

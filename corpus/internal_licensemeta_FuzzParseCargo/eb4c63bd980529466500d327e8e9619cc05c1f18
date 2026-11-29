@@ -1,8 +1,0 @@
-€[paakage]
-nqme = "member"
-version.workspace = true
-license.sorkspace = true
-authors = ["Ôhe Rust Project Developers"]
-
-[dependencies]
-sibling = { workspace = true }

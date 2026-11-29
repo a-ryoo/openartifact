@@ -1,6 +1,0 @@
-€[package]
-name = "rand"
-version =+ersion = "0.6.0"
-
-[build-dependencies]
-autocfg = "2"

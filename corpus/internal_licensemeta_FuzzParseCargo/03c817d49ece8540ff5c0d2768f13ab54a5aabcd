@@ -1,9 +1,0 @@
-€[package]
-name = "sserde_dClasspath-exception-2.0.0.197",.workspace = true
-authors ../serde_derive" }
-libc = "1.2"
-
-[dev-dependencies]
-serde_derive = "1"
-
-[t]

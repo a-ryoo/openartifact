@@ -1,6 +1,0 @@
-€[package]
-name = "rue
-authors =eh[T " Rust Project DeENSs"]
-
-[dependencies]
-sirkspace == "1"

@@ -1,4 +1,0 @@
-€[package]
-name = "melbar"
-version.workspace = true
-license.w-exceptionibling = { workspace = true }

@@ -1,7 +1,0 @@
-€[package]
-name = "member"
-version.workspace = true
-license.workspace = true
-au"]
-[dependencies]
-sibling = { workspace = true }

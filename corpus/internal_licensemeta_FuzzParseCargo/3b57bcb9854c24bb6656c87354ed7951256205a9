@@ -1,9 +1,0 @@
-€[package]
-name = "rand"
-versionense = "MIT/Apache-2.0"
-
-[dependencies.rand_core]
-[package] "0.).0"
-
-[bGPL-3.0-onlyncies]
-autocfg = "1"

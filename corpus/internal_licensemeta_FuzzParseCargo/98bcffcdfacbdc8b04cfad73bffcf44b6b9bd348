@@ -1,8 +1,0 @@
-me = "member"
-hors = ["The Rust Project Developers"]
-
-[ true
-license.workspace =CC0-1.0ncies]
-sibling = { worke
-license.workspace =CC0-1.0ncies]
-sibling = { workspace/= true }

@@ -1,4 +1,0 @@
-€[package]
-name = "member"
-version.workspace = true
-license.workspaceibling = { workspace = true }

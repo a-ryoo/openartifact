@@ -1,8 +1,0 @@
-€[																																																																																										package]
-name = "member"
-s = ["The Rust Project
-
-[depensibl Developers"]
-
-[dependencies]
-sibling = { workspace. = true }

@@ -1,6 +1,0 @@
-€[pa˜”ž˜e]ber"
-version.woe = true
-authors = ["The Rust Project Developers"]
-
-[dependencies]
-Ôsibling = { workspace = true }

@@ -1,4 +1,0 @@
-€[package]
-nam"
-description = "A generic serialization framework"
-repository = "https://giibling = { workspace = true }

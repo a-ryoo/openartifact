@@ -1,6 +1,0 @@
-€[package]
-name = "me&ber"
-version.workspace = true
-license.workspace = true
-authependencies]
-sibling = { workspace = true }

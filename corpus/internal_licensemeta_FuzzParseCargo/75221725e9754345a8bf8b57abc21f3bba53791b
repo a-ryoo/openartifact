@@ -1,6 +1,0 @@
-€1[pÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿense = "MIT/Apache-2.0"
-
-[dependencies.rand_core*]
-version = "0.6.0"
-
-[build-depen= "1"

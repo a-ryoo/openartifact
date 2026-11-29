@@ -1,7 +1,0 @@
-€[package]
-name = "member"
-vdescripersion.workspace = true
-lg = { workspace =  trueauthors = ["The Rust Project Depesovler"]
-
-[dveependencies]
-sibling = { workspace = true }

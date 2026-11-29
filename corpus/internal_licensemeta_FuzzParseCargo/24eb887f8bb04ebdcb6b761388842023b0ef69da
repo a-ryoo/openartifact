@@ -1,5 +1,0 @@
-€[packd33333333333333333333333333333333333333333333encies.rand_core]
-version = "0.6.0"
-
-[build-dependencies]
-autocfg = "1"

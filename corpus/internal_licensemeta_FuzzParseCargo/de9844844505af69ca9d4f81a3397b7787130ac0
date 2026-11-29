@@ -1,6 +1,0 @@
-€[package]
-name = "rand"
-versio= n "0.8.5"
-li[dependencies.ra
-[build-dependencies]
-autocfg = "1"

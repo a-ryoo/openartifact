@@ -1,6 +1,0 @@
-€[packaee]
-repo ~= "rand"
-ver"
-
-[build-dependencies]
-autocfg = "1"

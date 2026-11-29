@@ -1,8 +1,0 @@
-€[package]
-name = "member"
-version.workspace =t rue
-license.workspace =helm true
-authors = ["The Sust Project Develope"""rs"]
-
-[dependencies]
-si"ling =Classpath[target.'cfg(unix)'.dependencies] }

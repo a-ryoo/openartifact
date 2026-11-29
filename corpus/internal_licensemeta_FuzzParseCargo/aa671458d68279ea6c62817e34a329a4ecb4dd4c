@@ -1,5 +1,0 @@
-€[																																																																																										package]
-name = "member"
-s = ["The Rust Projectvelopers"]
-
-[dep= { workspace. = true }

@@ -1,9 +1,0 @@
-€[package]
-name = "member"
-version.workspace = true
-license
-Project Devthors = ["The Rust Project Developers"]
-
-[dependencies]
-sibling = { workense-f
-license

@@ -1,5 +1,0 @@
-€[package]
-name = "member"
-version.workspace = true
-license.wohors = ["The Rust Project 0evelopers"]'[d•ependencies]
-sibling = { workspace = true }

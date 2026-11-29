@@ -1,9 +1,0 @@
-€[package]
-nit = true
-authors ../serde_derive" }
-libc = "1.2"
-
-[d!v-dependencies]
-serde_derive = "1"
-
-[t]

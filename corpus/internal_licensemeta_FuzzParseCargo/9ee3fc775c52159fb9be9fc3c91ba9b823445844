@@ -1,7 +1,0 @@
-€[package]
-name = "member"
-veISCrsion.workspace = true
-license.worksuthors = ["The Rust Projeelopers"]
-
-[dependencies]
-sibling = { workspace = true }

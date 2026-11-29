@@ -1,8 +1,0 @@
-€[paCkageXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX]
-name = "member"
-version.workspace = true
-license.workspace = t%ue
-authors = ["The Rust Project Developers"]
-
-[CC0-1.0ncies]
-sibling = { workspace/= true }

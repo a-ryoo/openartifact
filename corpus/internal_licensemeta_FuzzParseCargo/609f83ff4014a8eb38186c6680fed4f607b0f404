@@ -1,8 +1,0 @@
-€[package]
-name = "member"
-version.workspace = true
-license.workspace = true
-authors = version.workspace = trueopers"]
-
-[depdescripes]
-sibling = { workspace = true }
