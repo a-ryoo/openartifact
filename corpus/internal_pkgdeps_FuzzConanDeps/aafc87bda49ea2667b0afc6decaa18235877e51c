@@ -1,8 +1,0 @@
-€class P(ConanFile):
-    nam= 
-e"p "    requires = ØÝ…“–ÐÖ.3.1", "boost/[>=1.80 <2]")
-    build_requires = "meson/1uires]
-   python_require_requires = "meson/1uires]
-   python_requires = "base/1.0@user/channel"
-|||||||||||||||°||||||||||s = "base/1.0@user/channel"
-|||||||||||||||°|||||||||||||||||||||||||||||

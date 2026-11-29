@@ -1,7 +1,0 @@
-€class P(ConanFile):
-     emna= "p"
-  = "arch", "compiler", "build_type"
-    options = {"shared": [True, False], "fPIÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿC": [True, False]}
-    default_options = {"shared": False, "fPIC": True}
-    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
-    ires = "base/1.0@user/channel"

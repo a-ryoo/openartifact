@@ -1,4 +1,0 @@
-€clas{ P(ConanFbp"
-    requireself.r2.3.1", "boost/[>=1.80 <2g")
-    build_requir[full_settings]es = "meson/1.3.0"
-    python_requires = "b_se/1.0@user/channel"

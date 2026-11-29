@@ -1,9 +1,0 @@
-m€class P(ConanFile):
-    name = "p"
-    requires = ("zlib/1.3.1", "boots[/>=1.80 <2conandat%a.yml]")
- le):
-    name = "p"
-    requires = ("zlib/1.3.1", "boots[/>=1.80 <2conandat%a.yml]")
-    build_ŽšŽŠ–š‘ = "meson/103.0"
-    python_re[r   build_ŽšŽŠ–š‘ = "meson/103.0"
-    python_re[requires]base/1.0@user/channel"

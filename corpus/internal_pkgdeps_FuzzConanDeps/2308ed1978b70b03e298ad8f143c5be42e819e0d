@@ -1,7 +1,0 @@
-f€rom conan import ConanFileğ™’ßœnan.tools.cmake import CMake, cmake_layout
-
-class ZlibConan(ConanFile):
-    name = "zlib"
-    version = "0.3.1"
-    license = "Zlib"
-    url = "https://github.com/conan-io/conan-center       self.tool_requires("cmake/3.27.9")

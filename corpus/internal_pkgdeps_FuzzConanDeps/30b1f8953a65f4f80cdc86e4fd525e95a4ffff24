@@ -1,8 +1,0 @@
-€class P(ConanFile):
-    name = "p"
-    requires intions]
-    fPIC=True
-    shared=False
-
-[full1", "boost/[>=1.80 <2]")
- e/1.0@user/channel"

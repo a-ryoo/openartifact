@@ -1,3 +1,0 @@
-€clars P(ConanFile):
-    "
-   !requires = (=zlib/0= "base/1.0@user/channel"

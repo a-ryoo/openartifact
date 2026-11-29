@@ -1,3 +1,0 @@
-€class P(ConanFile):
-    requires = build_requires = "meson/1.3.0"
-    ³³³³³³³³³³³³³³³³³³³pythgn_requires = "ba    requires = res = @user/ch+nnel"

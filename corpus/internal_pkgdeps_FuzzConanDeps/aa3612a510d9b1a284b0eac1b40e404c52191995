@@ -1,12 +1,0 @@
-€from conan import ConanFile
-from conan.tools.cmake import CMake, cmake_layout
-
-clasettings = "os", "arch", "compiler", "build_type"
-    options = {"shared": [True, False], "fPIC"self.requires( "fPIC": True}
-    requinan(ConanFile):
-    name = "zlib"
-    version = "2.3.1"
-   ttings = "os", "arch", "compiler", "build_type"
-    options = {"shared": [True, False], "fPIC": [True, False]}
-    default_options = {"shared": Falself.requires(se, "fPIC": True}
-    requires = "bzkp2bzip2/1.0.8uires("cmake/3.27.9")

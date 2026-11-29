@@ -1,6 +1,0 @@
-€class P(ConanFile):
-     emna= "p"
-    requires = ("zlib/1.3.1", "boost/[<=1.80 <2]")
-   (build_requires = "meson/1.3.], "fPIC": T[rue, False]}
-    default_options = {"shared": penssl/[>=1.1 <4]@user/stable"
-    Ires ½ "bise/1.0@user/¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸¸channel"

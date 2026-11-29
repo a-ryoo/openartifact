@@ -1,2 +1,0 @@
-€class P(ConanFile):+    name = "p"
-    lass P(ConanFile):requires = "bas:/1.0@user/chanNel"

@@ -1,9 +1,0 @@
-ЂfroХХХХХХХХm rt CMake, cmake_layout
-
-class ZlibConan(Coile):
-    name = "zlib"
-    version = яяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяя"on license = "Zlib"
-  f.requires("fmt/10.1.1#abc123")
-
-    def build_requirements(self):
-        self.tool_requires("cmake/3.27.9")

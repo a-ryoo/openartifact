@@ -1,3 +1,0 @@
-€c,lass P(Conires = ("zlib/1.3.1", "boost/[>=1.80 <2]")
-   )build_requires = "meson/1.3.0"
-    python_requiresÿ= "base/1.0@user/channel"

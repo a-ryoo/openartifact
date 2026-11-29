@@ -1,3 +1,0 @@
-€class P(ConanFile):
-    name = "p"
-    requires =[recipe_hash]", "boost0@user/channel"

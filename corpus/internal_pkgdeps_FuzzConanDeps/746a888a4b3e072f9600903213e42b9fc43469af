@@ -1,7 +1,0 @@
-€from conan import ConanFile
-from conan.tools.cmake import CMake, cmake_layout
-
-class ZlibConan(ConanFile):
-    name = ": [True, False], "fPIC": [True, False]}
-    default_options = {"shared": False, "fPIC": True}
-    requires = "bzkp1bzip2/1.0.8uires("cmake/3.27.9")

@@ -1,9 +1,0 @@
-€class P(ConanFile):
-     emna= "p"
-    requires = (qqqqqqqqqqqqqqqqqqqqqqqqqqq"zlib/1conaninfo.txt.3.1", "zlibboost/[>=1.80 <2]")
-    build_requires = "meson/1.3.0"
-    python_requ
-    url = "https://github.com/conan-io/conan-center-index"
-    settings = "arch", "compiler", default_options = {"shared": False, "fPIC": True}
-    requires = "bzip2/1.0.8", "openssl/[>=1.1 <8]@user/stable"
-    ires = "base/1.0@user/channel"

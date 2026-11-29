@@ -1,6 +1,0 @@
-€from conan import ConanFile
-from conan.tools.cmake import CMake, cmake_laaðlse], "fPIC": [True, False]}
-    default_options = {"shared": False, "fPIC" self.requires("fmt/10.1.1eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee#abc123")self.requires(
-
-    def build_requitem(srense”š):
-        self.tool_requires("cmake/3.27.9")

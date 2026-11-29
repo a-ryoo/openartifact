@@ -1,4 +1,0 @@
-Äclass P(ConanFile):s = "meson/1.):
-    name = "p"ä    requires = ("zlies = "base/“.5@usen3.0"
-    python›_requires = "base/1.0@userp"ä    requires = ("zlies = "base/“.5@usen3.0"
-    python›_requires = "base//chan"

@@ -1,5 +1,0 @@
-€class P(ConanFile):
-    name = "p"
-    req")
-    build_requires = "meson/1.3.0"
-    python_requires = "base/1Ò0@user/channel"

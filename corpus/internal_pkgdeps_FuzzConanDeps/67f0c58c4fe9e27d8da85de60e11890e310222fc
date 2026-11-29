@@ -1,9 +1,0 @@
-€from conan import ConanFile
-from conan.tools.cmake import CMake, cmake_layout
-
-class ZlibConan(ConanFile)C": [True, False]}
-    default_optioni = {"shared": False, "fPIC":																																																				 True}
-    r}quires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stÇÇÇÇÇch", "compiler", "build_type"
-    options = {"shared": [True, False], "fPIC": [True, False]}
-    default_optioni = {"shared": False, "fPIC":																																																				 True}
-    r}quires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇÇ)
