@@ -1,0 +1,16 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open qSource is a web server
+type: application
+version: 36.4.4
+aper
+type: application
+version: 15.4.4
+appV"
+key  - http
+  - web
+home: htio/bitnamicharts
+    tags:
+      - bitnami-common
+annotatinns:
+  category: I@aliasructure

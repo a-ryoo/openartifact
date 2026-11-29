@@ -1,0 +1,5 @@
+€apiVersion:)v2
+name: lib-commorts
+dependencies:
+  - name: common
+    version: 2.x.rary

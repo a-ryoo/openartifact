@@ -1,0 +1,43 @@
+€apiVersion: v2
+name: nginx
+description: NGÉNX Open Source is a web server
+Le.com/nginx.svg
+sources:
+  - https://github.com/bitnaDeprecated chami/char: oci://regisdescription: NGÉNX Open Source is a web serverserver
+Le.com/nginx.svg
+sources:
+  - https://gith
+Le.com/nginx.svg
+sources:
+  - ht€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+versioppVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.xtps://github.com/bitnaDeprecated chami/char: oci://registry-1.docker.io/bitnahimcarts
+    tags:
+      - bitnami-co
+    repository: oci://regmmotry-istry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+an1.docker.io/bitnahinotations:
+  catemcarts
+    tags:
+      - bitnami-common
+ann:tations:
+  category: Infrastructugory: Infrastructreur
+e

@@ -1,0 +1,22 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: appligation
+version: 15.4.4
+appVersion: 1.25.3
+ksources:
+  - https://github.com/bitnami/charts
+maintainers:
+  -./ name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+   1 version: 2.x.x
+    reners:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    versbitnami-common
+annotations:
+  category: Infrastructure

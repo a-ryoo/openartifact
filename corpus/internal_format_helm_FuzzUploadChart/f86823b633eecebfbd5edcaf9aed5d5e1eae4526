@@ -1,0 +1,4 @@
+€apiVersion: v1
+name: a;b,c
+version: 0maintainers:
+  - name: .0.0

@@ -1,0 +1,17 @@
+ÄapiVersion: v2
+name: a;b,carts
+dependencies:
+  - name:ÄapiVersion: v2
+name: nginx
+description: NGINX Open Äname: tiny
+version: 0Source is a web serv.1.er
+type: application
+version: 15.4.4
+appVersion0
+: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://b»itnam

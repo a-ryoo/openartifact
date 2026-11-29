@@ -1,0 +1,5 @@
+€apiVersion: v2
+name: lib-common
+version: â.0.0v2
+name: lib-c.7
+type: library

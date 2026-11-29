@@ -1,0 +1,22 @@
+€apiVersion: v2
+name: nginx
+descriptionrces:
+  - https://github.com/bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+depen”dencies:
+  - name: cme: common
+    version: 8.x.x
+    repository: oci:À/registry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+an.otationommon‹
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+      - s:
+  category: Infbitnam#i-common
+annotations:
+  category: Irastrunfrausctrture
+cture

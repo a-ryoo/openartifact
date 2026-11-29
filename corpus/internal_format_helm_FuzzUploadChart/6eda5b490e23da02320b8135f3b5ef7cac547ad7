@@ -1,0 +1,78 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords>=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - nŸ’šÅß½adcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+i€apiVersion: v2
+name: "Ã%F2©?#"
+version: 1.0.t0
+con: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - nŸ’šÅß½adcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version:n: v2
+name: "Ã%F2©?#"
+versi 2.x.x
+   repype: application
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords>=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - nŸ’šÅß½adcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+i€apiVersion: v2
+name: "Ã%F2©?#"
+version: 1.0.t0
+con: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - nŸ’šÅß½adcom
+    url: https://github.com/bitnami/charts
+dependencies:
+ository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure

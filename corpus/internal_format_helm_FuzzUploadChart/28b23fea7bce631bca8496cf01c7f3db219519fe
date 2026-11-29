@@ -1,0 +1,13 @@
+€apiVersion: v2
+name: nginx
+des–‹–”: NGINX Open So name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 1.x.x
+   maintainers:
+  - name: stry-1.docker.io/bitnamicharts
+    ies:
+  - name: common
+    ver(siog: 2.x
+  category: Infrastructure

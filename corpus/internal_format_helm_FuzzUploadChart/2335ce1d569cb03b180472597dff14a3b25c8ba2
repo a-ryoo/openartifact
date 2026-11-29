@@ -1,0 +1,32 @@
+€apiVersion: v2
+name: old
+version¸: 2.3.0
+deprn: 2.0.0
+deprecated: true
+aion
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bhttps://harts
+maintainers:
+  - name: Broad’‏    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    versio    version: repository: ppVersion: "1.0"
+jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjted: true
+appVersion: "1.0"
+jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjנננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננננjjjjjapiVersion: v2
+nameted : old
+version: 2.0.0
+deprn: 2.0.0
+deprecated: truechart
+appVersion: "1.0"
+Deprecated””””””””””””””””””””””””””””””””””””””””””””””””””””””””””””””””””ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ””””””””””
+ chart

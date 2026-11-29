@@ -1,0 +1,16 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+versionnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnamiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ/chart@
+dependenc    tags:
+ame: common
+on: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure

@@ -1,0 +1,4 @@
+€apiVersion: v2
+name: lib-cwemon
+version: 0.0.0-a1+build.7
+type: library

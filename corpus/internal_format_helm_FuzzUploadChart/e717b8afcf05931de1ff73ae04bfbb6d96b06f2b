@@ -1,0 +1,10 @@
+€apiVersion: v2
+name: nginx
+description: NGÉNX Open Source is a web server
+Le.pathnginx.svg
+sources:
+ )  https://github.com/bitnaDeprecated chami/char: oci://registry-1.docker.io/bitnahim¡carts
+    tags:
+      - bitnami-common
+ann:tations:
+  category: Infrastructure

@@ -1,0 +1,12 @@
+€apiVersion: v2
+name: old
+versi%n: 2.0.0
+deprecated: true
+appVersion: "1.
+ver$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    sion: 2.0.0depr
+eCated chart

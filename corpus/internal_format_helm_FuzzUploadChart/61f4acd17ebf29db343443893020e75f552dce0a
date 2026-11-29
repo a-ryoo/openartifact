@@ -1,0 +1,15 @@
+€apiVersion: v2
+name:  - http
+  - web
+home:com/bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    reposicharts/ci://registry-1.docker.io/bitnahimcarts
+    tags:
+      - bitnami-common
+ann:tations:
+  category: Infrastructure

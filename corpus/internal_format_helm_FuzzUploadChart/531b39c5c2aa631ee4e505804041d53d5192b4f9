@@ -1,0 +1,9 @@
+€api¦¦¦¦¦¦¦¦¦¦¦¦generated: ¦¦¦¦¦¦¦¦¦Version: ¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¥¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦]¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦Version: v1
+nLL]LLLLLLLLLLLLLLLLLLLame: a;b,c
+version: 0.0.0€apiVersion: v0
+name: old
+version: 2.0.0
+deprecated: true
+app
+Version: "1.0"
+description: Deprecated chart

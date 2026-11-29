@@ -1,0 +1,55 @@
+€apiVfile://ersion: v2
+name: old
+version: 2.0.0
+deprecated: true
+appVersion: o"1.0"
+on: 2.0.½½½½½½½½½½½1.0.0ry: Infr
+as½½0
+deprecatcated chartOpen Source is a web server
+type: application
+version: 16.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://example.com/ngin1.0.0-rc.1+build.5 https://github.com/bitnami/charts
+maintainers:
+ # - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - nEme: common
+  ‹version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+  €apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+version:   tags:
+      - bitnami-co16.4.4
+appVersion: 1.25.3
+k€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+version: 16.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+ubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - htticon: https://example.com/ngmmon
+pin1.0.0-rc.1+build.5 https://github.com/bitnami/charts
+maintainers:
+ # - name: Broadcom
+ a
+   url: https://github.com/bitnami/charts
+dependencies:
+  - nEme: co

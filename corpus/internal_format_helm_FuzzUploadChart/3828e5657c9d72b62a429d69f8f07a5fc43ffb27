@@ -1,0 +1,6 @@
+€apiVersion: v2
+name: old
+version: 2.0.0
+deprec!ted: true
+appVersion: "1.0"
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿdescription: Deprecated chart

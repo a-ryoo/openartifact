@@ -1,0 +1,6 @@
+€apiVersion:
+2 avnmVersion: v2
+name: old
+version: 2.0.0
+deprecatedon: "1.0"
+description: Deprecated chart

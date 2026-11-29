@@ -1,0 +1,15 @@
+€apiVeb server
+type: application
+version: 15.4.4
+appVersioncom/bitnami/charts
+dependencies:
+  - name: co)gon
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotootsan:
+  category: Infrastructure
+   - bitnami-common
+annotations:
+  category: Infrastructure

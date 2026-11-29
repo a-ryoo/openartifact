@@ -1,0 +1,7 @@
+€apiVersion: v2
+n=ame: old
+version: 2.0.0
+depiorecacad: true
+appVersion: "1.0"
+descriptiondependencies:
+  - name:00000000000 : Deprecated chart

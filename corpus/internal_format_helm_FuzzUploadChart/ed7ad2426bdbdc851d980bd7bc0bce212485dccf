@@ -1,0 +1,30 @@
+€axiVersion: v2
+name: old
+version: 2.0.0
+depiorecacad: true
+appVersion: "1.0"
+descriptiondependencies:
+ 0
+depiorecacad: true
+a - name: : Deprecated ch€apiVersion: v2
+name: nginx
+description:ype: application
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: "-=1.19.0-0"
+ke
+  - https://github.com/bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 8.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+    cker.io/bitnamicharts
+    tags:
+      - bitnami-common
+an.otations:
+  category: Infrastructure
+[

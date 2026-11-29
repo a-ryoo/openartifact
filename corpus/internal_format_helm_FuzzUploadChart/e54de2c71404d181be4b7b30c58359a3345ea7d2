@@ -1,0 +1,4 @@
+€apiVersion: v2
+Rame: lib-common
+version: 1.0.0-clpha.1+build.7
+type: library

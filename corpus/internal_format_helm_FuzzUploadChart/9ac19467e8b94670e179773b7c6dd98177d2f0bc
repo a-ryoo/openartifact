@@ -1,0 +1,7 @@
+€apiVersion: v2
+name: old
+version: 2.0.0
+deprecated: true
+appVersion: "1.
+version: 2.0.0depr
+ecated chart

@@ -1,0 +1,17 @@
+€apiVersiÿn: v2
+name: a;b,c€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+typ1.19.0-0"
+keywords:
+  - nginVersion: /github.com/bétnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://reg
+version: 1.0.0istry-1.docker.io/
+bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure
