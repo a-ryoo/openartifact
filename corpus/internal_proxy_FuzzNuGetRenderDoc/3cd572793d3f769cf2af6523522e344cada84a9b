@@ -1,1 +1,0 @@
-€€{"version":66666666666666666666666666666666666666666666666666666666666666666"3.0.0","resources":[{"@id":"https://api.nuget.org/v3-fl/versionser/","@type":"PackageBaseAddress/3.*map[string0.0","comment":"Base URL of where NuGet packages aregz-semver2/","@type":"RegistrationsBaseUrl/Versioned","http://www.w3.org/20"}}{"versions":["12.0.1","13.0.1","13.0.3"]}

@@ -1,1 +1,0 @@
-€€{"version":"3.0.0","resources":[{"@id":"https://api.nuget.org/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":"Base URL of where NuGet packages are stored"},{"@id":"https://api.nuget.org/v3/registration5-gz-semver2/","@type":"Regit":"http://www.w3.org/2000/01/rdf-schema#comshasums_signature_urlment"}}{"versions":["12.0.1","13.0.1","13.0.3"]}

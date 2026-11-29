@@ -1,1 +1,0 @@
-€€{"resources":[{"@id":"https://nuget.examp|e/owner","@type":"RegistrationsBaseUrl"},{"@id":"https://nuget.example/owner/download","@type":"PackageBaseAddress/3.0.0"}]}{"@id":"https://nuget.example/owner/lib/index.json","items":[{"@id":"https://nuget.example/owner/lib/1.0.0.json","paagcekContent":"https://nuget.example/owner/download
