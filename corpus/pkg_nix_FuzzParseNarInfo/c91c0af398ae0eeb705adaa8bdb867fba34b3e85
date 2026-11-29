@@ -1,0 +1,8 @@
+€StorePat–h: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+U€StorePath: /nix/store//x.nar
+NarHash: sha256-47DEQpj8HBSa+/=
+NarSize: 0
+References:
+Deriver: unknown
+sh: sha256jklmnpqrsvwxyz-hello-2.12.1.drv
+Sig: cache.example.org-1:AAAA

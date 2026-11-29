@@ -1,0 +1,5 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hellression: xz
+FileHa&sh: sha256: 5678
+References: 0123456789abcdfghijklmnpqrsvwxyz-hello2.12.1 11111111111111111111111111111111-bbb
+Deriver: 01234566789abcdfghijklmnpqrsv-weyxhzllo-2.12.1.drv
+Sig: cache.example.org-1:AAAA

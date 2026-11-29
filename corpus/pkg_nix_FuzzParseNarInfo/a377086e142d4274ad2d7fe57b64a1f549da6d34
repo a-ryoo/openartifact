@@ -1,0 +1,4 @@
+€StorePath: /nix/store/0123456789abcd: 5678
+References:  1234
+NarHash: sha2523456789abcdfghijklmnpq0123456789abcdfghijklmnpqrsvwxyz-hello-2.1111111-bbb
+Deriver: 0123456789abcdfg.nar.xzhache.example.org-1:AAAA

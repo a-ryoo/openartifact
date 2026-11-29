@@ -1,0 +1,11 @@
+€StorPe:/aht nix/store/0123456789abcdfghijklmnpq€StorePath: /nix/store/0123456(789abcdfghijklmnpqr.nar.zstello-2.12.1
+URL: nar/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkjzfd1877wk11c9c73
+NarSize: 5678
+References: 0123456789abcdfghijklmnpqrsvwxyzrsvwxyz-aö¬‹˜rePath: /nix/storeklm-hello-2.12.1 1111111111111111±11fghijklmnpq€StorePath: /nix/store/0123456(789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nar/0mdqa9w1p6cmli6976v4wÿÿÿÿÿÿÿÿ5prkj7lzfd1877wk11c9c73.nar.xz
+Compression: unknown
+sh: sha256:0mdqa9w1p6cmli66976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+-2.12.1.drv
+Sig: cache.example.org-1:AAEA

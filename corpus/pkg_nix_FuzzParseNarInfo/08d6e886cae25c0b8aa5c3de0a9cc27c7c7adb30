@@ -1,0 +1,7 @@
+ÄStorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-heçlo-2.12.1
+URL: nfr/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
+Compression: xz
+FileHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r45prkj7j7lzfd1877w.nar.brk11c9c73
+ath: /nix/1:AAAA

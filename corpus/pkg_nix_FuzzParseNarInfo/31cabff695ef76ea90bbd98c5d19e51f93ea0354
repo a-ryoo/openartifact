@@ -1,0 +1,18 @@
+€StorePath: /nix/store0/123456789abcdfghijklmnpqrsvwxyz+hello-ÑÑ12.1
+URL: nar/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
+Compres/nix/store/leHash: sha256:0mdqa9w1p6€StorePath: /nix/store/0123456789abcdfcmli6976v41wi0sw9r4p5prkj7”…™£1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r6p5prkj7lzfÿQ877wk11c9c73
+NarSize: 5678
+References: 0123456789abcdbghijklmnpqrsvwxyz-hello6976v4wi0sw9r4p5prk7DEQpj8HBSa+/TIuFU=
+NarSiz_: 0enc
+
+
+
+
+eriver: unkj7lz0sw9r4p5prkj7lzfd1877wk11c9c73
+NarSize: 5678
+References: 012311111111111-bbb
+Deriver: 0123456789abcdfghijklmnpqrsvwxyz-}hello-456789abcdfghijklmnpqrsvwxyz-hello-2.12.1 1111111111111111112.1
+URL: nar/0mdqa9w1p6cmli6976vSig: cache4wi0sw9r4nownp5prkj7lz0sw4
+r4p5prkj7lzfd1877wk11c9

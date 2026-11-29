@@ -1,0 +1,36 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-a
+StorePath: /nix/stor0e/0/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
+Compression: xz
+FileHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+NarSize: 5678
+References: 0123456789abcdfghi.nar.xzjklmnpqrsvwxyz-hello-2.12.1 11111111217283$9abcdfghijklmn€StorePath: /nix/store/0256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+NarSize: 5678
+References: 0123456789abcdfghi.nar.xzjklmnpqrsvwxyz-hello-2.12.1 11111111217283$9abcdfghijklmn€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nfr/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
+Compression: xz
+FileHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+NarSize: 5678
+Referon: xz
+FileHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+NarSize: 5678
+References: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1 11111111111111111111111111111111-bbb11111111111111ences: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1 11111111111111111111111111111111-bbb111111111111111111111'111-bbb
+Deriver: 0123456789amdqa9w1p6cmli6976v4wi0sw9123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nfr/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
+Compression: xz
+FileHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+NarSize: 5678
+Referon: xz
+FileHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+NarSize: 5678
+References: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1 11111111111111111111111111111111-bbb11111111111111ences: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1 11111111111111111111111111111111-bbb111111111111111111111'111-bbb
+Deriver: 0123456789amdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c7123456789abcdfghi.nar.xzjklmnpqrsvwxyz-a

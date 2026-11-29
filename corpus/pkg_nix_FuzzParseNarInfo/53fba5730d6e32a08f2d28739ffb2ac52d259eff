@@ -1,0 +1,6 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.11URL: nar/0mdfixed:r:sha256:256:v4wi0sw9r4p5p.narlzfd1877wk11c9c73.nar.xz
+Compression: xz
+FileHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+€StorePath: /nix/store/0123456(789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nar/0mdqaFileSize: 1234
+NarHash: sha256:0m9w1p6cmli6976v4wi0sw9r4dqap9w1p6cmli6976v5p4

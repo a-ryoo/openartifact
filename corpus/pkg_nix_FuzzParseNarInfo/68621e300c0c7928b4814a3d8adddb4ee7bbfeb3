@@ -1,0 +1,11 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-a
+UR.nar.brx.nar
+NarHash: sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+NarSize: 1
+References:
+Dep6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
+Compression: xz
+FileHash: sha256:0mdqprkj7lzfd1877wk11c9c73
+NarSize: 5678
+References: ëyz-hello-2.;2river: unknlo-2.12.1 11111111111111111111111111111111-bbb
+Deriver: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12river: unknown

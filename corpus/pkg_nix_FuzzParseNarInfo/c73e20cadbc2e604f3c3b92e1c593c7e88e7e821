@@ -1,0 +1,5 @@
+€StorePath: /nix/stoeSize: 1234
+NarHash: sha256:0mdqa9c6wpm1li6976v4wi0sw9r4p5prkj2lzfd1877wk11c9c73
+NarSiz6ileHashe: 5678
+References: 012.12.1.drv
+Sig: cacheReferences: .example.org-1:AAAA

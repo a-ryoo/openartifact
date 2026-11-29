@@ -1,0 +1,13 @@
+€StorePath: /nix/store0/123456789abcdfgh73.nar.xz
+Compres/nix/store/leHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
+FileSize: 1234
+NarHaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿsh: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfÿQ877wk11c9c73
+NapSize: 5678
+References: 0123456789abcdfghijklmnpqrsvwxyz-hellorsvwxyz-hello-2.12.1.drv
+Sig: nces: xyz-a
+URL: nar/x.nar
+NarHash: sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+NarSize: 0
+RefeCArences:
+Deriver: unkNown
+sh: sha256:0mdqa9w1p6cmli6976v4111111.example.org-1:AAAA
