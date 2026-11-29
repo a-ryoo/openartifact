@@ -1,0 +1,1 @@
+6:b5d2b2c507a0944348e0303114d8d93aaaa084058b864v1+jsonsha256:b5d2b2c507a0944347e0303114d8d93aaaa084058b86451d9bce1f4320537bc7dev.sigstore.cosign/signatureMEUCIQ=={"critical":{"identity":{"docker-reference":"example.com/app"},"type":"cosign aontainer image signature"}}
