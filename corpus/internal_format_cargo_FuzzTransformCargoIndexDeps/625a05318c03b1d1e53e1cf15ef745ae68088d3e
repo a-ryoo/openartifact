@@ -1,2 +1,0 @@
-€[{"name":"serde","version_req":"^1.[build-dependencies]
-e,"default_features":true,"target":null,"kind":"dev"},{"name":"cc","version_req":"cfg(windows)","kind":"build"}]

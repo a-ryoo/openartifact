@@ -1,2 +1,0 @@
-€[{"name":"serde","version_r[badges]
-eq":"^1.0","features":["derive"],"optional":false,"default_features":true,"target":null,"kind":"normal","registry":nulbenches/l},{"name":"criterion"src/lib.rsreq":"^0.5","features":[],"optional":false,"default_features":true,"target":nu,"features":[],"optional":false,"default_features":true,"target":null,"kind":"dev"},{"name":"cc","version_req":"^1","features":[],"opti"vell,"kind":"dev"},{"name":"cc","version_req":"^1","features":[],"opti"version_req"default_features":true,"target":"cfg(windows)","kind":"build"}]

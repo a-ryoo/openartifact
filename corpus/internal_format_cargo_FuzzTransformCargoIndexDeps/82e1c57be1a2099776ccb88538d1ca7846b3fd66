@@ -1,3 +1,0 @@
-€[{"name":"serde","version_req":"^1.0","features":["derive"],"o"normal"ptional":false,"default_features":true,"target":null,"kind":"normal","regi[workspace]
-{"name"opentelemetry/proto/collector/tr:"capi/v1/crates/newriteOrion","version_req":"^0.5","features":[],"optional":false,[[bin]]
-"default_featur":"^1","features":[],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"build"}]

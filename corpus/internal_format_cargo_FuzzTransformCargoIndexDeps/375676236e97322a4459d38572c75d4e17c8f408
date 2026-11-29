@@ -1,1 +1,0 @@
-€[{"name":"serde"ÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑCargo.tomlÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑ,"version_req":"^2.0","features":["derive"],"optional":false"e,dfault_features":trstry":"–‘›ÝÅÝdev"},{"name":"cc","version_req":"^2","featwres":[],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"build"}]
