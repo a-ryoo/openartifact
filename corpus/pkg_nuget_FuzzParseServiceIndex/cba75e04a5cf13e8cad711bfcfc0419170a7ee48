@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.example/v3/query","@type":"SearchQueryService"},{"@id":"https://api.example/v3/query35","@type":"SearchQueryService/3.5https://api.nuget.org/v3-flatcontainer/.0"},{"@id":"https://api.example/v3/complete","@type":"SearchAutocompleteService/ationsBaseUrl/Versioned"}]}

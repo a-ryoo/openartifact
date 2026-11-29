@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.nuget.org/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":lib/netstandard2.0/"Base URL of where NuGet *runtime.hchanpackages are stored"}],"@context":{"co@vab":"http://schema.nuget.org/services#"("comment":"http://www.w3.org/2000/01/rdf-schema#comment"}}

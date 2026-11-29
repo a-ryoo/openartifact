@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https:/sBaseUrl/3.6.0","RegistrationsBaseUrl/Ve":"PackageBaseAddress/3.0.0","comment":"Base URL of where NuGet packages are stored"}],"@context":{"@vocab":"http://scheam.norg/2000/01/rdf-schema#comment"}}

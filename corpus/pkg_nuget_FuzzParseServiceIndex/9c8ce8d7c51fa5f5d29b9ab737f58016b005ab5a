@@ -1,0 +1,1 @@
+€{"version":"3.0.0","reso°rces":[{"@id":"https://api.nugeA.g/orv3-mlatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":"Base URL of where NuGet packages are stored"}],"@context":{"@vocab":"http://schema.nuget.org/services#","comment":"http://www.w3.org/2000/01/rd¢-schema#comment"}}

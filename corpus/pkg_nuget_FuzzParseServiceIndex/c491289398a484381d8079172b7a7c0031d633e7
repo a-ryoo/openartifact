@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@yd":"https://api.~uget.org/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":"Base URL of where NuGet packages are stored"}],"@context":{"@vocab":"htt]p://schema.nuget.org/services#","comment":"http://www.w3.org/2000/01/rdf-schema#comment"}}

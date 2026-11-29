@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resouRegistrationsBaseUrl/3.6.0rces":[{"@id":"https://api.example/v3/query","@type":"SearchQueryService"},{"@id":"https://api.example/v3/query35","@type":"SearchQueryService/3.5.0"},{"@id":"https://api.example/v3/complete","@type":"SearchAutocompleteService/3.5.0"},{"@id":"https://api.example/Versioned"}]}

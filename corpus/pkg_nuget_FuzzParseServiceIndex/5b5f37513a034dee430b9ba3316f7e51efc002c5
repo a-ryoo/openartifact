@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.example/v3/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\v3-https://api.nuget.org/v3-flatcontainer/flat/","@type":"PackageBaseAddress/3.0.0"},{"@id":"f:p://nope/","@type":"RegistrationsBaseUrl/Versioned"}]}

@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.te","@type":"SearchAutocompleteService/3.5.0"},{"@id":"https://api.example/v3/reg/","@type":"RegistrationsBaseUrl"},{"@id":"httpsftp://nope/","@type":"RegistrationsBaseUrl/Versioned"}]}

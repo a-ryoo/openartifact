@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.example/v3/query","@type":"SearchQueryService"},{"@id":"https://api.example/v3/query35","@type":"SearchQuerySerresources":[{"@id":"https://api.nuget.org/v3-flatcon00/01/rdf-schematainer/","@type":"PackageBaseAddress/3.0.0","comment":"BaUse URL of where NuGet pack","@type":"RegistrationsBaseUrl/Versioned"}]}

@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.example/v5onsBaseUrl/3.6.0","RegistratioÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄionsBaseUrl/3.6.0","RegistratioÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄnsBaseUrl/Versioned"]},{"@id":"https://api.example/v2-flat/","@type":"PackageBaseAddress/3.0.0"},{"@id":"ftp://nope/","@type":"RegistrationsBaseUrl/Versioned"}]}
