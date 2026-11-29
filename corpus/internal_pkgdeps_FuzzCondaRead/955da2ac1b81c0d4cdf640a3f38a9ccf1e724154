@@ -1,0 +1,1 @@
+€€‰"arch":"x86_64","builinfo/index.jsond":"py311h06a4308_0","build_number":0,bdepends":["python >=3.11,<3.12.0a0","numpy >=1.23.5,<2.0a0","libgcc-ng >=11.2.0","python_abi 3.11.* *_cp311"],"license":"BSD-3-Clause","license_family":"BSD","name":"pandas","platform":"linux","subdir":"linux-64","timestamp":1690000000000,"version":"2.0.3"}{"homs","conda_version":"23.7.2"}
