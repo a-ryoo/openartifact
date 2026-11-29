@@ -1,0 +1,1 @@
+nsoft.Json@13.0.3{"licenses":["MIT"],"dependencies":[{"name":"System.Memory","version":"4.5.5","purl":"pkg:nuget/System.Memory@4.5.5"}]}
