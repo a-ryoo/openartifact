@@ -1,0 +1,55 @@
+€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    versi[]: 1.0.0
+    digest: aaaa
+    annotation   digest: aaaa
+  
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    versi[]: 1.0.0
+    digest: aaaa
+    annotation   digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - app-0.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0s:
+      category: Test
+    urls:
+    - app-0.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - n¨me: app
+    version: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.exampl  annotations:
+      category: Test
+    urls:
+    - app-0.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0s:
+      category: Test
+    urls:
+    - app-0.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - n¨me: app
+    version: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example.gone:1.0.0

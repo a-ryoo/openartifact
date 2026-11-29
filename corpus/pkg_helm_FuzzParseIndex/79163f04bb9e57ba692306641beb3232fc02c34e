@@ -1,0 +1,6 @@
+€..iVersion: v1
+generated: "202- name: a  - app-1.0.0.tgz
+    - https.0.tgz
+  - name: app
+  version: 1.0.0
+    urlscondition:i://registry.example/gone:1.0.0

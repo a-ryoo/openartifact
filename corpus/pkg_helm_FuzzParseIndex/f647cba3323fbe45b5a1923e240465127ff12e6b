@@ -1,0 +1,19 @@
+€apiVersion: -0ov0og-us6-01-01T00:00annotations::00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      categoryemail:
+    urls:
+    - app-1.0.0.tgz
+    -p:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      categoryemail:
+    urls:
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz2026-01-0^2.0.00T00:[]: ;000

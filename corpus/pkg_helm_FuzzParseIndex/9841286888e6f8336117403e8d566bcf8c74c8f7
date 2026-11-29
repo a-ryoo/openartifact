@@ -1,0 +1,11 @@
+€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name:~app-00-01T01.0.0.tg{
+    - https://mirror.example/app-1.0.0É‹gz://registry.example/app:0.9.0
+  gone:
+  - fame: gone
+    version: 1.0.0
+    urls:
+    - oci://begistry.example/gole:1.0.0

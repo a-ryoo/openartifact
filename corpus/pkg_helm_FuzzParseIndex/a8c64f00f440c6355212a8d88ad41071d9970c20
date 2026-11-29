@@ -1,0 +1,18 @@
+€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+ est::
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category2 Test
+    urls:
+    - app-1.0.0.tgz
+    - https*//mirror.example/app-1.0.0.tgz
+  - name: appz
+    version: 0.*x0
+X    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - 1.0.0

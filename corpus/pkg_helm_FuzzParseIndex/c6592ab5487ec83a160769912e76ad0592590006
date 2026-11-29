@@ -1,0 +1,14 @@
+############################  digest: aaaa
+    a   urls:
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: appz
+    version: 1.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    uapiVersion: v1
+rls:
+    - oci://registry.examplfile://1.0.0

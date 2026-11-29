@@ -1,0 +1,20 @@
+€ersion: 0
+0:
+   !!stri''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''on: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - ap   version: 0.9.0
+    urls:
+    - oci://regisple/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.exampgiyat.rexsmple/gone:1.0.026-01-01T002.x.x:00:00Z"
+entries:
+  app:
+  - name: app
+    versi'''''''''''''''''''''''''''  [   []---:
+   !!str  #000

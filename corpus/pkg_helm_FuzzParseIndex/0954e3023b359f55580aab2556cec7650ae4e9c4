@@ -1,0 +1,19 @@
+€apiVersionerated: "2026-01-01- app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest2 aaaa
+    annotations:
+      category: Test
+    udigest: aaaa
+    ans:
+    - oci://registry*example/app:0.9.0
+  gone:
+  - name: gone
+   1version: 1.0.0
+    urls:
+    -    category: y.example/gone:1.0.0

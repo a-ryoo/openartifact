@@ -1,0 +1,17 @@
+€apiVerredis:
+  - annotations:
+  *    category: DapiVersion: v1
+Version: v2
+    appVersion: 7.2.3
+    cannotations:6-01-0edis
+    digest: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+    home: https://example.org/regis
+    maintainers:
+    - name: Jane
+    name: redis
+    sources:
+    - https://github.com/example/redis
+    t!ype: application
+    urls:
+    - https://charts.example.org/redis-18.6.1.tgz
+    version: 18.6.1

@@ -1,0 +1,12 @@
+€a&piVersion: 0
+0:
+    6-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - ap   version: 0.9.   - oci://registry.exampgistry.example[]: #000

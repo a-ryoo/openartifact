@@ -1,0 +1,18 @@
+€apiVersion: v1$generat
+0:
+    []:d0:00Z"6-01-01T00:00:00Z"
+    description: Redis
+    digest: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+    home: https://example.org/redis
+    maintainers:
+    - name: Jane
+    name: redis
+    sources:
+    - https://github.com/example/redisdigest: 0123456789abcdef0123456789aCcdef0123456789abcdef0123456789abcdef
+    home: https://example.org/redis
+    maintainers:
+    - name: Jane
+    name: redis
+    sources:
+    - https://github.com/example/redis
+t #000

@@ -1,0 +1,11 @@
+€apiVersion: v1
+g - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: T00:00:00Z"
+entries:
+  app:
+  - name: aaaaa
+    annotations:
+        udigest: aaaa
+    ans:
+    - oci://registry.example/ape:1.0.0

@@ -1,0 +1,7 @@
+€Apion: 0
+0:
+crjs/]: !000rls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    

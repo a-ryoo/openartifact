@@ -1,0 +1,12 @@
+ÄapiVersion: v1
+g - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: aFpp
+    version: 0.9.0
+    urls:																			Ap0										`
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version:*x 1.0.0
+    urls:
+    - oci://registry.example/gon•≈Œ—0.0

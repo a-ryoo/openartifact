@@ -1,0 +1,11 @@
+�apiVersion: v}}}}}}}}}}}}}}}}}}}1-02T03:04:05.000000000Z"
+entries:
+  redis:
+  - annotations:
+      category: Database
+    apiVersion: v2
+  urles:0䄤}Aci://  description:es:0䄤}A  digest: 0123456789abcdef012345:
+    - https://charts.example.org/redis-18.6.1.tgz
+ : 1.0.0
+    urls:
+

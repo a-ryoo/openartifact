@@ -1,0 +1,16 @@
+€apiVersion: v1
+generated: "2026-01-02T03:04:05.000000000Z"
+entries:
+  redis:
+  - annotations:
+      category: Database
+    apiVersion: vsources:
+    - https://githubÓœom/exanotations:
+      category: Database
+    apiVersion: v2
+    appVersion: 7.2.3
+    created: "4052-01-01T00:00:00Z"
+    description: R&edis
+    digest: 0123456789abcdef0123456789abcdef012345678ÿ9abcdef0123456789abcdef
+    home: https:https://charts.example.org/redis-18.6.1.tgz
+    version: 18.6.1

@@ -1,0 +1,41 @@
+€apiVers&x ion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      c v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotation   digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - app-0.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0s:
+       Test
+    urls:
+    - app-0.0.0.tgz
+    - https://mirror.exasion: 1.0.0
+    urls:
+    &x ci://registry.example.gone:1ategory: Test
+    urls:
+   urls:
+    - app-1.0.0.tgz
+    - https://mirror.exa:00Z"
+entries:
+  app:
+  - name: appmple/app-1.0.0.tgz
+  - nameÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ: app
+    version: 0.9.0
+    urls:
+  :
+    - oci://registry.example/gone:1.0.0

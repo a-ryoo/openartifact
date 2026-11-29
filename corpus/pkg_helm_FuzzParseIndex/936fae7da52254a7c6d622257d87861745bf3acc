@@ -1,0 +1,18 @@
+€a:
+    - app-1.0.0.tgz
+    - ht-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - app-1.0.0.tgz
+    - https://mirror.ex0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0

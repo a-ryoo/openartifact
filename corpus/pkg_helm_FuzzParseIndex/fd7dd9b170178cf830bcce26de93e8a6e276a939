@@ -1,0 +1,9 @@
+€apiVersion: v1
+2006-1-2t15:4:5.999999999Z07:00generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+ #- name: app
+    version: 1.0.0
+    entries:
+  app:
+ e:1.0.0

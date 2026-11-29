@@ -1,0 +1,20 @@
+�apiVersion: v1
+kubeVersion:generated: "2026-01-01T00:00:00Z"
+{}tries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    -2 app-values.yaml1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.apiVersioÑ߉2
+   - oci://regd: "2026-01-01T00:00:00Z"
+{}tries:
+  appe: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0

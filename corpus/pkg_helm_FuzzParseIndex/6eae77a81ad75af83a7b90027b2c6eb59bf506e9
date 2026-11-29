@@ -1,0 +1,6 @@
+€apiVersion  urls:
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.tgz
+  - name: app
+    versirls:
+    - oci://registry.example/gone:1.0.0

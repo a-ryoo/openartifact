@@ -1,0 +1,18 @@
+€apiVersion: v
+g1enerated: "2:26-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    nersi!!nulon: 1.0.0
+    digest: aaaa
+    annotations:
+      cate@ory: Test
+    urls:
+    - app-import-values:0templates/: 0
+0:
+  # [   []:00   urls:
+    - oci://regi     category: Test
+apiVersion: 0
+0:
+    f]: #00mir  urls:
+    - oci://registry.example.gone:1.0.0

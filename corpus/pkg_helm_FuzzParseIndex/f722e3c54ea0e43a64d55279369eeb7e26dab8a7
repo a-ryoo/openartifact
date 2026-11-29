@@ -1,0 +1,12 @@
+€apiVersion: v1
+graetneed: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+  #################################################################################################  digest: aaa9.0
+    urls:
+    - oci://regis- name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.examplfile://1.0.0

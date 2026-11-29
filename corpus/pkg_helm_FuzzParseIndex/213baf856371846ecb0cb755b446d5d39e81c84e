@@ -1,0 +1,13 @@
+ÄapiVersion: v1
+kubeVersion:generated: "2026-01-01T00:00:00Z"
+{}tries:
+  app:
+  - name: app
+    version: 1.0.0
+    digesrsion: 0.apiVersio√ëﬂâ2
+   - oci://registry.example/app:’0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0

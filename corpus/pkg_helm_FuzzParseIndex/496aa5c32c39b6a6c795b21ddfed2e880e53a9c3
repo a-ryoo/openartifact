@@ -1,0 +1,24 @@
+€apiVersion: v1
+generated: "2026-01-01T02:00:00Z"
+entries:
+  app:
+ #- name: apZ"
+entries:
+  app:
+ #- name: app
+   0version: 1.0.0
+    digeAst: aaaa
+    annotations:
+      ca name: gone
+    verapp:0.9.0
+  gonxample/gonep
+    version: 1.0.0
+    d.tgzst: aaaa
+    annotations:
+      ca name: gone
+    verapp:0.9.0
+  gone:
+digest:e: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0
