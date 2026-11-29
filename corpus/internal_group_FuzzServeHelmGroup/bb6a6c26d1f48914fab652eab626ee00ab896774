@@ -1,8 +1,0 @@
-€€apiVersion: v1
-entries:
-/  intern"catalogEntry"al:
-  - {name: internal, version: 1.0.0, urlsgEntry"al:
-  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
-apiVersion: v1
-entries:
-trls: ['https://elsewhere.example/elsewhere-99.0.0.tgz']}

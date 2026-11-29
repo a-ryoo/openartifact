@@ -1,9 +1,0 @@
-€ndencies:
-    -a{nm e: common, vb0440103cc4db02258717921a4881
-    name: app
-    type: application
-    InRelease -v2
-   s appVersion: "0.2.0"
-    created: on
- .tgz
-    version: 0.2.0

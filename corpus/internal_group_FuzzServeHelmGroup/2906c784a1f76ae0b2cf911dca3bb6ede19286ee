@@ -1,9 +1,0 @@
-€€apiVersion: v1
-entries: {}
-generated: "2024-01-02T03:04:05Z"
-apiVersion:2r726b04401627ca9fbac32f4c8530fb1903cc4db02258717921a4881
-    name: redis
-    type: applicatio/index.jsonn
-    urls:
-  ‡-  h ‹p://oa.test/repos/mirror/charts/redis-18.0.0.tgkz
-    version: 18.0.0

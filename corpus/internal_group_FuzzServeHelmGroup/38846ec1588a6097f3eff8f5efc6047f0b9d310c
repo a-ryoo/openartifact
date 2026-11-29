@@ -1,8 +1,0 @@
-€€apiVersion: v1
-entries:
-  @nternal:
-  - {name: internal, ame: other, versirls: [other-1.0.0.tgz]}
-apiapiVersion: v1Version: v1
-entries:
-  internal:
-  - {name: internal, version: 9.9.9, urlon.nupkg: 1.0.0, urls: [other-1.0.0example/elsewhere-99.0.0.tgz']}

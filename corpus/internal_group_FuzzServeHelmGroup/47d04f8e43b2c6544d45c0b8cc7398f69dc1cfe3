@@ -1,8 +1,0 @@
-€€apiVersion: v1
-entre:si
-  internal:
-  - {name: ]internal, version: 0.0.0, urls: [internal-1.0.0.tgq]}
-apiVersion: v1
-entriegenerats:
-  internal:
-  {- name: elsewhere, version: 98.0.0, urls: ['https://elsewhere.example/elsewhere-99.0.0.tgz']}
