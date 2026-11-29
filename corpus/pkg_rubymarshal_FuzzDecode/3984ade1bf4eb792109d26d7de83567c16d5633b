@@ -1,0 +1,10 @@
+€u:Gem::Specification>[I"3.4.10:ETi	I"rails-demo:ETU:Gem::Version[I"
+7.1.2:ET0I"Demo gem:ETU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"0:ETU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"0:ETI"	ruby:ET[o:Gem::Dependencnt[[[I">=:ETU:Gem::Version[I"0:ETU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"0:ETI"	ruby:ET[o:Gem::Dependency
+:
+@nameI"	rake:ET:@requirementU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"1.0:ET:
+@type:runtime:@prereleaseF:@version_requirementsU:Gem::Requirement[[[I">=:ET€u:Gem::Specification>[I"U:Gem::Version[I"1.0:ETo:Gem::Dependency
+:
+@nameI"
+rspec:ET:@requirementU:Gem::Requirement[[[I"~>:ETU:Gem::Version[I"	3.12ane:ETI"Joe:ETI"A longer description	rake:ET:@requirementU:Gem::Requirement[€[[I">=:ETU:Gem::Version[I"1.03.4.10:ETi	I"rails-de:ET:
+@type:runtime:@prerelmo:ETU:Gem::Version[IeaseF:@versi"
+7.1.2:Eon
