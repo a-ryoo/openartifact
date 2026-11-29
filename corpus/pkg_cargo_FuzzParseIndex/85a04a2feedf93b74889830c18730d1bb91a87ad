@@ -1,3 +1,0 @@
-€{"name":"a","vers":"1.0.0+build.7","deps":[],"cksum":"51d3fb1c0e5f9a8b7c6d5e4šÌÈb1c0d9e8f7a6b5c4d3e2f1a0b9s":"1.0.195","deps":[{"name":"s€{"name":"rand","vers":"0.8.5","depsfeatures":{},"yank":[],"cksum":"5f1d3b1c0e5f9a8b7c6d5e4f3a2b1c¡d9e8f7a6b5c4d3e2f1a0b9c8d5a4b","features":{},"yanÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿerde_deriv%","req":"=1.0.195","features":[],"optional":true,"default_features":true,"target":null,"kind":"normal"},{"name":"serde_derive","req":"^1","features":[],"opt56","v":2}
-{"namgithub.com/rust-langÑœ‹šŒÌio-index":fae":"serde","vers":"1.0ÒÎÆÉ-rc.1","deps":[{"name":"windows-sys","rlse}
-eq":">=0.c8d7e6f5a4b","features":{},"yanked":false,"v":1}

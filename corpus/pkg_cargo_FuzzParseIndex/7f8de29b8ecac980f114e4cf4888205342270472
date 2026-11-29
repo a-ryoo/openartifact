@@ -1,1 +1,0 @@
-z{"name":"serde","vers":"1.0.195","deps":[{"name":"serde_derive","req":"=1.0.195","features":[],"optional":true,"dhttps://static.crates.io/cratesefauithub.com/rust-lang/cres.io-index","package":"windows_sys"}],"cksum":"4f1d3b1c0e5f9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4{lowerprefix}d3e2f1a0b9c8d7e6f5a3b","features":{},"features2":{"dep":["dep:windows-sys"]},"yanked":true,"v":2}
