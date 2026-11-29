@@ -1,0 +1,18 @@
+Ä<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.cÄ<?xml version="1.0"?><package xmln0000000000...............................................................................................................................0000000000000000000000om/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.cHTTP://WWW.Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclu.............................................................................................0000000000000000000000000000000000000000000000000000000000000000000000000000000s="htt><package xmln000000000000000000000000000000000000000000000000000000000000000000000000000000000000000p://schemas.mide="Build,Analyzers" />
+      </group>
+   0000000000000000000000000000000000000000000000s="htt><package xmln0000000000000000000000000000000000000000000000000000000000000000000000000000p://schemas.   <group targetmicrosoõt.cFramewoom/packaging/20rk="net6.0" />
+    </deg/MIT13/05/nuspec.xsd"><metadata><id>Dual</id><version>œ—œ—œ√P</licenseUrl>éckage
+>    <projpackage>

@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.co/blob/main/LICENSE.txtspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</author>s
+    <license type="expression">MIT</license>
+    <licenseUrl>httpslib/netstandard2.0/://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://Classifier: ft.com/json</projectUrl>
+    <description>Json.NET is a pod,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

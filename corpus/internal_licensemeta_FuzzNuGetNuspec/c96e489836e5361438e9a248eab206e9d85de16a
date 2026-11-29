@@ -1,0 +1,21 @@
+€<?xml version="1.0"í encoding="utf-8"ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ?>?
+<package xmlns=×"http://https://www.apache.org/licenses/LICENSE-2.0ncoding="utf-8"?>
+<package xmlnmework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.ÿÿÿÿÿÿÿÿ0)" exclude="Build,Analyzers" />
+      </groseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    6<description>Json.NET is a popular high-performanec JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </1group>
+      <group targetFramework="net6.0" />
+  up>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package  </dependencies>
+  </metadata>
+</>
+package>

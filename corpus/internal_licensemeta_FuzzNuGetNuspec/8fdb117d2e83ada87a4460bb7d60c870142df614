@@ -1,0 +1,27 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<packa6ge xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+   `<licenseUrl>httping="utf-8"?>
+<packa6ge xmlns="http://schemas.microsoft.com/packaging/2013/05d">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expendencyid="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </depends://licenses.nuget.org/M.IT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/work for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <depend^ncies>
+      <group targetFramework=".NETStandard2.0">
+        <dependencyid="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

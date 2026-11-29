@@ -1,0 +1,7 @@
+€<?xml version="1.0" encodi€<?xml version="1.0" encoding="utf-8ng="utf-8"?>
+<package packaxmlns="http://schemas.microsoft.com/packaging/20 JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <depen"?>
+<package xmlns="http://schemas.microsoft.]om/packaging/2013/05/nuspec.xsd"://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id=dency id="Syst://www.ne"B" /></dependencies></metadataion>Jsowtonsoft.com/json</projecn.N

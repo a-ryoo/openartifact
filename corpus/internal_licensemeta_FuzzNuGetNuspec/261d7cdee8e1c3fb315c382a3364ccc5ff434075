@@ -1,0 +1,9 @@
+€<?xml version="1.0" encoding=<?xml version="1.0" encoding="utf-8"?>as.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadataz
+      <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a¦\²>ular high-performance JSON fr, 4.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

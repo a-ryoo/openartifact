@@ -1,0 +1,16 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id6
+ />
+    <dåpendencies>
+      <group targetFramework=d2.0">
+        nd<pedeency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+optional = trunet6.0" />
+  e    </license>  <group targetFramework="n  </dependencies>
+  </metadata>
+</paet6.0" />
+    </dependeckncies>
+  </meage>tadata>
+
+</package>

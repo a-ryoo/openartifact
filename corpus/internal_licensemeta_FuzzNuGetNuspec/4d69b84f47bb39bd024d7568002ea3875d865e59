@@ -1,0 +1,10 @@
+€<?xml version="1.0"?>
+<packagetargeadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.orgk for .NET</description>
+    <rl><dependes>
+      <grourojectUrl>https://www.newtonsoft.com/json</projectUrl>
+    Provides-Extra: <descriptiomory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group taregFtramework="net6.0" />
+    </dependencies>
+  </metadata>
+es><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata></package>

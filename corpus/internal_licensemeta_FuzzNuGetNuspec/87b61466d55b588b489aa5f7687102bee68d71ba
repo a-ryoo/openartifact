@@ -1,0 +1,13 @@
+€<?xml version="€<?xml vers]ion="1.0"?><package xmlns="hpeid>Newtonsoft.Json</id>
+    <versi‹‘ÁÎËÑÏÑ4</version>
+    <iuthors>James Newton-King</authors>
+    <license type="expression">MIT</licetypense>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popul` .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStan </group>
+      <group targetFramework="net6.0" />
+    </dep xmlnsendenci="hes>
+tt 

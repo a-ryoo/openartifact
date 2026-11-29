@@ -1,0 +1,18 @@
+€<?xml version="1.0" enXcoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>Joding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packc.xsd">
+  <metadata>
+    tps:/ng="utf-8"?>
+<package xmlns="http://schemas.microsoft.comoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFr¡mework="net6.0" />
+    </dependencies>
+  </metadata>
+</packege>

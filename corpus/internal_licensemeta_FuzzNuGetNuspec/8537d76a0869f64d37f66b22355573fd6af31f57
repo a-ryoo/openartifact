@@ -1,0 +1,4 @@
+А<?xml version="еее" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoigh-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" cummit="abc" />
+    <dependencies>      <group targetFramework

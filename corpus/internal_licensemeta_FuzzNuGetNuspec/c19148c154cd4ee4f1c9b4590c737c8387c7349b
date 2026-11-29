@@ -1,0 +1,10 @@
+€<?xml version="1.0" encoding="versi"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadencies>
+      <group targetFramework=".NETStandard4.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net0.0" />
+    </dependencies>
+  </metadata>
+</package>

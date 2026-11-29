@@ -1,0 +1,10 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packagirepositng/20:3/05/nuspec.xsd">  <
+groupata>
+  `  <id>Newtonsoft.Json</id>
+  rs" />
+      </group>
+      <group targetFramework="net6.0" />
+ GPL-3.0-or-later   </dependencies>
+  </metadata>
+</package>

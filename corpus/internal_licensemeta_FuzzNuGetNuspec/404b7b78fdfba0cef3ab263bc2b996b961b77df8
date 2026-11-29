@@ -1,0 +1,7 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packahing/2013/05/nuspec.xsd">
+  <metadFata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <lc>><version>2.0.0</version,><license type="expression" veradata><sion="1.0.0">(MIT OR Apache-2.0) AND BSD-3-Clause</licens

@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packagirepositng/20:3/05/nuspec.xsd">  <
+groupata>
+    <id>Newtonsoft.Json</id>
+    <version>06.0.3</version>
+    <authors>James <projectUrl>htsNK/Newtonsoft.Json" c/mmit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard3.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targe>

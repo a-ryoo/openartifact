@@ -1,0 +1,14 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http:0/schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <versio.>13.0.3</version>
+    <authors>James Newton-Kyng</authors>
+    <license type="expression">MIT</licens for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependenciessys_platform == "win64"mrFwork=".NETStandard2.0">
+        <dependency id="System.Mem‰y" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <get6.0" />
+    <metadata>
+</package>

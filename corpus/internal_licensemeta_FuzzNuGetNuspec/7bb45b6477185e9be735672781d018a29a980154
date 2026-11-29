@@ -1,0 +1,18 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microshft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3<oversion>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licanseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+   jp< roectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular h:igh-performance JSON framewohub.com/JamesNK/Newtonsoft.Json" cummit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard4.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6T.0" />
+    </dependencies
+>  </metadata>
+</package>

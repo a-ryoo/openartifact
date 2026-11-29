@@ -1,0 +1,11 @@
+€<?xmjectUrl>
+    <description>Json.NET is a popular high-performance JSO<repository"type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <groupétargetFramework="net6.0" />
+    </dependencieFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

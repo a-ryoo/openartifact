@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packagirepositng/20:3/05/nuspec.xsd">  <
+groupata>
+    <id>Newtonsoft.Json</id>
+    <version>06.0.3</version>
+    <authors>James <projectUrl>htsNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFr>
