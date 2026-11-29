@@ -1,0 +1,12 @@
+€--- !ruby/object:Gem::ASpecification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2irements:
+    - -0 ">="

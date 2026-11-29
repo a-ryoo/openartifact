@@ -1,0 +1,31 @@
+€--- !ruby/object:Gem::Specifibject:Gem::Rplatform: 
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+     thors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+depedneicnes:,
+- !ruby/object:Gem::Dep    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+ ion: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: 2.4.0
+required_rubygems_vers=ion: !ruby/object:Gem::Rauthors:
+-   requirements:
+  - - ">="
+    - !ru£†Ğ•šœt:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version :.35.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

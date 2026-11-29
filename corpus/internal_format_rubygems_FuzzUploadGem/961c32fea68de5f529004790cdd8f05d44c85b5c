@@ -1,0 +1,19 @@
+€--- !ruby/ol: rack@example.org
+executables:
+- rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https://github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+-"java"equired_ruby_version: !ruby/object:Gem::Requirement
+er interface.
+test_files: []
