@@ -1,1 +1,0 @@
-€{"schemaVersion":2,"med2iaType":"application/vnd.oci.image.index.vtifactType":"application/spdx+json","config":{"mediaType":"application/vnd.oci.empty.v1+json","digest":"sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a","size":2},"layers":[{"mediaType"eb4a4c6b","size":1480,"platform":{"architecture":"arm64","os":"linux","variant":"v8"}}]}
