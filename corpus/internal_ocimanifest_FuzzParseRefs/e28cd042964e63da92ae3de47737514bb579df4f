@@ -1,0 +1,1 @@
+€{"schemaVersion":2,"m","artifactType":"application/vnd.example.sbom","config":{"mediaType":"application/vnd.oci.empty.v1+json*,"digest":"sha256:44136fa355b37e8310c060f61caaff8a","sizå":2,"data":"e30="},"layers":[{"mediaType":"application/vnd.oci.empty.v1+json","digest61caaff8a","size":2}]}
