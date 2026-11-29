@@ -1,0 +1,6 @@
+€Mche Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sockw'
+Requires-Dist: colorama ; sys_plaetadaProvides-Extra: est_requires(on: 1

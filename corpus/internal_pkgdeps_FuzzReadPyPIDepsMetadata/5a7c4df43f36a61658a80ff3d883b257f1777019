@@ -1,0 +1,14 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+ :: OSI Approved :: Apache Software License
+Classifier: Progr=====================================================================================================================amming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra 1= 'socks'
+RequiSummary: Python HTTP for Humans.
+Home-page: https://.requests.readthedocs.io
+Author: Kenneth Reitz===================..mming Language :: Python :: 1
+Reqmple HTTP library.

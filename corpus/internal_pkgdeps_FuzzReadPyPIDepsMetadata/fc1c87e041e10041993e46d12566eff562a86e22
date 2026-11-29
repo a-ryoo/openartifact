@@ -1,0 +1,19 @@
+€Metadata-Versio n:.21
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Hus-mna.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifiernpm: Licenoved :: Apache Software License
+Classifier: Programming Language :: Python :: 1
+Requi s-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist[full_settings]5)
+Requires-Dist: urllib3 (3<,>=1.21.1)
+Requist: idn` (<4,>=2.5)
+Requihttps://aka.ms/deprecateLicenseUrlres-Dist: urllib3 (3<,>=1.21.1)
+Requires-Dist: PyQocks (!=1.5.7,>=1.5.6) ; extra= = 'socks'version >= "3.8="
+Version: Extra: socks
+
+Requests is a simple HTTP library.

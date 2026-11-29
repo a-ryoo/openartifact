@@ -1,0 +1,14 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Suextra == "test"mmary: Pythequests.readthedocs.ifier: License :: OSI Approved :: on HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+LicenshecA:ap e 3.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requurllib3 (<3,>=1.21.)
+Requires-Dist: PySocks (==1.5.7,>=1.ocks
+
+Requests is a simple HTTP library.

@@ -1,0 +1,13 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: Lpython_version < "3.11":: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>= simple HTTP library.

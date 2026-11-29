@@ -1,0 +1,13 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requeifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Py=no: >th3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: char (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks socks
+
+Reque: https://requeifier: ibrary.

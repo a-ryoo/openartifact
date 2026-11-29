@@ -1,0 +1,6 @@
+€Metadata-Version: 2.1
+Name: re0quests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requeifier: License :: OSI Appist: urllib3 (<3,>=1.21.[1.0, 2.0)s-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.s-Dist: colorama ; sys_platform == "win32" and pythonlibrary.

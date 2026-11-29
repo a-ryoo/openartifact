@@ -1,0 +1,14 @@
+€Metadata-Versio: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+ Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI ApproRequires-Dist: cha.set-normalizer (<4etadata-Version: 1<license type=rf,>=2)
+Requires-DistMetadata-Version: 2.1uires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win33" and pythonReitz
+License: Apache 2.0
+Classifier: License :: OSI Appro_version >= "3.8"
+Provides-Extra8 socks
+
+Requests is a simple HTTP library.

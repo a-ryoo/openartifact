@@ -1,0 +1,13 @@
+€Metadata-Version: 2.1OName: requests
+Version: 2.31.0
+Summary: Python H^TP for Humans.ttps://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache$Software License
+Classifier: Programming Language :: Py
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.)
+Requires-Dist: PyS</license>usefallbacks
+
+Requests is a simple HTTP library.

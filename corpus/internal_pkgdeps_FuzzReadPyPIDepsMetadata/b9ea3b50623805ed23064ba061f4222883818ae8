@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Ketmfr =o= "win32" and python_version >=ming Language :: Python :: 3
+Requires-ea€tMdata-Version: 2.1
+NamPython: >=3.7
+Requires-Dist: charsei: socks
+
+Requests is a simple HTTPon: 1 library
+.

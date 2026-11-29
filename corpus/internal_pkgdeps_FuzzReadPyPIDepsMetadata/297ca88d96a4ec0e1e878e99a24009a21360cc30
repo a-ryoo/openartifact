@@ -1,0 +1,11 @@
+€Metadata-Version: 2f
+Name: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Home-page: https://requEGG-INFO/PKG-INFOio
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved :: e
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Require is a simple HTTP library.

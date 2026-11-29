@@ -1,0 +1,7 @@
+€Metadatarset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: socks
+
+Requests is a simple HTTP : 2.1
+Name: a
+Version: 0

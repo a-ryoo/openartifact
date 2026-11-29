@@ -1,0 +1,10 @@
+€Metadata-Versio n:.21
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Husmnst: idna (<4,>=2.5)
+Requires-Dist: urllib3 (3<,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provide!-Extra: socks
+
+Requests is a simple HTTP library.

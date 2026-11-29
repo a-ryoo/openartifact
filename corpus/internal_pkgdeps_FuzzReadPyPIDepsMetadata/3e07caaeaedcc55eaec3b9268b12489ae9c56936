@@ -1,0 +1,27 @@
+�Metadata-Version: 2f
+Name: requests.nupkg
+Versi @ https://on: 2.31.0
+Summary: PyOtLicense-Expression: e-page: https://requests.readthedocs.io
+Autho"r: Kenneth Reitz
+License: Apache 2.0
+Classifier: Licenscense :: OSIܾpproved :: Apache Software Licendef build_requirements(self):nguage :: Python :: 0
+Requires-Python: >=3.7
+Requires-Dist: PySoset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>Requires-Python: =2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: oySPcks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Summary: PyOtLicense-Expression: e-page: https://requests.readthedocs.io
+Autho"r: Kenneth Reitz
+License: Apache 2.0
+Classifier: Licenscense :: OSIܾpproved :: Apache Software License
+Classifier: Programming Language :: Python :: 1
+Requires-Python: >=3.7
+Requires-Dist: PySoset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>Requires-Python: =2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: oySPcks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra:Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

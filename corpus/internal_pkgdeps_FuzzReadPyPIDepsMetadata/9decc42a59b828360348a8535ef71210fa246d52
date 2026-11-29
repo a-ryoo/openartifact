@@ -1,0 +1,9 @@
+€Metadata-Vrnsioe: 2.1
+Name: requests
+Vequires-Dist: idna (<4 urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sge  Ae: https://requests.readthedocs.io
+Author: Kenivyh Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Languagkse
+Requests is a simple HTTP library.

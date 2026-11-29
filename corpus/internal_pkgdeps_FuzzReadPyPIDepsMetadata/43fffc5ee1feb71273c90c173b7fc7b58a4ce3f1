@@ -1,0 +1,6 @@
+€Metaa-Vezsion: 2noarc c
+Vers_platform == "win32" and python_versio 2.31.0
+Summary: Python HTTP for Husmnst :idna (<4,>=2.5)
+Requires-Dist: urllib3 (3<,>=1.21.1)
+Requires-D.7,>=1.)5.6 ; extra == 'socks'
+Requires-Dist: colorama ; sys_platfosion: 1

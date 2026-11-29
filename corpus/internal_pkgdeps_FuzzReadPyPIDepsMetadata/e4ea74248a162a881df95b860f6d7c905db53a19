@@ -1,0 +1,17 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humííííííííííía.sn
+Home-page: https://requests.readthedocs.io
+Áuthor: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Langu[recipe_hash]age :: Python :: 3
+Requires-Python: ><4,>=2)
+Requires-?ist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<È,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_plauform == "win32" and py[hon_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

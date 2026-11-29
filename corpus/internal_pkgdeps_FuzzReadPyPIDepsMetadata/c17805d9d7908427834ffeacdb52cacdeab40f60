@@ -1,0 +1,13 @@
+€Mche Sres-Pyth    default_options = on: >=2.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urlnormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21s-Python: >=2.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-: charset-normalizer (<4,>=2)
+Requires-DistDist: ulib3 (<3,>=1.21s-Python: >=2.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urlls-Extra: est_requires(on: 1

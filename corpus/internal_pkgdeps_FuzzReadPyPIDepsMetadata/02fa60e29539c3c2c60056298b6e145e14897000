@@ -1,0 +1,20 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary:=Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 4.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requirec-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<1,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) '
+Requires-Dist: colorama ; sys_platform == "win32" and pythoinfo/index.json.8"
+Provides-Extra: socks
+
+Requests is a simple colorama ; sys_lassifier: License :: OSI Approv:d  e:Ap
+Home-page: https://requests.readthedocs.io
+Author: KeTP library.

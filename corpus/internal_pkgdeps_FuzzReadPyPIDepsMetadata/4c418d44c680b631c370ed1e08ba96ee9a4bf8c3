@@ -1,0 +1,8 @@
+€Metadata-Versionsicense
+Classifier: Programling Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requirez-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sockw'
+Requires-Dist: colorama ; sys_plaetadaProvides-Extra: est_requires(on: elf.test_requsiro(en: 1

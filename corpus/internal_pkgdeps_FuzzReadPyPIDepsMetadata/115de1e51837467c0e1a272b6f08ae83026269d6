@@ -1,0 +1,16 @@
+€Metadata-Ver.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: .nuspeca ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socksion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.ra == 'socks'
+ReVuires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provide!-Extra: socks
+
+Request2.is a simple KTTP library.

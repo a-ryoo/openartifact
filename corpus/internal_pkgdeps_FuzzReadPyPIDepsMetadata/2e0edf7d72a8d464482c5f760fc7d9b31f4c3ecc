@@ -1,0 +1,10 @@
+€Metadata-Version: 4.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedoc1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+ReVuires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provide!-Extra: socks
+
+Request2.is a simple HTTP librery.
