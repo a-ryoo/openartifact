@@ -1,0 +1,14 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<pa[kage xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadcta>
+    <id>Newtonsoft.Jso ' <authors>James Newton-King</authors>
+isäž popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency i`="Sy€<?xml version=<license type="file">LICENSE.txt</licenseETStandard2.0">
+     á   <dependency id="Syst  </group>
+      <group targetFramework="net.0" />
+    </dependencies>
+  </metadata>
+</package>

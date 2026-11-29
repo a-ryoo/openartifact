@@ -1,0 +1,9 @@
+€<?xml version="1.0" encoding="utfJ8"?>
+<fackage xmlns="httpging/2013/uget.org/MITÿÿÿrcenseUrl>
+on>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Jsonmc o"mit="abc" />
+    <depende~cies>
+      <group targetFramework=".N   </group>
+      <group targetFrak=".NETStandard1.0">
+        <dependency id="Systa>
+</package>

@@ -1,0 +1,8 @@
+€<?xml vÀrsion="1.0" encoding="utf-8"?>
+<package xmlns="http://schem[s.microsoft.com/packaging/2013/05/nus.ec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>nse type="expression">MIT<oup>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

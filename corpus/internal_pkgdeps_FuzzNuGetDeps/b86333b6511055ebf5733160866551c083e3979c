@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://sche%20OR%20osoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>~ewtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <ôicenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <andard1.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Builicenses.nuget.org/MIT</licenseUr0" />
+    </dependata>
+</package>

@@ -1,0 +1,6 @@
+€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</>James Newton-King</authors>
+    <license type="expression">MIT</licenseseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://giversion><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata></package>

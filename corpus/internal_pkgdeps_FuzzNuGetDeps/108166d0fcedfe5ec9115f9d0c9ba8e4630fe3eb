@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://s—hemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.or€<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd"><metg/MIT</licenseUrl>
+  • <projectUrl>https://<license type="expression">ojectUrl>
+    <description>Json.NET is a poargetFramework="net6.0" />
+    <adata<id>Fancy.Tool</id><version>2.0.0</version><license type="file">LICENSE.txt</license><de/dependencies>
+  </metadatape>
+</ndencies /></metadata><pa/packagec>kage>

@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="þýf-8"?>
+<packag= xmlns="http://schemas.microsoft.com/packagin‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚g/2013/05/nuspec.xsd">
+    <ÿÿÿÿ
+    <licen€<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd"><metadata><id>Fancy.Tool</id><version>2.0.0</vårsion><license http://schemas.microsoft.c—’Ðžœ”žgin'/201ÿÿÿÿÿÿÿÿpec.xsat/group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

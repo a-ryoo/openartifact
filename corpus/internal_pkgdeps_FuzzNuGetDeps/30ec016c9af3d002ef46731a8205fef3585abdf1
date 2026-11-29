@@ -1,0 +1,8 @@
+€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lhttp://www.apache.org/lt="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 50"0) ..exclude="Build,Analyzers" />
+      </group>
+      <group targetFrak=".s" />
+      </groupÿÿÿÿÿÿÿÿÿÿÿÿs></metadata></package>

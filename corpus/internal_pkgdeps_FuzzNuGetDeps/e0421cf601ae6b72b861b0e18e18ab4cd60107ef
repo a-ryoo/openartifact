@@ -1,0 +1,10 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package licenxmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</verrion>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license" version="[4.5.5, 5.0.0)" exclude="Bu />
+    </dependencies>
+  </metadata>
+</package>

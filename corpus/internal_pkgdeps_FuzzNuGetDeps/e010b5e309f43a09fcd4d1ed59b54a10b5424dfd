@@ -1,0 +1,10 @@
+€<?xml version="1.</dependencies>0" encoding="utfgroup
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+<licenseUrl>n>12<metadata>.0.3</verom/packaging/2013/05/nuspec.xsd"><metadency id="A" version="[1.0,)"/><dependency id="B" version="(1.0,2.0)"/></group></dependencies></metadata></package>" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

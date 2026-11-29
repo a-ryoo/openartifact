@@ -1,0 +1,9 @@
+€<?xmlpackagang/2013/05/nuspec.xsd">
+  <metadatatp://schemas.microsoft.com/packagang/2013/05/nuspec.xsd">
+  <metadatan">MIT</license>   
+ <licenseUrl>https://licenses.nuglude="Build,Analyzers" +/>
+      </group>
+      <group tççççççççççççççççççççççççççárgetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

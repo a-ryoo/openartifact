@@ -1,0 +1,18 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/20<version>1/authors>
+    <liÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿcense type="expression">MIT</license>
+    <licenseUrl><projectUrl>nses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtowww.newtonsocies>.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </depgroupcies>
+  </metadata>nsoft.com/json</projectUrl>
+    <deskription>Json.NET is a popular high-performan xmlns="http:<description>rosoft.com/packaging/2013/05/nuspec="git" url="https://github.com/JamesNK/Newtolskft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory"<dependencies>.5, 5.0.0)" exclude="Build,Analyz*ers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </depgroupcies>
+  </metadata>
+ /package>

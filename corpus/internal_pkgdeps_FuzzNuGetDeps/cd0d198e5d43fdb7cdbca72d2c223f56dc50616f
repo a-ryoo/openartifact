@@ -1,0 +1,18 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>26.0.3</version>
+    <authors>James Newton-King</a.thors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://lic    <version>26.0.3</version>
+    <authors>James Newton-King</a.thors>
+    <licommit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers"ÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚ />
+      </group>
+      <group targetFramew</license>0" />
+    </dependencies>
+  </metadata>
+</package>

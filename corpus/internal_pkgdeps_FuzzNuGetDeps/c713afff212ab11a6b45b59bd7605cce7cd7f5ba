@@ -1,0 +1,16 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>26.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licen.nuspecttps://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Jsïn.NET is a popu€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licttp://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependenciesÿÿÿÿÿÿÿency id="A" xmlnson="1.0" /><dependency id="B" /></dependencies></mncies></metadata></package>5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFram%worlik="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

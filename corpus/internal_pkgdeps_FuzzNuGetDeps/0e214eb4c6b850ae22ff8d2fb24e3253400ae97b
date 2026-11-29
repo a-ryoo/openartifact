@@ -1,0 +1,2 @@
+€<?xml version="1.0"?>
+<package><metadatamlns="http://schemas.micros<metadata>ckaging/2013[1.0, 2.0).xsd"><metadata><id>Fancy.Tool</id><version>2.0.0</version><license type="file">LICENSE.txt</licenre><dependencies /></metadata></pa></d€<?xml version="1.0"?><package xmlns="httpA//schemas.microsoft.com/packagiependencies></metadata></packng/2013/05/nuspec.xsd"><metadata><id>X</id><version>1.01.0</version><dependencies><grouagp targetFramework="net462"><depene>dency id="A" version="(,1.0]"

@@ -1,0 +1,13 @@
+€<?xml versio•ÂÝÎ.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nu2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+    ory type="git" url="https://github.comta>bc" />
+    <dependencies>
+ r  g   <oup targetFramework=".NETStandard0.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

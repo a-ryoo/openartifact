@@ -1,0 +1,27 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license€<?xml versionââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââ="1.0"?><package xmlns="http://sc/Ü</group><group targetF}ramework="netstandard4.€<?xml version="1.0"?>
+<packa€<?xml version="1.0"?>
+<package><metadata><id>Legqcy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/ge><metadata><id>Legqcy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/li<projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <descriptio1"><dependency id="A></group></dependencies></metan>Json.NET is a popularession">MIdata></packaT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrgel>
+    <projectUrl>https://>www.newtonsoft.com/json</projectUrl>
+    <descriptionli<projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popularession">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for      <depencenses/LI[ENSE-2.0.html</li>Json.NET is a popular high-perforcenseUrl><dependencies><dependency id°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/<license type="file">json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abhttp://www.apache.org/licenses/LICENSE-2.0.htmlamework=".NETStandard2.0">
+        <dependency id/www.apache.org/licenses/LICENSE-2.0.htmlame°°°°°°°°°°="A" versiUrl>http://www.apache.org/licemance JSON framework for      <depencenses/LI[ENSE-2.0.html</linses/LI[ENSE-2.0.html</licenseUr<dp>leendencies><dependency id=ÿÿÿÿÿÿÿ
+"A" work=".NETStandard2.0">
+        <dependency id="Sgroup targetFramework="net6.0" />
+    </dependverson="1.0" /><depeencies>ndency id="B" /></dependencieshe.org/licensecenseUsrl></LI[g
+  </e>dmetadata>
+e</package>

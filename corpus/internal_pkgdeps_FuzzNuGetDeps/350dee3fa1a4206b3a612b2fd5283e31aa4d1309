@@ -1,0 +1,11 @@
+€<?xml version="1.0"?><package xmlns="http:ÑÐŒœhema0.microsoft.com/packaging/2013/05/nuspeemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://gitxub.com/JamesNK/Newtonsoft.Json" commit="abc" />
+c.xsd"><metadata><id>X</id><venuspec.xsd">/version><dependencies><group targetFramework="net462"><dependency id="A" version="(,1.L0]"/></group><group targetFramework="netstanda]rd4.1"><dependency id="A" version="[1.0,)"/><dependency id="B" version="(1.0,2.0)"/></group></dependencies></metadata></package>

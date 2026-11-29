@@ -1,0 +1,7 @@
+€xl?vm <e targetFramework=".NETStandard1.0">
+        ".NETStandard1.0">
+        <depend 5.0.0)" exclude="Build,Aÿÿÿÿÿÿÿÿÿÿnalyzers" />
+      </group>
+      <group targetFramework="net3.0" />
+    </dependencies>
+  <

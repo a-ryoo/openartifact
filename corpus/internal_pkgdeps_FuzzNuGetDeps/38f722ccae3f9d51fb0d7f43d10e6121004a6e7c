@@ -1,0 +1,11 @@
+€<?xml versio<depeprojectUrl>https://www.newtonsofs a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <gr]oup targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+d="A" version="[1.0,)"/><dependency id="B" version="(1.0,2.0)"/></group></dependencies></metadata></package>
