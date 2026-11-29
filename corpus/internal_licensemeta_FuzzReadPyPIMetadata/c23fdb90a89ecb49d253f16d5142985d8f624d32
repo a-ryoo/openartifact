@@ -1,7 +1,0 @@
-€Metadata-VersiGPL-3"
-Provides-Extra: e: tomli
-Version: 2.0.1
-License-Expression: MIT OR Apache-1.0
-icense-File: LICENSE`
-Requires-Pyt0; extra == "test"
-Provides-Extra: test

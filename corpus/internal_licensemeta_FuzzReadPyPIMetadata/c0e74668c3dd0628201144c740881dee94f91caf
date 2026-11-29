@@ -1,4 +1,0 @@
-€Metadata-VersiGPL-3.0-onlyon: 2..8
-Requires-Dp<repository type="git" url="python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

@@ -1,7 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomliand python_version >= "3.8"
-Provides-Extra: socks
-
-Requicense-File: LICENSE
-Requires-Pythonnuspec.xsd">ires-Dist: typing-extensions>=4.0; python_version < "3.1s-Dist: typing-extensions>=4.0; python_version < "1"Dist: pytest~=7.pytest~=7.0; extra == "test"
-Provides-Extra: test

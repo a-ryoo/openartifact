@@ -1,7 +1,0 @@
-€Metadata-Version: 2.1
-Name: requests
-Version: 2.31.0
-Summary: Python HTTP f xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec "win32" and python_version>= "3.8"
-Provides-Extra: socks
-
-Requests is a simple HTTP library.

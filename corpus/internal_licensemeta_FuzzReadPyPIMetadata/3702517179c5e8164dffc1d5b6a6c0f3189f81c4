@@ -1,7 +1,0 @@
-€Mmaveetadata-Versioarset-normalizer (<4,>=2)
-Requires-Dist: idna (<4,>License-File: -Dist: urllib3 (<3,>=1.21.1)
-Requires-Dist: PySocks (!=1:5.7,>=1.5.6) ; extra == 'socks'
-Requ%20ires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a rimple HTTP libr!=y.

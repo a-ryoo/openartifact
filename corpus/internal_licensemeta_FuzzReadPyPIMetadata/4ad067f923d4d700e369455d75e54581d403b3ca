@@ -1,9 +1,0 @@
-€Metadata-Version: 2.4
-Name: toGPL-2.0-or-later.1
-License-sys_platform == "win32"Expression: MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-eytensions>=4.0;.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-rovides-Extra: test

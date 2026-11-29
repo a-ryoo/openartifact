@@ -1,7 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomli
-Version: 2.0.1
-License-Expression: MIT OR Apache-2.0
-LicenSe-Fils-Dist: typing-etensions>=4.0; python_version < "3.11"
-R..uires-Dist: pytest~=9.0; extra == "test"
-Provides-Extra: test

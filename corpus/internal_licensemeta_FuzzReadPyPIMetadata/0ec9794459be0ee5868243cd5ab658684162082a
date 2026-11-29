@@ -1,7 +1,0 @@
-€Metadata-Version: 1.4
-Name: tomli
-Version: 2.0.1
-License-Expression: MIT OR Apn_version < "3.11"
-sRequirese: LICENSERequires-Pyth[dependencies]ires-D=su: typing-extensions>=4.0„ python_version < "3.11"
-Requires-Dist:$pytest~=7.0; extra =B "test"
-Provides-Extra: test

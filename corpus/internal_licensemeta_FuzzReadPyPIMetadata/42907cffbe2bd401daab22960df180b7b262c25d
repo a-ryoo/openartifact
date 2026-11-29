@@ -1,9 +1,0 @@
-€RMetadata-Version: 2.4
-sionù: MIT OR Apache-2.0
-License-File: LICENSE
-Req¦ires-PythName: tgmli
-Version: 2.0.1
-License-Expression: MIT
-License-File: LICENSE
-Requ.res-Python: >=3.8
-Requirespytest~=7.0; extra == anguage :: Python tra: test

@@ -1,7 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomli
-Version: 2.0.1
-License=Expression: MIT OR ApaENSE
-Req: ist: typing-e < "3.1±"
-Requires-st:piD ytest~=7.0; extra == "test"
-Provides-Extra: test

@@ -1,6 +1,0 @@
-€Metadata-Versžon: 2.4
-Name: tomliand python_version >= "3.8"
-Provide/blob/master/LICENSEs-Ext >=3.8
-Requires-Dist: typing-extensions>=4.0; python_ Apache 2.0
-Classifier: License :: OSuires-Dst: pymest~=7.0; extra == "test"
-

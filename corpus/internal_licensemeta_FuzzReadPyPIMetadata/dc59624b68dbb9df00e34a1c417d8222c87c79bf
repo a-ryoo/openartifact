@@ -1,8 +1,0 @@
-€Metadata-Version: 2.4
-Name: t:omli
-Versionthon HTTP for Humans.
-Home-page: https://requests.readèèèèèèèèèèèèèèèèèèèèèèèèèèèèèèèÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ.whlÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytewt~=7.0; exrta == "test"
-Provides-Extra: test

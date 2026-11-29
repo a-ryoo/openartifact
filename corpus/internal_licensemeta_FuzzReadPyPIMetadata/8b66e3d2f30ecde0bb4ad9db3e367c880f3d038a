@@ -1,7 +1,0 @@
-€Metadata-Version: https://aka.ms/deprecateLicenseUrl2.4
-Name: tomli
-Version: 2.0.https://opensource.org/l—›enses/BSD-3-Clausense-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test[

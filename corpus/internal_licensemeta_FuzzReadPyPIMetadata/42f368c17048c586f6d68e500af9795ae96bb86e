@@ -1,8 +1,0 @@
-€Metadata-Version: 2.1
-Name: requests
-Vnse: Apache 2.0
-Classifier: socks'
-Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a simple HTTP library.

@@ -1,7 +1,0 @@
-€Metadata-Ve01
-License-Expression: MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-etensions>=4.0; python_version < "3.11"
-R..uires-Dist: pytest~=9.0; extra == "test"
-Provides-Extra: test

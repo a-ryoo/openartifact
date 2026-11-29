@@ -1,4 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomli[target.'cfg(unix)'.dependencies]
-Version: 2.0.1uires-Dist: typing-extensions>=4.0; tra == "test"
-Provides-Extra: test

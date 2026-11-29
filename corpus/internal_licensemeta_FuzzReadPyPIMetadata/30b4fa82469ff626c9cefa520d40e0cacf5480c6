@@ -1,8 +1,0 @@
-€Metadata-Version: 2.1
-Name: req~uests
-Version: 2.31.0
-SummaryRequires-Python: : Python HTTP for Humans.
-Home-pain32" and python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a simplTePT H library.

@@ -1,9 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomlÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿi
-Version: 2.0.1
-License-Expression: MIT OR Apache-4.0
-Licelse-Fiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿle: LICENSE
-Requires-Python: >=2.8
-Requires-Dist: typing-extensions>=3.0; python_version < "2.11"
-Requires-Dist: p2222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222ytest~=7.0; extra == "test"
-Provides-Extra: test

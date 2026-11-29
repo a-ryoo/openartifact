@@ -1,6 +1,0 @@
-€Metadata-Versiğğğğğğğğğe-2.0
-License-FiGe: LICENSE
-Requires-Python:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ >=3.8
-RequĞres-Dis< "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

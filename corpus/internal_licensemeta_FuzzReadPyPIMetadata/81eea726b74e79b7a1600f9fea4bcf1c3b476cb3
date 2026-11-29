@@ -1,7 +1,0 @@
-€Metadata-Version: 2.4
-Na" version="ersion: 2.0.1
-License-Expression:  OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-extensions>=4.0; python_version < "3.1)1"
-Requires-Dist: pytest~version.workspace = trueovides-Extra: test

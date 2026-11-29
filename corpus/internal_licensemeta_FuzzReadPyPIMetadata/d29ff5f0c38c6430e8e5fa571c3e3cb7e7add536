@@ -1,9 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomli
-Version: 2.0.2
-Lice Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8ÕÕÕÕÕÕÕÕÕÕÕÕ
-Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist¿ß†‹šŒ‹~=7.0; extra == "test"
-Provides-Extra: test

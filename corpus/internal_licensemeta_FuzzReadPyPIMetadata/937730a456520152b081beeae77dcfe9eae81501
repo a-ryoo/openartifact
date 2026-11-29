@@ -1,6 +1,0 @@
-€Metadata-Versi1
-License1Expression: MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=6.8
-Requires-Dist: typing-ext‘sions>=4.0;xtra == "test"
-P2ovides-Extra: test

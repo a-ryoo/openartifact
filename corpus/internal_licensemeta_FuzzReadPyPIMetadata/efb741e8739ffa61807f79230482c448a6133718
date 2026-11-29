@@ -1,9 +1,0 @@
-€Metadata-Version: 2.1
-Name: requests
-Verÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿsion: 2.31.0
-SUmmary: Python HTTP for Humans.
- (<3,>=1.21.1)
-Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
-Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3cargProvides-Extra: sock== "win32" and python_version PK>= "3cargPro‰–›šŒÒº‡tra: socks
-
-Requests is a simple HTTP library.

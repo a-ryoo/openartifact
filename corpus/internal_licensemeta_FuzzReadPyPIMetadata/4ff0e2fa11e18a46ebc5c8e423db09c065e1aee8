@@ -1,9 +1,0 @@
-€Metadata-Version: 2.1
-Name: requests
-Version: 2.31.0
-Summary: Python HTTP for Humans.
-Home-page: https://requests.readthedocs.io
-Auton: 1.31.0
-Summary: Python HTTP for Humans.
-Home-page: https://requests.ed :: Apache Software License
-Classifier: Programming Language :: Python equests is a simple HTTP library.

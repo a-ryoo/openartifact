@@ -1,8 +1,0 @@
-€MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-extensions>=4.0stpython_version < "3.11"
-R[dev-dependencies]st~=7.0; extra == "test"
-Providon_version < "3.11"
-R[dev-dependencies]st~=7.0; extra == "test"
-Provides-Ectra: test

@@ -1,7 +1,0 @@
-€Metadata-Version: 2.4
-Name: toml_
-Version: 2.0.1
-License-Expression: MIT OR<lice#.8
-Requires-Dist: typing-extensions>=4.0; python_version
-Requires-Dist: pytest~=7.0A extra == "test"
-Provides-Extra: testÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ

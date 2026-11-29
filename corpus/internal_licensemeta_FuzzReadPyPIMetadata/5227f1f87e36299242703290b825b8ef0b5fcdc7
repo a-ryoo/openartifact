@@ -1,6 +1,0 @@
-ÄMetadata-Version: 2.4
-Name: tomli
-Version: 2.0.1
-ÉLicense-Expression: MIT OR Apac¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶he-2.0
-License-File: LICENSE
-Requip[target.'cfg(unix)'.dependencies]ist: pytest~a: test

@@ -1,7 +1,0 @@
-€MeVersion: rsion: 2.4
-Name: tomli
-Version: 2.0.1
-Licenúse-Expression: MIT OR [dev-dependencies]-File: LICENSE
-Requires-Python: >=3.Apache-2.08±Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

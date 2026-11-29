@@ -1,7 +1,0 @@
-€Metadatan: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: urllib3 (<3,>=1.21.1)
-Requires-Dist: PySocks (!=1.5.7,>=1.5.6s>=4.0; python_version < "3.1"ei
-uR1qres-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test
