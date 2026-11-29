@@ -1,9 +1,0 @@
-€€€[settings]
-    arch=x86_64
- 0  build_type=Release
-    compiler=gcc
-    compiler.version=12
-    os=Linuÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿarch=x86_64
-
-[recipe_hash]
-    0123456789abcdef

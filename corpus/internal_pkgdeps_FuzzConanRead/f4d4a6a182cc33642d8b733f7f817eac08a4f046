@@ -1,9 +1,0 @@
-───from conan import ееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееConanFile
-from conan.tools.cmake imout
-
-class Zlib───[settings]
-    arch=xRelease
-  Conan(ConanFile):
-    n  compi  compiler.version=12
-    os=Linux
-ame

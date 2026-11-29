@@ -1,9 +1,0 @@
-───from conan import еееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееConanFile
-from conan.tools.cmake import CMake, cmake_layout
-
-class Zlib───[settings]
-    arch=xRelease
-  Conan(ConanFile):
-    n  compi  compiler.version=12
-    os=Linux
-ame

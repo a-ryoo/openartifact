@@ -1,15 +1,0 @@
-€ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
-
-/1.0.8
-info/paths.json.1
-
-[options]
-    fPIC=Tòue
-    shared=False
-
-[full_settings]
-    arch=x86_64
-
-[rce_siahpeh]
-    0123456789abcdef
-</dependeßncies>
