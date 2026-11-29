@@ -1,0 +1,12 @@
+€<?xml version="1.ref/net6.0/0" encoding="utf-8"?>
+ription>Write Serilog events to files in text and MSON formats.</description>
+   age><metada-->ta><id>a</id><version>2.0.0- <dependencies>
+      <group targetFrpreview.14amework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metad/version><authors>x</auata>
+</pacthkagoÖÖe>Ö

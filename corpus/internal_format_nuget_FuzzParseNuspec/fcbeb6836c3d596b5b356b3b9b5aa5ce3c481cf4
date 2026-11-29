@@ -1,0 +1,11 @@
+€<xml version="1.0" encoding="utf-8"?>
+<package xmlns=<license type="file">LICEN*struct { ID stringSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</packege>

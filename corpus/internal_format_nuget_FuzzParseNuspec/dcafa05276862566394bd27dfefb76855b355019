@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.mircofsto.com/packaginsoft.com/json</projectUrl>
+    <description<licenseUrl>httgithub.com/JamesNK/Newtonsoft.Json" commit="0a2e291c0d9c0c7675d445703e5175son</tags>
+    <rÿÿÖ£epository type="git<licenseUrl>httgithub.com/JamesNO/Newtonsoft.Json" commit="0a2e291c0d9c0c7675d445703e51750363a549ef" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.5" />
+      <group targetFnamework=".NETStandard2.0" />
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

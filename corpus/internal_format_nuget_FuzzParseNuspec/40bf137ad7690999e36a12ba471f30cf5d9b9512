@@ -1,0 +1,6 @@
+€<?xml version="1.€<package><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>htt€<?xml version="1.0"0" encoding="utf- encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Sp://www.apache.org/licenses/LICENSE-2.0</licenseUrl>erilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributption>Write Seril.nu        <dependpkgntse to 

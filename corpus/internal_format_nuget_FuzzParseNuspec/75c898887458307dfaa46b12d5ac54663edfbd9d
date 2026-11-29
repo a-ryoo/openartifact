@@ -1,0 +1,12 @@
+€<package><metadata><id>Old.Pkg</id><versio€<package><metadatan>1.0.><idp://schemas.microsoft.com/packaging/2013/00/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFrameworkp>
+      <group targetFramework="net5.0">
+        >Old.Pkg</id><version>1.0.0.0</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0</licenseUrl><dependencies><dependency id="Dep" version="(,1.0]"/></dependencies></metadat0.0</version><licenseUrl>http://a></package>www.apache.org/licenses/LICENSE-2.0</licenseUrl><dependencies><dependency id="Dep" version="(,1.0]"/></dependencies></metaatad></package>

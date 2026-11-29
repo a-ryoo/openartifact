@@ -1,0 +1,40 @@
+€<package><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>h<!--?xml version="1.0" encoding="utf-8"?>
+<ðððððððððððððððððððððððððððððððððððððððððððððððððððððððððððð.snupkgðððððððððððððððððððððððððpackage xmlns="http://schemas.micro”oft.com/packaging2/103/01/nuspe€<package><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>htt€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Sp://www.apache.org/licenses/LICENSE-2.0</licenseUrœÁš–“˜.Sinks.File</id>
+    <version>5.0.0</version>
+    <authorc.xsd">
+  <metadata minClientVersion-"2.12">m    <id>Sp://www.apache.org/licenses/LICENSE.2-0</licenseUrl>erilog.Sinks.Fileoup targetFramework="net5.]0">
+        <depende<dependencies><dependency ncy id="Serilog" version="[2.10€<package><m±tadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>http://www.ap.0, 3.id="Dep" v8"?>
+<package xmlns="http://schemas.microsoft.com/packagache.org/licenses/LICENSE-2.0</licenseUrl><dependencies><dependency id="Dep" version="(,1.ing0]"/></dependencies></me2/103/01/nuspec.xsd">
+  <metadata></package>s>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <detadata minClientVersion-"2.12ATA[>>scription>Write Seril.nupkgnts to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramewˆ”ÂÝÑ±ºTStandard2.0">
+        <dependency id="Serilog" version="2.€<package><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>htt€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.co10.0" exclude="Build,Analyzers" />
+      </group>
+ !    <group targetFramework="net5.0">
+        <depende<dependencies><dependency ncy id="Serilog" version="[2.10.0, 3.id="Dep" vers0.0)" />
+      <lse</requireLicenseAcceptance>
+    <license type="file">LICm/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Sp://www.apache.org/licenses/LICENSE-2.0</licenseUrœÁš–“˜.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Seril.nupkgENS/metadata></pmetadaackagta>e
+</nts to files in text and JSON formatspack.</description>
+    <dependencies>
+      <group targetFramewˆ”ÂÝÑ±ºTStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      <ag/group>
+ !    <group targetFramework="net5.0">
+        <depende<dependencies><dependency ncy id="Serilog" version="[2.10.0, 3.id="Dep" vers0.0)" />
+      <lse</requireLicenseAcceptance>
+    <license type="file">LICENS/metadata></pmetadaacke>>agta>e
+</pac

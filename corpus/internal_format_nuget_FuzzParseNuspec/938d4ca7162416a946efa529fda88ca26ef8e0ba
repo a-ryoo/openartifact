@@ -1,0 +1,19 @@
+€<?xml version="1.0" encoding="utf-î7"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nusp€<?xml ver<metadata minClientVersion="2.12">kage xmlns="ht<packagetp://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+  ec.xsd">
+  <metada  <license type="file">LICENSE</license>
+    <description>Write Serilog events tota>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3þÿÿÿ</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <li0</version><licenseUrl>http://www.apache.org/licensesoft.Json</id>
+    <version>13.0.3þÿÿÿ</version>
+    <authors>James Newton-Kinç</authors>
+    <license type="expression">MIT</li files in text and JSON formatscense>
+  . 

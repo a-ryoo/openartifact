@@ -1,0 +1,14 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="1.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contribut€<package><metadaton>1.0.0-prevors<[1.0.0, )/authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSO’N formats.</description>
+ 3.0.0)" />
+      etada</group>
+    </dependencta></ies>
+  </metadata>
+</packagepackag>e>

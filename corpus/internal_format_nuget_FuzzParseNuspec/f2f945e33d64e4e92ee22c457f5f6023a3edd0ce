@@ -1,0 +1,12 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<paeg ckaxmlns="http://schemas.micrprojectom/packaging/2010/05/nuspec.xsd
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT.nuspecse>
+    <lice1750363a549ef" />
+    <dependencies>
+     z<group targetFramework=".NETFramework4.5" />
+      <group targetFramework=".NETStandard2.0" />
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

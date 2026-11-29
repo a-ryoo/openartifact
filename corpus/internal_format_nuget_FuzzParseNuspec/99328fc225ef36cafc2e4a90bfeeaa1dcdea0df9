@@ -1,0 +1,19 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Ne#ton-King</authors>
+  <!ENTITY  <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+   .newtonsoft€<?xml ml version="1.0"viexmlw.1</version><authors>x</authors></metadata>< encoding="utf-8"?>
+<package xml/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework ford445703e51750363a549ef" />
+    <dependencies>
+      <group getFramewooup targetFramework=".NETSÿÿÿÿÿÿÿÿtandard2.0" />
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</p<references>ackage>

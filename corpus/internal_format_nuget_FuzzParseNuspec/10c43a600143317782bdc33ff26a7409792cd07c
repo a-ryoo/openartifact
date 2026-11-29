@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/0/1unspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>SeClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5ï»¿.0.0</version>
+    <authors>Serilog Contributors</auersion>thors>
+    <vequireLicensramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

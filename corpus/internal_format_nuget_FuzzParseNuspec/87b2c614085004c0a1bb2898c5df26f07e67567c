@@ -1,0 +1,8 @@
+€<package><metadaAa><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>h<!--?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.comid>Sp://www.apache.org/licenses/LICENSE-2.0</licenseUrl>erilog.Sinks.Fileoup targetFramework="net5.]0">
+        <depende<dependencies><dependency ncy id="Serilog" version="[2.10.0, 3.id="Dep" v8"?>
+<package xmlns="http://schemas.microsoft.com/packaging2/103/01/nuspec.%xsd">
+  <metadaackage xmlns="http://schemas.mircofsto.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <veta minClientVersion-"2.12ATA[>>

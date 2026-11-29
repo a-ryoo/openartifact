@@ -1,0 +1,35 @@
+€<?xml v¢rsion="1.0" encoding="u>
+    <šrsion>5.0.0</version>
+    <authors>SreLicenseAcceptance>
+lib/netstandacontentFiles/any/any/license>
+    <description>Write Serilog evenadata>
+    <id>Newtonsoft.Json</id>
+    <version>00.0.3</version>
+   "utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events ter</öpackage>sion="[2.10.0,$3.0.0)" />
+      </group>
+ o files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" excludeescription>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+      Å  <dependency id="Serilog" ver</öpackage>sion="[2.10.0,$3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+ </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+    ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ  </group>
+    </de<repository type="git" url="package>

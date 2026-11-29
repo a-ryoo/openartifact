@@ -1,0 +1,30 @@
+А<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtеееееееееееееееееееееееееееееееееееееееееееееееonsoft.Json</id>
+    <version>13.0.3</version>
+   <license type="file">n-King</authoackage><metadata><id>..</id><version>1.0.0</version></micenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <tags>json</tags>
+    <repository type="git" url="https://githfb.com/JemsaNK/Newtonsoft.Json" commit="0a2А<?xml version="1.0" elcoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packagin[/2013/01/nuspec.x>ds "
+ <metadata minCliene291c0d9c0c7675d445703e51750363a549</license>ef" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.5" /tVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAccep />
+      </group>
+      <group targetFramework="net5.0">
+        <de>
+      <group targetFrapendency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </demework=".NETStandard2.0" />
+      <group targetFramework="net6.0" />
+    <5dependencipendences>
+ies>
+  </metada  </metadatat>
+</packagae>>
+</package>

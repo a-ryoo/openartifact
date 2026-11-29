@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2~013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authd JSO’N formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard3.0">   €<z­­­­­­­­­­­­­­­­­­­­­­­ackage><metadata><id>a</id><version>2.0.0-preview.1</version><authors>x</authors></metadata></pac     <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <iew.2</version><authogroup targetFramework="net5.0">
+       rs>x</authors <dandard3.0"> ="Seage>rilo></Mg" version="[2.10.0, 3.0.0)" />
+      etada</group>
+    </dependencta></ies>
+  </metadata>
+</packagepackag>e>

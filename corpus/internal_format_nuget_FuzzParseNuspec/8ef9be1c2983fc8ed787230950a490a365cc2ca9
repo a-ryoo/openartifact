@@ -1,0 +1,18 @@
+€<package><metaµata><id>..A</+id><version>1.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0.0/<vers<group targetFramework="i€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd"<icon>etadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license typon></metadatae="file">LICENSE</license>
+    <description>Write Serilog events to files i><n text and JSON /packagformats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.`">
+        <dependency id="Serilog" version="[2.10.0, 3.e0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</p>ackage>

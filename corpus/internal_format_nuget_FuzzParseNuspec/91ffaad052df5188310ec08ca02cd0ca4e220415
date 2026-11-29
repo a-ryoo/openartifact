@@ -1,0 +1,17 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>S€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12"ion>1.0.0.0</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0</licenseUrl><dependencies><dependency id="Dep" version="(,1.0]"/></d>
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</vresion>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files inerilog.Sinks.File</id>
+    <version>5.0.0</vresion>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptanc text and JSON formatse>fals.</description>
+    <dependencies>
+      <group targetFramework=".NETSe

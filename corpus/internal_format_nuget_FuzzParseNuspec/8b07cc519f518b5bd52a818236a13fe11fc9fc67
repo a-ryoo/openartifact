@@ -1,0 +1,4 @@
+€<package><metadata><id>Old.Pkg</id><version>1.0þÿÿÿ.0.0</versindency iZZZZZZZependencies>
+      <group targeFtramework=".NETFramework4.5" />
+      <group targetFramework=".NETStandard2.0" />
+      <group targetFramework="net6.0" d="Dep" version="(,1.0]"/></dependencies></metadata></package>

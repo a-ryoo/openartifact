@@ -1,0 +1,14 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilckage><metadata><id>..</id><version>0.0.censeAcceptance>false</requireLicenseAcceptance>
+    <l&icense type="filetors</authors>
+    <requireLicenseAcceptance>false</requires" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilogework="net5.0">
+        <dependency id="Serilog" version=dencies>
+  </metadatata>
+</package>

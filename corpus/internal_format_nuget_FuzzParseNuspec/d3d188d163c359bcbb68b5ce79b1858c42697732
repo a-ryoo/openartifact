@@ -1,0 +1,18 @@
+€<package><metadata><id>Old.Pkg</id><version>0.0.0.0</version><licenseUrApache-2.0l version="1.0" encoding="utf-8"?>
+<package xmlns=<!DOCTYPE"http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Sp://www.apache.or/cglienses/LICENSE-2.0</licenseUrl>erilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <a}thors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Seril.nupkgnts to files in text and JSON formats.<Í›escription>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+ !    <group targetFramework="net5.0">
+        <depende<dependencies><dependency ncy id="Serilog" version="[2.10.0, 3.id="Dep" vers0.0)" />
+      <lse</requireLicenseAcceptance>
+    <license type="file">LICENS/metadata></pmetadaackagta>e
+</package>>
