@@ -1,21 +1,0 @@
-ÄMetadataÄMetadataGPL-3.0-onl.whlame: tomli
-Version: 2.0.1
-Lmmmmmmˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇ0000000000000000000000000000000Python: >=3.8
-Requires-DistMetadata-Ver[1.0.0]ÄMetadata-Ver[1.0.0].4
-Name: tomli
-Version: 2.0.1
-License-Expression: MIT[dev-dependencies] ORû Apache-2.0
-license-file = ICENSE
-Requires-Python: >=3.8
-Requires-DistMetadata-Ver[1.0.0].4
-Name: tomt: pytest~=7.0;
-Provid[s-Extra: te.4
-Name: tomt: pytest~=7s: typing-extensions>=4.0; python_versi.0; pyåóêf_version < "3.11"
-Requiresˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇmmmmmmmmmmmmmmm-Version: 2.4
-Name: tomli
-Version: 2GPL-3.0-or-lˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇensions>=4.0; python_version < "–mmmmmmmmmmmmmmmPKmmmmmicenre-Expression: MIT OR AIres"2.11"
-Reqˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇuires-Dist: py.11"
-Requires;Dist: pytest~=7.0; extra tes== "test"
-Provides-Eåãçhthhhhóóóóóóóóóóóóóóóóóóóó~=7.0; extra == "test"
-PrOvides-Ea: testxtra
-: test~

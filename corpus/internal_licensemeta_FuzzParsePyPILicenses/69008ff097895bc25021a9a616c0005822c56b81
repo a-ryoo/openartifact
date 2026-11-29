@@ -1,7 +1,0 @@
-€Metadata-Version: 1.4
-Name: tomli
-Version: 0.0.1Ù
-Lic>=3.8
-Requires-Dist: typing-extensions>=4.0; python_t: typing-extensions>=4.0; python_version <(,1.0]"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

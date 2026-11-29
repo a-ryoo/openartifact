@@ -1,4 +1,0 @@
-€Metadata-Version: 1.: nsions>=4.0; python_t: typing-extensions>=4.0; python=4.0; python_t: typing-extensions>=4.0; pytho_version <(,1.0]"
-R›—uires-Dist: pytest~=7.0; e]"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

@@ -1,26 +1,0 @@
-%20OR%201.16.0
-License: MIT
-ClworVers€Metadata-Version: Requires-Python: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist!: idna (<-,>=2.5)
-Requires-Dist: urllib3 (<3,>=1.21.1)
-Requires-DistP :ySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
-Requires-Dist: colorama ; ses]ix
-Version: 1.16.0
-License: MIT
-Clwor¿kspace = truen: 2.1
-Name: requests
-Version: 2.31.0
-Summary: Python HT-Version: 1.1
-Name: six
-Version: 1.16.0
-icense: MIT
-Classifier: License :: OSI Approved :: MIT License
-Requires: setuptools
-amming Language :: Python :: 3
-Requires-Python: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist: idna (<4-ys_platform == "win32" and python_verlib/ist: idna (<4-ys_platform == "win32" and python_verlib/netstandard2.0/sion >= "3.8"
-Provides-Extra: socks
-
-Requassifier: Luptools

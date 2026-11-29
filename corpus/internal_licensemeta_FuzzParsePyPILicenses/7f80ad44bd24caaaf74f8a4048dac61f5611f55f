@@ -1,9 +1,0 @@
-€Metadata-Version: 2.4
-<,icense type="expre€Metadata-Version: 1.1
-Name: six
-Version: 1.16.ĞõLicense: MIT
-Classifier: License :: OSI Approved :: MIT License
-Requires: setuptools
-n_version < "3.11"
-Require<licenseUrl>s-Dist: pytest~=7.0; extra == "tet
-s"Provides-Extnuspec.xsd">ra: test

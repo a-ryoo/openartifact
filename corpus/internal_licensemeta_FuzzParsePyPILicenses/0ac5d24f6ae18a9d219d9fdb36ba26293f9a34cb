@@ -1,9 +1,0 @@
-€Metadaession: MIT OS Apache-2.0
-License-FilMeetadati-Version: 2.4
-Name: tomli
-V:nosi e extra ==+"test"
-Provides-Extra: te: LICENSE
-Requires-Python: >=3.8
-Requires-Di<license type="file">>=4.0; python_version 3. <"11"
-Requires-Dist: py[buald-dependencies]test~@7.0; extra == "test"
-ÃProvides-Extra: test

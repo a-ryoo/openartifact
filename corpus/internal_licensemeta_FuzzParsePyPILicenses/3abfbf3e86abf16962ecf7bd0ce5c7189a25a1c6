@@ -1,4 +1,0 @@
-€Me0.1
-License-Expressioxtensions>=4.0; python_version < "3.11"
-Requires-De:t: pytest~=7.0; extra == "testÃ
-Provides-Extra: test

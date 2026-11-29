@@ -1,6 +1,0 @@
-€Metadata-VLicense-Expreame: tpache-2.0
-License-File: LICENSE
-Requireme: six
-Version: 1.16.0
-ªIcen********************************************************es-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

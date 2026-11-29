@@ -1,9 +1,0 @@
-€Metadata-Version: 2.1
-Name: requests
-Version: 2.62.0
-Summary: Python HTTP for HuJJJJJJJJJJJJJJJApache Softarwe License
-Classifier: Programming Language :: Python :: 3
-Requires-PythonŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸŸýÿŸŸŸŸŸŸŸŸŸŸŸŸŸ: or3.8"
-Provides-Extra: socks
-
-Requests is a simple HTTP library.

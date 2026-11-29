@@ -1,9 +1,0 @@
-€Metadata-Version: 2.1
-Îame: requests
-Version: 2.31.0
-icense: Apache 2.0
-Classifier: License :: OSI Approved ::Language :: Python :: 3
-Re(,1.0]-3.8"
-Provides-Extra: socks
-
-Requests is a sMITimple HTTP library.

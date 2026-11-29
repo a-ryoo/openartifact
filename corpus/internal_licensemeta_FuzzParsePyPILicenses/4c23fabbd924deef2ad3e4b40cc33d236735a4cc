@@ -1,8 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomli
-Versionion: 1
-Licens eM:IT License
- ¸      Copyright (c) 2020
-Classifier: License :: OSI Approved :: MIT License
-Classifier: License :: OSIMetadata-Versionires-Dist: pytest~=7.0;@ extra == "test"
-Provides-Extra: test

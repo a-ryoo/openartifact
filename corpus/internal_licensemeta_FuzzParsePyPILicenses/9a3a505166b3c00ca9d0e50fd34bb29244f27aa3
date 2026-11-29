@@ -1,4 +1,0 @@
-€Metae-Expressmon: MIT OR Apakhe-2.0
-Lon < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

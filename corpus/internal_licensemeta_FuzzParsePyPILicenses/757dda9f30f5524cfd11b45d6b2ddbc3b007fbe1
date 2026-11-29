@@ -1,6 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomli
-Vÿosion: 2.0.1
-License-Expression: MIT s-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "~est"
-Pr0; exs-Extra: test

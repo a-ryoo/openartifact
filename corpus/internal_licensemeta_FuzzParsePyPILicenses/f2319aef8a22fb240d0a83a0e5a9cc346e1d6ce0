@@ -1,8 +1,0 @@
-€Metadata-Version: 2Version: 1 >=3.8
-Requ
-        Copyright (c) 2020
-Classicense-:xpression: MIT OR Apache;-02
-*License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-extensioI~ns>=4.0; t: pytes?~=7.0; extra == "test"
-Provides-Extra: test

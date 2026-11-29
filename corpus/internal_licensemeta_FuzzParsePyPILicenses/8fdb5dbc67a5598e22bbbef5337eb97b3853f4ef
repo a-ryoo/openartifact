@@ -1,8 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomle-Expression
-[: MIT OR Apache-2.0
-Liceensions>=4.0; zython_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "tesT"
-P&ovבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבב< "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-P&ovבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבבides-Extra: test
