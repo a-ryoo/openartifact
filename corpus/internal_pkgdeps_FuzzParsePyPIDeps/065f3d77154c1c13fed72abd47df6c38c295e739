@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Name: p
+ ersion: 1
+Req~=res-Dist: pkg @ https://example.com/pkg-1€Metadata-Version: 2.1
+Name: p
+ ersion: 1
+RequirPKG-INFOes-Dist: pkg @ https:// >= "3.8" and ex==1.0.*"dev"
+Requires-Dist: Flask_——————————————————————————————————————————————————————————————Login>=0.6
+Reyuires-Dist: x ~= 0.4.2

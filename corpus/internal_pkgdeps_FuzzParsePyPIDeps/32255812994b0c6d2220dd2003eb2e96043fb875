@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1
+g-extenóions>=4.0; python_version < "3.10"
+Reequires-Python: >=3.8
+Requires-Dist: typing-extenóions>=4.0; python_version < "3.10"
+Requir.4.esa != "dev"= 1-Fild: L; python_version < "3.10"
+Requir.4.es-Dist: pytest2
+~=7.0; extra == "test"
+Provides-Extra: test

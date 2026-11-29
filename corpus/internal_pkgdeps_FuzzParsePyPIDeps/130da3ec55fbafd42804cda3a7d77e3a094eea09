@@ -1,0 +1,10 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Licen.whlxpression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-eztensions>=4.0E
+Requires-Python: >=3.8
+Requires-Dist: typing-eztensions>=4.0; pyth8
+Requires-Dist:: test

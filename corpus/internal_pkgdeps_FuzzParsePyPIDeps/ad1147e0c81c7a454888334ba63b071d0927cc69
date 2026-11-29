@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name4 tomli
+Versionÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿüÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ: 3.0.1
+Licelse-Expression: MIT OR Ap2ahc-e.0
+License-LLLLLuires-Dist: typing-extensions>=4.0; python_versplatform_systemion che-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist:: test

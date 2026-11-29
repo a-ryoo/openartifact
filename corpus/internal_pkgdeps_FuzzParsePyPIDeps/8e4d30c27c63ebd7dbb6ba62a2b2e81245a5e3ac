@@ -1,0 +1,19 @@
+€Metada===Versio€Metadata-Version: 0.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requestApprov€Metadat.tar.gza-Version: 3.4
+Name: tomli
+V-extensionsn: 3.4
+Name: tomli>=4.0; pyŒ—‹_version < "3.11"
+Requires-Dist: pytest~=7.ÿÿÿÿ
+Version: 2.0.1
+License-Expression: ÿÿÿÿÿÿÿÿÿÿÿ6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform ÿÿÿÿÿÿÿÿÿ0; extra == "te== "win32" and python_version >= "3.8"
+Provides-st"
+Provides-Extra: tExtra: socks
+
+eRequests is = a sst
+im"testple"
+Provid HTTP libraes-Extra: tesrt
+y.

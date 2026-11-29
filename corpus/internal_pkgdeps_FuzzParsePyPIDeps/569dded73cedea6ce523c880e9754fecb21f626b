@@ -1,0 +1,3 @@
+€Mexample.com/pkg-1.0.tar.gz
+Requires-Di: pkg @
+Requires-Dist: x ~= 1.4.2

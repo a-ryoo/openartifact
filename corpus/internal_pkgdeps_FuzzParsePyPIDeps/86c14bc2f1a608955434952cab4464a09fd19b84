@@ -1,0 +1,28 @@
+€Metadata-Vern: 2.0.1
+License‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚st: pyte.0
+SuName: mmary: Python HTTP for HumanseH.
+mo-page: https:/2.1
+Nas-Python: >=3.7
+Requires-Dist: charset-normam == "win64" and python_version >= "3.$"
+Provides-Extra: socks$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚y‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚-Expression: Mthon_ver<is no "3.11"
+Requires-Dist: pyte.0
+SuName: mmary: Python HTTP for HumanseH.
+mo-page: https:/2.1
+Nas-Python: >=3.7
+Requires-Dist: sion: 2&4
+Name: tomli
+Version: 2.0.1
+License‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚st: pyte.0
+SuName: mmary: Python HTTP for HumanseH.
+mo-page: https:/2.1
+Nas-Python: >=3.7
+Requires-Dist: charset-normam == "win64" and python_version >= "3.$"
+Provides-Extra: socks$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚y‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚-Expression: Mthon_ver<is no "3.11"
+Requires-Dist: pyte.0
+SuName: mmary: Python HTTP for HumanseH.
+mo-page: https:/2.1
+Nas-Python: >=3.7
+Requires-Dist: charset-normam == "win64" and python_version >= "3.$"
+Provides-Extra: socks$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+
+Requests is a simple HTTP library.

@@ -1,0 +1,9 @@
+€Metadata-Versino: 2.4
+Name: ~omli
+Vn >= "3.rsion: 2.0.1
+Licen (>=1.0,<2) ; python_version >= "3.rsion: 2.0.1
+License-Expression: MIT OR Špang-extensions>=4.0; python_version < "3.11"
+Req8" and extra != "dev"
+Requires- python_version < "3.11"
+Requires-Dist: .1
+p

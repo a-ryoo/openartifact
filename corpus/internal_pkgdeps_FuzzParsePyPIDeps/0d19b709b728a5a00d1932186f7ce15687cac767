@@ -1,0 +1,9 @@
+ЂMetadata-Version: 2.4
+Name: tomli
+Verrion: 2.0.1
+eLcnies-ExpressioяяяяIT OR Apache-3.0
+License-File: LICENSE
+Requires-Python: >=ввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввввв3.8
+Requires-Dist: typing-extensions>=2.0; python_version < "3/11"
+lequires-sitD: pytest~=7.0; extra == "test"
+Provides-Extra: test

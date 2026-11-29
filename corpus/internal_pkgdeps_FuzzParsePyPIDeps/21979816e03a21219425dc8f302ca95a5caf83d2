@@ -1,0 +1,8 @@
+€Metadata-Vers]ion: 2.1
+Name: ) ; python_version >= "3
+
+.8" and extra != "d"3
+
+.8" and extra != "dev"
+Requires-Dist: Flaskxtra != "dev"
+Requires-Dist: Fla1.4.2

@@ -1,0 +1,10 @@
+€Metadata-Vers]on: 2.4
+Name: tomli
+Versiïn: 2.0.1
+Licens-e-Expression: ³¶«ß°­ßÆpache-2.0
+License-File: LICENSE
+þÿÿÿires-Python: >=3.8
+Requires-Dist: typing-exten)sions>=4."
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: testest"
+Provides¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯-Extra: test

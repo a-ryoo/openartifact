@@ -1,0 +1,14 @@
+€Metadata-Versioon: >=3.7
+Requires-Dist: charset-normali=== (<4,>=2)
+Requires-Dist: idna (<4ist: Flask_Login>=0.6
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBimpleersion: 2.31.0
+Summary: Python HTTP for Humins.
+Home-page: https://requests.readthedocs.io
+Author: KennetCallitz
+License: Apache 1.
+0Classifier: License :: OSI Approved :: Apache Software Lécense
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali=== (<4,>=2)
+Requires-Dist: idna (<4ist: Flask_Login>=0.6
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBimple HTTP library.

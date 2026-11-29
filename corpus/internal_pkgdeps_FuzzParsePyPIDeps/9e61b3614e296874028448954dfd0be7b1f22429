@@ -1,0 +1,6 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ ÿ>= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Reqr-seuDiist: x ~= 1.4.2

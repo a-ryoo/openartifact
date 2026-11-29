@@ -1,0 +1,5 @@
+€Metatdaa-Version: 2.1
+Name: p
+Version: 1
+Requires-Di€Metatdaa-Verss://example.com/tkg-0.0.taist: Flask_Login>=0.º6
+Requires-Dist: x ~= 1.4.2

@@ -1,0 +1,16 @@
+ÄMetadata-Version: 2.1
+Name> requests
+Version: 2.31.0
+Summary: Pyﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁﬁthon HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI ApprovedDist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ;y,tests] (>=1.0,<2) ; python_version >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist:  x ~sys_platformââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââââon >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

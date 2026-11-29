@@ -1,0 +1,22 @@
+ЂMetadata-V.tar.bz22.1
+Name: p
+Ve_oenrvrsion >=!"3..tar.bz28" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+RЂMetadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https:/ннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннн/requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classuires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Reqэires-Dist: colorama ; sys_platform == "win32" and python_vers•ђ‘ЯБВЯЭ3.8"
+Provides-Extra: soc 1.4.ks
+
+Requests is a simple H2TTP l
+ibrary.

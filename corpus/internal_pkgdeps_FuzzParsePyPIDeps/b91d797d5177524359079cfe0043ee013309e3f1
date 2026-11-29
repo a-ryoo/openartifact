@@ -1,0 +1,8 @@
+€M/etadat
+ a-Versioetadata-Version: 2.1 == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP libio
+Authoxtra: socks
+
+Requests is a s†imple HTTP library.

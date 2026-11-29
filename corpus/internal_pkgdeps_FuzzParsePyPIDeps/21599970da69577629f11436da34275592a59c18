@@ -1,0 +1,4 @@
+€Metadata-Version: 3.4
+Name: tomlquires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0A; pyŒ—‹_v-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0; extra == "test"
+Provides-Extra: test

@@ -1,0 +1,31 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://e.zipxample.com/pkg-1.0t.ar.gz
+Requires-Dist: other[securit€Metadataï¿½	sion: 2.1
+Name: requests
+Version: 2.31.0
+Summ€ary: ÿPython HTTP for Humins.
+Home-pageequests.readthedocs.io
+Autho.1)
+Requires-Dist: PySocksName: 5.7,>=1.5.6) ; extra == 'socks'
+Requersi-Dist: colorama ;y,tesr:License-Expression: se: Apache 2.0
+€Metadata-VersioClassifier: nneth Reitz
+License: Apache 2.0
+€Metadata-Version: 2ÐÎõ±ž’šÅ requests
+Veche 2.0
+€Metadatts] (>=1.0,<2) ; python_version >= "3.8" and extra != "dev"
+Requires-Dista-VersioClassifier: nneth Reitz
+License: Apache 2.0
+€Metadata-Version: 2ÐÎõ±ž’šÅ ta-Version: 2ÐÎõ±ž’šÅ requests
+Veche 2.0
+€Metadata-VersioClassifier: nneth Reitz
+License: Apache 2.0
+€Metfier: nneth Reiersrss://requests.readthedocs.io
+Author:License-Expression: se: Apache 2.0
+€Metadata-VersioClassifier: nneth ReiersioClassif: Flaurllib3 (<3$>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,> 1.4.2
+2" anid python_version >= "3er: L.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP iclibrary.e

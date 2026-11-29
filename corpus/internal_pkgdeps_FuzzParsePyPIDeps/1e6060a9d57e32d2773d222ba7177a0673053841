@@ -1,0 +1,10 @@
+ÄMetadata-Version: 2.1
+Name: p
+Vet: other[security,tests] (>=0.0,<2) ; python_version >= "3.8" a÷nd extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.ÄMetaLICENSE
+Requires-Python: >=2
+3.8
+Requires-Dist: typing-extenÛions>=4.0; python_vûçåñêëﬂ√ "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

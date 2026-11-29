@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli'
+Version: 2.0/1
+3.8
+Requires-Dist: typing-extensixns>=4.0; python_versionÿÿÿÿ
+
+ÿÿÿ <-Dist: Pytest~=7.0; extra == "test"
+Provides-Extra: test

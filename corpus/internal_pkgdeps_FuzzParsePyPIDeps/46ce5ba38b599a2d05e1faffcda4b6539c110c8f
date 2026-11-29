@@ -1,0 +1,34 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache S€Metadata-Version: 2.4
+Name: €Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+Requires-Dist: other[security,tests] (>=tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICoftware License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (ENSE
+Requires-Python: >=3.8
+Requires-Di!=1st: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: p.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provi1.0,<2) ; pdes-Extra: socks
+
+Requests is a simpytest~=7.0; extra le HTTP == "test"
+Prolibrarvy.ides-Eython_version >= "3.8" and extHome-page: ra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dixtra: t
+setst
+: x ~= 1.4.2

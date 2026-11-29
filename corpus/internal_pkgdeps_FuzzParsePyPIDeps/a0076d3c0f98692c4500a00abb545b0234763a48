@@ -1,0 +1,9 @@
+€Metadata-V,ersion: 2.4
+Name: t#omli
+Versioÿÿÿÿÿÿÿÿÿÿÿÿÿn: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File6tar.gz
+Requirões-Dist: other[security,tests] (€Metadata-Version: 1.1ŒName: p
+Versio>ons>=4.0; pyth/n_version < "3.11"
+Requires-Dist:  == "test"
+Provides-Extra: test

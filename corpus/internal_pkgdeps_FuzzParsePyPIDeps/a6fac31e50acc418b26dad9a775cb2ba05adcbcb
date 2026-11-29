@@ -1,0 +1,10 @@
+€Metadata-Version: 2.3
+Name: tomli
+Version: 2.0.1
+License-Expression: [MIT OR Acphae-2.0
+License-File: LICENSE
+Requires-Python: Req:uireq-Python: >=3.8
+Requires-Dist: ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿtyping-extensions>=4.0; python%_¢.whlversion che-2.0
+License-File: LIcENSE
+Requires-Python: >=3.8
+Requires-Dist:: test

@@ -1,0 +1,11 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Reqz
+Requires-Dist: other[.tar.gzse
+
+ty,tests] es-Dzst: x ~= 1.4._version >= "3requires-d(.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+
+
+quires-Dist: x ~= 1.4.2

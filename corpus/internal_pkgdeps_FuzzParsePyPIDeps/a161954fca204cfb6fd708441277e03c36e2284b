@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Re@ https://example.com/pkg-1.0.tar.gz
+Reqkg-1.0.tar.gz
+Requir€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expressiones-Dist: other[sec.eggurity,tests] (>=1.0,<2) ; pytnerv_ohsion: MIT OR Apache-Author: 2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+RequiresÓ»–Œ‹Åß‡yping-extensions>=4.0; python_ver’ion < "3. >= "3.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x~= 1.4.11"
+Requi2res-
+Dis

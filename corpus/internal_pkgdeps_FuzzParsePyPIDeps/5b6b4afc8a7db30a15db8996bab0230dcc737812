@@ -1,0 +1,21 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Authequires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,License-File: Distuests
+Vers/ion: 2.31.0
+Summary: Python HTTP for Humans.
+Home-pan HTTP for Humans.
+Home-page: htvps://requests.readthedocs.io
+Authequires-Python: >=3.7
+Requires-Dist: charset-normam == "win64" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requ stsge: htvps://requests.readthedocs.io
+Authequires-Python: >=3.7
+Requires-Dist: charset-normam == "win64" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requ sts is a simple HTTP library.

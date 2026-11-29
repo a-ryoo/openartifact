@@ -1,0 +1,8 @@
+€Metadada-Veroisn: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HT¢TP for Humans.
+Home-page: https://requests.rea (<3,>=1.21.Classifier: Programming python_vÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿersion >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

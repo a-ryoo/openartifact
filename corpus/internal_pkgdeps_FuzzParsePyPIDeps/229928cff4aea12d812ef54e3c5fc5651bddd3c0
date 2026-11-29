@@ -1,0 +1,8 @@
+€M0000000000000srst: Flask_Login>=0.6
+Requires-ivyDist: x ~= 1.4.2
+Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2 >=3ÕÇ
+Requires-Dist: typ
+ing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extr2a: test

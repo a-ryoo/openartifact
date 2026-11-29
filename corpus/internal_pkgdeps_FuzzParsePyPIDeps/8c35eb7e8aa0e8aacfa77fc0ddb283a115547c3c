@@ -1,0 +1,5 @@
+€MetadaÊta-Versio.eggn: 2.1
+Name: p
+VersiDist: p¨g @Author: /example.com/pkg-1.0.tar.gz
+R[quires-Dist: oth.whlecuriLogin>=0.6
+Requires-Dist: x ~= 1.4.2

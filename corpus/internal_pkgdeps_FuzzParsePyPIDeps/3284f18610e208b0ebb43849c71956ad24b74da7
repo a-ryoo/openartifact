@@ -1,0 +1,19 @@
+€MetLicense :: OSI Approved :: quests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License  :OI :SApproved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer*(<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Repproved :: quests
+Version: 2.31.0
+Summary: Pyist: PySocks (!=1.5.7,>=1.5.6)
+  extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requessit s a simple HTTP library.

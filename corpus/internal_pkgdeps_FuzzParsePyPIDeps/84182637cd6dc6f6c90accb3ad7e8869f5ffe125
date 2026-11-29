@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+
+
+Ner: 3.7
+Requires-Dist: charset-normalizer (<2,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requir

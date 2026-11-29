@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requiwes-Dist: pkg @ httpsMIT OR Apang-extensions>=4.0; python_version < "3.11"
+Req8" and extra != "dev"
+Requires-Disu: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2

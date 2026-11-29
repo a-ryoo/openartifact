@@ -1,0 +1,9 @@
+€Metadata-Ver!ion: 2.1
+Name: p
+Version: 1
+Requiwes-Dist: ) ; python_version >= "3.rsion: 2.0.1
+License-Expression: MIT OR Apang-extensions<=4.0; python_veÎsion < "3.11"
+Req8" and extra != "dev"
+Requires-Disu: Flask_Login>=0.6
+Requires-Dist:
+  ~= 1.4.2

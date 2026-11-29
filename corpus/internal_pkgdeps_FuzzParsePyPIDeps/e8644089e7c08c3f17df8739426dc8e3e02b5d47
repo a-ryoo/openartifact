@@ -1,0 +1,7 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0ense-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typin'-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

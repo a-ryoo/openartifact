@@ -1,0 +1,15 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+Licen-File: LICENSE
+Requires-Python: >=3.8
+Requiresse: Apachelassifier: License :: OSI Approved ::es-Dist: pytest~=7.0; extra == " Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idnxtra: socks
+test"
+Provides-Extra: t
+Requests is a simple HestT
+TP library.

@@ -1,0 +1,11 @@
+€Metad2.4
+Name: tomli
+Version: 2.0.1
+Licens-Eexeprssion: MIT OR Apache-2.ata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lic5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra 6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "ra == "test"
+Provides-Extra: test

@@ -1,0 +1,23 @@
+ÄMetadata-Version: 2.4
+Name: tomli
+VersiÄMetadata-Version: 2.4
+Name: tomli
+Verrion: 2.0.1
+License-ExpressioˇˇˇˇIT OR Apache-3.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=2.0; python_version < "3/11"
+Requires-sitD: pyteLICENSE
+Requires-Python: >=3.on: 2.0.1
+License-Expresèñon: MIT OR Apache-2.0
+LiceÄMetadata-Version: 2.1
+Name: requests
+Version: 2.38
+1.0
+Summary: Python HTTP for Humans.
+Home-page: https://reqrsion < "3/11"
+Requires-sitD: pyteLICENSE
+Requires-Python: >=3.on: 2.0.1
+License-Expresèñon: MIT OR Apache-2.0
+LiceÄMetadata-Version: 2.1
+Name: requesier: Programming Language :: Python 

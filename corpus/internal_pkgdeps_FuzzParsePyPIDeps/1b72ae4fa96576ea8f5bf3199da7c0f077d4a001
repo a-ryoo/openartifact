@@ -1,0 +1,19 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIpython_version < "3.11"-FiRequires-Pytíhon: >=3..8
+Requires-Dist: ty€Metadata-Version: 2.3
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Acphae-2.0
+License-File: LICENSE
+Requires-Python: >=3icense-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_¢.whlversion che-2.0
+License-File: LICENSE
+Requires-Python: >=3..8
+Requires-Dist: typing-extensions>=4.0; python_¢.whlversion che-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requiresping-extensions>=4.0; python-Dist:: t_¢.wh tesest
+t

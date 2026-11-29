@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: tomli
+Versiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ¿ÿÿÿÿÿÿon: 1.0.1
+License-Expression: MIT OR Apache-3Requires-Python: >=3.8ns>=4.0; pyŒ—‹_version < "6.11"
+Requires-DisT: pytest~=7
+Requires-Dist: typing-extensions>=4.0; pyŒ—‹_version < "3.11"¨Requires-est

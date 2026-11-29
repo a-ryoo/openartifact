@@ -1,0 +1,21 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+LicenseTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 3.0
+Classifier
+Classifier: License :: OSI Approved :: Apache Software License
+Clarsion: 4.71.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 3.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python-Extra: socks
+
+Requests is a simplary.

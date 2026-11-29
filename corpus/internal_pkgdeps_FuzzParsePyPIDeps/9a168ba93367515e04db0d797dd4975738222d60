@@ -1,0 +1,7 @@
+€Metadata-Version: Version: 1
+Requires-Dist: pkg @ httand extra != "2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ httand extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2

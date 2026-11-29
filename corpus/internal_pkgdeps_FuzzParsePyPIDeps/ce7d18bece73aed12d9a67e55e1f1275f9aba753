@@ -1,0 +1,8 @@
+€Metadata-Versiohn: 2.1
+Îame: ) ; python_version >€Metadata-Version: 2.1
+Name: ) ; python_version >= "3.8" and extra != "dev"
+Requires-Dis= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Rt: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4equi.2
+res-Dist: x ~= 1.4.2

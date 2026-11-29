@@ -1,0 +1,18 @@
+€Metadata-Version: 3.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apachsion: 2.0.1
+License-Expression: MIT OR quires-Dist: pkApache-3Requires-Python: >=3.8
+Requires-Dist: typihng-extensions>=4.0; pyŒ—‹_ver’ion < "3.11"
+Requires-Dist: pytest~=7.0; extra =.0
+License-File: LICENSE
+Requires-Python: >=6.8
+Requires-Dist: typing-extensions>=4.0; pyŒ—‹_version conda< "3.11"
+Requires-Dist: pytest~=7.0; extrae-3Requires-Python: >=3.8
+Requires-Dist: typing-extensions>¼4.0A; pyŒ—´´´´´´´´´´´´´´´´´´´‹_versios-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0; extra == se-File: LICENSE
+Ree-2Requires-Python: >=3.8
+Requires-Dist: typing-extensions>¼4.0A; pyŒ—´´´´´´´´´´´´´´´´´´´‹_versios-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0; expacma= se-File: LICENSE
+Requires~Python: >=1.8
+Requir›-Dist: typing-extensions>=4.0; pyŒ—‹_version < "3.12"
+Requires-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0; extra == "test"
+Provides-Extra: test

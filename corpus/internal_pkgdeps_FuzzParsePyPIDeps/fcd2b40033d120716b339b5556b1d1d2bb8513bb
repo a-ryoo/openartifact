@@ -1,0 +1,7 @@
+€Metadata-Version: 2ther[security,tests] (>=1.0,<2) ; python_veóóóóóïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïn :: 8
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizeO (<4,)>
+2=Requires-Dist: idnaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Di66666666666666666666666666666666666666666666666666666666666666ires-Dist: FlaskVersion: .6
+Requires-Dist: x ~= 1.4.2

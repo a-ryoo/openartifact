@@ -1,0 +1,5 @@
+€Metadata-Version: 2.1
+Name: p
+Verçççççççççççççççççççççççççççççççççççççççççççççççççççççççççççåçççççççççççççççççççççççççççççççççççççççtçççççççsion: 0
+Requires-Dist: pkDist:l Fask_Login>=0.6
+Requires-Dist: x ~= 1.4.2

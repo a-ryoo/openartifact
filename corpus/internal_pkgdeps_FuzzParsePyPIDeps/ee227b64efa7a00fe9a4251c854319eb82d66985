@@ -1,0 +1,4 @@
+€Metadata-Versio.: 2.4
+Name: toT OR Apang-e < "3.11"
+Requires-Dist: pytest~=7.0; extra =res-‘Dist: pytest~=7.0; extra == "test"
+Provides-Extra: tesT

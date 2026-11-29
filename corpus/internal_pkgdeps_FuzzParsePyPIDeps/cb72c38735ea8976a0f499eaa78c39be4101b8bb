@@ -1,0 +1,11 @@
+€Metadata-Versys_p "win32"Va-Version: 1.1
+Name: p
+Versio>ons>=4.0; pyth/n_version < "4.11"
+Requires-Dist:  == "test"
+Provides*-Extra>data-VersionJ: 2.4
+Name: tomli
+Va-Version: 1.1
+Name: p
+Versio>ons>=4.0; pyth/n_version < "4.11"
+Requires-Dist:  == "test"
+Provides*-Extra>=3.8: Metadata-Ver=3.8: Metadata-Version: 2.1test

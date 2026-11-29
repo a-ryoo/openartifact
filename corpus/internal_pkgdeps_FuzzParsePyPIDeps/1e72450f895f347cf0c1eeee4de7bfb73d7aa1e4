@@ -1,0 +1,18 @@
+€MetadaÊta-Versio.eggn: 2.1
+Name: p
+Version: 1
+adaÊta-Versio.eggn: 2.1
+Name: p
+Version: 1
+Re
+
+ires-tadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typis-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test
+Dist: pkg @ http@: oth.whlecuriLogin>=0.6
+Requires-Dist: x ~= 1.4.2

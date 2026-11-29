@@ -1,0 +1,16 @@
+€MetLicense :: OSI Approved :: quests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https:e/r/uqests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 4.0
+Classifier: License :: OSI Approved :: Apache Softzware Licenfier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charszt-normalizer*(<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Repproved :: quests
+Version: 2.31.0
+Summary: Pyist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+
+Requessit s a simple HTTP library.

@@ -1,0 +1,4 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://euires-Dist: x ~= 1.4.2

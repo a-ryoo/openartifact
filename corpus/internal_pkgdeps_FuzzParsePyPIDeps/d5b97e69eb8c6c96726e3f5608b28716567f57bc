@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkgPKG-INFO @ https:/ta-Vepsion: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkgPKG-INFO @ https://example.com/pkg-2.0.tar.gz
+Requires-Dist: other[security,tests] (>=1.0,<2) ; python_veσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσRequires-Dist: Flask_Lost: typing-extensions>=4.0; gin>=0.6
+Rpython_version < "s-Extra: t3.11"
+Requires-Dist:  ; python_veσσσσσσσpytest~=7.0; extra =est
+= "test"
+Provquir~es-ides-EDixtra:st: x ~= σσσ 1.test4σσσσσσσσσσσσσσσσσ
+σσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσrsion >= "1.8" and extra != "dv"
+Requ6666666666666666+66666666666666666666666666=66666666666666666666666666666666666666666ires-Dist: Flask_Lno>gl=0.6
+Requir­es-Dist: x .2~= 1.4.
+2

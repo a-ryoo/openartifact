@@ -1,0 +1,9 @@
+€Metadata-Version: 2.ÿÿÿ!me: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-Fi el:LICE/SE
+Requires-Python: >=3.8
+Requirese-File: LICE/SE
+Requires-Python: >=3.8
+RequiresÓ»–Œ‹Åß‡yping-es-Dist: pytest~=7.0"test"
+Provides-Extra: test

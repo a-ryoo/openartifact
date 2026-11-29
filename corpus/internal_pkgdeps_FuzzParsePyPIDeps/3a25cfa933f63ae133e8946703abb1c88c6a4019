@@ -1,0 +1,11 @@
+€Metadata-Version: 2.1
+Neme: p
+Versio((((((((coist: pkg @ https://example.((((((((((((((((((((((((((com/pkg-1.0.tar.gz
+Requires-Dist: other[security,©©©©©©©©©©©©©hon_version >= "3.8"
+Provides-E€Metadata-Ve((((((((((((((com/pkar.gz
+Requires-Dist: other[securitNam`: y,©©©©©©©©©©©©©hon_version >= "3.8"es-Dist: other[securitNam`: y,©©©©©©©©©©©©©hon_version >= "3.8"
+Provides-Erem/pkg-1.0.tar.gz
+Require:n 1
+Requires-Dist: pkg @ https://example.((((((((((((((((((((((((((com/pkg-1.0.tar.gz
+Requires-Dist: other[security,©©©©©©©©©©©©©hon_version >= "3.8"
+Provides-Eres-Direquires-dist: Flask_Login>=0.6x ~= 1.4.2

@@ -1,0 +1,9 @@
+€Metadada-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Pyqu=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and pyth
+_v›Œšon >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

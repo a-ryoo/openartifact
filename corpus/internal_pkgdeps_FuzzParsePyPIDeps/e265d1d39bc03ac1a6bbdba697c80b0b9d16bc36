@@ -1,0 +1,9 @@
+€Metadata-Version: 2.4
+Name: 8
+
+
+ires-Distires-Python:.egg.8
+
+
+ires-Dist: typinþÿÿÿÿÿÿÿions>=4.0; python_version < "3.11"
+Requires-Dist: vides-Extra: test

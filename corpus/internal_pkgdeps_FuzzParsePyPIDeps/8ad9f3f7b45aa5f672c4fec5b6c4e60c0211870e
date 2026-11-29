@@ -1,0 +1,30 @@
+€Metadata-Version: 2.4
+Namååååååååååååååååååååååååååååååååååååååååå¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿,¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿e: tomli
+Version: ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSEååååååååå¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿ÿ=¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿e: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires~-PytEGG-INFO/PKG-INFOes-Dist: typing-ex‹š‘Œions>=4.0; python_€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provide.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Reqeires-Dist: typing-extensions>=4.0; python_version < "s-Extra: t3.11"
+Requires-Dist: pytest
+Requires~-PytEGG-INFO/PKG-INFOes-Dist: typing-ex‹š‘Œions>=4.0; python_€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0versiªon < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provide.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "s-Extra: t3.11"
+Requires-Dist: pytest~=7.0; extra =est
+= "test"
+Provides-Extra: test

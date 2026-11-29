@@ -1,0 +1,4 @@
+€Metadata-g @ https://exampÿÿÿÿÿÿle.com/pkg-1.0.tar.gz
+Requires-Dist: other[secuReq: pkg @ https://exampÿÿÿÿÿÿle.com/pkg-1.0.tar.gz
+Requires-Dist: other[secuRequires:sk_Login>=0.6
+Requires-Dist: x ~= 1.4.2

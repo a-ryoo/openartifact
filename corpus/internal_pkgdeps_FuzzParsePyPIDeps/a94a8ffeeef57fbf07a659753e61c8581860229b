@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1Ã¿ÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃÃ
+Requires-€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR A3.8
+RequirENSE
+RequiresDist: pkg @ ÿhttps://example.com/pkg-1.0.tar.gz
+Requires-Dist: other[security,tests] (>=0.0,<2)÷ ; python_version >= "3.8" and extra  1
+Requires-Dis-Python: >=3.8
+Requires-Dist: typing-›‡‹š‘Œ–‰ns>=4.0; python_version < "3.11"
+Requires-Dist: pytestyping-›‡‹š‘Œ–‰ns>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra ==t: pkg @ ÿhttps://example.com/pkg-1.0.tax ~= 1.4.Home-page "test"
+Provi: des-Ext2ra
+: test

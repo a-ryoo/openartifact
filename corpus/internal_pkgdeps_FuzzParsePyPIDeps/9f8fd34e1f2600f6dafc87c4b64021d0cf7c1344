@@ -1,0 +1,8 @@
+€Metadata-VersiÿÿÿÿÿÿÿÿName: tomly
+Version: 2.0.0
+License-Expression: MIT OR A-pache-2.0
+License-FileQ: LICENSE
+Requires-Python: >=3.8
+RequiresÓ»–Œ‹Åß‡yping-extensions>=4.0; python_ver’ion < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

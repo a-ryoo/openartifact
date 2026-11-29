@@ -1,0 +1,13 @@
+€Metadata-Versiohn: 2.1
+Îame: ) ; python_version >€Metadata-Versi.ËÍ‘ßo:
+Nam OR Apache-2.0
+License-Fil$: LXICENSE
+Requires-Python: >=2
+3.8
+Requires-Dist: typing-extenóions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra e: ) ; python_version >= "3.8" and extra != "dev"
+Requires-Dis= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Rt: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4equi.2
+res-Dist: x ~= 1.4.2

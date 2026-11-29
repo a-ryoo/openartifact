@@ -1,0 +1,5 @@
+€Metadata-Version: 2.1
+Name:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿp 
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkuires-Distst: pkg @ https://example.com/pkuires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2

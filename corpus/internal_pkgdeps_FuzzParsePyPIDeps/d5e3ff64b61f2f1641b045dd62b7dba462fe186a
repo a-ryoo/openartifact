@@ -1,0 +1,55 @@
+€MetadataÜVersion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Human*s.
+Home-page: https://requests.readthedocs.io
+Authequir€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=3.0; extra= == "test"
+Psion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-es-Python: >=8.7
+Requires-Dist: charset-normaFile: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-elizer (<4,Licensextensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; x erta== "test"
+Provides-
+Authequir€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=3.0; extra= == "test"
+Psion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-es-Python: >=8.7
+Requires-Dist: charset-normaFile: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-elizer (<4,Licensextensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; x erta== "test"
+Provides-Extrovides-Extra: t-File: Distuests
+Version: 2.31.0
+SuName: mmary: Python HTTP for Humans.
+Home-page: https:/2.1
+Nas-Python: >=3.7
+Requires-Dist: charset-normam == "win64" and python_version >= Extrovides-Extra: t-File: Distuests
+Version: 2.31.0
+SuName: mmary: Python HTTP for Humans.
+Home-page: https:/2.1
+Nas-Python: >=3.7
+Requires-Dist: charset-normam == "win64" and python_version >= "3.8"
+Provides-Extra:es socks
+
+Reqt
+uests is a simple HTTP library.

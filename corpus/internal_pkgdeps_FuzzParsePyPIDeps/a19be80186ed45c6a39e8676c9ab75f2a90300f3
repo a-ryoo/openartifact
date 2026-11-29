@@ -1,0 +1,25 @@
+‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘É‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lice‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘==1.0.*I Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dést: fharset-normalizer (<4,>=2)
+Requires-Dist: ile: LICENSE
+Requires-Python: >=3.€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+RequiresÓ»–Œ‹Åß‡yping-extensions>=4.0; p‡‹—‘ ‰£r’ion < "3.11"
+Requires-Dist: pytest~=7.Ó»–Œ‹Åß‡yping-ex-Extra: test
+e HTTP l€Metadata-Version: 2.1
+Name: rche-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytesExpression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Pythonnse-xprEession: MIT OR Apache-2.0
+Lic

@@ -1,0 +1,19 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0helm.1
+License-Expression: MIT OR Apache-2.0
+License-Fild: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typin2.0helm.1
+License-Expression: MIT OR Apache-2.0
+License-Fild: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extenóions>=4.0; python_verhelmsion < "3.11"
+Rense-Fild: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extenóions>=4.0; python_verhelmsion < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra:g-extenóions>=Metadata-Version: 2.1 "3.11"
+Rÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+Requires-Python: >=3.8
+Requires-Dist: typing-extenProvides-Extra: test

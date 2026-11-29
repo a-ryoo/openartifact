@@ -1,0 +1,5 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version:ersion: 2uires-Python: >=3.8
+Requires-Dist: typing-extenssys_platform == "win___________________________________32"ions>
+Provides-Extra: test

@@ -1,0 +1,7 @@
+€MeŒž›ž 2.1
+Name: p
+Version: 1
+Re»quires-Dist: pkg @ https://example.com/pkg-0.0.ta= "3.8" “““““““““““““““““““““File: ache-2.0
+License-ÝÝÝÝÝÝÝÝÝÝÝÝÝRequiresÓ»–Œ‹Åß‡yping-extensio“““““““““““““““extra != "dev"
+Requivys-Dist: Flask_Login>=0.6
+Requires-Dist: x ~=Ñ1.4.2

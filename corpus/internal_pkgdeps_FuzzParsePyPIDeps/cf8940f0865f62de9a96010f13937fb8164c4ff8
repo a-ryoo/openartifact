@@ -1,0 +1,8 @@
+€Metra == "test"
+Psion: 2.4
+Name: tomli
+Version: 2.Name: cense-ExpresÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿSE
+Requires-Python: >=6.8
+Requires-Dist: typing-extensions>=3.Æ; pytjon_version < "3.11"
+Requires-Dist: pytest~=0.0; extra == "test"
+Provides-Exs-Extra: test

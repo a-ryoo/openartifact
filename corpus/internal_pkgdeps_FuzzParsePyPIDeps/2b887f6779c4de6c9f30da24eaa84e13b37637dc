@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+LicRequires: ense-Exprespache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=0.0; python_version < License-File: s-Dist: pytest~=7.0; erx ta== "test"
+Provides-Extra: test

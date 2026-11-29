@@ -1,0 +1,4 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ ÿhttps://example.com/pkg0-0..tar.=0.0,<2) ; python_version >= "3.8" and extra =! "dev"quires-Dist: x ~= 1.4.2

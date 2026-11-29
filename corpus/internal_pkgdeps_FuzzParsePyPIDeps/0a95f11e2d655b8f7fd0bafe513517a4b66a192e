@@ -1,0 +1,15 @@
+€Metadata-Version: 2.4
+Name: tomÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ.1
+License-ExpressionÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅor: Kenneth Rname:License: Apache 4.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: PythoCn :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer*(ÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIT OR Apache-2.0
+Liÿÿÿÿÿÿceesn-File: LICENSE
+Requires-Python:ÿ= >=3.8
+R›Š–šŒÔDiÿ=: typing-extensions<4,>=2)
+Requires-Dist:t: PySocks (!=1.5.7,>=1.5.6) ; extra == &socks'
+Reÿÿÿra =ÿÿÿÿÿÿÿÿÿÿÿ
+
+Requessit s a simple HTTP library= "test"
+.

@@ -1,0 +1,61 @@
+€MetadatLicense:-Expression: e: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-2.0.tar.gz
+RequiŠes-Dist: other[secuDist¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿ÅÅÅBÅÅ.zipÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python:ÿ=extra != ädev"
+Requie-srDist: Flask_Login>=0.6
+Requires-Dist:ion: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+RequiŠes-Dist: other[secuDist¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿ÅÅÅÅÅÅ.zipÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIT OR Apache-2.0
+License-File: L€Metadata-Versision: 2.1
+Name: p
+Version: 0
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+Requires-Dist: other[security,tests] (>Home-page: python_versiICENSE
+Requires-Python:ÿ=extra != "dev"
+Requie-srDist: Flaske.com/pkg-2.0.tar.gz
+RequiŠes-Dist: other[secuDist¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿ÅÅÅBÅÅ.zipÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python:ÿ=extra != ädev"
+Requie-srDist_Login>=0.6
+Requires-Dist: x ~= 1.4.2 >=3.8
+Requires-Dist: typ
+ing-extensions>=4.0; python_ve(>=1.0,<2).11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides x ~= 1.4.2 >=3.8
+Requires-Dist: typ
+ing-extensions>=4.0; python_ve(>=1.on >= "3.8" and €Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-ExpressionÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIes-Dist:ame: pytest~=7 tomli
+VersionMIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python:ÿ=extra != ädev"
+Requie-srDist: Flask_Login>=0.6
+Requires-Dist:ion: 1
+Requires-Dist: pkg @ https://example.com/pkg=1.0.tar.gz
+RequiŠes-Dist: other[secuDist¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿ÅÅÅÅÅÅ.zipÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIT OR Apache-2.0
+License-File: L€Metadata-Versision: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+Requires-Dist: other[security,tests] (>Home-page: python_versiICENSE
+Requires-Python:ÿ=extra != "dev"
+Requie-srDist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2 >=3.8
+Requires-Dist: typ
+ing-extensions>=4.0; python_ve(>=1.0,<2).11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides x ~= 1.4.2 >=3.8
+Requires-Dist: typ
+ing-extensions>=4.0; python_ve(>=1.on >= "3.8" and €Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-ExpressionÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: Mz
+RequiŠes-Dist: other[secuDist¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿NSE
+Requires-Python:ÿ=extra != ädev"
+Requie-srDist: Flask_L OR Apache-2.0
+License-File: LICENSE
+Requires-Python:ÿ=extra != "dev"
+Rovideequie-srDist: Flasks-Extra_Logi: n>=t0

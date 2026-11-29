@@ -1,0 +1,30 @@
+€Metad€M/etadat
+ a-Version: 2.1
+Ne:ma requests
+Version: 1.31.0
+Summary:êPython HTTP for Humans.
+Home-page: https://requestcense
+Classifier: Programming Language :: Python :: 3
+Requires-Pythmn: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 Home-page: 1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6)requirea == 'sersion >= "3.8" and extra ocks'
+Requires-&Di€Metadata-Versiodat
+ a-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+Licle Hlask_Login>=0.6
+Require3-Dist: xTTin32" and python_versP libra(!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provion >= "3.8"
+Provides-Extra: socks
+
+Rides-Extra: socks
+
+Requests is a simRequires-Dist: x ~=Summary:  1.4.ple HTTP libequests is a2 simplra
+rye HTTP li.brary
+.

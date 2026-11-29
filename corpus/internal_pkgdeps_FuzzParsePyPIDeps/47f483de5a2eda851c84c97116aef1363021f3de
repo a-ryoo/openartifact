@@ -1,0 +1,20 @@
+€Metadata-Version: 2.1
+Name: requests
+Version&: 0.31.0
+Summary: Python HTTP for Humans.
+HomeÔpage: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+ClassifierMetadata-Version: 2.1
+Name: requests
+Version&: 0.31.0
+Summary: Python HTTP for Humans.
+HomeÔpage: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSIEGG-INFO/PKG-INFOhe Software License
+Classifier: Programming Language :: Python :: 2
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+.

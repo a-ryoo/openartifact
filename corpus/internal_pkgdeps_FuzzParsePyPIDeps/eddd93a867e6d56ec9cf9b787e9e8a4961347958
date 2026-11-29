@@ -1,0 +1,15 @@
+€Metadata-V€Metadersion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expres€Metadata-Version: 2.1
+Name: p
+Version: 1
+Reqsion: MIT OR Apache-2.0
+LicFs-Python:ata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :uires-Dist: :

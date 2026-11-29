@@ -1,0 +1,23 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Authequires-Python: >=8.7
+Requires-Dist: charset-normalizer (<4,License-File: Distues)ts
+Version: 2.31.0%-Dist: charset-normam == "win64" and python_version >= "3.8ÞþProvides-Extra: so/requests.readthedocs.io
+Authequires-Python: >=3.7
+Requires-Dist: cha€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Di€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8st: pytest
+Requires~=7.0; extr-Di

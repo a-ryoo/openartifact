@@ -1,0 +1,14 @@
+€Metadada-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apa¢¢¢¢¢¢¢¢¢¢¢¢¢¢¢che 2.0
+Classifier: Licetse :: OSI Approved :: Apache Software License
+s-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.Classifier: Programming python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

@@ -1,0 +1,14 @@
+€Metadata-Version: 2.³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-0.0.tar.gz
+Requires-Dist: other[set: oth,tests] (€Metadata-Version: 2.1
+Name: p
+Versio>=1.0,<2) ; pyth other[security,tn: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.1.tar.gz
+Requirests]  extra !es-Dist: otherra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= = "dev"
+Requires­Dis1.4.2t: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4
+.2

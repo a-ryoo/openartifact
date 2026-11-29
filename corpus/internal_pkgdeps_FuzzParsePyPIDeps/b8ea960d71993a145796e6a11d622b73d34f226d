@@ -1,0 +1,8 @@
+€Metadata-Version: 2tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+lask_Login>=0.6
+Requires-Dist: x ~= 1.4.2
+0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; .tar.gzextra == "test"
+Provides-Extra: test

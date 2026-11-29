@@ -1,0 +1,22 @@
+€Metadata-Version: 2.4
+Name: tomli
+Versi€Metadata-Version: 2.4
+Name: tomli
+Verrion: 2.0.1
+License-ExpressioÿÿÿÿIT OR Apache-3.0
+License-FiHome-page: 
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=2.0; python_version < "3/11"
+Requires-sitD: pyteLICENSE
+Requires-Python: >=3.on: 2.0.1
+License-Expres–on: MIT OR Apache-2.0
+Lice€Metadata-Version: 2.1
+Name: requests
+Version: 2.38
+1.0
+Summarache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normaliClassifier: License :: OSI Approved :-: ReqApache Software License
+Cluires: test
+assifier: Programming Language :: Python 

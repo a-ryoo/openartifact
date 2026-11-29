@@ -1,0 +1,7 @@
+€Metadata-Vert: charset-normalizer (<0,>=2)
+RequirMetadata-Versioÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿn: 2.1.5)
+Requires-Dist: urllib3 (<3,>=1.21.1e
+uiRqr)es-Dist: PyS===ocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "winks
+
+Requests is a simple HTTP library.

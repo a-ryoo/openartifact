@@ -1,0 +1,20 @@
+€Metadata-Version: 2.4
+Name: tomli
+Vyping-exten)sions>=4.0; python_version < "ÿÿÿ€Metadata-Version: 2.4
+Name: tomli
+Versiïn: 2.0.1
+Licens-e-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+®šŽˆÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ ; python_veires-Dist: typing-exten)sions>=4.0; python_version < "ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ ; python_version >= "3.8" and extra != "dev"
+Requi.gz
+Requires-Dist: other[security,tests] (>=1.0,<otherRequi.gz
+Requires-Dist: other[security,tests] (>=
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-E1.0,<other[security,tests] (>=1.0,g-exten)sions>=4.0; python_version < "ÿÿÿÿÿÿÿÿÿ`ÿÿÿÿÿÿÿÿÿÿÿÿÿ ; python_version >= "3.8" and extra != "dev"
+Requi.gz
+Requires-Dist: otherxtra: test
+[security,tests] (>=1.0,<other[security,tests] (>=1.0,<2)ÿÿÿÿÿÿÿÿ3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provitest"
+Provides-Extra: test

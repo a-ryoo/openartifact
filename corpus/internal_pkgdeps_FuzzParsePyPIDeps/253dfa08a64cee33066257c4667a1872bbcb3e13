@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli
+Versioÿÿÿÿÿÿÿÿÿÿÿÿÿn: 2.0.1
+License-ExpressiDist: other[security,tests] (€Metadata-Version: 1.1
+Name: p
+Versio>ons>=4.0; pyth/n_version < "3.11"
+Requires-Dist:  == "test"
+Provides-Extra: test

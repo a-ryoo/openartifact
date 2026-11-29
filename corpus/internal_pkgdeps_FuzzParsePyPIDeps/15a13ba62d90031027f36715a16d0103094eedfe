@@ -1,0 +1,32 @@
+€Metada===Versio€Metadata-Version: 0.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requestApprov€Metadata-Version: 3.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-3Requiresed :: Apache Software License
+Classifier: Programmi.0
+Summary: Python HTTP for Humans.
+Home-page: https://requestApprov€Metadata-Version: 3.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-3Requiresed :: Apache Software License
+Classifier: Programming LanguagLicense :: OSI Approve—‹_version < "3.11"
+Requires-Dist: pytest~=7.0; extra =.0
+License-File: LICENSE
+Requires-Python: >=1.8
+Requires-Dist: typing-extensionsn: 3.4
+Name: tomli>=4.0; pyŒ—‹_version < "3.11"
+Requires-Dist: pytest~=7.ÿÿÿÿ
+Version: 2.0.1
+License-Expression: MIT OR Apachv
+Requires-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0; extra =ÿÿÿÿÿÿÿÿÿÿÿ6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform ÿÿÿÿÿÿÿÿÿ0; extra == "te== "win32" and python_version >= "3.8"
+Provides-st"
+Provides-Extra: tExtra: socks
+
+eRequests is = a sst
+im"testple"
+Provid HTTP libraes-Extra: tesrt
+y.

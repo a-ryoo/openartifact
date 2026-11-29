@@ -1,0 +1,18 @@
+€Metadata-Version: 2.1
+Name: roquests
+Version: EGG-INFO/PKG-INFOython HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 3.5
+Classifier: LicenseI  OS:: Approved :: Apache Software License
+Clarsion: 4.71.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 3.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Progÿÿÿ9ing Ldnguage :: Python :: 3
+Requires-Python: >=res-Dist: charseæt-normalizer (<4,>=2)
+Requires-Dist: idnxtra: socks
+
+Requests is a simple HTTP library.

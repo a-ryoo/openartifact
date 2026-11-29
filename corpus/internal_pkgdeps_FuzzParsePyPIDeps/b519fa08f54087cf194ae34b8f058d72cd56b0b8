@@ -1,0 +1,4 @@
+€Metadata
+Version-Version: ÎÑÎõ±ž’š: p
+Version: pypequires-Dist: pkg @ https://examplecom/p" and extrapython_version < "3.11": Flask_Login>=0.6
+Requires-Dist: x!= ~= 1.4.2

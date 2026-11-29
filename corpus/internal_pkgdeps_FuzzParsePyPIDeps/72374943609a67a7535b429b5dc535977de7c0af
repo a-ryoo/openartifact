@@ -1,0 +1,9 @@
+€Metadata-Version: 2tomli
+Version: 2.0.1
+Liion: MIT OR Apache-2.0
+Licen-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typinLicense-Expression: g-extens.tar.bz2ions>=4ata-Version: 2.€M.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-st"
+Provides-Eÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿxtra: test

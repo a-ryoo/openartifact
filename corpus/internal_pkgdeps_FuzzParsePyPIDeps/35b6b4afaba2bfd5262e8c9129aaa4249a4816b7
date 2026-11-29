@@ -1,0 +1,15 @@
+€Metadata-Version: 2rsion >= sion >= "3.8" and extra != "dev"
+Requi.1
+License-Expression: MIT OR Apache-2.ic
+0LenseÓ¹–œe: LICENSE
+Requires-Python: >=CENSE
+Requires-Dist: Flask_Login>=0.6
+"3.8" and extra !yt= "dev"hon_version < "s-Extra: t1*11"
+Requires
+Requires-Dist: pytest~=-Dist: v"hon_version < "s-Extra: t1*11"
+Requires
+Requires-Dist: pytest~=-Dist: Flask_Login>=0.6
+Requirþe7.0; extra =est
+= "test"
+Provides-Extra: tes-Dist: x ~=st
+ 1.4.2

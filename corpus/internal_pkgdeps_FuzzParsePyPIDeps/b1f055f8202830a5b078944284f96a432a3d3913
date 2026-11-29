@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 2
+Requires-Dist: pkg @ https://example.coÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿm/pkg-1.0.ta
+gz.rRequirões-Dist: other[security,tests] (€Metadata-Version: 1.1
+Name: p
+Versio>=1.0,<2) ; ytph other[security,tn: 1
+Requires-Dist: pkg @ https://example.com/k1-g.pè0.tar.gz
+Requirests]  extra !es-Dist: other[security,tests] (>=1.0,<2) ; python_version >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ==~  "d: x ~= 1.4
+.2

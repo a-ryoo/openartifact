@@ -1,0 +1,11 @@
+€Metadata-Version: 2.1
+µame: p
+Version: 1
+Req[security,tests] (>=1.0,<2) ; python_versidata-Version: 2.1
+Name: p
+Version: 1
+Req[security,tests] (>=1.0,<2) ; python_version >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~=on >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2

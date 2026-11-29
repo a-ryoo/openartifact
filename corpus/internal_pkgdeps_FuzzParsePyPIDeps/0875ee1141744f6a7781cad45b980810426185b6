@@ -1,0 +1,8 @@
+€Metadata-2ĞÎõ±’šÅ requests
+Verss://requests.readthedocs.io
+Author:License-Expression: se: ApacheLLLLLLLLLLLLLLLLLFile: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version che-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist:: test
