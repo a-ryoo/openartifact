@@ -1,7 +1,0 @@
-€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxFileSize: 1234
-NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfÿQ877wk11c9c73
-NarHash: 5678
-References: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1 11111111111111111111111111111111-bbb
-Deriver2.1 11111111111111111111111111111111-bbb
-D/nix/store/3456789abcdfghijklmnpqrsvwxyz-hello-2.12.1.drv
-Sig: cache.example.org-1:AAAA

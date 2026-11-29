@@ -1,7 +1,0 @@
-€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2ÿ.12.1
-URL: nÿÿÿÿÿÿÿÿÿÿp6cmli6976v4wi,sw9r4p5prk=7lzfd1877wk11StorePath: /nix/sSig:c9c73
-NarSize: 5678
-References: 0123456789abcdrsvwxyz-hello-2.12.1StorePath:  wxyz-hello-2.12.1StorePath:  11111111113111111111111111111111-bbb
-Deriver: 0123456789abcdfghijklmn1111111111111111111-bbb
-Deriver: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1.drv
-Sig: cache.example.org-1:AAAA

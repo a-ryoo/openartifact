@@ -1,9 +1,0 @@
-ÄStorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
-URL: nar/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
-Compression: xz
-FilEHash: sha256:0mdqa9w1p6cˇli6976v4wi0sw9r4p5prkj7lzfd1877wkœŒúπı∆Ãçc7leSize: 1234
-NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
-NarSize: 5678
-References: 4123456789abcdfghijk11\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\111111111111111111111111-bbb
-Deriver: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.cache.nixos.org-1:1.drv
-Sig: cache.example.org-1:AAAA

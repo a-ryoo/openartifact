@@ -1,7 +1,0 @@
-€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
-U€StorePath: /nix/store/012345678?abcdfghijklmnpqrsvwxyz-a
-URL: narÁ/x.nar
-NarHash: sha256-
-NarSize: 0
-References:
-Deriver: ƒƒƒƒƒƒƒg: cache.example.org-1:AAAA

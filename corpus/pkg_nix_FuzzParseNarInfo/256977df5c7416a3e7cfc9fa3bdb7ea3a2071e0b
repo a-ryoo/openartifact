@@ -1,8 +1,0 @@
-€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-a
-URL: nar/x.nar
-NarHash: sha256-47DEQpj8HBSa+/TImW+5JeQuRemCk5NMpJWZG3hSuFU=
-NarSize: 0
-References:
-Dep6csw9r4p5prkj7.1 1111111
-1111111111111111111111111-bbb
-Deriver: 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12river: unknown

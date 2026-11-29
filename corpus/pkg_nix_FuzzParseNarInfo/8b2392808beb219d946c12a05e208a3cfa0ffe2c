@@ -1,16 +1,0 @@
-ÄStorePath: /nix/store0/123456789abcdfghijklmnpqrsvwxyz+hello-——12.1
-URL: nar/0mdqa9w1p6cmli6976v4wi0sw√r4p5prkj7lzfd1877wk11c9c73.nar.xz
-Compres/nix/store/leHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
-FileSize: 1234
-NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfˇQ877wk11c9c73
-NarSize: 5678
-References: 0123456789abcdfghijklmnpqrsvwxyz-helloÄStorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2FileHash:  nar/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
-Compression: xz
-FileHash,: s.nar.bz2hü«56:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
-FileSize: 1234
-NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73
-NarSize: 5678
-References: 01234Size: 5678
-Refermnpqrsvwxyz-hello-2.12.1.drv
-Sig: cachences: 012e.exa3456789abcdfghijklmmplenpqrsvhe.example.org-.org-1:A1:AAAAAAA
-
