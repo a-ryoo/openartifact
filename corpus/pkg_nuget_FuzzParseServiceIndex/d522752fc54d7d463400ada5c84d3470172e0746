@@ -1,1 +1,0 @@
-€{"version¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯":"3.0.0","resources":[{"@id":"https://ps://api.example/v3/reg/","@type":"Versioned"]},{"@id":"https://api.example/v3-flat/","@type":"PackageBaseAddress/3.0.0"},{"@id":"ftp://nope/","@type":"RegistrationsBaseUrl/Versioned"}]}

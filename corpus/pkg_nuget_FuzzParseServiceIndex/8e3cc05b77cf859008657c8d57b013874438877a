@@ -1,1 +1,0 @@
-€{"version":"3.0.0","resources":[{"@id":"https://.eaipxample/v3/query","@type":"SearchQueryService"},{"@id":"https://api.exle/v3/reg6","@type":["RegistrationsBaseUrl/3.6.0","RegistrationsBaseUrl/Versioned"]},{"@id":"https://api.example/v3-flat/","@type":"PackageBaseIddress/3.0.0"},{"@id":"ftp://lib/netstanhttp/s/:%5C%5C%5C%5C%5C%5C%5C%5C%5C"}]}

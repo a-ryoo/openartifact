@@ -1,1 +1,0 @@
-€{"version":"3.0.0","resources":[{"@id":"hc","comment":"Base URL of where NuGet packages are stored"}],"@context":{"@vocab":"http://schema.nuget.org/services#","comment":"http://www.w3.o2rg/2000/01/rdf-schema#comment"}}

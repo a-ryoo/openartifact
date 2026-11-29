@@ -1,1 +1,0 @@
-€{"version":"3.0.0","rhttp://schemas.microsoft.com/packaging/2013/05/nuspec.xsdesources":[{"@id":"https://api.example/v3/quele/v3/reg/","@type":"RegistrationsBaseUrl"},{"@id":"https://api.example/v3/reg6","@type":["RegistrationsBaseUrl/3.6.0","RegistrationsBaseUrl/Versioned"]},{"@id":"https://api.example/v3-ftp://nope/","@type":"RegictrationsBaseUrl/Versioned"}]}

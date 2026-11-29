@@ -1,1 +1,0 @@
-€{"version":"3.0.0","resources":[{"@id":"https://api.nuget.org/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":"Base URL of where NuGet pa[ckages are st3.0.0","resources":[{"@id":"https://api.example/v3/query","@type":"SearchQueryService"},{"@id":"https://api.example/ve":"SearchAutocompces#","comment":"http://www.w5.org/2000/01/rdf-schema#comment"}}

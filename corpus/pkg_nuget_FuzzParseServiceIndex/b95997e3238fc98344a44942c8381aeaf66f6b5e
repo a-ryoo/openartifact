@@ -1,1 +1,0 @@
-":"https://v3/€{"version":"3.0.0s"r"oery€{"version":"3.0.0","resources":[{"@id":"https://api.nuget.org/v3-flatcontainer/","@type":"PackageBaseAddress/3.0.0","comment":"Base URL of where NuGet paczkages are stored"}],"@context":{"@vocab":"xttp://schema.nuget.org/services#","comment":"http://www.w6.org/2000/01/rdf-schema#comment"}}

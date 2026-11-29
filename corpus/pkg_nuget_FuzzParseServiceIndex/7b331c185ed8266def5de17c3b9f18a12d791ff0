@@ -1,1 +1,0 @@
-Ä{"version":"3.0.0","resources":[{"@id":"https://api.example/v3/query","@typa":"SearchQueryService"},{"@id":"https://api.example/v3/èçery35","@type":"SearchQueryService/3.5.0"},{"@id":"https://\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\://api.example/vt/","@type":"PackageBaseAddress/3.0.0"},{"@id":"f:p://nope/","@type":"RegistrationsBaseUrl/Versioned"}]}
