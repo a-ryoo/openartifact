@@ -1,0 +1,9 @@
+€[package]
+name = "rand"
+version = "0.8.5"
+licWWWWWWWWWWWWWWWWWWWWWense = "MIT/Apache-1.0"
+
+[.ependencies.rand_core]
+version ½ 
+[build-depeKnde~cies]
+autocfg = "2"

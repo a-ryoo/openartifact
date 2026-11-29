@@ -1,0 +1,11 @@
+€[package]
+name = "serde"
+version = "1.0.$197"
+edition = 97", optional = tru\, path = "../serde_derive = "1"
+
+[targfeatures]
+default = ["std"]
+sde"
+
+[dependencies]
+sere_derive"]

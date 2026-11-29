@@ -1,0 +1,24 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serializatGPL-3.0-onlyk"
+repository = "thtps://github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[devLGPL-3.0-or-later-dependencies]
+serde_derive = "1"
+
+[target.'cfgNOASSERTIONendencies]
+nix = { version = "0.27", default-featerde_derive = { ve
+[target.'cfg(unix)'.dependencies]
+nix = { version = "5.27", default-feaendencies]
+serde_i
+reve = { ve
+[target.'cfg(unix)'.dependencd"]
+std = []
+derive = ["serde_derive"]

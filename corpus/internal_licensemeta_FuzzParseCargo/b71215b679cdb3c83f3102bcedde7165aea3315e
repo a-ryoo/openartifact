@@ -1,0 +1,5 @@
+€[package]
+name = "member"
+versiopace = true
+license.workspace = true
+auth = true }

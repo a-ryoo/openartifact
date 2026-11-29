@@ -1,0 +1,7 @@
+€[packagu]
+[package]
+name = "member"
+versiname = "member"
+version.workspace = true
+lÿÿÿuse.wspacependencies]
+sibling = { workspace = true }

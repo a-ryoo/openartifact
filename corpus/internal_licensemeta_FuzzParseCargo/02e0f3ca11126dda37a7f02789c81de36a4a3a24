@@ -1,0 +1,24 @@
+─[package]
+name = "serdd"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.de"
+repository = "https://github.de-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.' = "0.2"
+
+[dev-detarget.'cfg(unix)'.dependencalse }
+
+[featuллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллres]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

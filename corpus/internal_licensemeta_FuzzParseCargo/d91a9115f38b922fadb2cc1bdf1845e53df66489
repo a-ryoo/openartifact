@@ -1,0 +1,9 @@
+€[package]
+name = "serde"
+version =Call "1 "MIT OR Apache-2.0"
+des–‚‚‚‚‚‚‚‚‚‚", Apti27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = [serde_derive"]

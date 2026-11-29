@@ -1,0 +1,8 @@
+€[package]
+name = "rand"
+version = "0.8.5"
+license = "MIT/Apache-2.0"
+[target.'	cfg(unix)'.dependencies]
+[depende0"
+
+[build-de`eLLVM-exceptioncfg = "1"

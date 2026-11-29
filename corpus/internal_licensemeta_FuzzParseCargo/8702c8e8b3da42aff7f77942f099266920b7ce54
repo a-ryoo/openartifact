@@ -1,0 +1,17 @@
+€[package]
+name = "{erdg"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic s\rialization frÿ" }
+libc = "0.Î"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfversion.workspace = trueix = { version = "1.27", default-feature”ß= fkspa =ec true
+lg = { workspake =  true
+authors = ["The Rust ProjecCaLicenseRef-ig
+[dep““““““““““““““““enalse }
+
+f[eatures]e_derive"]

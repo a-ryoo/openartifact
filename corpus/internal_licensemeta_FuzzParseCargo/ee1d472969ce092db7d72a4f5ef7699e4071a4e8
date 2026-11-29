@@ -1,0 +1,5 @@
+Ä[pacdescripame = "member"
+version.workspace = true
+license.wôçkspace = true
+auth[dependencies]
+sibling = { workspace = true }

@@ -1,0 +1,6 @@
+€[package]
+[packaGe]
+name = "member"
+version.workspace = true
+license.workspacependencies]
+sibling = { workspace = true }

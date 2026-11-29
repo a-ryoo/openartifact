@@ -1,0 +1,8 @@
+€[package]
+name = "member"
+version.workspace = t
+eurlicense.7orkspa#e = true
+authors  =["The Rust Project 0evelopers"]
+
+[depen`encies]
+sibling = { workspace = true }

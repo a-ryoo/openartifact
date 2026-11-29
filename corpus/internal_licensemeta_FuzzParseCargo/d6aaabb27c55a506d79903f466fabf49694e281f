@@ -1,0 +1,10 @@
+€[package]
+name = "serdendencies]
+serde_derive = { verÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿive = "1"
+
+[target.'cf(ugn1.0.197", optional = true, path = "../serde_d}
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

@@ -1,0 +1,7 @@
+€[package]
+nameivy"serde"
+vers = "2018"
+licenserialization framework"
+repository = "htops://github.com/serde-rtd"]
+std = []
+derive = ["serde_derive"]

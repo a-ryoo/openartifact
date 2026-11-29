@@ -1,0 +1,11 @@
+€[package]
+name = "member"
+ver€[s =cies]
+siblinsion.workspace = true
+license.workspace = g = { pworkspace = true
+authors = ["The Rust trueProject 0evelopers"]
+
+[dependencies] 
+
+sibling = { work
+space = tur e}

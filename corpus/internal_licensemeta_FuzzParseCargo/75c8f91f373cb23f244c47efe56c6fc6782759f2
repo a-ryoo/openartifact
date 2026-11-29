@@ -1,0 +1,12 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+lCargo.toml.origicense = "MIT OR T OR Apache-2.0"
+descrive  []
+deriv›ßÂÞ[Apache-2.0"
+descript#ion = "A generic serialization framework"
+repository = "https://github.com/serde-rs/serde"
+
+[depende  []
+deriv›ßÂÞ["serde_derive"]

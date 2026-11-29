@@ -1,0 +1,5 @@
+€ndencies.ranme = "member"
+version.workspace = true
+license.work]pace = true
+authors = ["Tncius]
+sibling = { workspace = true }

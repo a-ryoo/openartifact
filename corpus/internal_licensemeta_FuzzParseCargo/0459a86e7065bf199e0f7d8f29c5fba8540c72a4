@@ -1,0 +1,34 @@
+€[pack€[package]
+name = "member"
+veage]
+name = "rand"
+version = ".8,.5"
+license = "M/TIApache-2.0"
+
+[dependencies`.rand_core]
+version = "0.6.0"
+
+[build-dependencies]rsion.workspace = true
+license.workspacedition = uthors = [€[package]
+name = "rand"
+versiope€[package]
+name = "rand"
+version == { workspace = t
+version = "0.6.0"
+
+[build-dependencies]
+autocfrue g cfg ]
+veZlibrsion = "0.6.0"
+
+[build-= "1}"
+depend= "0.6.0"ge]
+name = "rand"
+ves]
+autocfrue g cfg ]
+veZlibrsion = "0.6.0"
+
+[build-= "1}"
+dependencie
+s= "1]
+autocfg =" 
+"1"

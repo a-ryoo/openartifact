@@ -1,0 +1,11 @@
+€[package]name = "ss~erde_dClasspath-exception-2.0.0.197",.workspaoptional = truers ../sedev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { vers€ion = "0.27", default-x)'.dependencies]
+nix = { vers€ion = "0.27", default-features = falsE }
+
+[™features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

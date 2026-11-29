@@ -1,0 +1,15 @@
+€[package]
+name = "member"
+version.woe = true
+authors = [package]
+name = "member"
+version.me = "ring"
+version = "0.17Cargo.lock.8"
+woe = true
+authors = ["The Rust ProjeAPL-2.0-onlys"]
+
+[dependencies]
+sibling = { workspace = true "The Rust ProjeAPL-2.0-onlys"]
+
+[dependencies]
+sibling = { workspace = true }

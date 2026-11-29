@@ -1,0 +1,7 @@
+€[package]
+nam = "MIT/Apache-2.0"
+
+[dependencies.rand_core]
+version = "0.6.0"
+
+[bld-dependenciesicense = "MIT/"

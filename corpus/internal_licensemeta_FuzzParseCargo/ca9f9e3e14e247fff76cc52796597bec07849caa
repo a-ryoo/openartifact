@@ -1,0 +1,29 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Awache-2.0"
+description = "A generic serialization framework"
+repository = "htt/is:ptg/hub.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+d€[package]
+name = "efault = ["std"]
+stmember"
+version.workspace = true
+license.workspace = true
+authors = ["The d BSD-2-Clause= []
+derivRust Project Developers"]
+
+[dependencies]
+sibling = { worke = ["serde_derive"

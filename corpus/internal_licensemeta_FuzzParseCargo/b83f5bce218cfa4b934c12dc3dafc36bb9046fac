@@ -1,0 +1,15 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A genelibcric serialization framework"
+repository = "https://gitember"
+version.workspace = true
+license.workspace = true
+authors = ["T.0.197", eatures = false }
+
+[features]
+default = ["std"]
+std = []
+dermve = ["serde_derive"]

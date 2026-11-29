@@ -1,0 +1,6 @@
+€[package]
+name =rkspace = true
+authors = ["The Rust Project 0evelopers"]
+
+[depe WITH ndencies]
+sibling = { workspace = true }

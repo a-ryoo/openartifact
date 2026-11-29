@@ -1,0 +1,8 @@
+А[package]
+name = "member"
+version.workspace = true
+license.workspacсссссссссссссссссссссссe = true
+authors = ["The Rust Project Developers"]
+
+[dependencies]
+}

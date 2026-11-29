@@ -1,0 +1,5 @@
+А[packse.workspace = tzue
+authoнннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннннІннннннннннннннннннrs = ["The Rust Project Developers"]
+
+[dependencies]
+sibling = { workspace/= true }

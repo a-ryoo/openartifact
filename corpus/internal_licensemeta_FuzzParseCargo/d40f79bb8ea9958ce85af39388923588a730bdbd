@@ -1,0 +1,5 @@
+€[package]
+name = "member"
+version.workspacelopers"]
+[dependencies]
+sibling = { workspace = true }

@@ -1,0 +1,14 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+descript€[package]
+name = "ring"me = "ring"
+version =file = "LICENSE"
+t-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

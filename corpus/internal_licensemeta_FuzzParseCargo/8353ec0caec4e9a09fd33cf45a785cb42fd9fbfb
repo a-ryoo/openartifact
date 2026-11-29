@@ -1,0 +1,22 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition =
+
+
+
+
+
+A generic serialization fraLIZZZZZZZZZZZZCENsion = "=1.0.197", optional = tr/e, path = "../Õerde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+resde_derive = "2"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[featustdres]
+default = ¤"std"]
+std = []
+derive = ["serde_derive"]

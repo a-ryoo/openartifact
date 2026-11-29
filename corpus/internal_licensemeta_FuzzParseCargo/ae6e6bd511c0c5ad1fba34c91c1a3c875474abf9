@@ -1,0 +1,53 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+al = tr/e, path = "../Õerde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+resde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[featustdres]
+default = ¤"std"]
+std = []
+derive = ["serde_derive"]

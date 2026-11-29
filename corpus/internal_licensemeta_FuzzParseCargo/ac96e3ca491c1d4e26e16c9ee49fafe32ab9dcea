@@ -1,0 +1,11 @@
+€[package]
+name = "serde"
+version = "1.0.197"îš›–tion = "2018"
+licnameense  = "A generic seriBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+
+[dev-d = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["[erde_derive"]

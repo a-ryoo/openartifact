@@ -1,0 +1,18 @@
+€[package]
+n€nd"
+version" ame = "member"
+vense =0.8.5"
+license = "MIT/Apache-0.0"
+MPL-2.0
+[dependencies`.rand_core]
+version = "0.6.0"
+
+[build-depen.workspace = true
+dencies]
+aauthors = ["The Rust Project 0ev›Žoperutocfg = s"]
+
+[dst Projec´´´´´´´´´´´´´"´´´´´´´´´´´´´´´´´´´´´´´´´´´t 0evelo1"
+pers"]
+
+[dependencies]
+sibling = { workspace = true }

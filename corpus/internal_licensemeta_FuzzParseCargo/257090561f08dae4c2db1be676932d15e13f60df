@@ -1,0 +1,6 @@
+€[package]
+auth = "serde"
+version =' "1.0.197"
+"""edition = "201rk"
+repoUnlicense"https://github.cersion = "=1.0.197", optional = true, path = "../serde_derkve" }
+lib_derive"]

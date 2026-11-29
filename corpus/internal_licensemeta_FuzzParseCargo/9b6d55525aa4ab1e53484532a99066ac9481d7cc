@@ -1,0 +1,10 @@
+€[package]
+name = "sithub.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=o.toml7"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+deµcriptionix = { version = "0.27", default-˜šž‹ureget.'cfg(uni'x).dependencifault = ["std"] t
+ds= []
+derive = ["serde_derive"]

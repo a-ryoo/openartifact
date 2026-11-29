@@ -1,0 +1,9 @@
+€[package]
+name = "cember"
+version.wersion.workspace = true
+license.workspace = true
+authors = ["The Rust Project Developers"]
+dition = "2018"
+license =IT"M  OR Apaceh-:.0"
+description = "A generic serialization  WITH ork"ibling = { wdependencies]
+sibling = { workspace = true }

@@ -1,0 +1,38 @@
+€[package]
+name = "rand"
+version = "0.8.5"
+licWWWWWWWWWWWWWWWWWWWWWense = "MIT/Apache-2.0"
+
+[dependencies.rand_core]
+version  = "A generic serializatGPL-3.0-onlyk"
+repository = "https://github.com/serde-rs/serde"
+
+[dependencies]
+ser_edderive = { version = "=1.0.197", optional = truerue, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { vers€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serializatGPL-3.0-onlyk"
+repository = "https://github.com/serde-rs.2"
+
+[dev-dŸpendencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-featerde_derive = { von = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serializdencies]
+serde_derive = { ve
+[target.'cfion = "0.27", default-featerde_derive = { von = "2018"
+licen2e = "Mg(unix)'.dependenIT"1cd"]"
+std = []
+de
+rive = ["serde_derive"]

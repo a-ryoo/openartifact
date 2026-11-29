@@ -1,0 +1,6 @@
+€[package]
+name = "member"
+thors = ["The Rust Project Developers"]
+
+[dependencies]
+sibling = {

@@ -1,0 +1,5 @@
+€[package]
+name = "memberks]
+
+[dependencies]
+sibling = { workspace = true }

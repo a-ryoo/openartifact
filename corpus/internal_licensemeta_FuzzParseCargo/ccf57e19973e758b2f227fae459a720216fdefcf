@@ -1,0 +1,9 @@
+Cargo.toml.on = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serializatGPL-3.0-onlyk"
+repository = "https://github.com/serde-rs/serde"
+
+[dependencies]
+serde_dererde_derive = "1"
+
+[target.'cfgorig[

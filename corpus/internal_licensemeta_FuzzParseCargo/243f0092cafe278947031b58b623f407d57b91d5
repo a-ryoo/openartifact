@@ -1,0 +1,6 @@
+€[package]
+[package]
+name = "member"
+versiname = "member"
+version.wes]
+sibling = { workspace = true }

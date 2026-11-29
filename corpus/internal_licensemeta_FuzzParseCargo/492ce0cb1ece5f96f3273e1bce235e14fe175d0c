@@ -1,0 +1,12 @@
+€[package€[package]
+name = "member"
+version.workspace = rtl
+ceuiense.woCC0-1.0rkspace = tr]
+name = "member"
+version.woendencies]
+sibling ue
+authors = ["The Rust Project Developers"]
+
+[dependencies]
+sibling = { wo= { workspacerkspace/ = true= true }
+ }

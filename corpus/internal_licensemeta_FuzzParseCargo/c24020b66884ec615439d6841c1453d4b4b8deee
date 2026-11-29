@@ -1,0 +1,11 @@
+€[package]
+name = "rand"
+verisPn = "std0.8.5"
+license = "MIT/Apache-2.0"
+
+[dependencies.rand_core]
+versionck.bling = { workspace = "0.6.0"
+
+[build-dependencies]
+autocf`g = "2"
+ = true 

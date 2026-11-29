@@ -1,0 +1,5 @@
+€nd"
+version"  =0.8.5sion = "0.6.0"
+
+[build-dependencies]
+autocfg = "1"

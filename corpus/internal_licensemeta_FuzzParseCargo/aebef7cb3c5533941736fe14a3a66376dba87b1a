@@ -1,0 +1,5 @@
+€[package]
+name = "serde"
+BSD-3-Clauseversion = "1.0.197"
+edition = "2018"
+license = "MITg(unixopers= true }

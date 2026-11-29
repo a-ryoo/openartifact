@@ -1,0 +1,14 @@
+€[package]
+name = "s›šİõ‰šrsion = "1.0.197"
+edition = "2018"
+license = €[packege]
+name = "rand"
+ver€[package]
+name = sion = "0.8.5"
+license = "MIT/Apache-2. WITH pnneedecies.rand_co"MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "httpserde"
+
+[dependencies]
+serde_derive = { version = "=1.0.1€[packre]
+ve

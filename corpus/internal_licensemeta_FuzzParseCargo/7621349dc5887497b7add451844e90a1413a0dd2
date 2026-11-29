@@ -1,0 +1,17 @@
+€[packapath = e = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository =€[package]
+name = "member"
+versi[package]on.workspace = true
+license.workspace = true
+authors = ["The Rust Project 0dùelopers"]
+[dep27ath = "../serde_derive" }
+libc = "true
+license.workspace = trueºauthors = ["The Rust Pse = "MIT OR Aprs"]
+[dependencies]version = "0.27", default-features = falÿÿ]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

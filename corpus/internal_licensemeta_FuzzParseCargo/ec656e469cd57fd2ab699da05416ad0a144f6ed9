@@ -1,0 +1,11 @@
+€#################################core]
+version = "0.6.0"
+
+[bvild-dependencies]
+package]
+name = "rande = "rand"
+version = "0.8.
+5"ilcense = "MIT/[dependencies]ies.rand_core]
+version = "0.6.0"
+
+[bvild-dependencies]au########################################################################## ciesCallbling = { workspace = true }

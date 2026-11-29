@@ -1,0 +1,8 @@
+€[package]
+name = "serd-rsÑŒš›šİõ
+[dependene }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

@@ -1,0 +1,5 @@
+€[package]
+[package]
+non.workspace = true
+license.workspacependencies]
+sibling = { workspace = true }

@@ -1,0 +1,3 @@
+€[package]
+
+license.worksg = { workspacClasspath-exception-2.0e = true }

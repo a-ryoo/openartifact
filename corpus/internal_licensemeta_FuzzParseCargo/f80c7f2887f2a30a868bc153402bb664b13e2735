@@ -1,0 +1,13 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "http                                                            "   "../serde_derivede_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[ta = true }

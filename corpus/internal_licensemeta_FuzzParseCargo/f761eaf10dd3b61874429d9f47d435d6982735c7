@@ -1,0 +1,5 @@
+€[package]
+name = "serd-rsÑŒš›šİõ
+[depend["std"]
+std = []
+derive = ["serde_derive"]

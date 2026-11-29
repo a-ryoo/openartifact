@@ -1,0 +1,6 @@
+€[package]
+name = "member"
+version.workspace LGPL-2.1-only workspace =  true
+authors = ["The Rust Project Developers"]
+
+[dependencspace = true }

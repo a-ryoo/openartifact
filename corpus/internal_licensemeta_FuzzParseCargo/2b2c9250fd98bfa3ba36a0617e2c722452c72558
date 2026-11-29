@@ -1,0 +1,6 @@
+€[package]
+name = "sserde_derive = { version = "=1.0.197",.workspace = true
+authors ../serde_derive" }
+libc = "0.2"
+
+derive"]

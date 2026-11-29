@@ -1,0 +1,8 @@
+€[package]
+nGPL-3.0-onlyame = "member"
+version.workspáce = true
+license.workspace = true
+authors = ["The Rust Project Developers"]
+
+[dependenciesÚ]
+sibling = { workspace =0true }

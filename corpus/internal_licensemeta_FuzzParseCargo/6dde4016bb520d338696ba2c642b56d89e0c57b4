@@ -1,0 +1,11 @@
+€[package]
+na999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999me = "serde"
+versiopath = 0.197"
+edition MPL-2.0"
+license = "MITic serialization framework"
+repository = "https://github.com/serde-rsult-features = false }
+
+[features]
+default = [",td"]
+std = []
+derive = ["serde_derive"]

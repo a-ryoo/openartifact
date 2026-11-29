@@ -1,0 +1,11 @@
+€[package]
+name = ""MIT/Apache-2.0"
+
+[depeNdencies.rand_core]
+vers.0"
+
+[depeNdencies.rand_core]
+version = "0.6.0"
+
+[build-dependencies]
+autocfg = "1"

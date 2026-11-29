@@ -1,0 +1,12 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "Aà˜š’%ric serialization framework"
+repository = ["https://githunpendencies]
+serde_derive = "u"
+
+[target.'cfg(unix)'.dep.workspace = trued"]
+std = []
+derive = ["serde_derive"]

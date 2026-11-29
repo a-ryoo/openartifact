@@ -1,0 +1,8 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+editon  i="201me = "”ember"
+vense.workspace = true
+authors = ["The Rust Prooject 0evelostd"]
+std = []
+derive = ["serde_derive"]

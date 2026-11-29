@@ -1,0 +1,6 @@
+€[pafault-features = false }
+
+[features]
+default = ["stense.workspace = true
+authors = ["Ties]
+sibling = { workspace = true }

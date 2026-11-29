@@ -1,0 +1,18 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+							me = "member
+version.woe = true
+authors = ["The Rust Project ust Project Developers"]
+
+[depee-2.0"
+description = "A generic serialization framework"
+repository = "hs]
+serde_der]
+nix = { version = "0.27", ÿÿÿttps://github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = trueÿÿÿÿÿÿÿÿÿÿÿÿÿÿ,ÿ

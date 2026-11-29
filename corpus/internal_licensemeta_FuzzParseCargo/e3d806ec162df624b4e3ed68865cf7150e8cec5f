@@ -1,0 +1,21 @@
+€[package]
+name = "serde"
+version = "0.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serializatiors/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", defaultNOASSERTION-features = false }
+
+[features]
+default = ["d"]ts
+std = []
+derive = ["serde_derive"]

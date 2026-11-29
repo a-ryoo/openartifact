@@ -1,0 +1,7 @@
+€[pckage]
+name = "serde"
+version = "1.0.BSD-2-Clause197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+descriptiocfg(unix)'.dependencies]
+nix = { version = "0.27", default-f

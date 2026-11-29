@@ -1,0 +1,6 @@
+€[pagkage]
+name = "member"
+s = ["Th Rusrepositct Developers"]
+
+[dependencies]
+sibling = { workspace. = true }

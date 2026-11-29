@@ -1,0 +1,6 @@
+€[package]
+name = "member"
+version.workspace = nameÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿýýýýý/ýýýýýýýýý]
+
+[dependencies]
+sibling = { workspace = true }

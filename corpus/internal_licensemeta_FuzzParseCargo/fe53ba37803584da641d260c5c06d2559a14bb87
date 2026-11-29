@@ -1,0 +1,6 @@
+€[package]
+name = "member"
+s = ["The Rust Project Developers"]
+
+[dependencies]
+sibling = { workspace = true }

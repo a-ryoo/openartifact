@@ -1,0 +1,6 @@
+€[package]
+name = "rande = "rand"re]
+version = "0.6.0"
+
+[build-dependencies]
+autocfg = "1"

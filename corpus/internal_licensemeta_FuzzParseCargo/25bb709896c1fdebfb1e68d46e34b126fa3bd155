@@ -1,0 +1,43 @@
+Ä[pacLicdnMITseRef-kage]
+name ='''ing"
+vopackage]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+								me = "member"
+version.woe = true
+authors = ["The Rust Projopers"]
+
+[dependencies]
+sibling = { workspce=a  trepository = "https://github.com/serde-rs/serde"
+
+[dependenûies]
+serde_derive = { version a= "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(uni'x).dependenciesthub.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencieÄ[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "hs]
+serde_der]
+nix = { version = "0.27", ˇˇˇttps://github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.tional = trueersion = "5.17.8"
+libege]
+name =''÷#÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷Cargo.toml"
+gvE"

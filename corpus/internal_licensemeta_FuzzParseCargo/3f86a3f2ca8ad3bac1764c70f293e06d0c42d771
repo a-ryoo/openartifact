@@ -1,0 +1,7 @@
+€[package]
+name = "member"
+version.workspace = true
+license.workspace = true
+authors = ["The Rust Projversion.workspace = true
+license.workspace = true
+auth = true }

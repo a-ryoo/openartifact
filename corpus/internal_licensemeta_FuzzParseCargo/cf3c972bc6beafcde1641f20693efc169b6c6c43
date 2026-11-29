@@ -1,0 +1,11 @@
+Ä[package]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.com—åerde-rs/serde"
+
+[dependencdependeies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_§örive" }
+lib"serde_derive"]

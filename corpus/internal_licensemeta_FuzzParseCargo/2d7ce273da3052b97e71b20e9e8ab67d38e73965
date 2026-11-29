@@ -1,0 +1,43 @@
+€[package]
+name = "serde"
+version]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "2"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = falseCargo.toml.origdefault = ["std"]
+std = []
+derive = ["serde_ = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serache-2.0"
+description = "A genenic serialization framework"
+repository = "https://githubClasspath-exception-2.0.com/serde-rs/serde"
+
+[dependencies]
+serdeZlib_derive = { versi€[package]
+name = "ring"
+v
+ni2"
+
+[dev-Wdependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

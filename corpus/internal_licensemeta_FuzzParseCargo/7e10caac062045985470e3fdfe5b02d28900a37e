@@ -1,0 +1,25 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serializatinn framework"
+							me = "member
+version.woe = true
+authors = ["The Rust Project ust Project Developers"]
+
+[dependencies]€[packaFFFFFFFFFFFFFFFFFFFFFhelmFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFge]
+name = "rand"
+version = "0.8.5"
+UNK.2"
+
+[dev-dependencie€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "hsversion.workspace = truesion = "0.27", ÿÿÿttps://github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = trueÿÿÿÿÿÿÿÿÿÿÿÿÿÿ,ÿ

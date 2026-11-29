@@ -1,0 +1,10 @@
+€[package]
+name = "rand"
+vAersIon = "0.8.T/Apache-2.0"
+
+[dependencies.
+
+[dependencies.rand_core]
+version = "0.6.4"
+
+[buil/"

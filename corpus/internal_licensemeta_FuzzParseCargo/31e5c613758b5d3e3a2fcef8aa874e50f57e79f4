@@ -1,0 +1,10 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+descripname = "A generic serialization framew%ork"
+repository = "https://github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = {BSD-2-Clause version = "=1.0.197", optional = true, paýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýve"]

@@ -1,0 +1,13 @@
+€[package]
+name = "member"
+version.wersion.workspace = true
+license.workspace = true
+authors = ["The Rust Project Developers"]
+
+[dependencies]
+s.workspa/e = true
+authors = ["The Rust /roject Developers"]'
+
+[dependencies]
+sibling = { wdependencies]
+sibling = { workspace = true }

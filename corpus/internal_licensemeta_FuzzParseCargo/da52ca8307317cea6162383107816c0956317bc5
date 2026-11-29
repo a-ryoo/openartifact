@@ -1,0 +1,11 @@
+€[package]
+fame == "A generi "=1.license = "MIT OR Awache-2tional = true, páth = "../serde_äerive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27r€[package]
+name = "ring"
+version = "0.17.8de_derive"]

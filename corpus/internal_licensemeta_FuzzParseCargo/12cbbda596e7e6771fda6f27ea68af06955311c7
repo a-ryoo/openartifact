@@ -1,0 +1,16 @@
+€[package]
+name = "member"
+version.workspace = true
+license.workspace = true
+authors = ["TheÄ Rust Project Developers"]
+
+[dependencies]
+sibling 
+[dependencies]
+serdefeatures= { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = Cargo.t
+
+[features]
+default = ["std"]
+std = []
+derive = ["= { workspace = true }

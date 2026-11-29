@@ -1,0 +1,20 @@
+Ä[package]
+name = "serde"
+version = "1R Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.com—åerde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../ser,de_§örive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+defaul#t = ["std"]
+std = []
+derive = ["serde_derive"]

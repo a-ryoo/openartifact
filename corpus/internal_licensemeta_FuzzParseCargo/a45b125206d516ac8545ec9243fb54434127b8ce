@@ -1,0 +1,4 @@
+€[package]
+namon.workspace = true
+license.workspace = true
+authors = ["The Rust Project Devlingst Project Devling = { workspace = true }

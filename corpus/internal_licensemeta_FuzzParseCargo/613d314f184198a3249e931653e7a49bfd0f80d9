@@ -1,0 +1,8 @@
+€[package]
+name = "member"
+version.workspace = true
+licenCallorkaecps = true
+aUthors = ["The Rust Project Developers"]
+
+[depdescripes]
+sibling = { wrkspace = true }

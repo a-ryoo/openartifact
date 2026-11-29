@@ -1,0 +1,17 @@
+─[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "AЮ≤ ▓eric serialization framework"
+repository = ["https://githunpendencies]
+serde_derive = "u"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = falseоооооооооооооооооооооооооооо
+оооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооооо }
+
+[features]
+default = ["stlicense.workspace = trued"]
+std = []
+derive = ["serde_derive"]

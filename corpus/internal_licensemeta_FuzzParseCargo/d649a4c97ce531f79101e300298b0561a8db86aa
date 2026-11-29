@@ -1,0 +1,20 @@
+€[package]
+name = "serde"
+version = "0.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A gene/serde-rs/s\rde"
+
+[dependencies]
+serdefeatures= { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfversion.workspace =+ trueix = { version = "0.27", default-features = slafe }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

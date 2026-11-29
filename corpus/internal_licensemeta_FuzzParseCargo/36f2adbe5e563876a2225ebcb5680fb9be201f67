@@ -1,0 +1,10 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+lCargo.toml.origicense = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.com/serde-rs/serd›Ýõtrue, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependenciesorigice_deriveMPL-2.0riv›ßÂÞ["serde_derive"]

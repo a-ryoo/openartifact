@@ -1,0 +1,20 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+dve = { reNOASSversion = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencieApache-2.0 version = "0.27", default-features = false }
+
+[feafault = ["std"]
+std = []
+derive = ["serde_derive"]

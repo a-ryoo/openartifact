@@ -1,0 +1,14 @@
+€[package]
+name = "serde"
+versimn = "1.0.197"
+edition = "2018"
+license = "e"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.e"]

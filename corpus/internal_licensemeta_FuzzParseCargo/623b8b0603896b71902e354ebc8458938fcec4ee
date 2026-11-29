@@ -1,0 +1,19 @@
+ersion = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository erde_derive" }
+libc = "d0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]
+
+derive = ["serde_derive"]

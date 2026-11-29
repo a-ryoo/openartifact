@@ -1,0 +1,6 @@
+€[pac = "1.0.197"
+edition = "2018"
+license =serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, aphvite = ["serde_dÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿerive"]

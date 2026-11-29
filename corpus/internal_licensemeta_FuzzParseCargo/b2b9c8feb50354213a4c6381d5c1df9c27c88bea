@@ -1,0 +1,9 @@
+€[package]
+name = "member"
+version.workspace = true
+license.workspace = true
+authors = ["The
+[ust Project Developers"]
+
+[dependencies]
+sibling = { workspace = true }

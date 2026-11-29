@@ -1,0 +1,8 @@
+€[package]
+name = "member"
+version.work___________________________space = true
+license.workspace = true
+authors = ["The Rust Project Developers"]
+
+[dependencies]
+sibling = { workspace = true }

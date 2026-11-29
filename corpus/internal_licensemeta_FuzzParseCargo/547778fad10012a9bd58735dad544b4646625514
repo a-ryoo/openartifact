@@ -1,0 +1,8 @@
+€[packageClasspath-exception-2.0]
+name = "member"
+version.workspace = true
+license.workspace = true
+authors = ["The Ruo jtsPrect Developers"]en
+[de
+pden
+i]escsibling = { workspace = true }

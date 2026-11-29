@@ -1,0 +1,17 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+de = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'c defaultÉÿÿÿÿÿÿÿ = false }
+
+[features]
+default = ["std"]
+std = []
+deriv›ßÂŞ["serde_derive"]

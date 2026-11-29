@@ -1,0 +1,7 @@
+€[package]
+namersion.workspace = true
+license.workspace = true
+authors = ["The Rust Project Develsoerp"]
+
+[dependencies]
+sibling = {

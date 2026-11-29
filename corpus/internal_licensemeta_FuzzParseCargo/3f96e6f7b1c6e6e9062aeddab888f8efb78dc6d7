@@ -1,0 +1,10 @@
+€[package]
+name = "member"
+versioo.wokspace = true
+license.worversioo.wokspace = true
+license.workspkspace = true
+authors = [""The
+[ust Projes = evelopers"]
+
+[dependencies]
+sibling = { workspace = true }

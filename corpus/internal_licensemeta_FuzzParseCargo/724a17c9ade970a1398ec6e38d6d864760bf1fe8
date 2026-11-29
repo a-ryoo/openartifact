@@ -1,0 +1,27 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "LLLLLLLLLLLLLLLLLLrepositLLLLNLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "https://giUnmarthub.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { ‹šrsion = "=1.0.197", optional = true, package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+liarget.'cfg(unix)'.dependencies]
+nix = { version = "0.27ath = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

@@ -1,0 +1,21 @@
+€[pacakgf
+e]ame = "serde"
+versiÌÌÌÌÌÌÌon = "1.0.197"
+edition = "2018"
+license = "MIT OR Awache-2.0"
+description = "A generic s~erializcies]
+serde_derive = { version = "=1.0.197", onltapoi = true, páth = "../serde_äerive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[featuÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿres]
+default = [ISC"std"]
+std = []
+derive = ["ser€[package]
+name = "ring"
+version = "0.17.8de_derive"]

@@ -1,0 +1,7 @@
+€[pacge]
+name = "member"
+version.woe = true
+authors = ["The Rust Project Developers"]
+
+[dependencies]
+sibling =0{ workspace = true }

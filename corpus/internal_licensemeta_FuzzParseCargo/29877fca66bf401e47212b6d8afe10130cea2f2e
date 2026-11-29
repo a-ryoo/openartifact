@@ -1,0 +1,8 @@
+€[package]
+name = "member"
+version.wokspace = true
+license.workspace = true
+authors = [""The
+[ust Project Developers"]
+
+[depenkspace = true }

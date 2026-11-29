@@ -1,0 +1,8 @@
+€[package]
+name = "s›šİõ‰š pnneedecies.rand_co"MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "httpserde"
+
+[dependencies]
+serde_derive = { version = "=1.0.1€[packre]
+ve

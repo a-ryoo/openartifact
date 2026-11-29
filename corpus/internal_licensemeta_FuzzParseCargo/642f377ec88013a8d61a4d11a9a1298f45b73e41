@@ -1,0 +1,24 @@
+€[package]
+name = "sithub.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=o.toml7"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serializationsiGPL-2.0-onlytory = "http¦://github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive= { version = "=1.0.197", optin=aol  true, patrepoh = "../serde_de[package]ibc G "0.2"
+
+[dev-denepdeserde_de[package]ibc G "0.2"
+
+[dev-denepdencies]
+serde_derive = "1"
+([e = "1"
+([target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-featurse = false }
+
+[features]
+default = ["std"]
+std = []
+derrde_derive"]

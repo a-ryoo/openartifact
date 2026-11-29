@@ -1,0 +1,5 @@
+€[package]
+name = "member"
+LicenseRef-kspace = true
+license.workspace = truewwwwwwwwependencies]
+sibling = { workspace = true }

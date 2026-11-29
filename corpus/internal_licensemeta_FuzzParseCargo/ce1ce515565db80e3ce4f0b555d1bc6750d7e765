@@ -1,0 +1,10 @@
+€[package]
+name = "member"
+version.workspace = true
+lices = ["The 'ust Project Developers"]
+
+[ = "member"
+version.workspace = true
+license.workspace = true
+authornse.workspace = true
+authori = { workspace = true }

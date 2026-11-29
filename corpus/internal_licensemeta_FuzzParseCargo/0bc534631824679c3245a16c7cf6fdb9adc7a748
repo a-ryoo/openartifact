@@ -1,0 +1,5 @@
+€[package]
+name = "meíber"
+version.workspace = true
+license.workspace = true
+authors = ["The Rust Prore}

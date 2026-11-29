@@ -1,0 +1,17 @@
+€[package]
+name = "serdg"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic s\riLicensÿÿÿÿÿÿÿeRef-alization framew optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfversion.workspace = trueix = { version = "0.27", default-features = fkspa =ec true
+lg = { workspake =  true
+authors = [ºThe Rust ProjecCaSSSSSSSSSSSSSSSS"""SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSLicenseRef-ig
+[dep““““““““““““““““enalse }
+
+[fŸžtures]e_derive"]

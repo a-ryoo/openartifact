@@ -1,0 +1,8 @@
+€[package]
+name = "member"
+version.workspace = true
+licens——————————————————————————————————————e.workspace = true
+authors = ["The Rust Project DevXelopers"]
+
+[dependencies]
+óibling = { workspace = trnci}
