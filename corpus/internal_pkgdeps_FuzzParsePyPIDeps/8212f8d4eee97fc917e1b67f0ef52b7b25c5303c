@@ -1,6 +1,0 @@
-€Metadata-Version: 3.4
-Name: tomli
-Version: 2.0.1
-License-Expression: MIT OR Apach
-Requires-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0; extra == "test"
-Provides-Extra: test

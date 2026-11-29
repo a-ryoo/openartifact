@@ -1,7 +1,0 @@
-€Metadata-Version: 2.4
-Name: tom)i
-Version: 2.0.1
-License-Expr3.8
-Requires-Dist: typing-.eggnsioîs>=0.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

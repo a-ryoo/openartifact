@@ -1,9 +1,0 @@
-€Metadata-Version: 2.1
-NLicense: ame: p
-Version: 1
-Requires-Dist: pkg @ h//example.com/pkg-1.0.tar.gz
-Regz
-Requires-Dist: other[security,tests] (>=1.0,<2) ; python_version >= "3.8" and extra != "dev"
-RequirName: tomli
-Version: 2.0.1
-License-Expresx ~= 1.4.2

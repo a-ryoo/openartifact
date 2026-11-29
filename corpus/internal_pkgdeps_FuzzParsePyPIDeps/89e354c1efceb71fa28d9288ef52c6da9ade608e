@@ -1,6 +1,0 @@
-€Metadata-Version: 2.1
-Name: p
-Version: 1
-Requires-Dist: pkg @ https://example.com/pkg-0.0.ta= "3.8" ““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““““and extra != "dev"
-Requires-Dist: Flask_Login>=0.6
-Requires-Dist: x ~= 1.4.2

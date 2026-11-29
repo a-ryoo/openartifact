@@ -1,4 +1,0 @@
-€Metadata-Versÿÿÿÿÿÿÿion: 
-Requ.tar.gzires-Dist: other[security,tests] (>=1.0,<2) ; python_v1ersio„ >= "YYYYYYYYYYYYYYYYYYÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY3.8" and extra != "dev"
-Requires-Dist: Flask_Login>=0.6
-Requires-Dist: x ~=1. 4.2

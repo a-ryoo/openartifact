@@ -1,9 +1,0 @@
-€Metadata-Version: 2&1
-Name: requests
-Version: 2.31.0
-Sureadthedocs.io
-Author: Kenneth Reitz
-License: Apzer (<4,>=2).tar.bz2
-Requires-Dist: idnxtra: socks
-
-Requests is a simple HTTP library.

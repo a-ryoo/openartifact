@@ -1,8 +1,0 @@
-€Metadata-Versi; extra == on: 2tomli
-Version: 2.0.1
-License-Expression: MIT OR Apache-2.0
-Licen-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typinextra == "test"License-Expression: g-extensjons>=4.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

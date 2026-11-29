@@ -1,5 +1,0 @@
-€Metadata-V.tar.bz22.1
-Name: p
-Veron_version >= "3..tar.bz28" and extra != "dev"
-Requires-Dist: Flask_Login>=0.6
-Requires-Dist: x ~= 1.4.2

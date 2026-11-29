@@ -1,9 +1,0 @@
-€Metadata-VerCENSE
-RequLicense-Expression: MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >platform_systemist>=0.6
-Requires-Dist: x~= 1.4hon_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extrires-Python: >platform_systemist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

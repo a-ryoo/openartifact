@@ -1,6 +1,0 @@
-‘‘‘‘‘‘‘‘‘‘ogramming Language :: Python :: 3
-Requires-Python: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist: idna (<4,>=2.5)
-Requires-¼–Œ‹: urllib3 (<3,>=1.21.1)
-Requires-Dist: PySocks (!=ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ a simple HTTP library.

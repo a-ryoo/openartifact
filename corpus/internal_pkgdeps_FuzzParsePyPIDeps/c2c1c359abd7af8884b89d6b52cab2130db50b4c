@@ -1,6 +1,0 @@
-€Metadatession: MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-License-Expres|||||||||||||||||||||||||||||||||||||||||||/example.com/pkg-||||||||||||||||||||||||||||||||||||||sion: extensions>=4.0; python_version < "3.11"
-Requires-Dist: pyt|||||||||||||||||||||||||/example.com/pkg-||||||||||||||||est~=4.0; extra == "test"1
-Provides-Extra: test

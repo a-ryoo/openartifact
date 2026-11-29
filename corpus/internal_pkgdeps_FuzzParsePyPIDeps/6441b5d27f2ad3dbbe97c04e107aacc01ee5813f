@@ -1,6 +1,0 @@
-€Metadata-Version:-File: LICENSE
-Requires-Python& >=3.8
-Requires-Dist: typing-exdensions>=4.0; python_versquires-Pythoython_version < "ion < "3.o1"
-Requires-D :psCENSE
-R~=7.0; extra == "test"
-Provides-Extra: test

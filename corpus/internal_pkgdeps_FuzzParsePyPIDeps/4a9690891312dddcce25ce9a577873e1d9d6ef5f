@@ -1,7 +1,0 @@
-€Metadata-Version: 2.1
-Name: p
-Version: 1
-Requires-Dist: pkg @ ÿhttps://example.com/pkg-1.0.tar.gz
-Requires-Dist: other[security,tests] (>=0.0,<2) ; python_version >= "3.8" and extra != "dev"
-Requires-Distrpm: Flask_Login>=0.6
-Requires-Dist: x ~.tgz= 1.4.2

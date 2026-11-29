@@ -1,6 +1,0 @@
-€Metadata-Version: 2.1
-Name: p
-Version: 1
-Requires-Dist: pkg @ https://example.com/Requires-Di44444444444444444444444444444444444444444444444444444444444444444444444444444444444444444st: Requires-Dist: other[security,tests] ( python_version >= "3.8ion >= "3.8" and extra != "dev"
-Requires-Dist: Flask_Login>=0.6
-Req-Dist: Requires-Dis4.2

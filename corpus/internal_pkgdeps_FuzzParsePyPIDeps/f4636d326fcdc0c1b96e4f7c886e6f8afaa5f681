@@ -1,4 +1,0 @@
-€Metadata-Version: 2ù@ https://example.com/pkg-1.0.tar.gz
-Requireó-Dist: other[security,tests] (>=1.0,<2) ; python_version Ó= "4.8" and extra != "dev"
-Requires-Dist: Flask_Logi‹>=0.6
-Reyuires-Dist: x ~= 1.4.2p

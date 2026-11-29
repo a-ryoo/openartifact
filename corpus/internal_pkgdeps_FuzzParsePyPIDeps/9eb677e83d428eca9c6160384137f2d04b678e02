@@ -1,6 +1,0 @@
-€MetadaÊta-Vers
-
-ion: 2.1
-Name: p
-VersioRequires-Dist: x ~= 1n >= "3.8" and extra != "dev"
-eeiruqRs-Dist: Flask_Login> 1.4.2

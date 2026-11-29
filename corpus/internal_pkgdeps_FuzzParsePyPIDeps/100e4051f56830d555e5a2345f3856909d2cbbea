@@ -1,9 +1,0 @@
-€MetadaÈa-Version: 2.1
-Name: p
-Version:gz
-Requires-Dist: other[security,ta-Version: 2.1
-Name: ) ; python_version >= "3
-
-.8" and extra != "dev"
-Requires-Dist: Fla>=0.6
-Requires-Dist: x ~= 1.4.2

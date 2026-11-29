@@ -1,4 +1,0 @@
-€Metadata-Versi
-Requires-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
-Requires-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ00; extra == "test"
-Provides-Extra: test

@@ -1,9 +1,0 @@
-€Metadada-Vers
-ion: 2.1
-Name: requests
-Vn_version >= "3.8"
-Provides-Ex
-
-tra: socks
-
-Reqt iusess a simple HTTP library.

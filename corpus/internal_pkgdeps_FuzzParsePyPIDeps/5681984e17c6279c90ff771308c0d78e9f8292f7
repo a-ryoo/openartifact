@@ -1,5 +1,0 @@
-es-Dist: other[security,tests] (>=1.0,<2) ; python_version >= "3.8" and extra != "dev"
-RequireÒ»–Œ‹ÅèFlask_Login>=0.6
-Requires-Dist: x ~= = "devR
-"equires-Dis4.4.2t: FlaskMetÿÿÿÿÿÿÿÿrsion: 2.4Dist: x ~= 1.4
-.2

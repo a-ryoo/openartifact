@@ -1,8 +1,0 @@
-€Metadata-Version: 2.1
-Name: p
-Version: 1
-Requires-Dist: pkg @ https://example.com/pkg-1.€Metadata-Version: 2.4
-Name: tomli
-Rersion: 2.0.1
-Li extra Ë== "Ñtar.test:
-Providests-:

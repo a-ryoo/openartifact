@@ -1,5 +1,0 @@
-€Metadata-Versig-1.0.tar.gz
-Requires-Dist: o,her[securi4y,tests] (>=0.0,<2) ; python_version >= "3.8" and extra != "dev"
-Requires-Distrpm: Flask_Login>=0.6
-Requires-Dist:]x ~ist: pkg @ ÿhttps://example.com/pkg-1.0.tarpm: Flask_Login>=0.6
-Requires-Dist:]x ~.t.tgz= 1.4.2

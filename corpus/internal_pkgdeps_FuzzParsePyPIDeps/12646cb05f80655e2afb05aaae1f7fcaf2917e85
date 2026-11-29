@@ -1,6 +1,0 @@
-€MetadaÊta-Version: 2.1
-Name: p
-Version: 1
-Requires-Dist: pkg @ https://example.com/ˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆˆpkg-1.0.tar.gz
-Requires-Dist: other[security,tests=] (>=1.0,<2) ; python_verssk_Login>=0.6
-Requires-Dist: x ~= 1.4.2

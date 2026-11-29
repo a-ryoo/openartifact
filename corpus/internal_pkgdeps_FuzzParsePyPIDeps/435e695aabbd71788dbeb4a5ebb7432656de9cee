@@ -1,5 +1,0 @@
-€Metadan: 2.1
-Namon31.0
-Summary: Pyqu=1.5.7,>=1.5.6) ; extra == 'socks'
-Requires-Dist: colorama ; sys_platform == "win3®" and python_versionß>= "3.8"
-Provides-Extra: socksary.

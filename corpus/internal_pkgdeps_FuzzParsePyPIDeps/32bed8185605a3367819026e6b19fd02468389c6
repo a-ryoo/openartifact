@@ -1,8 +1,0 @@
-€Metadada-Version: 2.1
-NamEGG-INFO/PKG-INFOon: 2.31.0
-Summary:)Python HTTP for Humans.
-Homequires-Python: >=3.7
-Requires-Diÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿst: charset-normalizer (<4,>=2)
-Requires-Dist: itra: socks
-
-Requests is a simple HTTP library.

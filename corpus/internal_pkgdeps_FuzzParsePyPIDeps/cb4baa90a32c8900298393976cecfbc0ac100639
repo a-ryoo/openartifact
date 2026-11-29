@@ -1,8 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomli
-Version:ersion: 2.0.1
-Licee-snExpreMIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-extenssys_platform == "win32"ions>=4.0; pyth11"
-Requires-Dist: pytest~=7.0; ext?a == "terequires-dist:xtra: test

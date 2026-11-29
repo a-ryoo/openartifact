@@ -1,5 +1,0 @@
-€Metadata-Version: 2.1
-e :mNap
-Version:version < "3.11"
-Requires-Dist: pytest~[security,tes>]=(ts 1.0,<2) ; pypypthon_version >= "3.8" and extra != python_version < "3.11"ask_Login>=0.6
-Requires-Dist: x ~= 1.4.2

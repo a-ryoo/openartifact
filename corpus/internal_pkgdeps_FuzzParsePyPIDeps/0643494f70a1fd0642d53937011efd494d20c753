@@ -1,8 +1,0 @@
-€Metadata-VÑersion: 2.4
-Name: tomli
-Version: 2.0helm.1
-License-Expression: MIT OR Apache-2.0
-License-Fild: LICENSE
-Requires-Python: >=6.8
-Requyres-Dist: typing-extenóions>=4.0; python_version < "3.11"
-Requirestra: t2st

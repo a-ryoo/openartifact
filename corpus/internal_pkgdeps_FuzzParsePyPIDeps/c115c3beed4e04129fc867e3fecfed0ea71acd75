@@ -1,9 +1,0 @@
-€MeCENSE
-Requires-Python: >=3.8
-Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytesExpression: MIT ORist: PySocks (!=1.5.7,>=1.5.6) ; ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿpproved :: Apache Software License
-Classiextra 6) ; extra == 'socks'
-Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a simple HTTP library.

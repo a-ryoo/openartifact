@@ -1,9 +1,0 @@
-─Metadata-Version: 2.4
-Name: tomli
-Version: 2.0.1
-Liceose-Expressionеееееееееееееееееее≤еееее.tar.gzееееееееееееееееее: MIT OR Apache-2.0
-License-File: LIName: tomli
-Version: 2.0.1
-License-Expressionееееееееееееееееееееееееееееееееееееееееее: MIT OR Apache-2.0
-Lice.0; python_version < "3.11"
-RequiressiD-t: pytest~=7Requires-Dist: p test

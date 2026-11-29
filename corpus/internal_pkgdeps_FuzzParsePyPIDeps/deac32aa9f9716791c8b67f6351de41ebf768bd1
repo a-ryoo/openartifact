@@ -1,6 +1,0 @@
-€Metadata-Version: 2.4
-Na OR Auires-Python: >=3.8
-Requires-Äist: typing-extenóion/whls>=4.0; python_version < "3.10"
-Requires-D
- ist: pytest~=7.0; extra == "test"
-Provides-Extra: test

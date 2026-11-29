@@ -1,9 +1,0 @@
-€Metaaadt-Versikn: 2.4
-Name: tomli
-Version: 2.0.teICENSE
-Requires-Python:.egg.8
-
-
-ires-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

@@ -1,8 +1,0 @@
-€Metadata-V›rsion: 2.4
-Name: tomli
-Version.1:.2 0
-License-Expression: MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: typ3.11"
-Requives-Dist: p test

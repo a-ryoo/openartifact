@@ -1,7 +1,0 @@
-€Metadata-Versio~n: 2.4
-Name: tomlibbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
-Versionns>=4.0; python_version < "3.11"
-Requires-Dist: pytesche-2.0
-License-File: LICENSE
-RequirÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁes-yP o:thn>platform_systemist:pytest~=7.0; extra == "test"
-Provides-Extra: test

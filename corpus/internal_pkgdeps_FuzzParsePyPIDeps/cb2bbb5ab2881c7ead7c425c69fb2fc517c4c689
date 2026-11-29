@@ -1,9 +1,0 @@
-€Metadata-Version: 2.4
-Name: tliom
-Veion: 2.0.1
-Licensa-Expsio>=sys_platform == "win32"1.0,<ÎÖßÄß†h other[security,tn: 1
-Requires-Dist: pkg >= "3.8-1.0.tar.gz
-Requi_platform == "win32"lask_Login>=0.6
-Requires-Dist: x ~= = "devR
-"equires-Dis4.4.2t: Flask_Login>=0.6
-Requires-Dist: x ~= 1.tra: test

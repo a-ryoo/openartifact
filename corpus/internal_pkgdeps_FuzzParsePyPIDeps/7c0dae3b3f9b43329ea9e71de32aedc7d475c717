@@ -1,5 +1,0 @@
-€Metadata-Versÿÿÿÿÿÿÿion: 
-Requires-Dist: other[security,tests] (>=1.0,<2) ; python_v1ersio„ >= "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYY 
-Requires-Dist: other[security,tests] (>=1.0,<2) ; python_v1ersio„ >= "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY3.8" and extra != "dev"
-Requires-DRequires-Python: =0.6
-Requires-Dist: x ~=1. 4.2

@@ -1,9 +1,0 @@
-€Metadata-Version: 2.4
-Name: tomesl
-rVitïn: 2.0.1
-Licens-e-Expression:sions>=4.0; python_version < "3.11"
-Requires-Disttomesl
-rVitïn: 2.0.1
-Licens-e-Expression:sions>=4.0; python_version < "3.11"
-Requires-Dist: p: pytest~=7.0; extva == "test"
-Provides-Extra:àtest
