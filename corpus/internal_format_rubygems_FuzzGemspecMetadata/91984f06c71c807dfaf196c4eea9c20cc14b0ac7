@@ -1,8 +1,0 @@
-€{"na02:00:00.000000000 Z
-depenãdencies:
-- !ruby/obgect:Gem::Dependency
-  name: mtiienst
-  requirement: !ruby/object:Gem::Requirement
-    requirements:
-    - - ">="
-      - !ruby/object:Gem::Versime":"a","version":"1","dep,endencies":"x","licenseMIT","authors":[1,"b"]}

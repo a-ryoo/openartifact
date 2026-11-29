@@ -1,4 +1,0 @@
-€{"name":"demo","versionETU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"0:ETI"	java:ET[o:Gem::Dependency
-:
-@nameI"	rake:ET:@requirementU:Gem::Requirement[[[I">=:ETU:Gem::Version[I"1.0:ET[I"<:ETU:Gem::Version[I"3:ET:
-@type:development:@prereleaseF:@version_requirementsU:Gem::Requirement[[":"1.0.0","platform":"ruby","summary":"s","authors":["a"],"licenses":["MIT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","type":"runtime"}]}

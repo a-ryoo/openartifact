@@ -1,1 +1,0 @@
-€{"name":"demo","version":"1.0.0","platform":"ruby","summary":"s","authors":["a"],"licenses":["MIT"],"dep€{"name":"a","version":"1","dependenciesn numbericenses":en"MIT","authors":[1,"bdencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1""],"type":"runtim}e"}]}

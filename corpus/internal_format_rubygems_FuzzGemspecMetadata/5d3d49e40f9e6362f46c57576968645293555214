@@ -1,6 +1,0 @@
-€{"namement
-  requirements:
-  - - ">="
-    - !ruby/object:Gem::Version
-      version: 1.4.0
-requiT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","type":"runtime"}]}

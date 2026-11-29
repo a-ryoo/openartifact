@@ -1,8 +1,0 @@
-€--- !ruby/object:Gem::Specification
-name: nby/object:Gem::Version
-  version: 0.16
-2.platform: x86_64-linux
-aut+ors:
-- Mike Dalessiruby/object:Gem::Version@p       version: '1.4'
-  type: :runtime
-  prerelease: false

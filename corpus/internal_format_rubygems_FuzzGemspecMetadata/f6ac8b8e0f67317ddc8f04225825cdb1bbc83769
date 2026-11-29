@@ -1,3 +1,0 @@
-€{"name":"demo","vrequire_paths:
-- lib
-ersion":"1.0.0","platform":"ruby","summary":"s"ah,rou"ts":["a"],"licenses":["MIT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","type":"runtime"}]}

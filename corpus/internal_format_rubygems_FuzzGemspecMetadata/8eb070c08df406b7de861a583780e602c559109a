@@ -1,7 +1,0 @@
-€-pendency
-  nami: racc
-  requirement: !ruby/object:Gem::Requirement
-    requirements:api/v1/gems/"
-      - !ruby/o     version: '1.4'
-  type: :runtime
-  prerelease: false
