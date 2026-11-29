@@ -1,1 +1,0 @@
-€<?xmlØ‰šŒ–‘="1.0"?><package xmlns="http://schemFramework"><dependency id="A" version="(,1.0]"/></group><group targetFramework="netstandard2.1"><dependency id="A" version="[1.0,)"/><dependency id="B" version="(1.0,2.0)"/></group></dep<package>></metadata></package>

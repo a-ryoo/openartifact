@@ -1,8 +1,0 @@
-€seUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
-    rs" />
-      </group>
-      <group targetFramework="net6.0" />
-    </dependadata>
-</package>

@@ -1,9 +1,0 @@
-€<?xml version="1.0"?><package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd"><metadata><id>X</id><<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd"><metadata><id>X</id><version>1.0.0</version><dep    <version>13.0.3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <license\rl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https://www.newtonsoft.cÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿom/json</projecendencies><group targetFramework="net462"><dependency id="A" version="(,1.0]"9></group><group targetFramework="netstandard*******************************************************************************2.1"><dependency id=https://aka.ms/deprecateLicenseUrl"A" version="[1.0,)"/><dependency id="B" versiversion>1.0.0</version><dep    <version>13.0.3</version>
-    <authors>James Newton-King</authors>
-    <license type="expression">MIT</license>
-    <license\rl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https://www.newtonsoft.cÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿom/json</projecendencies><group targetFramework="net462"><dependency id="A" version="(,1.0]"9></group><group targetFramework="netstandard*******************************************************************************2.1"><dependency id=https://aka.ms/deprecateLicenseUrl"A" version="[1.0,)"/><dependency id="B" version="(1.0,2.0)"/></group></depÿÿÿÿÿÿÿendencies></metadata></package>

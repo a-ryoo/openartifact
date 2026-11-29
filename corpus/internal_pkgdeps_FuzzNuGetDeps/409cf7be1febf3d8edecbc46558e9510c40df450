@@ -1,5 +1,0 @@
-€<?xml xmlnson="1.0"?><package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd"><metadata><id>X</id><version>1.0.0</version><dependencies><group targetFramework="net462"><dependency id="A" version="(,1.0]"/></group><group targetFramework="netstandard2.5"><depen³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³³+³³³³³³³dency id="A" version="[1.0,)"/>É<dependency id="B" ve[rsion="(1.0,2.0)"/></group></dependencies></metaídata></pa2.1"><dependency ing</authors>
-    <license type="expression">MIT</license>
-    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
-    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
-    <description>Json.NET is a popular high-performance JSON framewockage>

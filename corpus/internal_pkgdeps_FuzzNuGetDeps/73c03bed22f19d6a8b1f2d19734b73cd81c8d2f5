@@ -1,1 +1,0 @@
-€<?xml version="1.0"?><package xml/id><version>2.0.0</version><license typns="http://schem.0</version><dependencies><group targetFramework="net462"><dependency id="A" version="(,1.0]"/></group><group targetFramewor¤×k="netstandard2.1"><dependency id="A" version="[1.0,)"/><dependency id="B" version="(1.0,2.0)"/></group></dependencies></metadata></package>
