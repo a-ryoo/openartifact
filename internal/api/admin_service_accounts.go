@@ -16,11 +16,14 @@ import (
 	"github.com/openartifact/openartifact/internal/auth"
 	"github.com/openartifact/openartifact/internal/database"
 	"github.com/openartifact/openartifact/internal/database/models"
+	"github.com/openartifact/openartifact/internal/lazyre"
 	"github.com/openartifact/openartifact/internal/urlparams"
 	"github.com/openartifact/openartifact/pkg/logger"
 )
 
 const maxServiceAccountDescription = 255
+
+var serviceAccountNameRe = lazyre.New(`^[a-zA-Z0-9_-]{3,64}$`)
 
 // AdminServiceAccountsStore is the part of the database AdminServiceAccountsHandler needs.
 type AdminServiceAccountsStore interface {
@@ -112,7 +115,7 @@ func (h *AdminServiceAccountsHandler) handleCreate(w http.ResponseWriter, r *htt
 		return
 	}
 
-	if !usernameRe().MatchString(body.Name) {
+	if !serviceAccountNameRe().MatchString(body.Name) {
 		writeError(w, http.StatusBadRequest, "validation_failed", "name must be 3-64 alphanumeric/dash/underscore characters")
 		return
 	}
