@@ -171,6 +171,7 @@ func (a *app) setupAuthorization() error {
 
 	rbacCfg := middleware.RBACConfig{
 		RegistryTokens:      w.registryTokens,
+		PasswordAuth:        middleware.NewPackagePasswordAuth(db, w.trustedProxies, cfg.Auth.Argon2MaxConcurrent),
 		ProjectSettings:     w.projectSettings,
 		LegacyAPIKey:        cfg.Server.APIKey,
 		LegacyAPIKeyEnabled: cfg.Auth.LegacyAPIKeyEnabled,

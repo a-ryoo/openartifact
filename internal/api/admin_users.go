@@ -25,7 +25,7 @@ import (
 	"github.com/openartifact/openartifact/pkg/logger"
 )
 
-var usernameRe = lazyre.New(`^[a-zA-Z0-9_-]{3,64}$`)
+var usernameRe = lazyre.New(`^[a-zA-Z0-9_.@~-]{3,64}$`)
 
 // AdminUsersStore is the part of the database AdminUsersHandler needs.
 type AdminUsersStore interface {
@@ -74,7 +74,7 @@ func (h *AdminUsersHandler) handleCreate(w http.ResponseWriter, r *http.Request)
 	}
 
 	if !usernameRe().MatchString(body.Username) {
-		writeError(w, http.StatusBadRequest, "validation_failed", "username must be 3-64 alphanumeric/dash/underscore characters")
+		writeError(w, http.StatusBadRequest, "validation_failed", "username must be 3-64 characters using letters, digits, or _-.@~")
 		return
 	}
 

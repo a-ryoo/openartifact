@@ -17,6 +17,7 @@ import (
 	"time"
 
 	"github.com/openartifact/openartifact/internal/auth"
+	"github.com/openartifact/openartifact/internal/database"
 	"github.com/openartifact/openartifact/internal/database/models"
 	"github.com/openartifact/openartifact/internal/httpx"
 	"github.com/openartifact/openartifact/internal/ocipath"
@@ -35,6 +36,10 @@ const AuthRealm = "openartifact"
 type principalCtxKey struct{}
 
 func WithPrincipal(ctx context.Context, p *auth.Principal) context.Context {
+	if p != nil && p.PasswordVersion != nil {
+		ctx = database.WithFreshAuth(ctx)
+	}
+
 	return context.WithValue(ctx, principalCtxKey{}, p)
 }
 
@@ -77,6 +82,7 @@ type RBACConfig struct {
 	// RegistryTokens verifies the tokens of the registry token service on
 	// /v2/; nil accepts none.
 	RegistryTokens *auth.RegistryTokens
+	PasswordAuth   *PackagePasswordAuth
 }
 
 // routeScope is what the permission evaluator is asked about for a request.
@@ -146,8 +152,13 @@ func RBACMiddleware(cfg RBACConfig, db RBACMiddlewareStore, evaluator *auth.Eval
 			}
 
 			principal, credential, err := resolvePrincipal(ctx, r, cfg, db, log)
-			if err != nil {
-				writeAuthUnavailable(w, r, log, "token validation error", err)
+			switch {
+			case errors.Is(err, errInvalidPackagePassword):
+				writeAuthRequired(w, r, cfg, db, classifyRouteFor(r, cfg))
+
+				return
+			case err != nil:
+				writeAuthUnavailable(w, r, log, "credential validation error", err)
 
 				return
 			}
@@ -513,46 +524,7 @@ func writeAccessDenied(
 	)
 
 	if principal.IsAnonymous {
-		if isRegistryPath(r.URL.Path) {
-			// The registry authenticates through its token service: docker and
-			// podman send credentials only for the schemes the ping announces,
-			// so a Basic challenge here stops an anonymous pull of a public
-			// repository with "no basic auth credentials". A Bearer challenge
-			// is one every client can answer, with credentials for the token
-			// endpoint or without. Basic credentials sent unprompted
-			// (curl, kaniko) are still honored; they are never offered.
-			w.Header().Add("WWW-Authenticate", registryChallenge(w, r, cfg, scope))
-		} else {
-			w.Header().Add("WWW-Authenticate", `Bearer realm="`+AuthRealm+`"`)
-
-			// Package managers (helm, maven, pip) only send credentials after a
-			// Basic challenge. Never challenge /api/ with Basic: browsers would
-			// pop a native login dialog over the SPA on every expired session.
-			if !strings.HasPrefix(r.URL.Path, "/api/") {
-				w.Header().Add("WWW-Authenticate", `Basic realm="`+AuthRealm+`"`)
-			}
-		}
-
-		// git-lfs reads the credential challenge of its own header first.
-		if strings.HasPrefix(r.URL.Path, "/repos/gitlfs/") {
-			w.Header().Add("Lfs-Authenticate", `Basic realm="`+AuthRealm+`"`)
-		}
-
-		// Cargo only sends its token after a challenge naming its login page
-		// (RFC 3139 auth-required flow).
-		if scope.repoName != "" {
-			if repo, err := db.GetRepositoryByName(r.Context(), scope.repoName); err == nil && repo != nil && repo.Format == "cargo" {
-				w.Header().Add("WWW-Authenticate", `Cargo login_url="`+publicurl.Resolve(w, r, cfg.ClientBaseURL)+`/login"`)
-			}
-		}
-
-		if isRegistryPath(r.URL.Path) {
-			ocipath.WriteError(w, http.StatusUnauthorized, "UNAUTHORIZED", "authentication required")
-
-			return
-		}
-
-		httpx.WriteJSON(w, http.StatusUnauthorized, map[string]string{"error": "unauthorized"})
+		writeAuthRequired(w, r, cfg, db, scope)
 
 		return
 	}
@@ -562,6 +534,49 @@ func writeAccessDenied(
 		"action": scope.action,
 		"path":   scope.artifactPath,
 	})
+}
+
+func writeAuthRequired(w http.ResponseWriter, r *http.Request, cfg RBACConfig, db writeAccessDeniedStore, scope routeScope) {
+	if isRegistryPath(r.URL.Path) {
+		// The registry authenticates through its token service: docker and
+		// podman send credentials only for the schemes the ping announces,
+		// so a Basic challenge here stops an anonymous pull of a public
+		// repository with "no basic auth credentials". A Bearer challenge
+		// is one every client can answer, with credentials for the token
+		// endpoint or without. Basic credentials sent unprompted
+		// (curl, kaniko) are still honored; they are never offered.
+		w.Header().Add("WWW-Authenticate", registryChallenge(w, r, cfg, scope))
+	} else {
+		w.Header().Add("WWW-Authenticate", `Bearer realm="`+AuthRealm+`"`)
+
+		// Package managers (helm, maven, pip) only send credentials after a
+		// Basic challenge. Never challenge /api/ with Basic: browsers would
+		// pop a native login dialog over the SPA on every expired session.
+		if !strings.HasPrefix(r.URL.Path, "/api/") {
+			w.Header().Add("WWW-Authenticate", `Basic realm="`+AuthRealm+`"`)
+		}
+	}
+
+	// git-lfs reads the credential challenge of its own header first.
+	if strings.HasPrefix(r.URL.Path, "/repos/gitlfs/") {
+		w.Header().Add("Lfs-Authenticate", `Basic realm="`+AuthRealm+`"`)
+	}
+
+	// Cargo only sends its token after a challenge naming its login page
+	// (RFC 3139 auth-required flow).
+	if scope.repoName != "" {
+		if repo, err := db.GetRepositoryByName(r.Context(), scope.repoName); err == nil && repo != nil && repo.Format == "cargo" {
+			w.Header().Add("WWW-Authenticate", `Cargo login_url="`+publicurl.Resolve(w, r, cfg.ClientBaseURL)+`/login"`)
+		}
+	}
+
+	if isRegistryPath(r.URL.Path) {
+		ocipath.WriteError(w, http.StatusUnauthorized, "UNAUTHORIZED", "authentication required")
+
+		return
+	}
+
+	httpx.WriteJSON(w, http.StatusUnauthorized, map[string]string{"error": "unauthorized"})
 }
 
 // isRegistryPath reports whether urlPath is under the registry API.
@@ -668,7 +683,8 @@ type resolvePrincipalStore interface {
 
 // resolvePrincipal authenticates the request. Credential precedence: session
 // cookie, then token (Authorization: Bearer or Basic password), then the
-// deprecated legacy API key. It returns the principal and the credential kind
+// deprecated legacy API key, then a local password on package endpoints.
+// It returns the principal and the credential kind
 // (also stored in principal.Credential so CSRF can tell ambient cookie auth
 // from explicit header auth). The error is an infrastructure failure of the
 // token lookup (never "token not found", which falls through to the next
@@ -720,6 +736,19 @@ func resolvePrincipal(
 		}
 	}
 
+	if cfg.PasswordAuth != nil && allowsPackagePassword(r, cfg) {
+		if username, password, ok := r.BasicAuth(); ok {
+			user, err := cfg.PasswordAuth.verify(r, username, password)
+			if err != nil {
+				return nil, "", err
+			}
+
+			const kind = auth.CredentialBasicPassword
+
+			return packagePasswordPrincipal(ctx, db, log, user, kind), kind, nil
+		}
+	}
+
 	return &auth.Principal{IsAnonymous: true, Credential: auth.CredentialNone}, auth.CredentialNone, nil
 }
 
@@ -766,6 +795,13 @@ func registryTokenPrincipal(
 	switch claims.Kind {
 	case auth.RegistryKindToken:
 		return digestPrincipal(ctx, claims.TokenDigest, auth.CredentialRegistryToken, db, log)
+	case auth.RegistryKindPassword:
+		user, err := cfg.PasswordAuth.registryUser(ctx, claims)
+		if err != nil {
+			return nil, err
+		}
+
+		return packagePasswordPrincipal(ctx, db, log, user, auth.CredentialRegistryToken), nil
 	case auth.RegistryKindLegacy:
 		if cfg.LegacyAPIKeyEnabled && cfg.LegacyAPIKey != "" {
 			logLegacyKeyUse(log, r)
@@ -898,10 +934,8 @@ func authorizationSecrets(r *http.Request) (string, string) {
 		}
 	}
 
-	if strings.HasPrefix(header, "Basic ") {
-		if _, password, ok := r.BasicAuth(); ok {
-			return "", password
-		}
+	if _, password, ok := r.BasicAuth(); ok {
+		return "", password
 	}
 
 	return "", ""

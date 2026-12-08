@@ -41,13 +41,9 @@ type registryTokenResponse struct {
 	IssuedAt    string `json:"issued_at"`
 }
 
-// handleToken issues a token for the identity the request authenticated as: an
-// anonymous one when it sent no credentials, the holder of an access or deploy
-// token for Basic credentials (any username, the token as password) or a Bearer
-// token. Credentials that do not authenticate are refused, so that `docker
-// login` fails on a wrong secret. The `scope` parameters are not evaluated: the
-// token carries an identity and no permissions, which every request to /v2/
-// checks again.
+// handleToken issues a token for the caller's authenticated identity, or an
+// anonymous token when it supplied no credentials. Each /v2/ request evaluates
+// its permissions again.
 func (h *RegistryTokenHandler) handleToken(w http.ResponseWriter, r *http.Request) {
 	if service := r.URL.Query().Get("service"); service != "" && service != auth.RegistryService {
 		ocipath.WriteError(w, http.StatusBadRequest, "UNSUPPORTED", "unknown service")
@@ -55,6 +51,9 @@ func (h *RegistryTokenHandler) handleToken(w http.ResponseWriter, r *http.Reques
 		return
 	}
 
+	now := time.Now()
+	var token string
+	var expires time.Time
 	kind, digest := auth.RegistryKindAnonymous, ""
 
 	if r.Header.Get("Authorization") != "" {
@@ -65,6 +64,8 @@ func (h *RegistryTokenHandler) handleToken(w http.ResponseWriter, r *http.Reques
 			ocipath.WriteError(w, http.StatusUnauthorized, "UNAUTHORIZED", "incorrect username or password")
 
 			return
+		case p.PasswordVersion != nil && p.UserID != nil:
+			token, expires = h.tokens.IssueForPassword(*p.UserID, *p.PasswordVersion, now)
 		case p.IsLegacy:
 			kind = auth.RegistryKindLegacy
 		default:
@@ -72,8 +73,9 @@ func (h *RegistryTokenHandler) handleToken(w http.ResponseWriter, r *http.Reques
 		}
 	}
 
-	now := time.Now()
-	token, expires := h.tokens.Issue(kind, digest, now)
+	if token == "" {
+		token, expires = h.tokens.Issue(kind, digest, now)
+	}
 
 	w.Header().Set("Cache-Control", "no-store")
 	httpx.WriteJSON(w, http.StatusOK, registryTokenResponse{

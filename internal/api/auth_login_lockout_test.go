@@ -11,6 +11,8 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/openartifact/openartifact/internal/auth"
+
 	"github.com/openartifact/openartifact/internal/database/models"
 	"github.com/openartifact/openartifact/internal/passwd"
 	"github.com/openartifact/openartifact/pkg/logger"
@@ -40,7 +42,7 @@ func newLockoutEnv(t *testing.T) *lockoutEnv {
 	h := NewAuthHandler(db, log, nil, nil)
 	// A smaller distributed threshold keeps the test to a few hashes; the
 	// behaviour above it is what is under test.
-	h.loginAnyIPLimiter = newSlidingWindowLimiter(12, loginUserFailureWindow)
+	h.loginAnyIPLimiter = auth.NewSlidingWindowLimiter(12, loginUserFailureWindow)
 
 	return &lockoutEnv{h: h, db: db}
 }
@@ -79,7 +81,7 @@ func TestLoginLockoutCannotBeUsedToLockOutTheOwner(t *testing.T) {
 		}
 	}
 
-	if _, blocked := e.h.loginAnyIPLimiter.retryAfter(limiterKey("login:", "admin")); !blocked {
+	if _, blocked := e.h.loginAnyIPLimiter.RetryAfter(auth.LoginLimiterKey("login:", "admin")); !blocked {
 		t.Fatal("the username-wide failure counter did not trip, the scenario is not exercised")
 	}
 
@@ -143,21 +145,5 @@ func TestLoginBruteForceFromOneAddressIsStillLimited(t *testing.T) {
 	// Another address is not affected.
 	if w := e.login(t, "203.0.113.8", lockoutPassword); w.Code != http.StatusOK {
 		t.Fatalf("owner from another address = %d: %s", w.Code, w.Body.String())
-	}
-}
-
-func TestLoginTrustBoundsItsMemory(t *testing.T) {
-	tr := newLoginTrust()
-
-	for i := range loginTrustMaxKeys + 50 {
-		tr.remember(fmt.Sprintf("login:u|%d", i))
-	}
-
-	if n := len(tr.seen); n > loginTrustMaxKeys {
-		t.Fatalf("%d keys tracked, cap is %d", n, loginTrustMaxKeys)
-	}
-
-	if !tr.known(fmt.Sprintf("login:u|%d", loginTrustMaxKeys+49)) {
-		t.Error("the newest login was not remembered")
 	}
 }

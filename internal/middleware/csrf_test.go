@@ -432,6 +432,14 @@ func TestCSRFMiddlewareBasicCrossSiteOutsideAPI(t *testing.T) {
 			map[string]string{"Origin": "http://evil.test"},
 			http.StatusForbidden,
 		},
+		{
+			"cross-site local Basic password",
+			http.MethodPut,
+			auth.CredentialBasicPassword,
+			map[string]string{"Origin": "http://other.test"},
+			http.StatusForbidden,
+		},
+		{"cli local Basic password", http.MethodPut, auth.CredentialBasicPassword, nil, http.StatusNoContent},
 		{"cli basic post", http.MethodPost, auth.CredentialBasicToken, nil, http.StatusNoContent},
 		{
 			"cross-site basic get",

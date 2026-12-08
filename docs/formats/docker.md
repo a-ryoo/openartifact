@@ -29,7 +29,7 @@ docker push HOSTPORT/REPO:latest
 docker pull HOSTPORT/REPO:latest
 ```
 
-- The username is ignored. The token is the password. An account password does not work: `docker login` with a wrong token fails.
+- Pass an OpenArtifact API token as the password with any username, or use your local username and password.
 - A public repository needs no login: `docker pull HOSTPORT/REPO:latest` works anonymously.
 - Docker treats plain-HTTP registries other than `localhost` as insecure. Serve OpenArtifact over TLS or list it under `insecure-registries` in the daemon configuration.
 - Image names must be lowercase, so use lowercase names for Docker repositories.
@@ -39,10 +39,10 @@ docker pull HOSTPORT/REPO:latest
 The registry uses the Docker token authentication flow, like Docker Hub and Harbor. docker, podman, containerd, skopeo, crane and `helm registry` follow it without any setup:
 
 1. The client asks `GET /v2/`. Without valid credentials the answer is `401` with `WWW-Authenticate: Bearer realm="https://HOSTPORT/v2/token",service="openartifact"`. A request for a private repository adds `scope="repository:NAME:pull"` (`pull,push` for a write).
-2. The client asks the realm for a token. It sends your credentials as Basic (any username, an [access or deploy token](../security/authentication.md#api-tokens) as password), or none when you are not logged in. `GET /v2/token` answers `{"token", "access_token", "expires_in", "issued_at"}`. Credentials that do not authenticate get `401`, so `docker login` fails on a wrong token.
+2. The client asks the realm for a token. It sends Basic credentials with a local username and password or an [access or deploy token](../security/authentication.md#api-tokens) in the password field. Anonymous clients send no credentials. `GET /v2/token` answers `{"token", "access_token", "expires_in", "issued_at"}`. Credentials that do not authenticate get `401`, so `docker login` fails on a wrong token.
 3. The client retries with `Authorization: Bearer <token>`.
 
-What a token can do is not stored in it. It names who you are, as an anonymous client or the holder of one access token, and every request is authorized again against your [permissions](../security/rbac.md). Revoking the access token or disabling its user ends access at once, not when the registry token expires.
+The token identifies the client. Each request checks that identity and its current [permissions](../security/rbac.md). Changing a password or disabling an account revokes registry tokens issued from that password.
 
 - Without credentials the token is anonymous: it reads public repositories (`public: true`, or anything `ALLOW_ANONYMOUS_READ` opens) and nothing else. A private repository answers `401` with the Bearer challenge, which is what makes a client log in.
 - A registry token lasts 10 minutes and is signed with the server's HMAC key (`AUTH_HMAC_KEY`, generated and shared between replicas when unset). Clients fetch a new one on their own.

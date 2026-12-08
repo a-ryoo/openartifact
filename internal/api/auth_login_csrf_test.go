@@ -9,7 +9,6 @@ import (
 	"net/http/httptest"
 	"strings"
 	"testing"
-	"time"
 )
 
 func loginRequest(t *testing.T, contentType string, hdr map[string]string) *http.Request {
@@ -89,32 +88,6 @@ func TestSessionCookiesSecureFromHTTPSBaseURL(t *testing.T) {
 		if !c.Secure {
 			t.Errorf("cookie %s lacks Secure although BASE_URL is https", c.Name)
 		}
-	}
-}
-
-func TestLimiterEvictionNeverDropsLockedKeys(t *testing.T) {
-	l := newSlidingWindowLimiter(2, time.Hour)
-	l.maxKeys = 3
-
-	now := time.Now()
-	l.now = func() time.Time { return now }
-
-	// victim is locked out (at its limit).
-	l.record("victim")
-	l.record("victim")
-
-	// Attacker floods fresh keys well past the cap.
-	for i := range 50 {
-		now = now.Add(time.Second)
-		l.record("junk-" + strings.Repeat("x", i%7) + string(rune('a'+i%26)))
-	}
-
-	if _, blocked := l.retryAfter("victim"); !blocked {
-		t.Fatal("the victim's lockout was evicted by key flooding")
-	}
-
-	if len(l.events) > l.maxKeys {
-		t.Fatalf("limiter grew to %d keys, cap %d", len(l.events), l.maxKeys)
 	}
 }
 

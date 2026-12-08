@@ -10,7 +10,6 @@ import (
 	"math"
 	"net/http"
 	"strconv"
-	"strings"
 	"sync"
 	"time"
 
@@ -67,188 +66,13 @@ const (
 	loginUnknownIPLimit          = 3
 	loginUnknownIPWindow         = time.Minute
 
-	// limiterMaxKeys bounds the memory a limiter may use. An attacker
-	// rotating source IPs or usernames cannot grow the map past this.
-	limiterMaxKeys = 10000
-
 	// maxLoginFieldBytes caps username/password sizes accepted by login so a
 	// huge value never reaches the hasher or the limiter key space.
 	maxLoginFieldBytes = passwd.MaxPasswordLength
 )
 
-// slidingWindowLimiter counts events per key inside a sliding time window.
-// Stale keys are swept lazily (at most once per window) and the number of
-// tracked keys is capped, so memory stays bounded without a background
-// goroutine.
-type slidingWindowLimiter struct {
-	mu        sync.Mutex
-	limit     int
-	window    time.Duration
-	maxKeys   int
-	events    map[string][]time.Time
-	lastSweep time.Time
-	now       func() time.Time
-}
-
-func newSlidingWindowLimiter(limit int, window time.Duration) *slidingWindowLimiter {
-	return &slidingWindowLimiter{
-		limit:   limit,
-		window:  window,
-		maxKeys: limiterMaxKeys,
-		events:  make(map[string][]time.Time),
-		now:     time.Now,
-	}
-}
-
-// live drops events older than the window and returns what is left.
-func (l *slidingWindowLimiter) live(key string, now time.Time) []time.Time {
-	hits := l.events[key]
-	cutoff := now.Add(-l.window)
-
-	i := 0
-	for i < len(hits) && !hits[i].After(cutoff) {
-		i++
-	}
-
-	if i > 0 {
-		hits = hits[i:]
-		if len(hits) == 0 {
-			delete(l.events, key)
-			return nil
-		}
-
-		l.events[key] = hits
-	}
-
-	return hits
-}
-
-// sweep removes every key whose events have all expired. It runs at most once
-// per window.
-func (l *slidingWindowLimiter) sweep(now time.Time) {
-	if now.Sub(l.lastSweep) < l.window {
-		return
-	}
-
-	l.lastSweep = now
-
-	for key := range l.events {
-		l.live(key, now)
-	}
-}
-
-// retryAfter reports whether key has exhausted its budget and, if so, how long
-// until the oldest event leaves the window.
-func (l *slidingWindowLimiter) retryAfter(key string) (time.Duration, bool) {
-	l.mu.Lock()
-	defer l.mu.Unlock()
-
-	now := l.now()
-	l.sweep(now)
-
-	hits := l.live(key, now)
-	if len(hits) < l.limit {
-		return 0, false
-	}
-
-	return max(hits[0].Add(l.window).Sub(now), time.Second), true
-}
-
-// record adds one event for key.
-func (l *slidingWindowLimiter) record(key string) {
-	l.mu.Lock()
-	defer l.mu.Unlock()
-
-	l.recordLocked(key, l.now())
-}
-
-func (l *slidingWindowLimiter) recordLocked(key string, now time.Time) {
-	l.sweep(now)
-
-	hits := l.live(key, now)
-	if hits == nil && len(l.events) >= l.maxKeys && !l.evictUnlockedLocked() {
-		// Full of keys that are all at their limit (locked out): never evict
-		// those, or an attacker could flush a victim's lockout. Not tracking
-		// the new key is the lesser evil.
-		return
-	}
-
-	hits = append(hits, now)
-	if len(hits) > l.limit {
-		// Concurrent requests can overshoot the budget by a few events;
-		// never retain more than the limit per key.
-		hits = hits[len(hits)-l.limit:]
-	}
-
-	l.events[key] = hits
-}
-
-// evictUnlockedLocked removes the key below its limit whose latest event is
-// oldest, reporting whether room was made. Keys at their limit (locked out)
-// are never evicted.
-func (l *slidingWindowLimiter) evictUnlockedLocked() bool {
-	var (
-		victim string
-		oldest time.Time
-		found  bool
-	)
-
-	for key, hits := range l.events {
-		if len(hits) >= l.limit {
-			continue
-		}
-
-		if last := hits[len(hits)-1]; !found || last.Before(oldest) {
-			victim, oldest, found = key, last, true
-		}
-	}
-
-	if found {
-		delete(l.events, victim)
-	}
-
-	return found
-}
-
-// take counts one event for key and reports whether it fit in the budget. On
-// refusal it returns how long the caller must wait.
-func (l *slidingWindowLimiter) take(key string) (time.Duration, bool) {
-	l.mu.Lock()
-	defer l.mu.Unlock()
-
-	now := l.now()
-	l.sweep(now)
-
-	hits := l.live(key, now)
-	if len(hits) >= l.limit {
-		return max(hits[0].Add(l.window).Sub(now), time.Second), false
-	}
-
-	l.recordLocked(key, now)
-
-	return 0, true
-}
-
-// reset forgets key (used after a successful login).
-func (l *slidingWindowLimiter) reset(key string) {
-	l.mu.Lock()
-	defer l.mu.Unlock()
-
-	delete(l.events, key)
-}
-
 func retryAfterSeconds(d time.Duration) string {
 	return strconv.Itoa(int(math.Ceil(d.Seconds())))
-}
-
-// limiterKey normalises a user-supplied username for the failure limiter.
-func limiterKey(prefix, username string) string {
-	key := strings.ToLower(strings.TrimSpace(username))
-	if len(key) > 256 {
-		key = key[:256]
-	}
-
-	return prefix + key
 }
 
 // AuthStore is the part of the database AuthHandler needs.
@@ -270,17 +94,17 @@ type AuthHandler struct {
 	db             AuthStore
 	log            *logger.Logger
 	evaluator      *auth.Evaluator
-	loginIPLimiter *slidingWindowLimiter
+	loginIPLimiter *auth.SlidingWindowLimiter
 	// loginUserLimiter is the wrong-guess budget of change-password.
-	loginUserLimiter *slidingWindowLimiter
+	loginUserLimiter *auth.SlidingWindowLimiter
 	// loginPairLimiter counts login failures per (username, IP) and blocks the
 	// pair; loginAnyIPLimiter counts them per username across all IPs and only
 	// switches on loginUnknownIPLimiter, the per-username budget of attempts
 	// from addresses that never logged in as that user (loginTrust).
-	loginPairLimiter      *slidingWindowLimiter
-	loginAnyIPLimiter     *slidingWindowLimiter
-	loginUnknownIPLimiter *slidingWindowLimiter
-	loginTrust            *loginTrust
+	loginPairLimiter      *auth.SlidingWindowLimiter
+	loginAnyIPLimiter     *auth.SlidingWindowLimiter
+	loginUnknownIPLimiter *auth.SlidingWindowLimiter
+	loginTrust            *auth.LoginTrust
 	trustedProxies        *middleware.TrustedProxies
 	baseURL               string
 	// now is the clock behind password expiry (time.Now outside tests).
@@ -299,12 +123,12 @@ func NewAuthHandler(
 		db:                    db,
 		log:                   log,
 		evaluator:             evaluator,
-		loginIPLimiter:        newSlidingWindowLimiter(loginIPLimit, loginIPWindow),
-		loginUserLimiter:      newSlidingWindowLimiter(loginUserFailureLimit, loginUserFailureWindow),
-		loginPairLimiter:      newSlidingWindowLimiter(loginUserFailureLimit, loginUserFailureWindow),
-		loginAnyIPLimiter:     newSlidingWindowLimiter(loginDistributedFailureLimit, loginUserFailureWindow),
-		loginUnknownIPLimiter: newSlidingWindowLimiter(loginUnknownIPLimit, loginUnknownIPWindow),
-		loginTrust:            newLoginTrust(),
+		loginIPLimiter:        auth.NewSlidingWindowLimiter(loginIPLimit, loginIPWindow),
+		loginUserLimiter:      auth.NewSlidingWindowLimiter(loginUserFailureLimit, loginUserFailureWindow),
+		loginPairLimiter:      auth.NewSlidingWindowLimiter(loginUserFailureLimit, loginUserFailureWindow),
+		loginAnyIPLimiter:     auth.NewSlidingWindowLimiter(loginDistributedFailureLimit, loginUserFailureWindow),
+		loginUnknownIPLimiter: auth.NewSlidingWindowLimiter(loginUnknownIPLimit, loginUnknownIPWindow),
+		loginTrust:            auth.NewLoginTrust(),
 		trustedProxies:        trustedProxies,
 		now:                   time.Now,
 	}
@@ -396,7 +220,7 @@ func (h *AuthHandler) handleLogin(w http.ResponseWriter, r *http.Request) {
 
 	h.warnIfBehindUnconfiguredProxy(r)
 
-	if wait, ok := h.loginIPLimiter.take(ip); !ok {
+	if wait, ok := h.loginIPLimiter.Take(ip); !ok {
 		writeRateLimited(w, wait, "too many login attempts")
 		return
 	}
@@ -413,16 +237,16 @@ func (h *AuthHandler) handleLogin(w http.ResponseWriter, r *http.Request) {
 	// an address that did is not slowed down. Both apply to every submitted
 	// name, existing or not, so a 429 reveals nothing about which accounts
 	// exist.
-	userKey := limiterKey("login:", username)
+	userKey := auth.LoginLimiterKey("login:", username)
 	pairKey := userKey + "|" + ip
 
-	wait, blocked := h.loginPairLimiter.retryAfter(pairKey)
+	wait, blocked := h.loginPairLimiter.RetryAfter(pairKey)
 	if !blocked {
-		_, underAttack := h.loginAnyIPLimiter.retryAfter(userKey)
-		if underAttack && !h.loginTrust.known(pairKey) {
+		_, underAttack := h.loginAnyIPLimiter.RetryAfter(userKey)
+		if underAttack && !h.loginTrust.Known(pairKey) {
 			var allowed bool
 
-			wait, allowed = h.loginUnknownIPLimiter.take(userKey)
+			wait, allowed = h.loginUnknownIPLimiter.Take(userKey)
 			blocked = !allowed
 		}
 	}
@@ -433,8 +257,8 @@ func (h *AuthHandler) handleLogin(w http.ResponseWriter, r *http.Request) {
 	}
 
 	invalid := func() {
-		h.loginPairLimiter.record(pairKey)
-		h.loginAnyIPLimiter.record(userKey)
+		h.loginPairLimiter.Record(pairKey)
+		h.loginAnyIPLimiter.Record(userKey)
 		writeError(w, http.StatusUnauthorized, "invalid_credentials", "invalid username or password")
 	}
 
@@ -453,18 +277,7 @@ func (h *AuthHandler) handleLogin(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	// Every miss path still pays for one full Argon2 verification so response
-	// time does not reveal whether the username exists, is disabled, or is
-	// SSO-only.
-	if user == nil || user.Disabled || !user.IsHuman() || user.PasswordHash == nil {
-		passwd.BurnPasswordVerification(password)
-		invalid()
-
-		return
-	}
-
-	verified, err := passwd.VerifyPassword(password, *user.PasswordHash)
-	if err != nil || !verified {
+	if !auth.VerifyLocalPassword(user, password) {
 		invalid()
 		return
 	}
@@ -489,8 +302,8 @@ func (h *AuthHandler) handleLogin(w http.ResponseWriter, r *http.Request) {
 
 	// The distributed counter is left to age out on its own: clearing it on a
 	// success would switch the protection off while the attack is still going.
-	h.loginPairLimiter.reset(pairKey)
-	h.loginTrust.remember(pairKey)
+	h.loginPairLimiter.Reset(pairKey)
+	h.loginTrust.Remember(pairKey)
 
 	h.revokePreLoginSession(r)
 
@@ -654,14 +467,14 @@ func (h *AuthHandler) handleChangePassword(w http.ResponseWriter, r *http.Reques
 
 	// A stolen session must not be able to brute-force the current password
 	// without bound, so wrong guesses share the failure budget.
-	guessKey := limiterKey("change-password:", user.ID)
-	if wait, blocked := h.loginUserLimiter.retryAfter(guessKey); blocked {
+	guessKey := auth.LoginLimiterKey("change-password:", user.ID)
+	if wait, blocked := h.loginUserLimiter.RetryAfter(guessKey); blocked {
 		writeRateLimited(w, wait, "too many failed attempts")
 		return
 	}
 
 	if len(body.CurrentPassword) > maxLoginFieldBytes {
-		h.loginUserLimiter.record(guessKey)
+		h.loginUserLimiter.Record(guessKey)
 		writeError(w, http.StatusUnauthorized, "invalid_credentials", "current password is incorrect")
 
 		return
@@ -669,13 +482,13 @@ func (h *AuthHandler) handleChangePassword(w http.ResponseWriter, r *http.Reques
 
 	ok, err := passwd.VerifyPassword(body.CurrentPassword, *user.PasswordHash)
 	if err != nil || !ok {
-		h.loginUserLimiter.record(guessKey)
+		h.loginUserLimiter.Record(guessKey)
 		writeError(w, http.StatusUnauthorized, "invalid_credentials", "current password is incorrect")
 
 		return
 	}
 
-	h.loginUserLimiter.reset(guessKey)
+	h.loginUserLimiter.Reset(guessKey)
 
 	if !checkPasswordPolicy(w, body.NewPassword) {
 		return

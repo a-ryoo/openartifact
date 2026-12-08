@@ -14,6 +14,8 @@ type User struct {
 	Username           string
 	Email              *string
 	PasswordHash       *string
+	PasswordVersion    int64
+	PasswordExpiresAt  *time.Time
 	FullName           *string
 	Disabled           bool
 	MustChangePassword bool

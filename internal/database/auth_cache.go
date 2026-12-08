@@ -93,6 +93,15 @@ func (p *core) AuthCacheGeneration() uint64 {
 	return p.authCache.gen
 }
 
+type freshAuthKey struct{}
+
+// WithFreshAuth bypasses the authorization cache for this request. A
+// password-derived credential needs current account state and grants, even
+// when another replica or a direct SQL write made the change.
+func WithFreshAuth(ctx context.Context) context.Context {
+	return context.WithValue(ctx, freshAuthKey{}, true)
+}
+
 // cachedLookup returns the cached value for key in *m, or runs load and caches
 // the result unless isNil reports a not-found (nil) value. A result is stored only if no invalidation happened while
 // load ran.
@@ -105,7 +114,7 @@ func cachedLookup[V any](
 	isNil func(V) bool,
 	load func(context.Context) (V, error),
 ) (V, error) {
-	if !c.enabled() {
+	if !c.enabled() || ctx.Value(freshAuthKey{}) != nil {
 		return load(ctx)
 	}
 

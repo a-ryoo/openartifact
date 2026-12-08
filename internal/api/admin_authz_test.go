@@ -724,6 +724,10 @@ func TestAdminUserCreateValidation(t *testing.T) {
 	}{
 		{"ok", `{"username":"newuser","email":"n@example.com","password":"a-long-enough-password"}`, nil, http.StatusCreated},
 		{"no password", `{"username":"newuser"}`, nil, http.StatusCreated},
+		{"Nexus tilde", `{"username":"team~reader"}`, nil, http.StatusCreated},
+		{"Nexus email-style login", `{"username":"person@example.test"}`, nil, http.StatusCreated},
+		{"slash in username", `{"username":"team/reader"}`, nil, http.StatusBadRequest},
+		{"colon in username", `{"username":"team:reader"}`, nil, http.StatusBadRequest},
 		{"short username", `{"username":"ab"}`, nil, http.StatusBadRequest},
 		{"bad username chars", `{"username":"bad name!"}`, nil, http.StatusBadRequest},
 		{"bad email", `{"username":"newuser","email":"nope"}`, nil, http.StatusBadRequest},

@@ -55,6 +55,10 @@ func (d *benchRBACDB) GetPermissionTargetsByIDs(_ context.Context, ids []string)
 	return out, nil
 }
 
+func (d *benchRBACDB) ListProjectGrantsByUser(context.Context, string) ([]*models.ProjectGrant, error) {
+	return nil, nil
+}
+
 func (d *benchRBACDB) GetPermissionTargetByName(context.Context, string) (*models.PermissionTarget, error) {
 	return nil, nil
 }

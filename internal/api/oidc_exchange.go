@@ -43,7 +43,7 @@ type OIDCExchangeHandler struct {
 	db             OIDCExchangeStore
 	log            *logger.Logger
 	verifier       *auth.CIOIDC
-	limiter        *slidingWindowLimiter
+	limiter        *auth.SlidingWindowLimiter
 	trustedProxies *middleware.TrustedProxies
 }
 
@@ -54,7 +54,7 @@ func NewOIDCExchangeHandler(db OIDCExchangeStore, log *logger.Logger, trustedPro
 		db:             db,
 		log:            log,
 		verifier:       auth.NewCIOIDC(db),
-		limiter:        newSlidingWindowLimiter(exchangeIPLimit, exchangeIPWindow),
+		limiter:        auth.NewSlidingWindowLimiter(exchangeIPLimit, exchangeIPWindow),
 		trustedProxies: trustedProxies,
 	}
 }
@@ -90,7 +90,7 @@ type oidcExchangeResponse struct {
 func (h *OIDCExchangeHandler) handleExchange(w http.ResponseWriter, r *http.Request) {
 	clientIP := middleware.ClientIP(r, h.trustedProxies)
 
-	if wait, ok := h.limiter.take(middleware.LimiterKey(clientIP)); !ok {
+	if wait, ok := h.limiter.Take(middleware.LimiterKey(clientIP)); !ok {
 		writeRateLimited(w, wait, "too many token exchanges")
 		return
 	}

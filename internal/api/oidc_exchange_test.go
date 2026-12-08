@@ -431,7 +431,7 @@ func TestOIDCExchange_NamedPolicy(t *testing.T) {
 
 func TestOIDCExchange_RateLimitedPerAddress(t *testing.T) {
 	rig := newExchangeRig(t, nil)
-	rig.h.limiter = newSlidingWindowLimiter(3, time.Minute)
+	rig.h.limiter = auth.NewSlidingWindowLimiter(3, time.Minute)
 
 	for i := range 3 {
 		if rw := rig.exchange("not-a-jwt"); rw.Code != http.StatusUnauthorized {

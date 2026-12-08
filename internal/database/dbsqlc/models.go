@@ -179,6 +179,7 @@ type AuthUser struct {
 	ProjectID *string `db:"project_id" json:"project_id"`
 	// After this instant the password is rejected at login (generated bootstrap password); NULL = never. Cleared whenever the password changes.
 	PasswordExpiresAt *time.Time `db:"password_expires_at" json:"password_expires_at"`
+	PasswordVersion   int64      `db:"password_version" json:"password_version"`
 }
 
 // Many-to-many membership between users and groups
