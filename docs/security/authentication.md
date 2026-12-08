@@ -32,7 +32,22 @@ OPENARTIFACT_RESET_PASSWORD='<new-password>' go run ./cmd/resetpw
 
 ## Passwords
 
-Stored as argon2id (m=65536 KiB, t=1, p=4). 12 to 1024 characters (the maximum counts bytes). A failed login still costs one password verification, so unknown usernames are not distinguishable by timing. Users auto-provisioned by SSO have no password.
+Local passwords use Argon2id by default (m=65536 KiB, t=1, p=4). Set
+`OPENARTIFACT_PASSWORD_HASH_ALGORITHM=shiro1` on all replicas for the legacy
+Nexus Shiro1 format (SHA-512, 1024 iterations). Shiro1 offers weaker protection
+against offline guessing. Use it when that compatibility is required.
+During a rolling upgrade, enable it after all replicas support Shiro1.
+
+The setting applies when OpenArtifact sets or changes a local password,
+including the bootstrap password and passwords set by `resetpw` when it runs
+with the same environment variable. Login uses the format of the saved hash.
+Changing the setting leaves existing hashes in either format usable and
+writes the selected format the next time a password is set.
+
+Local passwords must be at least 12 characters and at most 1024 bytes.
+Shiro1 verification and unknown usernames both incur a decoy Argon2id check
+to make login failures take about the same time. Users auto-provisioned by SSO
+have no password.
 
 ## Login and sessions
 

@@ -74,7 +74,7 @@ func TestConcurrencyNeverExceedsTheCap(t *testing.T) {
 	}{
 		{"verify cap 1", 1, func() error { _, err := VerifyPassword("a password long enough", encodedZeroHash()); return err }},
 		{"verify cap 3", 3, func() error { _, err := VerifyPassword("a password long enough", encodedZeroHash()); return err }},
-		{"hash cap 2", 2, func() error { _, err := HashPassword("a password long enough"); return err }},
+		{"hash cap 2", 2, func() error { _, err := hashArgon2id("a password long enough"); return err }},
 		{"burn shares the cap", 2, func() error { BurnPasswordVerification("a password long enough"); return nil }},
 	}
 
@@ -186,7 +186,7 @@ func TestDefaultMaxConcurrentIsClamped(t *testing.T) {
 // BenchmarkVerifyPasswordFlood is a login flood: 64 simultaneous real
 // verifications. cap=20 is what a 20-thread host allowed before the clamp.
 func BenchmarkVerifyPasswordFlood(b *testing.B) {
-	encoded, err := HashPassword("a password long enough")
+	encoded, err := hashArgon2id("a password long enough")
 	if err != nil {
 		b.Fatal(err)
 	}

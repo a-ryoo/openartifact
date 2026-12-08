@@ -135,6 +135,8 @@ Newest first. Each version starts with **What you must do**; the text below it l
 
 **Changes.**
 
+- **Local password hashing.** Set `OPENARTIFACT_PASSWORD_HASH_ALGORITHM=shiro1` for the legacy Nexus format. Argon2id stays the default. See [passwords](../security/authentication.md#passwords).
+
 - **Faster GitHub Actions cache reads.** Lookups of the `github-actions` backend spend their share of GitHub's per-minute budget as a burst instead of one every 50 ms, and transient failures (connection errors, timeouts, 429, 5xx) are retried. A failed read still falls back to the upstream. Publishing uploads four blobs at a time, and a blob reserved by another job is retried later instead of failing ([#563](https://github.com/openartifact/openartifact/pull/563)).
 - **`flushTimeout` storage option** for the `github-actions` backend (default `2m`): how long shutdown waits to publish pending blobs. At the deadline the error reports how many blobs remain unpublished ([#563](https://github.com/openartifact/openartifact/pull/563)). See [GitHub Actions cache](../operations/github-actions-cache.md).
 - **GitHub Actions cache metrics:** `openartifact_github_cache_lookups_total`, `openartifact_github_cache_publications_total`, `openartifact_github_cache_publications_pending` and `openartifact_github_cache_request_retries_total` ([#563](https://github.com/openartifact/openartifact/pull/563)). See [Metrics](../reference/metrics.md).

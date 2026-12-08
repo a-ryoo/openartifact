@@ -191,6 +191,7 @@ auth:
   allowAnonymousRead: false
   legacyApiKeyEnabled: false  # default false; true accepts server.apiKey (deprecated, full admin)
   sessionDurationHours: 24
+  # Set OPENARTIFACT_PASSWORD_HASH_ALGORITHM in the environment to choose argon2id (default) or shiro1.
   argon2MaxConcurrent: 0  # concurrent password hashes (64 MiB each; more logins wait); 0 = CPU count clamped to 2..4; env OPENARTIFACT_ARGON2_MAX_CONCURRENT
   # Kubernetes service account token and CA for CI OIDC trust policies with discovery mode "serviceaccount"
   # (the token is read for every request); defaults shown. Env OPENARTIFACT_OIDC_SERVICEACCOUNT_{TOKEN,CA}_FILE

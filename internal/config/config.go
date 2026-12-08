@@ -17,6 +17,7 @@ import (
 	"github.com/openartifact/openartifact/internal/branding"
 	"github.com/openartifact/openartifact/internal/database"
 	"github.com/openartifact/openartifact/internal/netutil"
+	"github.com/openartifact/openartifact/internal/passwd"
 	"github.com/openartifact/openartifact/internal/storage"
 	"github.com/openartifact/openartifact/internal/telemetry"
 	"go.yaml.in/yaml/v3"
@@ -1412,6 +1413,10 @@ func applyEnvChecked(cfg *Config) error {
 
 	envProblems = nil
 	applyEnvOverrides(cfg)
+
+	if err := passwd.ValidateEnvironment(); err != nil {
+		envProblems = append(envProblems, err.Error())
+	}
 
 	if len(envProblems) == 0 {
 		return nil
