@@ -336,10 +336,8 @@ func (s *S3BlobStore) multipartIDs(
 	return ids, err
 }
 
-// copyStaging copies the staging object src (exactly version) to dst. Objects
-// that fit one CopyObject call use it; larger ones are copied in ranges with
-// UploadPartCopy, each conditional on the same version, because CopyObject
-// refuses sources above 5 GiB.
+// copyStaging copies the staging object src (exactly version) to dst. Large
+// objects and multipart sources use conditional UploadPartCopy.
 func (s *S3BlobStore) copyStaging(ctx context.Context, src, dst, version string, md map[string]string) error {
 	if s.gcsCompose != nil {
 		return s.gcsCompose.compose(ctx, src, dst, version, md)
@@ -365,8 +363,13 @@ func (s *S3BlobStore) copyStaging(ctx context.Context, src, dst, version string,
 		}
 	}
 
+	// CopyObject can repack a multipart source as one part, changing its ETag.
+	// Use the conditional multipart copy path for source ETags ending in -N.
+	_, suffix, _ := strings.Cut(strings.Trim(version, `"`), "-")
+	parts, err := strconv.Atoi(suffix)
+	multipart := err == nil && parts > 0
 	// An unknown size is only possible on GCS without the compose client (tests).
-	if size < 0 || size <= s.copyLimits().single {
+	if size < 0 || (size <= s.copyLimits().single && !multipart) {
 		out, err := s.client.CopyObject(ctx, &s3.CopyObjectInput{
 			Bucket:            aws.String(s.bucket),
 			Key:               aws.String(dst),
