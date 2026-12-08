@@ -29,7 +29,7 @@ conan remote login REPO <USERNAME> -p <TOKEN>
 conan upload "my-lib/1.0" -r REPO --confirm
 ```
 
-The login password is the API token. `conan remote login` sends it as Basic credentials to `users/authenticate`, which hands the same token back. The client then sends it as a Bearer token. Anything but a valid API token is `401`, so the client asks for the credentials again.
+Use an OpenArtifact API token as the password for the Conan login exchange. `conan remote login` sends it as Basic credentials to `users/authenticate`, which hands the same token back. The client then sends it as a Bearer token. Anything but a valid API token is `401`, so the client asks for the credentials again.
 
 ### Conan 1.x
 

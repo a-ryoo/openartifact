@@ -102,7 +102,7 @@ Toolchain: Go 1.27.x, golangci-lint v2, bun. sqlc, govulncheck, deadcode and act
 - Tests: assert behavior, not mock round-trips; no fixed sleeps — poll with deadlines.
 - **No dead code:** `make deadcode` (CI `go` job) must report nothing, and there is no allowlist. Code only tests call goes in a `_test.go` file or a `*test` support package (`formattest`, `backuptest`, ...), never in a production file; don't export hooks for tests. Details: `docs/development/README.md#dead-code-gate`.
 - **Timestamps:** DB upserts must not persist zero `time.Time`; default `created_at`/`updated_at` to now when the caller leaves them unset.
-- **Client auth:** format routes accept API tokens (Bearer, or Basic with the token as password); account passwords work only for the UI login. Use tokens in examples and smoke tests.
+- **Client auth:** format routes accept API tokens (Bearer, or Basic with the token as password) and local username/password pairs via Basic. `GET /v2/token` also accepts both Basic variants. Local Basic passwords do not authenticate to the REST API or MCP. Use tokens in examples and general smoke tests.
 
 ## Verifying changes
 

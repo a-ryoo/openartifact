@@ -179,7 +179,21 @@ An asset with no answer is reported as a failure (pass the flags to fix it). Not
 - Proxy, group and virtual repositories (see above).
 - Repository metadata is regenerated, not copied: Maven checksum files and `maven-metadata.xml` are rebuilt by the server; apt `dists/` and yum `repodata/` indexes are rebuilt and signed with OpenArtifact's single global GPG key. Clients must trust that key instead of the old repository key (see [signing](../security/signing.md)).
 - Only the `latest` npm dist-tag is derived; other dist-tags are not copied. Cargo yanked state, RubyGems yanked gems and Conan 1 packages are not imported.
-- Artifactory build-info, Nexus tags, users, permissions, cleanup policies, release bundles and other server configuration.
+- Artifactory build-info, Nexus tags, users, permissions, cleanup policies, release bundles and other server configuration. Import Nexus users separately as described below.
+
+## Import Nexus accounts
+
+After OpenArtifact has initialized its PostgreSQL database, import local Nexus users into `auth_users`. Preserve the exact username and copy the full `$shiro1$SHA-512$1024$…` hash as a text value, including any Base64 padding. The password verification code reads the hash format from the row, so you can leave the default Argon2id setting for new passwords.
+
+For new accounts, run this statement using bound parameters in your migration script. Bind the Nexus username, its stored hash and whether the account is disabled, in that order.
+
+```sql
+INSERT INTO auth_users (username, password_hash, disabled)
+VALUES ($1, $2, $3)
+RETURNING id;
+```
+
+Resolve username collisions in the destination before loading accounts. Assign repository permissions to the returned user IDs through [RBAC](../security/rbac.md). Verify access with the original credentials over HTTPS using [Basic Auth](../security/authentication.md#package-clients-using-basic-auth) or `docker login`. Migration of Nexus-issued tokens is a separate operation.
 
 ## Server contract
 

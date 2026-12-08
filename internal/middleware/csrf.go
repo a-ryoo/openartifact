@@ -77,7 +77,11 @@ func usesExplicitCredential(r *http.Request) bool {
 	}
 
 	switch p.Credential {
-	case auth.CredentialBearerToken, auth.CredentialBasicToken, auth.CredentialLegacy, auth.CredentialRegistryToken:
+	case auth.CredentialBearerToken,
+		auth.CredentialBasicToken,
+		auth.CredentialBasicPassword,
+		auth.CredentialLegacy,
+		auth.CredentialRegistryToken:
 		return true
 	}
 
@@ -123,7 +127,7 @@ func (g *csrfGuard) secure(r *http.Request) bool {
 // internal/publicurl) and with the configured base URL.
 func (g *csrfGuard) crossSiteBasic(r *http.Request) bool {
 	p := PrincipalFromContext(r.Context())
-	if p == nil || p.Credential != auth.CredentialBasicToken {
+	if p == nil || (p.Credential != auth.CredentialBasicToken && p.Credential != auth.CredentialBasicPassword) {
 		return false
 	}
 

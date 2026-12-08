@@ -37,6 +37,8 @@ const (
 	RegistryKindAnonymous = "anonymous"
 	// RegistryKindToken is the holder of an access or deploy token.
 	RegistryKindToken = "token"
+	// RegistryKindPassword is a local user who proved their password.
+	RegistryKindPassword = "password"
 	// RegistryKindLegacy is the holder of the deprecated API key.
 	RegistryKindLegacy = "legacy"
 )
@@ -54,9 +56,11 @@ type RegistryClaims struct {
 	// TokenDigest is the lookup digest of the access or deploy token the client
 	// authenticated with (RegistryKindToken only); the token's kind, scopes and
 	// user are read from the database on every request.
-	TokenDigest string `json:"th,omitempty"`
-	IssuedAt    int64  `json:"iat"`
-	ExpiresAt   int64  `json:"exp"`
+	TokenDigest     string `json:"th,omitempty"`
+	UserID          string `json:"sub,omitempty"`
+	PasswordVersion int64  `json:"pv,omitempty"`
+	IssuedAt        int64  `json:"iat"`
+	ExpiresAt       int64  `json:"exp"`
 }
 
 // RegistryTokens issues and verifies the tokens of the registry's token
@@ -77,15 +81,20 @@ func NewRegistryTokens(secret []byte) *RegistryTokens {
 // Issue returns a token for the identity (kind, and for RegistryKindToken the
 // digest of its token), valid for RegistryTokenTTL from now, and its expiry.
 func (t *RegistryTokens) Issue(kind, tokenDigest string, now time.Time) (string, time.Time) {
-	expires := now.Add(RegistryTokenTTL)
+	return t.issue(RegistryClaims{Kind: kind, TokenDigest: tokenDigest}, now)
+}
 
-	claims := RegistryClaims{
-		Audience:    RegistryService,
-		Kind:        kind,
-		TokenDigest: tokenDigest,
-		IssuedAt:    now.Unix(),
-		ExpiresAt:   expires.Unix(),
-	}
+// IssueForPassword issues a registry token bound to the password version that
+// the user proved.
+func (t *RegistryTokens) IssueForPassword(userID string, version int64, now time.Time) (string, time.Time) {
+	return t.issue(RegistryClaims{Kind: RegistryKindPassword, UserID: userID, PasswordVersion: version}, now)
+}
+
+func (t *RegistryTokens) issue(claims RegistryClaims, now time.Time) (string, time.Time) {
+	expires := now.Add(RegistryTokenTTL)
+	claims.Audience = RegistryService
+	claims.IssuedAt = now.Unix()
+	claims.ExpiresAt = expires.Unix()
 
 	// A struct of strings and integers cannot fail to marshal.
 	payload, _ := json.Marshal(claims) //nolint:errchkjson // see above

@@ -98,7 +98,7 @@ Every format in the matrix but Git LFS can be a proxy repository, and every form
 
 ## Authentication
 
-Authentication is required unless `allowAnonymousRead` is enabled or the repository is marked public (anonymous read only; writes always need a token). Package clients authenticate with an API token: `Authorization: Bearer <TOKEN>`, or HTTP Basic with the token as the password (any username). Account passwords are accepted only by the web UI login. Create tokens as described in [authentication](../security/authentication.md); what a token may do is governed by [RBAC](../security/rbac.md).
+Writes require authentication. Reads can be anonymous when `allowAnonymousRead` is enabled or the repository is public. Clients can send an API token as `Authorization: Bearer <TOKEN>` or as the Basic password with any username. Clients that support HTTP Basic can also send their local username and password. See [authentication](../security/authentication.md) and [repository permissions](../security/rbac.md).
 
 Read requests map to the `read` action and writes (`PUT`, `POST`, `PATCH`, `DELETE`) to `write` on the repository. The Debian/RPM REST upload endpoints under `/api/v1/repositories/REPO/{debs,packages,comps}` are authorized the same way, against the repository.
 

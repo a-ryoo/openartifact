@@ -14,10 +14,11 @@ Use this page to sign in, create API tokens for scripts and package clients, and
 |---|---|---|---|
 | Session cookie `oa_session` | cookie, set by login | web UI, interactive API use, minting tokens | required on POST/PUT/PATCH/DELETE |
 | API token `oa_pat_…` / `oa_dep_…` | `Authorization: Bearer <TOKEN>`, or Basic with the token as the **password** (Basic is not accepted on [MCP](#mcp-endpoint)) | package clients, CI, CLI, MCP | not needed |
+| Local account password | Basic with the username and password | native package routes and `GET /v2/token` | cross-site writes are refused |
 | Legacy API key | `X-Api-Key`, Bearer, or Basic password | deprecated, see [below](#legacy-api-key) | not needed |
 | none | | anonymous read, see [below](#anonymous-access) | |
 
-Precedence when several are present: session cookie, then token, then legacy key, then anonymous. Account passwords are accepted only by the UI login; package clients must use a token.
+The server checks the session cookie, API token, legacy key and local Basic password in that order. The registry token service uses the client's explicit credentials. REST administration, API token creation and MCP use their usual credentials.
 
 ## First start and admin password
 
@@ -81,6 +82,12 @@ Login is limited in four ways. Each limit answers `429` with `Retry-After`, exce
 
 Nobody can lock an account out for its real users by guessing.
 
+#### Package clients using Basic Auth
+
+Package routes under `/repos/` and `/v2/` accept the original local username and password by default. To move accounts from Nexus, see [Import Nexus accounts](../migration/nexus-artifactory.md#import-nexus-accounts). A valid OpenArtifact API token in the Basic password field authenticates as the token owner.
+
+Package requests use the account's roles and permission targets. An invalid password, unknown user or disabled account gets the same `401`; a signed-in user without the required grant gets `403`. The server limits password verification concurrency and failed attempts per IP, username and pair on each replica. Requests over the failure limit also get `401`. During a distributed guessing attack, clients that recently authenticated from their current address keep their ordinary IP and pair budgets.
+
 #### First admin without a printed password
 
 On an empty instance you can choose the first admin's password and an admin API token yourself, so no secret is printed. Both settings are ignored once any user exists.
@@ -102,9 +109,9 @@ Session-cookie requests that change state need a CSRF token. Token, Basic-token 
 - The token is an HMAC of the `oa_session` value. The `oa_csrf` cookie of another session, or one planted from a sibling subdomain, never validates.
 - Login and SSO login issue the matching `oa_csrf` cookie. The web UI echoes it for you.
 
-**Exemptions.** Bearer, Basic-token and legacy-key requests, and the SAML `/acs` POST, are exempt. Package clients (`curl`, `mvn`, `npm`, `docker`, `pip`) authenticate with a token and are unaffected.
+**Exemptions.** Bearer and legacy-key requests, and the SAML `/acs` POST, are exempt. Basic Auth from package clients such as curl, npm and Helm works without a CSRF header.
 
-**Exception.** On `/api/v1/*` only, a Basic-token request that looks cross-site is not exempt and needs a CSRF token. This is the case when it carries `Sec-Fetch-Site: cross-site` or `same-site`, or an `Origin` that is neither the origin the client reached nor the `BASE_URL` origin. Browsers cache Basic credentials and attach them to cross-site requests. The origin the client reached follows the [trusted-proxy rules](../getting-started/installation.md#the-public-url-and-base_url): `X-Forwarded-Host` and `X-Forwarded-Proto` count only from a peer in `OPENARTIFACT_TRUSTED_PROXIES`.
+**Cross-site Basic Auth.** A Basic request that looks cross-site is refused on package routes. A Basic-token request under `/api/v1/*` needs a CSRF token when it looks cross-site. This is the case when it carries `Sec-Fetch-Site: cross-site` or `same-site`, or an `Origin` that is neither the origin the client reached nor the `BASE_URL` origin. Browsers cache Basic credentials and attach them to cross-site requests. The origin the client reached follows the [trusted-proxy rules](../getting-started/installation.md#the-public-url-and-base_url): `X-Forwarded-Host` and `X-Forwarded-Proto` count only from a peer in `OPENARTIFACT_TRUSTED_PROXIES`.
 
 ## API tokens
 
@@ -154,9 +161,9 @@ Per-format client configuration is under [formats](../formats/README.md).
 
 ### Registry token service
 
-Registry clients authenticate to `/v2/` with the Docker token flow ([Docker authentication](../formats/docker.md#authentication)). `GET /v2/token` takes Basic credentials (any username, an access or deploy token as password) or none, and returns a signed token that lasts 10 minutes.
+Registry clients authenticate to `/v2/` with the Docker token flow ([Docker authentication](../formats/docker.md#authentication)). `GET /v2/token` takes Basic credentials (a local username and password, or an API token in the password field) or none, and returns a signed token that lasts 10 minutes.
 
-- The token names an identity (anonymous, the holder of one API token, or the legacy key) and no permissions. Every `/v2/` request resolves it to a principal again, so a revoked token, an expired token or a disabled user stops working at once, and a scoped token keeps its scopes.
+- Every `/v2/` request resolves the token identity again and checks permissions. A scoped API token keeps its scopes. Changing a user's password or disabling the account invalidates registry tokens issued from that user's password. Direct PostgreSQL updates also invalidate those tokens.
 - It is signed with a key derived from `AUTH_HMAC_KEY` (generated and stored when unset), so all replicas accept each other's tokens. Changing `AUTH_HMAC_KEY` invalidates tokens in flight; clients fetch new ones.
 - It is accepted only as `Authorization: Bearer` under `/v2/`. Everywhere else, including `/v2/token` itself, it counts as no credential.
 - Credentials that do not authenticate get `401` from the token service. The session cookie is not a credential there.

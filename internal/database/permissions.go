@@ -19,7 +19,8 @@ type PermissionStore struct{ *core }
 
 // userColumns is the column list scanUser reads; queries select it FROM auth_users u.
 const userColumns = `u.id, u.username, u.email, u.password_hash, u.full_name, u.disabled, u.must_change_password, u.last_login_at,
-	u.created_at, u.updated_at, u.external_id, u.provider_slug, u.sso_managed_groups, u.kind, u.project_id`
+	u.created_at, u.updated_at, u.external_id, u.provider_slug, u.sso_managed_groups, u.kind, u.project_id,
+	u.password_version, u.password_expires_at`
 
 // scanUser reads one row selected with userColumns.
 func scanUser(row rowScanner) (*models.User, error) {
@@ -27,11 +28,28 @@ func scanUser(row rowScanner) (*models.User, error) {
 
 	var (
 		email, passwordHash, fullName, externalID, providerSlug, userProject sql.NullString
-		lastLoginAt                                                          sql.NullTime
+		lastLoginAt, expiresAt                                               sql.NullTime
 	)
 
-	if err := row.Scan(&u.ID, &u.Username, &email, &passwordHash, &fullName, &u.Disabled, &u.MustChangePassword, &lastLoginAt,
-		&u.CreatedAt, &u.UpdatedAt, &externalID, &providerSlug, &u.SSOManagedGroups, &u.Kind, &userProject); err != nil {
+	if err := row.Scan(
+		&u.ID,
+		&u.Username,
+		&email,
+		&passwordHash,
+		&fullName,
+		&u.Disabled,
+		&u.MustChangePassword,
+		&lastLoginAt,
+		&u.CreatedAt,
+		&u.UpdatedAt,
+		&externalID,
+		&providerSlug,
+		&u.SSOManagedGroups,
+		&u.Kind,
+		&userProject,
+		&u.PasswordVersion,
+		&expiresAt,
+	); err != nil {
 		return nil, err //nolint:wrapcheck // callers wrap with their own context and test sql.ErrNoRows
 	}
 
@@ -41,6 +59,10 @@ func scanUser(row rowScanner) (*models.User, error) {
 	u.ExternalID = nullStringPtr(externalID)
 	u.ProviderSlug = nullStringPtr(providerSlug)
 	u.ProjectID = nullStringPtr(userProject)
+
+	if expiresAt.Valid {
+		u.PasswordExpiresAt = &expiresAt.Time
+	}
 
 	if lastLoginAt.Valid {
 		u.LastLoginAt = &lastLoginAt.Time

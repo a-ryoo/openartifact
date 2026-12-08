@@ -5,6 +5,7 @@
 package integration_test
 
 import (
+	"context"
 	"encoding/json"
 	"net/http"
 	"net/http/httptest"
@@ -20,6 +21,7 @@ import (
 	"github.com/openartifact/openartifact/internal/auth"
 	"github.com/openartifact/openartifact/internal/database/models"
 	"github.com/openartifact/openartifact/internal/middleware"
+	"github.com/openartifact/openartifact/internal/passwd"
 )
 
 // registryClient drives the registry the way docker and podman do: ping, read
@@ -31,6 +33,12 @@ type registryClient struct {
 }
 
 var challengeParam = regexp.MustCompile(`(\w+)="([^"]*)"`)
+
+type registryPasswordStore struct{ *MockDatabase }
+
+func (s registryPasswordStore) GetUserByIDUncached(ctx context.Context, id string) (*models.User, error) {
+	return s.GetUserByID(ctx, id)
+}
 
 // newRegistryClient serves the RBAC middleware, the token service and a /v2/
 // that answers 200 to whoever RBAC lets through, over a database with a public
@@ -58,6 +66,7 @@ func newRegistryClient(t *testing.T, cfg middleware.RBACConfig) (*registryClient
 	}
 
 	cfg.RegistryTokens = auth.NewRegistryTokens([]byte("test-hmac-key"))
+	cfg.PasswordAuth = middleware.NewPackagePasswordAuth(registryPasswordStore{db}, nil, 2)
 
 	router := chi.NewRouter()
 	router.Use(newRBACMiddleware(db, cfg, newMWLogger(t)))
@@ -256,6 +265,29 @@ func TestRegistryTokenDoesNotOutliveItsIdentity(t *testing.T) {
 
 	if rw := c.token(realm, params, "", "jane:"+secret); rw.Code != http.StatusUnauthorized {
 		t.Errorf("login of a disabled user = %d, want 401", rw.Code)
+	}
+}
+
+func TestRegistryTokenIssuedForLocalPassword(t *testing.T) {
+	c, _, user := newRegistryClient(t, middleware.RBACConfig{})
+	const password = "fixture-password-for-registry"
+	hash, err := passwd.HashPassword(password)
+	if err != nil {
+		t.Fatal(err)
+	}
+	user.PasswordHash = &hash
+
+	realm, params := c.challenge(c.do(http.MethodGet, "/v2/", nil))
+	token := tokenOf(t, c.token(realm, params, "", user.Username+":"+password))
+	const manifest = "/v2/priv/app/manifests/1"
+
+	if rw := c.do(http.MethodPut, manifest, withBearer(token)); rw.Code != http.StatusOK {
+		t.Fatalf("push with password-issued token = %d, want 200", rw.Code)
+	}
+
+	user.PasswordVersion++
+	if rw := c.do(http.MethodGet, manifest, withBearer(token)); rw.Code != http.StatusUnauthorized {
+		t.Fatalf("pull after password version change = %d, want 401", rw.Code)
 	}
 }
 

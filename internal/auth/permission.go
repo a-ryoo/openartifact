@@ -18,10 +18,11 @@ import (
 
 // Credential names describe how a request was authenticated.
 const (
-	CredentialSession     = "session"
-	CredentialBearerToken = "bearer_token"
-	CredentialBasicToken  = "basic_token"
-	CredentialLegacy      = "legacy"
+	CredentialSession       = "session"
+	CredentialBearerToken   = "bearer_token"
+	CredentialBasicToken    = "basic_token"
+	CredentialBasicPassword = "basic_password"
+	CredentialLegacy        = "legacy"
 	// CredentialRegistryToken is a short-lived registry token (RegistryTokens)
 	// presented on /v2/.
 	CredentialRegistryToken = "registry_token"
@@ -54,6 +55,9 @@ type Principal struct {
 	// its lookup digest, which a registry token names the token by.
 	TokenID     string
 	TokenDigest string
+	// PasswordVersion binds a password-authenticated principal to the account
+	// state it proved. It is nil for every other credential.
+	PasswordVersion *int64
 	// ServiceProjectID is set for a project token's service account: the only
 	// project the principal belongs to. Such a principal ignores permission
 	// targets and holds only the role of its own project.

@@ -127,6 +127,17 @@ An older binary does not refuse a database with newer migrations, because it onl
 
 Newest first. Each version starts with **What you must do**; the text below it lists the details. When you skip versions, read every section between yours and the target.
 
+### 0.29.0
+
+**What you must do**
+
+- Apply the new database migration on startup or with [the migration command](#migrating-separately-from-the-rollout). Upgrade every API replica before switching package clients to password-based Basic Auth.
+
+**Changes.**
+
+- Package clients can use an existing local username and password with HTTP Basic Auth. [Migrate Nexus accounts](../migration/nexus-artifactory.md#import-nexus-accounts) by copying the original username and Shiro1 hash into PostgreSQL.
+- Docker exchanges a password for a short-lived registry token. Changing the password or disabling the account revokes those tokens.
+
 ### 0.28.0
 
 **What you must do**

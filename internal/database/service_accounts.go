@@ -39,7 +39,7 @@ func (p *ServiceAccountStore) CreateServiceAccount(
 
 // bareUserColumns is userColumns without the table alias, for RETURNING.
 const bareUserColumns = `id, username, email, password_hash, full_name, disabled, must_change_password, last_login_at,
-	created_at, updated_at, external_id, provider_slug, sso_managed_groups, kind, project_id`
+	created_at, updated_at, external_id, provider_slug, sso_managed_groups, kind, project_id, password_version, password_expires_at`
 
 // GetServiceAccount returns the service account with the id, nil when there is
 // none (a user of another kind is not one).

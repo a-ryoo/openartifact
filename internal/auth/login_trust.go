@@ -2,7 +2,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package api
+package auth
 
 import (
 	"sync"
@@ -18,22 +18,23 @@ const (
 	loginTrustMaxKeys = 10000
 )
 
-// loginTrust remembers the (username, IP) pairs that recently logged in with
+// LoginTrust remembers the (username, IP) pairs that recently logged in with
 // the correct password. While a username is under a distributed guessing
 // attack, such a pair is not subject to the shared budget of unknown
 // addresses, so the account's real users are never locked out by strangers.
-type loginTrust struct {
+type LoginTrust struct {
 	mu   sync.Mutex
 	seen map[string]time.Time
 	now  func() time.Time
 }
 
-func newLoginTrust() *loginTrust {
-	return &loginTrust{seen: make(map[string]time.Time), now: time.Now}
+// NewLoginTrust starts with no trusted login pairs.
+func NewLoginTrust() *LoginTrust {
+	return &LoginTrust{seen: make(map[string]time.Time), now: time.Now}
 }
 
-// known reports whether key logged in successfully within loginTrustTTL.
-func (t *loginTrust) known(key string) bool {
+// Known reports whether key logged in successfully within loginTrustTTL.
+func (t *LoginTrust) Known(key string) bool {
 	t.mu.Lock()
 	defer t.mu.Unlock()
 
@@ -42,8 +43,8 @@ func (t *loginTrust) known(key string) bool {
 	return ok && t.now().Sub(at) < loginTrustTTL
 }
 
-// remember records a successful login for key.
-func (t *loginTrust) remember(key string) {
+// Remember records a successful login for key.
+func (t *LoginTrust) Remember(key string) {
 	t.mu.Lock()
 	defer t.mu.Unlock()
 
@@ -57,7 +58,7 @@ func (t *loginTrust) remember(key string) {
 }
 
 // evictLocked drops the expired keys, or the oldest one when none expired.
-func (t *loginTrust) evictLocked(now time.Time) {
+func (t *LoginTrust) evictLocked(now time.Time) {
 	var (
 		oldestKey string
 		oldest    time.Time
