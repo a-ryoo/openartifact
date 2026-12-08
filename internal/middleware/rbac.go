@@ -934,8 +934,10 @@ func authorizationSecrets(r *http.Request) (string, string) {
 		}
 	}
 
-	if _, password, ok := r.BasicAuth(); ok {
-		return "", password
+	if strings.HasPrefix(header, "Basic ") {
+		if _, password, ok := r.BasicAuth(); ok {
+			return "", password
+		}
 	}
 
 	return "", ""
