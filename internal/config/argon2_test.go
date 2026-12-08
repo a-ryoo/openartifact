@@ -6,8 +6,18 @@ package config
 
 import (
 	"errors"
+	"strings"
 	"testing"
 )
+
+func TestLoadRejectsUnknownPasswordHashAlgorithm(t *testing.T) {
+	const key = "OPENARTIFACT_PASSWORD_HASH_ALGORITHM"
+	t.Setenv(key, "unknown")
+
+	if _, err := Load(""); err == nil || !strings.Contains(err.Error(), key) {
+		t.Fatalf("Load() error = %v, want an error naming %s", err, key)
+	}
+}
 
 func TestArgon2MaxConcurrent(t *testing.T) {
 	tests := []struct {

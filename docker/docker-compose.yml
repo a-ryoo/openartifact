@@ -45,6 +45,7 @@ x-openartifact-env: &openartifact-env
   # it stable: a changed key cannot decrypt what the old one sealed.
   # Generate with `openssl rand -hex 32` in docker/.env.
   OPENARTIFACT_SECRET_KEY: ${OPENARTIFACT_SECRET_KEY:?set OPENARTIFACT_SECRET_KEY in docker/.env (openssl rand -hex 32)}
+  OPENARTIFACT_PASSWORD_HASH_ALGORITHM: ${OPENARTIFACT_PASSWORD_HASH_ALGORITHM:-argon2id}
   # First admin password; empty generates one and prints it once (24h validity).
   # Prefer a file mount plus OPENARTIFACT_BOOTSTRAP_ADMIN_PASSWORD_FILE for real deployments.
   OPENARTIFACT_BOOTSTRAP_ADMIN_PASSWORD: ${OPENARTIFACT_BOOTSTRAP_ADMIN_PASSWORD:-}

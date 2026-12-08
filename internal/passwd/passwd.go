@@ -2,7 +2,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-// Package passwd is the local-password policy and Argon2id hashing. It has no
+// Package passwd is the local-password policy and password hashing. It has no
 // dependency on the rest of the server so the break-glass resetpw binary can
 // use it without linking the database, telemetry and storage stacks.
 package passwd
@@ -142,11 +142,11 @@ var (
 // which usernames exist.
 func BurnPasswordVerification(plain string) {
 	dummyHashOnce.Do(func() {
-		dummyHash, _ = HashPassword("openartifact-decoy-password")
+		dummyHash, _ = hashArgon2id("openartifact-decoy-password")
 	})
 
 	if dummyHash != "" {
-		_, _ = VerifyPassword(plain, dummyHash)
+		_, _ = verifyArgon2id(plain, dummyHash)
 	}
 }
 
@@ -157,9 +157,22 @@ func deriveLimited(password, salt []byte, time, memory uint32, threads uint8, ke
 	return idKey(password, salt, time, memory, threads, keyLen)
 }
 
-// HashPassword hashes a plaintext password using Argon2id and returns an encoded string.
-// Format: $argon2id$v=19$m=65536,t=1,p=4$<base64-no-padding-salt>$<base64-no-padding-hash>.
+// HashPassword hashes a plaintext password using the configured algorithm.
 func HashPassword(plain string) (string, error) {
+	shiro1, err := shiro1FromEnv()
+	if err != nil {
+		return "", err
+	}
+
+	if shiro1 {
+		return hashShiro1(plain)
+	}
+
+	return hashArgon2id(plain)
+}
+
+// Format: $argon2id$v=19$m=65536,t=1,p=4$<base64-no-padding-salt>$<base64-no-padding-hash>.
+func hashArgon2id(plain string) (string, error) {
 	salt := make([]byte, argonSaltLen)
 	if _, err := rand.Read(salt); err != nil {
 		return "", fmt.Errorf("generate salt: %w", err)
@@ -174,9 +187,20 @@ func HashPassword(plain string) (string, error) {
 		argonMemory, argonTime, argonThreads, b64Salt, b64Hash), nil
 }
 
-// VerifyPassword checks a plaintext password against an encoded Argon2id hash.
+// VerifyPassword selects the verifier from the stored hash.
 // Returns (true, nil) on match, (false, nil) on mismatch, (false, err) on malformed input.
 func VerifyPassword(plain, encoded string) (bool, error) {
+	if strings.HasPrefix(encoded, shiro1Prefix) {
+		// Shiro1 logins must pay the same cost as an unknown-user login, even
+		// when a correct password later fails an expiration check.
+		BurnPasswordVerification(plain)
+		return verifyShiro1(plain, encoded)
+	}
+
+	return verifyArgon2id(plain, encoded)
+}
+
+func verifyArgon2id(plain, encoded string) (bool, error) {
 	parts := strings.Split(encoded, "$")
 	// Expected: ["", "argon2id", "v=19", "m=65536,t=1,p=4", "<salt>", "<hash>"]
 	if len(parts) != 6 {

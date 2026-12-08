@@ -64,6 +64,7 @@ These variables are read directly from the environment and have no YAML key:
 
 | Variable | Meaning |
 |---|---|
+| `OPENARTIFACT_PASSWORD_HASH_ALGORITHM` | Hash format for new or changed local passwords. Use `argon2id` (default) or `shiro1` for Nexus compatibility. See [passwords](../security/authentication.md#passwords) |
 | `OPENARTIFACT_SECRET_KEY` | Secret-encryption key, at least 16 bytes |
 | `METRICS_AUTH_TOKEN` | Bearer token required for `GET /metrics` |
 | `METRICS_ALLOW_ANONYMOUS` | Exactly `true` serves `/metrics` without a token |

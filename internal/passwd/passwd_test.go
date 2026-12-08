@@ -13,6 +13,7 @@ import (
 var argon2idPattern = regexp.MustCompile(`^\$argon2id\$v=19\$m=65536,t=1,p=4\$[A-Za-z0-9+/]+\$[A-Za-z0-9+/]+$`)
 
 func TestHashPassword_Format(t *testing.T) {
+	t.Setenv("OPENARTIFACT_PASSWORD_HASH_ALGORITHM", "")
 	hash, err := HashPassword("hunter2")
 	if err != nil {
 		t.Fatalf("unexpected error: %v", err)
