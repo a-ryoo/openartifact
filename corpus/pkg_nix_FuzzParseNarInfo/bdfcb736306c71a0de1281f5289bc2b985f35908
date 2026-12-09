@@ -1,0 +1,11 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nar/0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9c73.nar.xz
+Compression: xz
+FileHash: sha256:0mdq´a9w1p6amli6976v4wi0sw924p5prkj7lzfd1877wk11c9c73
+FileSize: 1€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-456789abcdfghijklmnpqrsvwxyz-a
+URL: nar/x.nar
+NarHash: sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZ111111111111111-bbb
+Deriver: am
+References:
+Deriver: unknople.org-wn
+1:AAAA

@@ -1,0 +1,4 @@
+€StorePath: /nix/store0/123456789976v4wi0sw9r4p5prkj3
+NarSize: 5678
+References: 0123456789abcdfghijklmnpqr.Anar.bz2svwxyz-hello 0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1.drv
+Sig: CA: cache.example.org-1:AAAA
