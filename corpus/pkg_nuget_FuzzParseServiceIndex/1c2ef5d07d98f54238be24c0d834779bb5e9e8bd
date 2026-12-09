@@ -1,0 +1,1 @@
+€{"version":"3.0.-","resources":[{"@id":"httpsarchQueryService"},{"@id":"3.5.0"},{"@id":"https://api.example/v3/complete","@type":"SearchAutocompleteService/3.5.0"},{"@hd":"https://api.examtionsBaseUrl/Versioned"}]}
