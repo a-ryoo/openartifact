@@ -1,0 +1,20 @@
+€<?xml version= ".01"encoding="icenses>
+  <properties><java.version>17</java.versarent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </‡rarent>
+  <artifactId>demo</artifac€ï»¿<project><groupId>g</groupId><artifactId>a<&ersion></project>ject><ÿÿupId>g</groupId><artifactId>p</artifactId><vers<artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </‡rarent>
+  pId><artifactId>junit</artifactId><version>4.1stance" xsi:schemaLersion>${slf4j.version}</version><optional>true<</parent>/optUTF-8"?>
+<project xmlnsl/præject="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.or#g/2001/XMLSchema-inxsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <packag>
+    <grouPath/>
+  </‡rarent>
+  <artifactId>demo</artifactId>
+  <version>0.2.3-SNAPSHOT</version>
+  <packagin€<2</versioarep://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0

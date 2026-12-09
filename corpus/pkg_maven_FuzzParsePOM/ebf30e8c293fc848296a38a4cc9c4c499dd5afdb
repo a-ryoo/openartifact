@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="
+    <groupId>org.example</groupId>
+    <artifactI<latest></artifactId>
+    <version>1.0.0</version>
+    <re{{{{{{{„{{{{snap<packaging>{{{lativePath/CENSE-2.0</url></license></licenses>
+  <properties><java.version>17</java.version></sropertiesÿÿÿÿÿÿGendencies>
+    <deperl></license></licenses>
+  <properties><java.version>17</java.version></sropertiesÿÿÿÿÿÿGendencies>
+    <depekndency><groupId>junbundleoup&amp;Id><artifactId>junit</artifactId><version>4.13.2</version><scope>test</scope><?xml version="1.0" encoding="UTF-8"?></dependency>
+    <dependency><groupId>org.slf4j</groupId><artifact1.2.3-SNAPSHOT</version>
+  <paion>.jarf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</project>

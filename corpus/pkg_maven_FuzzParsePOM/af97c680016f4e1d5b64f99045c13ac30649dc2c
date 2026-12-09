@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlnq="http://maven.apachsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+   &#xersion>1.0.0<upId>org.example</groupId>
+    <artifactId>parent</artifactId>
+   &#xersion>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifactId>demo</art.cies>
+</project>

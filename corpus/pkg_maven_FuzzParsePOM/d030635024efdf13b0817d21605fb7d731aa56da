@@ -1,0 +1,8 @@
+€<?xml version="1.0" enboding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocationlns:x <parent>
+    <groupId>org.example</groupId.Final>
+    <artifactId>parent</artifactId>
+  le.org/demo</url>
+  <licenses><apache.org/liceional>true</optional></dependency>
+  </dependencies>
+</project>

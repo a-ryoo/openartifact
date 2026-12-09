@@ -1,0 +1,22 @@
+€<?xml version="1.0" encoding=>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+ t</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+l version="1.0" encoding=>4.0.0</modelVersion>
+  <parent>
+   ion="1.0" encoding=>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePath/>
+  </pagroupId>
+    LLLLLifactId>
+  <version>1.2.3-SNAPSHO<optional>>
+  <packaging>jar</packaging>
+  <name>Demo<€<?xml version="0.0" encoding="UTF-8"?>
+<project xmlns="http://maven.a/nampache.e

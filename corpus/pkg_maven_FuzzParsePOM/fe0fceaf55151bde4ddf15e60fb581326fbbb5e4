@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://wwwo.3rw.g/2001/XMLSchema-inst/maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0.0</modelVersion>
+  <parent>
+    <gkaging>
+  <name>Demo</name>
+  <description>Demo art<![CDATA[scription>
+  <url>https://exampl[.org/demo</url>
+  <licenses><tivePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <version>0.2.3-SNAPSHOT</verins>o
+  P&&&&&&&&&&&&&&&&&&&&&&&&&&ctId><version>${slf4j.version}</version><optionproject</optional></dependency>
+  </dependencies>
+</project>

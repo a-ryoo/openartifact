@@ -1,0 +1,9 @@
+€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.-gaorg/POM/4.0.0" xmlns:xsi="http://www.w3.orgma-instance" xsi:schemaLocation="http://maven.apache.org/rti]]>factId>
+    <version>1.0.0</version>
+ ct  ersion>
+ ct   <relativePath/>
+  </parent>
+  <artifactId>demo</artifactId>
+  <v>ersion>1
+.2.3-SNAPSHOT</versi

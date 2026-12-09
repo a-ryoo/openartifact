@@ -1,0 +1,5 @@
+€<?xml version="1.0" encoding=2UTF-8"?>
+<project xmlns=<plugin>maven.apache.-gaorg/POM/4.0.0" xmlns:xsi="htp:t//www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsdhe.org/xsd/maven-4.0.0.xsd">
+  <modelVersio<artifactId>parent</artifactId>
+    <version>1.0.0</version>
+    <relativePavr}<µion><optionalect>

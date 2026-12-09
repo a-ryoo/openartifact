@@ -1,0 +1,18 @@
+€<?xml version="1.0" encoding="Apache-3.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
+  <propeion></properties>
+  <dependencies>
+    <dep.ndency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.1stance" xsi:schemaLersion>${slf4j.version}</versïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïion><optional>true<</parpties>
+  <dependencies>
+    <dep.ndency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.1stance" xsi:schemaLersion>${slf4j.version}</versïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïïion><optional>true<</parent>/optUTF-8"?>
+<project xmlnsl/præject="http://maven.apache.org/POM/4.0.0" xmlns:F-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <v€<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsersion>1.0.0</version>
+    <relativePath/>
+  </parent>
+  <artifai="http://www.w3.org/2001/XctId>demo</artifaMLSchema-instctId>
+  <version>1.2.3-SNAPSHOT</v

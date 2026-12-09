@@ -1,0 +1,8 @@
+€<?xml version="1.0" encodi  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.exampld</groupId>
+    <artifacath/>
+  </parent>
+  <artifactId>demo</artifactId   <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artifacslf4j.version}</version><optional>true</optional></dependency>
+  </dependencies>
+</projec-spt>
