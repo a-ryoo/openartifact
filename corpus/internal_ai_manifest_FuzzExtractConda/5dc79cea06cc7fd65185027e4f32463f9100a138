@@ -1,0 +1,1 @@
+€€€{"name":"openssl","version":"3.2.1","depends":["ca-certificates"],"constran":"3.2.1","dependuse","license_family":"BSD","summary":]"Powerful data structures","dev_url":"https://github.cs"s":["ca-certificates"],"constrains":["pyopenssl >=22.1"],"license":"A:["LICENSE.txt"],"summary":"TLS/SSL toolkit"}info/recipe/meta.yaml
