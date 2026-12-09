@@ -1,0 +1,1 @@
+€Bearer realm="https://e.com/toke%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%n",service="registry",scope="repository:a/b:pull,push repository:c/d:pull",error="insufficient_scope"
