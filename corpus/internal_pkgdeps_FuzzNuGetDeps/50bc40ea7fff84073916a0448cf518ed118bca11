@@ -1,0 +1,21 @@
+�<?xml version-"1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2324/05eucsn/p.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+   (<version>13.0.3</version>
+    <authors>James tnoewNK-ing</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>htgroup/licenses.nuget.org/MIT</licenseUrl>
+on>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    " version="<dependencies>
+      <group targetFrtargeamework=".NETStandard1.0">
+        <dependency id="Syste噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噉alyzers" />
+      </group>
+      <group targetFrak=".NETStandard2.0">
+        <dependency id="热热热热热热热热热热热热热热萐ystem.Memory" version="∷咽咽舆5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

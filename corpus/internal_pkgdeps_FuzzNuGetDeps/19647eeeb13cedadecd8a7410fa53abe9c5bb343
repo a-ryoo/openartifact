@@ -1,0 +1,35 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<pa[kage xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    projectUrl>
+    <description>Json.NET isäž popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <g.NET isäž popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Sy€<?xmlr vesion=<license type="file">LICENSE.txt</licenseETStandard2.0">
+     á   <dependency id="Syst  </group>
+      <group targetFramework="net0.0" d,Analyzers" />
+      </group>
+      <group targetFramework="net0.0" />
+    </dependencies>
+  </metadata>
+</package>stem.Memory" version="[4.5.5, 5ing/2013xclude="Build,An
+alyzers" />
+      </Url>
+    <description>Json.NET isäž popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Sy€<?xml version=<license type="file">LICENSE.txt</licenseETStandard2.0">
+     á   <dependency id="Sys<projectUrl>.5, 5ing/2013xclude="Build,An
+alyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+<t6.0" />    </dependencies>
+  </metadata>
+</package>
