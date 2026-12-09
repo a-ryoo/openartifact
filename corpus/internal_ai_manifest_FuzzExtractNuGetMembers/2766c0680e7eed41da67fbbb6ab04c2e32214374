@@ -1,0 +1,14 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+="https://github.com/Jam=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.', 5.4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </.dependencies>
+  </metadata>0</packageb.com/Jam=".NETStandard2.0">
+  ersion="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </.dependencies>
+  </metadata>0</package>
+lib/net6.0/a.dll
