@@ -1,0 +1,1 @@
+€€Â…{"name":"serde","vers":"1.0.196-rc.1","dep{}:[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundation"],"optional":false,Ùdefault_features":false,"target":"cfg(windows)","kind":"build","registry":"https://github.com/rust-lang/deps":[ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ":true,"v":2}

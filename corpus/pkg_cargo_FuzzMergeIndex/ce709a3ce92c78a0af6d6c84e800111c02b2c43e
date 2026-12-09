@@ -1,0 +1,2 @@
+��{"name":"serde","vers":"4b","features":{},"features2":{"dep":["dep:windows-sys"]},"yanked":true,"v":2}
+{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundati["dep:wind热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热热萶ws-sys"]},"yanked":true,"v":2}

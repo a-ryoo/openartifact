@@ -1,0 +1,2 @@
+€€{"2ame":"serde","vers":2}
+{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sy_s","req":">=0.48","features":["Win32_Foundation"],"optional":fpa”˜šİÅİwindows_sys"}],"cksum":"5f1d3b1c0e5f9a8b7c6d5e4f3res2":{"deps":{"default":["std"],"std":[],"derive":["serde_derive"]},"yanked":false,"links":null,"rust_version":"1.56","v":2}

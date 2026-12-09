@@ -1,0 +1,1 @@
+€€{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48", features":["Win32_Foundation"],"optional":false,"default_features":false,"":"build","registry":"https://github.com/rust-l€€{"name":"serde","vers":"1.0.196a-rc.1","deps":[{"nameng/":"windcratesows-sys","req":">=0..i

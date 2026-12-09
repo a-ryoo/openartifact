@@ -1,0 +1,1 @@
+€€{"name":"serde","vers":"1.05f1d3b1c0e5f9a8b7c6d5e4f3ab12c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48", fe"target":"cfg(windows)","kind":"build","registry":"https://github.com/rust-l€€{"name":"serde","ver:[{"nameng/":"windcrdeps":[{"nameng/":"windcratesows-sys","re"q":>=0..i
