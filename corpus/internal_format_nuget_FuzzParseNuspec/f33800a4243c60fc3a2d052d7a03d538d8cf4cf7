@@ -1,0 +1,6 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://sche <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+   L     <dependency id="Serilog" versiicense>e>

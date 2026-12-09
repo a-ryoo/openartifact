@@ -1,0 +1,9 @@
+€<?xml version="1.0" encoding="utf-8?>
+<package xmlns="http://schemas.microsoft.com/p<frameworkAssemblies>onsoft.Json</id>
+    <version>13.0.3</version>
+   €<package=<metadaat><id>Min.Pkg</id><version>0.0.1</version><authors>a</authors><descr <authors>James Newton-King</authors>
+ %  <license type="expression">MIT</license>
+ref/net6.0/    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>`    <description>Json.NET is a popular high-performance JSiption>d</description></metadata></packageON framework=".NETStandard2.0" >/>
+      <group targetFramework="net6.0" />
+    </dependethota><id>><version>0</version>

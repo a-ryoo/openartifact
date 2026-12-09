@@ -1,0 +1,13 @@
+€<?xmls norive="1.0" e.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>ption>Json.NET is a popular high-performance JSON framework ששששששששששששששששששששששששששששששששששששששששששששfor .NET</description>
+    <tags>json</tags>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="0a2e291ck=".NETStandard2.0" />
+      <gro=up targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</packag     <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata</metadata>>
+</package>

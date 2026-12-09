@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.d">
+  <metadata>
+    <id>Newtonsoft.Jxmlnsson</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <licenseurl="httpETStandard2.0" />
+      <group targetFramewo<title>6.0" />
+    </dependencies<releaseNotes>>
+  </metadata>
+</package>

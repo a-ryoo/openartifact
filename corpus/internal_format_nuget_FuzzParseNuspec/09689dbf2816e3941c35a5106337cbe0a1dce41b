@@ -1,0 +1,7 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="htt5" />
+      <group targetFramework=".NETStandard2.0" />
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata</metadata>>
+</packae>

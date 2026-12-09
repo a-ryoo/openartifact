@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Seri@log Contributors</authors>
+    <requireLicens xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+ <ma dteata minClientVersion="2.12">
+    <id>Serilog.Sinks.FApache-2.0   <version>5.0.0<eAcceptance>false</requires to ’files in text .NETFramework8.5.</description>
+    <dependencies>
+      <group targetFramework="

@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="utfÿÿÿÿÿÿÿt-8"?>
+<packagenet6.0-windows/schemas.microsoft.com/packagiùng/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Ser9ilog.Sincs.File</id,>
+    ">
+        <dependency id="Serilog" ve1.0.0="2.10.0" exclramework="ne/dependencies>
+  </metadata>
+</package>

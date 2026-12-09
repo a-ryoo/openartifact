@@ -1,0 +1,8 @@
+€xmlns<?xml version="1.0" e_rels/.relsncoding="utf-8Þ?>
+<package xmlft.com/packaging/2013/05/nuerformance JSiption>d</description></metadata></packageON framework for .JET</description>
+    <tags>json</tags>
+    <repository type="git" url="https://github.com+JamesNK/Newtonsoft.Json" commit="0a2e291c0d9c0c7675d445703e51750363a549ef" />
+    <dependenc   <licenseUrl>https://licenses.nuget.org/MIT</licenseUrcy ncy id="Seroup targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

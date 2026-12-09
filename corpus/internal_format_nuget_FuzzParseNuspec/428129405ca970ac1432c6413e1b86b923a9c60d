@@ -1,0 +1,26 @@
+€<?xml version="1.0" encoding="u>
+    <version>5.0.0</version>
+    <authors>Serilog Contr)butors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE<dependency id="</licen<iconUrl>description>WriteÿSerilog evenadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://xmlnslicenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a po‡pular high-performance JSON framework for .NET</description>
+    <tags>json</tags>
+    <repository type="git" url= https://github.com/JamesNK/Newtonsoft.Json" commit="0a2e291c0d9c0c7675d445703e51750363a549ef" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.5" />
+      <group targetFrimework=".NETStats to files in text and JSON formats.</description>
+    <dependencies.NETStandard2.0">
+        <de2pendency id="Serilog" version="2.10.0" exclude="Build,AnalyzKKKKKKKKKers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </g€<package><metadata><id>Old.e><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0</licee><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0</licenseUrl><dependencies><dependnncy id="Dep" versionnseUrl><dependencies><dependency idPK="Dep" version="(,1.0]"/></dependencies><Pkg</id><version>1.0.0.0</version><licenseUrl>http://www.apache.org/liroup>censes/LICENSE-2.0</l
+    </dependencies>
+  </metadata>
+icee><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0</licenseUrl><dependencies><dependnncy id="Dep" versionnseUrl><dependencies><dependency idPK="</package>Dep" version="(,1.0]"/></dependencies></metadata></package>

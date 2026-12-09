@@ -1,0 +1,15 @@
+€<?xml version="1.0://www.newtonsoft.com/json</projectUr75036Æž549ef" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.5" />
+      <grou" encoing="utf-8"?>
+<p œ”žge xmlns="http://schemas.microsoft.c>m/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text anD trueJSON formats.</description>
+    <dependencies>es>
+  </metadata>
+</package>
