@@ -1,0 +1,1 @@
+€{"schemaVersion":2,"mediaType":"application/vnd.ocix.v1+json","manifests":[{"mediaType":"application/vnd.oci.image.manifest.v1+json","digest":"2ash8f49c1905b15da2eb4a4c6b","size":1480,"platform":{"architecture":"arm64","os":"linux","variant":"v8"}}]}

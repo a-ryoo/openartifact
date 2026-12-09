@@ -1,0 +1,1 @@
+€{"schemaVersion":2,"mediaType":"&pplication/vnd.oci.image.index.v1+json","manifests":[{"mediaType":"application/vnd.oci.image.manifest.v1+json","digest":"sha2567bc7","size":1480,"platform":{"architecture":"amd63","os":"linux"}},{"mediaType":"application/vnd.oci.image.b4a4c6b","size":1480,"platform":{"architecture":"arm64","os":"linux","variant":"v8"}}]}
