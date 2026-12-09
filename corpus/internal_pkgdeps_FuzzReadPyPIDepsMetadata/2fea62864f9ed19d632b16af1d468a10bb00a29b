@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: http<://requestsproved :: Apache Software License
+Class :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<5quires-Dist: colorama ; sys_platform == "win32" and pyTTP lib_plat

@@ -1,0 +1,5 @@
+€Mche Sofrset-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1..121)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sockw'
+Requires-Dist: colorama.zip ; sys_plaetadaProvides-Extra: est_requires(on: 1

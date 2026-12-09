@@ -1,0 +1,31 @@
+�ved"th Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved"license_file": :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requiresreadthedocs.io
+Author:     options = Kenneth Res>s.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved"th Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved"license_file": :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,qR>2)
+e=uires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1<<<<<<<<<<<-Dist: PySocks (!=1.5.7,>=1<<<<<<<<<<<<<<<<<<#abc123<<<<ieMetadata-Wersion: 2.1񱞒ese :: OSI Approved"license_file": :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,qR>2)
+e=:nse :: OSIܾpproved :: Apach.1񱞒e:nse :: OSIܾpproved :: Apache Software Licenslinke
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >\=1.7
+Ree Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >\=1.7
+Requires-Dist: charset-normalizer TP library.

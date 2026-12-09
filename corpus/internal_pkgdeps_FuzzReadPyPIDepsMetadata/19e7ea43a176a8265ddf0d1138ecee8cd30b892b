@@ -1,0 +1,9 @@
+€Metadata-Version:itz
+LicenshecA:ap e 2.0
+Classifier: License :: OSI Approved :: on HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+Licen>=1.21.)
+Requires-Dist: PySocks (==1.5.7,>=1.ocks
+
+Requests is a simple HTTP library.

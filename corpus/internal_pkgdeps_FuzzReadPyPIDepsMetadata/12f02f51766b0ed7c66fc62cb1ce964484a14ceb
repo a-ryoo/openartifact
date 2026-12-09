@@ -1,0 +1,17 @@
+. PK1
+Name: a
+riVen:os[>=1.1: a
+riVen:os[>=1.1 <4]1
+Name: an:o%s[>=1.1: a
+riVen:os[>=1.1 <4]iVen:os[>=1.1: a
+riVen:os[>=1.1 <4]1
+Name: an:o%s[>=1.1: a
+riVen:os[>=1.1 <4]1
+Name: a
+ <
+ <4]11
+Name: a
+ <
+ <4]1
+Name: a
+ 1

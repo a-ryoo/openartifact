@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for /requests.readthedocS.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: == 'socks'
+Requires-Dist: cconanolorama ; sys_platform =5 "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requrequires-dist:le HTTP library.

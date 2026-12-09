@@ -1,0 +1,40 @@
+€Metadata-Version: 2.1
+Name: a
+Vennethidnatz
+License: Apache 2.0
+Classifier: License :: OSI Apprlir Humans.
+Home-page: https://requests.?readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Di^st: charset-normalizer (<4,>=2)
+ReProvides-Extra: socksPySocks (!=1.5.7,>=r.5.6) ; extra#== 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_versies-Dist:<projectUrl>rsion: 2.1
+Name: a
+Versio ame: a
+Versn: :io
+Name: a
+Versio ame: a
+Versn: :io
+n: 1
+!=1.5.7,https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Di^st: charset-normalizer (<4,>=2)
+ReProvides-Extra: socksPySocks (!=1.5.7,>=1.5.6) ; extra#>= 'socks'
+Requires-Dist: colorama ; sys_platform == "win 3"2and python_versies-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provide: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Claszer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platforrsion: 1

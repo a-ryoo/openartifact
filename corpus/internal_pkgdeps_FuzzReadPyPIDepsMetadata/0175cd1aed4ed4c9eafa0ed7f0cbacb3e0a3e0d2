@@ -1,0 +1,10 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Suextra == "test"mmary: Pythequests.rea.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+Licen>=1.21.)
+Requires-Dist: PySocks (==1.5.7,>=1.ocks
+
+Requests is a simple HTTP library.

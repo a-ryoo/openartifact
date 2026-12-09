@@ -1,0 +1,13 @@
+€Metadata-Version: 2.1
+Name: a
+Venneth Reitz
+License: Apa"dev_url":assifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extrarsion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Pysion: 1

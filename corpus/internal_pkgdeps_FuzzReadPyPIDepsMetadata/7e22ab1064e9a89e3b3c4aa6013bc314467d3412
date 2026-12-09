@@ -1,0 +1,5 @@
+€Metadata-Vhr: 4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.)
+Requires-Dist: PySocks (!=1.5.7,>=1.ocks
+
+Ron: 1

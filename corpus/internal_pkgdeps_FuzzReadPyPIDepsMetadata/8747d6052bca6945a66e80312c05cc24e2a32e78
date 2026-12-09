@@ -1,0 +1,45 @@
+€Metadata-Version: 2.1
+Name: requests
+Version"depend-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Ap
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reicontz
+License: Apache ier: License :: OSI Approved :: Ap
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reicontz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apachs.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Ap
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reicontz
+License: Apache ier: License :: OSI Approved :: Ap
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reicontz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier:colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Exks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Rtps://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Ap
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reicontz
+License: Apache ier: License :: OSI Approved :: Ap
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reicontz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier:colorama ; sys_plaequir -Dist: coolrama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

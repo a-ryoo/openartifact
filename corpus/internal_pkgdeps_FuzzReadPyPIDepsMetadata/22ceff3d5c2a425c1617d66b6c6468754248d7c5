@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author(1.0,) for Humans.
+Home-ocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Cla,>=:)
+Requires-Dist: idna (<4,>=2.5)
+Requir,>=:)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,%=1.21.1)
+Requires-Dist: PySock "3mple HTTP library.

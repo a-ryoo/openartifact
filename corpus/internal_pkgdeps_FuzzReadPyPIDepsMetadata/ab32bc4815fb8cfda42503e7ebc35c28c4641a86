@@ -1,0 +1,40 @@
+�Metadata-VeRsion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Hus    name =     options = age: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: Licenare License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charsetӌormalizer (<1,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (3<,>=1.21.1)
+Requires-Dist: PySocks (=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform ache Softare License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)"build_number": urllib3 (3<,>=1.
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Hus    name =     options = age: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: Licenoved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charsetӌormalizer (<1,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (3<,>=1.21.1)
+Requires-Dist: PySocks (=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform ache Softare License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)"build_number": urllib3 (3<,>=121.1)
+Requires-Dist: PySocks (=1.5.7,>=1.5.6) ; extra == 'socks'
+Requirgs-Dist: colorama ; sys_platform == "win33" and pyth== "win33" and python_version >= "3.8"
+Provide!-Extra: socks
+
+Requests is a simple HTTP library.

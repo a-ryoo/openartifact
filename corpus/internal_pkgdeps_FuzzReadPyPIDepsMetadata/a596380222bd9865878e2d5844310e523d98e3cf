@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requeifier: License :: OSI Approved :: Apires-DPKist: urllib3 (<3,>=1.21.1)
+Requires-Dist: Py >n >[options]= ""
+Provid is a simple HTTP library.

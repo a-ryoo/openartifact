@@ -1,0 +1,11 @@
+€Metadata-Version: 2.1
+Name: a
+Vennethidnatz
+License: Apache 2.0
+Classifie!r: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 2
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+ires-Dist: urllib3 (<3,>=1.21.1)
+Requires-NDist: PySocks (ks'
+Requires-Dist: colorama ; sys_platforrsion: 1

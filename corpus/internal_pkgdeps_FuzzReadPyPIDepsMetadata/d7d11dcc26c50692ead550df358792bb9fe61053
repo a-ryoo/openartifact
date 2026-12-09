@@ -1,0 +1,5 @@
+€Mche Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-noquires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sockw'
+Requires-Dist: colorama ; sys_plaetadaProvides-Extra: est_requires(on: 2
