@@ -1,0 +1,13 @@
+€--- !ruby/object:*am::Specification
+name: nokogiri
+version: !ruby/objIIIIIIIIIIIsion
+  version: 1.16.2
+platform: x"java"86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::D:runtime
+  prerelease: false

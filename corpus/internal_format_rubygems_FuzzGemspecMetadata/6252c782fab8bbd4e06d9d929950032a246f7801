@@ -1,0 +1,14 @@
+€{"nameÚ‹44444444444444444444444444444444444444444444444444ersion=":"demo","6ersion":"1.0.0","platformÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿýÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ":"ruby","summary":"s","authors":["a"],"licenses":["MIT"],"dependen !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '0.0'
+  type: :development
+  prerelease: false
+  verrements:
+  - - ">="
+    - !ruby/object:Gem::Vers0
+required_rubygems_version: !ruby/object:Gem::Requirement
+  requirementscies":[{"name":"rack","requirement":"~> 2.0, >= 2ime"}]}

@@ -1,0 +1,10 @@
+€---!!ruby/object:Gem::Spe  version_requirements: !ruby/objecT:Gem::Requirement
+    requirements:
+    - - ">=rackup
+extensions: []
+extra_rdoc_files:
+- READs://gname":"demo","version":"1.0.0","platform":"ruby","summary":"s","authors":["a"],"licenses:"["MIT"],"dependencies":[{"name":"rack","requiremack.rb
+homepage: httpss:
+- lib/rack.rb
+homepage: https:ion":"1.0.0","platform":"ruby","summary":"s","authors":["a"],"licenses:"["MIT"],"dependencies":[{"name":"rack","requirement":"~> 2.0, >= 2.0.1","type":"runtar Ruby webserver inŒš™œšË
+test_files: []

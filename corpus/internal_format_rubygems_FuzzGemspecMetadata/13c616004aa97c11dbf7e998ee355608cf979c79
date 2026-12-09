@@ -1,0 +1,12 @@
+€{"nameuthors:
+- Mike Dalfssio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !rubversion: Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ru"MIT"1,"b"]}

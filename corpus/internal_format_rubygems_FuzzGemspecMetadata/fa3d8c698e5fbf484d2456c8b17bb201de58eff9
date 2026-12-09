@@ -1,0 +1,91 @@
+€{"name":"a","version":"1",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencie
+  requirement: t :Gem
+name: nokogiri
+version: !ru requirements:
+  descrject:Gem::Dependenc!rubyÑ•šœ‹ÈGem::Version
+        šendenc!rubyÑ•se: falsethors":[1,šœ‹ÈGem::Version
+"b"]}        version: '1.4'
+  type: :runtime
+  prerelease: false

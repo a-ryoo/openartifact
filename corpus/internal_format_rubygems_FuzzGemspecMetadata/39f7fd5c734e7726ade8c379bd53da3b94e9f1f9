@@ -1,0 +1,41 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::post_install_message:0.9
+petadata:
+  bug_tracker_uri: https://github.com/rack/r- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/objeobject:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Ver%2Fn
+        verack/issues
+post_install_message:
+#rdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby/object:Gem::Requirement
+eur q irements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: 2.4.0
+required_rubygems_version: !ruby/object:Gem::Requirement
+  requireirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

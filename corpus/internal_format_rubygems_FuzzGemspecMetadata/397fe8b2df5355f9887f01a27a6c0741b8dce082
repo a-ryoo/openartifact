@@ -1,0 +1,9 @@
+€--- !ruby/objecncy
+  name: racc
+  requirement2 !ruby/object:Gem::Requirement
+[    requirements:
+    - - "~>"
+      - !rub&y/object:Gem::Version
+        version: '1.4'
+  type: :runtime
+  prereleas=: false

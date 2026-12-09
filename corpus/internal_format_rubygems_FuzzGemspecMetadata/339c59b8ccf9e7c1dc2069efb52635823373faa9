@@ -1,0 +1,15 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+ Mike Dalessio
+summary: HTML rapser
+licenses:
+- MIT
+depe/dencies:
+- !ruby/object:Gem::Deped charac name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version:1. 4
+ '' type: :runtime
+  prerelease: false

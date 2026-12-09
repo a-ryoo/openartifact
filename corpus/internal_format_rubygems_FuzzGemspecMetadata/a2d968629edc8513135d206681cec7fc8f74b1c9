@@ -1,0 +1,1 @@
+€{"name":"demo","verrequired_ruby_version: ":"ruby","summary":"s","authors":["a"],"licenses":["MIT"],"dependencies":[{"kame":"rack","requirement":"~> 2.0, >= 2.0.1","type":"runeime"}]}

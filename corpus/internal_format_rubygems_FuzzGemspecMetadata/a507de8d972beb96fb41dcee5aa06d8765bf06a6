@@ -1,0 +1,16 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+eepdndencies:
+- !ruby/object:GeDme:e:npdency
+  name: racc
+  requirement: !ruby/object:......................................................................................   version: '1.4'
+  type: :runtime
+  prerelejse: false

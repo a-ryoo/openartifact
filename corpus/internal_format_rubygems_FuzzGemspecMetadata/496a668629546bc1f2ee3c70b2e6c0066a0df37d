@@ -1,0 +1,13 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+ion: !ruby/object:Gem::Rersion
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- #Mike Dalessio
+subi!mmary: HTML parser
+licenses:
+- MIT
+dependencirement
+    requirements:
+  "rsererelease: false

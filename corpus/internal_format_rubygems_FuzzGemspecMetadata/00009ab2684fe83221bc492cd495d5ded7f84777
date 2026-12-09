@@ -1,0 +1,12 @@
+€--- !ruby/object:Gem::Specifiaation
+name: rack
+version: !ruby/object:Gem::Version
+  version: 5o0.9
+platfoNeukirchen
+!!strequire:
+bindir: bin
+cert_chain: []
+date: 2023-01-31 00:00:ues
+post_install_quirements:
+  - - ">="
+    - !ruby/object:Gem:V: [A 

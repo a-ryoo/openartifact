@@ -1,0 +1,9 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/o!!inarybject:Gem::Versionuby/object:Gem::Reauthorsquirement
+    requirements:
+    - - "~>"
+    ? - !ruby/object:Gem::Version
+        version: '1.4'
+  type: :runtime
+  prerelejse: false

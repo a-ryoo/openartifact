@@ -1,0 +1,58 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequiorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version   version: '5.0'
+description: Rack provides a minimal interface between webservers and Ruby frameworks.
+:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: 2.4.0
+required_rubygems_version: !reworks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []
+extra_r= 1.0.0doc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage:“https://githubÒom/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https://giruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: 2.4.0
+rmquired_rubygems_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem:    requirements:
+sion: '0'
+requirements: []
+rubygkey:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

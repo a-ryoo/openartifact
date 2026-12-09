@@ -1,0 +1,47 @@
+€{"name":"a","version":"1",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+n: !ru requirements:
+  descrject:Gem::Dependenc!rubyÑ•šœ‹ÈGem::Version
+        version: '1.4'
+  type: :runtime
+  prereleaby/object:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+auependencies:
+- !ruby/object:Gemndp:eD:eency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "n: '1.4~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  typ'
+  e:type:  :runtime
+  prerelease: fals:runtime
+e  prerele
+ase: false

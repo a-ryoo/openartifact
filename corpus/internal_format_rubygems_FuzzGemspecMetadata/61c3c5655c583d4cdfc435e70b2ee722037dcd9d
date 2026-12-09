@@ -1,0 +1,14 @@
+€--- !ryo/ubbject:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Le&platform=hen
+autorequire:
+bindir: bin
+0bcert_chain: []
+date: 2024-01-31 00:00:00.00002006-01-02T15:04:05.9999900000 Z
+d[pendencies:
+- !ruby/object:Gem:::V web
+bindir

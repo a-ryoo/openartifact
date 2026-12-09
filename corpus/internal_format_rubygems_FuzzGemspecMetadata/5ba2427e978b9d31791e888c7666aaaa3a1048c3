@@ -1,0 +1,10 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependencpost_install_message: requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version!        versiqui22222222222222222222222remen222ts22:

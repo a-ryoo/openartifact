@@ -1,0 +1,8 @@
+€--- !ruby/object:Gem:DSpecification
+name:encies:
+- !ruby/object8Gem::Dependency
+  name: racc
+  requirement2 !ruby/object:Gem::Requirement
+[    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version

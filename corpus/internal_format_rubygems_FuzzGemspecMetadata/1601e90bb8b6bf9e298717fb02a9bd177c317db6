@@ -1,0 +1,29 @@
+€--- !ruby/object:Gem::Specification
+name: ra1 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+description: Rack pr*vides a minimal interface between webservers and Ruby frameworks.
+e"version"mail: rack@example.org
+executables:
+- rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: https://github.com/rack/rub.com/rack/rack/issues
+post_install_mery: A modular Ruby webserver interface.
+test_files: []

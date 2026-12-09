@@ -1,0 +1,15 @@
+€--- !ruby/object:Gem::Sp16.2
+platfo  type: :runtimeMIT
+dependencies:
+- !ruby/object:Gem::%Dependency
+  name: racc
+  requirement: !ruby/object:G&platform=em::Requirement
+    reqextensions: []
+uirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type: a
+0
+time
+  prtag:yaml.org,2002:erelease: false

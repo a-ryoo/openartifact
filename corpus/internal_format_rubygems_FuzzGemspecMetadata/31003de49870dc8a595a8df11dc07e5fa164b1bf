@@ -1,0 +1,27 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: -0o.4
+platform: 
+yrabuuthors:
+- Leah Neukirchen
+metadata.gz:
+bindir: bin
+cert_chain: []
+date: !!binary2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !rubplatform: em::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        veecutables:
+- rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: https://github.com/rack/:ETU:Gem::Version[I"
+1.0.0:ET0I"s:ETU:Gem::Requirement[[[I">=:E_U:Gem::Version[I"0:ETU:Gem::Requirement[ular Ruby webserver ipage: httpsest_files: []

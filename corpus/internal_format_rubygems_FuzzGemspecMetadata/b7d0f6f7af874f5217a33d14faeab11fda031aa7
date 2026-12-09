@@ -1,0 +1,18 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platfo  type: :runtime
+authors:
+- Mike Dalessio
+summary: HTML parect:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version: 1.16.2
+platfo  type: :runtime
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies02:erelease: false

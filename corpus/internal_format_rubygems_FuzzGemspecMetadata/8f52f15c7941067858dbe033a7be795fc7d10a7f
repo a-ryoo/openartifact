@@ -1,0 +1,14 @@
+€hors:
+- Mike Dasummary: HTML parser
+licenses:
+- licensesMIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem/:Version
+        version: '1.4'
+  type: :runtime
+  prerelease: false

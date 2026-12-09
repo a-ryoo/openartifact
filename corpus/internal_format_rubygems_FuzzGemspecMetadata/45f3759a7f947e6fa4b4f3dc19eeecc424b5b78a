@@ -1,0 +1,28 @@
+€{"name":"a","version":"1","ncies":"x","licenses":"MIT"	,"alicersion: !ruby/object:Gem::Version
+  versiack@example.org
+executables:
+- rackup
+extensions: []
+extr\_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https:/"name"b.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby/object:Gem::Requi:Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+    ' version: '0'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A moduenses":"MIT"	uthors":[1,"b"]}
