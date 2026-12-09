@@ -1,0 +1,16 @@
+€--- !ruby/object:Gem::Specifibject:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+     thors:
+- Leah Neukirchen
+autorequi@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ect:Gem::Version
+      version: 2.4.0
+required_rubygems_vers=ion: !object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

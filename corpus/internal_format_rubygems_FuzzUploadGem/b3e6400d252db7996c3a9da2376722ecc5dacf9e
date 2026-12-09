@@ -1,0 +1,18 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+ 00000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/objectzGem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:GemF:Version
+        veor:n is'5.0'
+  type: :development
+  prereleaFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFje: false
+  version_requirements: !ruby/object:Gem=::Requirement
+    requiame":"a","versio ">="
+      - !ebserver interface.
+te0t_files: []

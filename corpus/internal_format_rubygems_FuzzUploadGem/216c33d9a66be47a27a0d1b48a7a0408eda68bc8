@@ -1,0 +1,23 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirshen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.ck
+version: !ruby/shen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.ck
+version: !ruby/obcert_chain: [Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      versioname":"a","version"2:".00000000000000000000000000000000000000000000000000000000000000000*a0: 4
+summary: A modular Ruby webserver interface.
+test_files: []

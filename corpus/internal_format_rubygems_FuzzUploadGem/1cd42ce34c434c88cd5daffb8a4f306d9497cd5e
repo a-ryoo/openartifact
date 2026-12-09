@@ -1,0 +1,28 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+versiOn: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2023-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requis:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2023-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependenpment
+  prerelease: false
+  version_requirements: !ruby/&platform=object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ebserver interface.
+test_files: []

@@ -1,0 +1,24 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gemirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+description: Rack provides a minimal interface between webservers and Ruby frameworks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: #ttps://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+; bug_tracker_uri: https://github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+- l[]

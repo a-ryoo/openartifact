@@ -1,0 +1,30 @@
+€{""name":"demo","version":"1.0.0","platform":"name":"demo","version":"1.0.0","platform
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+e
+  version_requirements: !ruby/obejct:Gem::Requirement
+    requirements:
+    - - ">="
+      -rements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+description: Rack pr"type":"runtime"}]}

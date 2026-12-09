@@ -1,0 +1,15 @@
+€--- !ruby-object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bi   - !ruby/object:Gem::Version
+        versio< 3n: '5.0'
+description: Rack provides a minimal interface between webservers and Ruby frameworks.
+.json: rack@example.org
+executab_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

@@ -1,0 +1,27 @@
+€--- !ruby/object:Gem::SpecIfication
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-00-31 00:00:00.000000000 Z
+aethorsncies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/obsect:Gem::Requirementm::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  versios:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+desbygems_version: 3.5.3
+signing_key:
+specification_version: 3
+summary: A modular Ruby Zebserver interface.
+test_files: []

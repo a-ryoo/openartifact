@@ -1,0 +1,69 @@
+А{"n--- pment
+  prerelease: false
+  version_requirements: !r5by/object:Gem::Requirement
+    requirements:
+ate: 20-2401-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !r5by/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+     ues
+post_install_message:
+ame":"a"aa2ch64-linux,"runtime""v`rsion":"1.00000000000000ее„ееееее0000+00000000000000000000000000000!ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+b)ndir: bin
+cerbject:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 20-2401-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !r5by/object:Gem::Requirement
+    requirements:
+ate: 20-2401-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !r5by/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+     ues
+post_install_message:
+ame":"a"aa2ch64-linux,"runtime""v`rsion":"1.00000000000000ее„ееееее0000+00000000000000000000000000000000000–Ћ00000000п0000000000000000000000000000000000000000"}

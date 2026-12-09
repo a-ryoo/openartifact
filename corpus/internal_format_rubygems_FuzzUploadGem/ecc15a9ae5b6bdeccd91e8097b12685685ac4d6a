@@ -1,0 +1,22 @@
+€-xample.org
+executables:
+- rackup
+extnosiesn: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+ 
+- MIT
+metadata:
+  bug_tracker_uri: httptall_message:
+rdoc_optionc_options: []
+require_paths:
+-"java"equirE.md
+files:
+- lib/rack.rbject:Gem::Requir interface.
+test_files: []

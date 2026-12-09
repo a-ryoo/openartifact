@@ -1,0 +1,25 @@
+€{"n]ame":"a","veralse
+  version_requirements: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+description: Rack provides a minimal interface between webservers and Ruby frameworks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []
+extra_rdoc_files:
+- READMEÕ’›õ™–“šs:
+- lib/rack.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https://github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_pa###################ths:
+- 000lib
+re000000èèèèèèèèèèèèèèèè•••••èèèèèèèèèèèèèèèèèèèèèè000000ĞÏÏÙ000000••••••••••••••••••••••••••••••••••••••0000000•]0000000000000000000000000000•~•••nterface.
+test_0000files: []
