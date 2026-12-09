@@ -1,0 +1,17 @@
+€apiVersip:
+  -............................................................... name: app
+    versy.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.examp  urls:
+    - oci://registry.exci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+ annotat   urls:
+     - name: gone
+    version: 1.0.0
+ annotat   urls:
+    - oc:i//registry.example/gone:1.0.0

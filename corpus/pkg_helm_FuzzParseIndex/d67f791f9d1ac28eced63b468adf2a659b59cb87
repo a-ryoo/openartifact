@@ -1,0 +1,12 @@
+€apiVersion: v
+g1enerated: "2:26-01-01T00:00:00Z"
+entries:
+  app:
+  - namlates/: 0
+0:
+  # [   []:00   urls:
+    - oci://regi     category: Test
+f    urls:
+    - app-1.0.0.tgz
+    -   - s://mir  urls:
+    - oci://registry.example.goje:1.0.0

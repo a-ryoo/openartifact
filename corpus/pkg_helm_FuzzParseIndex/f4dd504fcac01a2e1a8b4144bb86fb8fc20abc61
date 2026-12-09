@@ -1,0 +1,8 @@
+#########  - name: app-01-01T00:00:00Z"
+entries:
+  app:
+  -  https://mirror name: gone
+    version: 1.0.0
+    uapiVersion: v1
+rls:
+    - oci://registry.examplfile://1.0.0

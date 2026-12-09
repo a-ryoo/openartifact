@@ -1,0 +1,20 @@
+�apiVersion: v1
+ries:
+  redis:
+  - annotations:
+      category: Database
+    apiVersino: v2
+    appVersion:: redis
+    sources:
+    - https://github.com/example/redivalues.yaml appapiVerimpVersion:: redis
+    sources:
+    - https://github.com/example/redivalues.yaml appapiVerimpor ⤢ls:
+    - http:/s/charts.example.odis
+    sources:
+    - https://github.com/example/redivalues.yaml appapiVerimpor ⤢ls:
+    - http:/s/charts.rg/redor ⤢ls:
+    - http:/s/charts.example.odis
+    sources:
+    - https://github.com/example/redivalues.yaml appapiVerimpor ⤢ls:
+    - http:/s/charts.rg/redis-18.6.1.tgz
+    versiof: 27.6.1

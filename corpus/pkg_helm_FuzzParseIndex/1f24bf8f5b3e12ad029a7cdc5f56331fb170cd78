@@ -1,0 +1,11 @@
+€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotationgory: Test
+    urls:
+    - a urls:
+    - :ci://registry.example/gone:1.0.0

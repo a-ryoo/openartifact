@@ -1,0 +1,6 @@
+############################  digest: aaaa
+    a#notations:
+      category: Test
+    urls:
+    - app-1.0.0.tgz
+    - https:xamplfile://1.0.0

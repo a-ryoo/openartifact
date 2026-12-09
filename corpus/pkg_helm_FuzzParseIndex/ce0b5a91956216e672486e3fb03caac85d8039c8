@@ -1,0 +1,23 @@
+€apiVersion: v1
+generated: "2026-01-02T03:04:05.000000000Z"
+entries:
+  redis:
+  - annotations:
+      category: Database
+    apiVersion: v2
+    url:e    created: "2026-01-01T00:00:00Z"
+    descrt: 0ef
+    home: https://example.org/redis
+    maintainers:
+    - name: Jane
+    name: redple.org3456789abcdef0123456789abcdef
+    home: https://example.org/redis
+    maintainers:
+    - name: Jane
+    name: redis
+    sources:
+    - hb.com/example/redis
+    type: application
+    urls:
+    - https://charts.example.org/redis-18.6.1.tgz
+    version: 18.6.1

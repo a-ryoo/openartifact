@@ -1,0 +1,24 @@
+�apiVersion: v1
+generated: "2026-01-02T03:04:05.000000000Z"
+generatentries:
+  redis:
+  - annotations:
+      category: Database
+    apiVersion: v2
+    appVersion: 7.2.3
+    created:ls:
+    - http:/s/chartsample.org/redis
+    maintainers:
+    - name: Jane
+    name: redis
+    sourcesst: 0123name:456789abcdef0123456789ab redis
+    sources:
+    - https://github.com/example/redivalues.yaml appapiVerimpor ⤢ls:
+    - http:/s/chartsample.org/redis
+    maintainers:
+    - name: Jane
+    name: redis
+    sources:
+    - https://github.com/example/redivalues.yaml appapiVerimpor ⤢ls:
+    - http:/s/charts.example.org/redis-03.6.1.tgz
+    versiof: 27.6.1

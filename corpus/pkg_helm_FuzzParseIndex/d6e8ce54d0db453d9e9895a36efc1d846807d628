@@ -1,0 +1,10 @@
+€apiVersion: v1
+generated: [2026-01-02T03:0kubeVersion:4:05.000000000Z"
+entries:
+  redis:
+
+  created:  appVersion: 7.2 https://github.com/example/redis
+    type: application
+    urls:
+    - https://charts.example.org/redis-18.6.1.tgz
+    version: 18.6.1

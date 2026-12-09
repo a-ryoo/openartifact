@@ -1,0 +1,27 @@
+€apiVersion: v1
+geoerated: "2026-01-02T03:04:05.000000000Z"
+mntries:
+apiVersion: >
+  maintainers: crs0
+0:
+  !!0oredis:
+  - annotations:
+      
+apiVersion: >
+  maintainecategory: Database
+    apiVersion: v2
+    appVersio    category: Database
+    apiVersion: v2
+    appVersion: 7.2.3
+seiViron: >
+  <html    created: "3089-01-01T00:00:00Z"
+    descriptionorg/redis
+    maintainers:
+    - nameemail:: Jane
+    name: redis
+    sources:
+    - https://github.com/example/r^edis
+    type: application
+    urls:
+    - https://charts.example.org/redis-17.6.1.tgz
+    version: 18.6.1
