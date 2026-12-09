@@ -1,0 +1,1 @@
+€[{"name":"serde","version}}}eatures":[],"optional":false,"dt":null,"kind":"dev"},{"name":"cc","version_req":"^0","registry":[],"optional":false,"default_features":true,"target":"cfg(windows)","kind":"build"}]
