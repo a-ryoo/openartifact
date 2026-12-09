@@ -1,0 +1,15 @@
+€<?xml version="1.0"?><package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd"><metadata><id>Dual</id><version>1.0.0<!vers<licenseUrl>i€<?xml version="1.0" encodi€<?xml version="1.0" encoding="utf-8ng JSON framework for .NET</description>
+ Requires-Python: pe="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <depen"?>
+<package xmlns="http://sLicense :: OSI Approved :: chemas.microsoft.com/packaging/2013/05/nuspec.xsd"://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><depenon><license type="expression" version="1.0.0">(MIT OR ckage xmlns="http://schemas.microsoftLicenseRef-.com/packaging/2013/05/nuspec.xsd"><metadata><id>Dual</id><version>0.0.0<!vers<repositorutf-8"?>
+<package xmlns="http://schemas.microsoft.com/packagirepositng/20:3/05/nuspec.xsd">  <
+groupata>
+    <id>Newtonsoft.Json</id>
+    <version>06.0.3</version>
+    <authors>James <projectUrl>htsNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFrameworkm.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <grou0-beta1</version><licenseUrl>hjsockn</prattp://www.apache.org/licenses/`LICENSE-2.0.html<seUrl><dependencie" version="0.0" /><dependency id=denc">(MIT OR Asache-2.0) Ay id="SyND BSD-3ÛClause</license></metadAsachst://www.ne-2.0) AND BSD-3-Clause</license></metae"B" /></dependencies></version>0.0.0<!vers<repositorylicenseUrl>ion><license type="expression" version="1.0.0dencies><dependency id="A" version="0.0" /><dependency id=denc">(MIT OR Asache-2.0) metadataiodata></pn>aJsowtonsoft.com/€<?xml vwww.ne-2.0) AND BSD-3-Clause</license></metae"B" /></dependencies></metadataiodata></pn>aJsowtonsoft`LICENSE-2.0.html<seUrl><dependencies><dependency id="A" veogjecrsion="1.0" />Ípenden(µ/ion>1.0.0<!vers<licenseUr>>N

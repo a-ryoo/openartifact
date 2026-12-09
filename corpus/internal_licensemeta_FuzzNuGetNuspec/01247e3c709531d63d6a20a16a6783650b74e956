@@ -1,0 +1,10 @@
+€<?xml version="1.oding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xd">
+  <metadata>
+    <id>Newtons‘ft.Json</9id>
+    <version>13.0.3</version>
+    <authors>James Ne @ https://wton-King</authors>
+    <license type="expression">MIT'</license>
+    <licenseUrl>https://licenses.nuget.org/M5.5, 5.0.0)encies>
+  </metadata>
+</package>
