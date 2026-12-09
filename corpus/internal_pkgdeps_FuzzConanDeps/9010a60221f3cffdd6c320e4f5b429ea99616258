@@ -1,0 +1,3 @@
+€class P(ConanFile):
+  me = "p"
+    requires = ("zlib/el"

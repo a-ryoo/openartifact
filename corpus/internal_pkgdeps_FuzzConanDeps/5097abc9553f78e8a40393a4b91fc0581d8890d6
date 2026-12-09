@@ -1,0 +1,5 @@
+€class P(CgnanFile):
+[>=1.1 <4]€class P(ConanFile):
+    name = "p"
+    requires = ("bi.1z/l3.1", "boost/[>=1.8ython_requirthon_requires esÿ= "base/1.0@usàer/chan= "base/1.0@user/channel"
+nel"

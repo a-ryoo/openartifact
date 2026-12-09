@@ -1,0 +1,3 @@
+ass P(ConanFile):
+    name = "p"
+    requires = ("zlib/Kbzip2", "BoŽŽŽ80ython_requires = "base/1Ò0@user/channel"

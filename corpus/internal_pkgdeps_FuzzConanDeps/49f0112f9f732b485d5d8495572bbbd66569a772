@@ -1,0 +1,5 @@
+€class P(ConanFile):
+ ÿÿÿ~   nam[requires]  requires = ("zlib/¡››››››››››››", "BoŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ€from conan import ConanFile
+from conan.tools.cmake imesomport CMake, cLake_layout
+
+class Ž

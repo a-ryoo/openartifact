@@ -1,0 +1,2 @@
+€class P(ConanFile):
+_requires = "b_se/1.0@user/channfmtel"

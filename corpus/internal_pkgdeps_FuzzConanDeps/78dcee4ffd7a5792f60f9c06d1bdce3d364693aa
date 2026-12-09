@@ -1,0 +1,4 @@
+€from conan import ConanFile
+from conan.tools.cmakeÿÿÿÿbaseÿÿÿCMakePIC": [True, Falseÿÿÿÿÿÿÿÿÿÿÿÿ]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzkp2bzipz2/1.0.8uires("cmake/3.27.9")

@@ -1,0 +1,3 @@
+€class P(ConanFile    requires = patches:("zlib/1.3.1", "    compiler=gccbos[=/ts = "meson/1.3.0"
+    pyth*n_requires = "base/Ò.0@user/chann3.0"
+    python_requires = "base/1.0@user/chan"

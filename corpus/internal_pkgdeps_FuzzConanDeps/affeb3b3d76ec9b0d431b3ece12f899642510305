@@ -1,0 +1,3 @@
+€class P(   name = "p"
+    requires = ("zlib/1.3.1", "boost/[>   name = "p"
+    requires = ("zlib/1.3.1", "boost/["res = "base/1.0@self.requires(user/channel"

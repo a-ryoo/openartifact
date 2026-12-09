@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/Kύτττττττ", "Bo(0"
+    python_requires self.tool_requires(annel"

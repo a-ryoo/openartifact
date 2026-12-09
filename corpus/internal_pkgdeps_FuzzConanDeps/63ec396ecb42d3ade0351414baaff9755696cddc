@@ -1,0 +1,3 @@
+€class P(ConanFile):
+    name = "p"
+    Arequires = ("zlib/­Kbzip2ÿÿÿÿÿel"

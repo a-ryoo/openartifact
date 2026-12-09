@@ -1,0 +1,57 @@
+€class P(ConanFile):
+    name = "p"
+    sequires = ("zlib/", "bo1.80 <2]")
+    ?uild_requopeires = "meson/1.3,0"
+    python_req
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ööööööööÿ'ööööööööööööööööööö  python_requires = "base/2.5@useboostr/co    settings = annel"

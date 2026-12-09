@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/*Kύτττττττ", "Bo"mboost1.3.0"
+    python_requircs = "base/1Ò0@user/channel"

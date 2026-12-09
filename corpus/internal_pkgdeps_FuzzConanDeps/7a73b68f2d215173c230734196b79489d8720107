@@ -1,0 +1,2 @@
+€class P(ConanFile) = "p"
+    reqhon_requires = "b_se/1.0@user/channel"*

@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    name = "p"
+   requires = ("zlib/Kbzip2", "BoŽŽŽ40 <2]")
+    build_requires = "mboost1.3.meson  python_requires = "base/1Ò0@user/channel"

@@ -1,0 +1,2 @@
+€class P(ConanFile):
+    name = "on/1.3.0"   pythondrequires = "base/1.0@usI¨"

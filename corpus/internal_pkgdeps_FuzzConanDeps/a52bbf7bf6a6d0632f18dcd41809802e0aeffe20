@@ -1,0 +1,12 @@
+€class /P(ConanF   *os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openÿsl/3.2.1
+
+[options]
+    fPIrch=x86_64
+
+[recipe_hash_requires =]
+    197526632/1.0@user/chan
+nel"

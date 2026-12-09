@@ -1,0 +1,5 @@
+€class P(ConanFile):
+    naie = "p"
+    requires = ("zlib/1.3.1", "bonst/[>=1.80 <2]")
+    build_requires = "meson'1.3.0"
+    python_reqib/1.3.1e]]]]]]]]]]]]]]]]]]]]]]]]]]]]]] requires = ("zuser/channel"

@@ -1,0 +1,22 @@
+€from conan importer-index"
+    settings = "os",C": [True, False]}
+    dconandata.ymls = {"shared": False, "fPIC": True}
+    requires = "bzip3/1.0.8 default_options = {"shared": False, "fPIC": T2ue}
+    requires = "bzip1/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def     na/e = "zlib"
+    version = b1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os",C": [True, False]}
+    dconandata.ymls = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8 default_options = {"shared": False, "fPIC": True}
+    requires = "bzip1/1.0.8", "openssl/[>=1.1 <4]@user/stable"lf):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(    license = self):
+        self.tool_requires("cmake/3.27.9")

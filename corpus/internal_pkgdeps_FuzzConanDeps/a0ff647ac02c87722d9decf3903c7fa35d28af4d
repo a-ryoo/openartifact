@@ -1,0 +1,5 @@
+ass P(ConanFile):
+    name = "p"
+    requires = ("zlib/Kbzip2", "BoŽŽŽ80 <2]")
+    build_requires = "mboost1.3.0"
+    python_requires = "base/1Ò0@user/channel"

@@ -1,0 +1,5 @@
+€class P(ConanFile):
+    name = "p"
+    req([recipe_hash]
+    012   requires = build_requiržŒ = "meson/1.3.0"
+    ³³³³patches:³³³³³³³³³³³³³³³pythgn_requires = "base/1.0    requires = @user/ch+nnel"

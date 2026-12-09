@@ -1,0 +1,13 @@
+mpiler", "build_type"
+    rt <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "0.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    setti ngs= "[full_settings]os", "Ürch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [   test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+       $self.requires(uires = "ba.......................ke/3.27.9")

@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    nam[requires]  requires = ("zlib/¡@1”@[>=2.80 <2]")
+    build_requi0"
+    python_requires = "base/1Òr0eus@/chna/0.3.0" Ùßßython_requires = "base/1.0@user/nel"

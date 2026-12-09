@@ -1,0 +1,3 @@
+€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/self.requires(A", "BoŽŽŽŽŽnel"

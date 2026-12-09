@@ -1,0 +1,9 @@
+mpiler", "build_type"
+    options = {"shared": [True, Falve], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bconan-center-index"
+    setti ngs= "[full_settings]os", "Ürch", "compiler", "build_type"
+ -  options = {"shared": [True, False], "fPIC": [   test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+       $self.requires(uires = "ba.......................ke/3.27.9")

@@ -1,0 +1,11 @@
+€class P(ConanF    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIrch=x86_64
+
+[recipe_hash_requires =]
+    0123456789abcdef "base/1."

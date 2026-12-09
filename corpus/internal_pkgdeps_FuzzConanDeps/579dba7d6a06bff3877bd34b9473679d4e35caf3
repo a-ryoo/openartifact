@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/Kÿÿ2", "DoŽŽŽ80 <2]")
+   self.test_requires(bzip2", "BoŽŽser/channel"

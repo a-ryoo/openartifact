@@ -1,0 +1,7 @@
+€class P(CgnanFile):
+    n0"
+  €class P(ConanFile):
+    name = "p"
+    requires = ("bi.1z/l3.1", "boost/[>=1.80 <2]")
+    build_requireÿreÿÿÿÿÿÿÿÿon/1.3.0"
+er/chan= "base/1.0@user/channel"l"e

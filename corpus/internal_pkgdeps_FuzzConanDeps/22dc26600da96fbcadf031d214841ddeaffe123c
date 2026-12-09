@@ -1,0 +1,4 @@
+€class P(Con¢¢¢¢¢¢¢¢¢¢¢¢¢anFile):
+ (  name    build_requires = ".0"
+    plf.requires("fmt/10.1.1#abc123")
+hannel"

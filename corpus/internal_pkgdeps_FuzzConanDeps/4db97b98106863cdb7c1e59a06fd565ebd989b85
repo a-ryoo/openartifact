@@ -1,0 +1,4 @@
+€glass P(ConanFile):
+    name = "p"
+    requires = ("zlib/Kbzip2", "BoŽŽŽ80 <2]")
+    build_req
