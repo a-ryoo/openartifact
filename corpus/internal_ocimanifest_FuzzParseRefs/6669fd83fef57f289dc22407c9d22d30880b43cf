@@ -1,0 +1,1 @@
+€{"schemaVersion":1,"name":"library/hello","tag":"latest","architecture":"amd64","fsLayers":[{"blobSum":"sh7921a4881"}],"μμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμhistory":[{"v1Compatibility":"{}"}],"signatures":[{"header":{"alg":"ES256"},"signature":"x","protected":"y"}]}
