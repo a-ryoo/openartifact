@@ -1,0 +1,17 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Sou raeics  web server
+type: application
+version: 15.4.4
+ap.pVersion: 1.25.3
+ithub.com/bitnammaintainers:
+  - name: i/charts
+maintainers:
+ # - ndencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure

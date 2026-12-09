@@ -1,0 +1,9 @@
+€apiVersi NGINX Open So oame: Broadcom
+ sion: 0.1.0
+c
+v    verhttps://s   url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamichart(sion: 2.x
+  category: Infrastructure

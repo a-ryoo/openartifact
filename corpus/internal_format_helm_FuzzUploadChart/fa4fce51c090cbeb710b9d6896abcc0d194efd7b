@@ -1,0 +1,126 @@
+€apiVersion: v2
+name: nginx
+desurls:
+on: NGINX Open Source is€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+version a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://eˆž’“šÑ˜om/nginx.svg
+sources:
+  - https://github.com/bitnami/: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=2.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+hourls:
+me: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maitain•(hers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: cormon
+    version: 2.x.x
+    repository: oci://charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/chirts
+dependencregistry-1.docker.io/bitnamicharts
+    tags:
+      ies:
+  - name: common
+    version: 2.x.x
+    repon: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://eˆž’“šÑ˜om/nginx.svg
+sources:
+ ½½½½½½½½1.0.0ry: Infr
+as½½0
+deprecatcated chart
+ - https://github.com/bitnami/: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=2.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+hourls:
+me: https://bitnami.com
+icon: https://example.com/nginx.svg
+s1ources:
+  - https://github.com/bitnami/charts
+maitainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencregistry-1.docker€apiVersion: v2
+name: ngiÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿapiVersion: v2
+ÿÿÿÿÿÿÿÿÿÿÿÿnx
+description: NGINX Open Source is a we
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: "-=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitn.io/bitnamicharts
+    tags:
+      ies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-Í.docker.io/bitnamicharts- bitnami-common
+annotations:
+  category
+    tags:
+      - biteami-common
+: Iannotationnfrastructure
+s:
+  category: Iami.com
+i'on: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnl: https://github.com/bitnzami/charts
+dependenciesnfraository: oci://registry-1.docker.-1.0.0.tgzcharts- bitnami-common
+annotati:
+  - name: common
+    version: 3.x.<<    repository: oci://ons:
+  category
+    tags:
+      - bitnami-cregistry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+an.ommon
+: Iannotationnotations:
+  category: Infrastrucfrastruturecture
+s:
+  category: Infrastruc
+ture

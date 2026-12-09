@@ -1,0 +1,12 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+ # - ndencies:
+  - name: oci://registry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+%2Fotations:
+  category: Infrasturtruce

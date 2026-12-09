@@ -1,0 +1,7 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open example.com/nginx.svg
+sources:
+  - https://github.common
+%2Fotations:
+  category: Infrasturtruce

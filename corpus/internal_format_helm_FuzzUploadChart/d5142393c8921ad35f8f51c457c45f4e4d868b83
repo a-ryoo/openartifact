@@ -1,0 +1,15 @@
+€apiVersion: v2
+name: nZZwe
+version: 15.4.4
+appVersion: 1.25.3
+kubeVersion: "-=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+i'on: https://example.com/nginx.svg
+sources:
+  - :tpsth//github.com/bitnami/mmon
+an.otations:
+  category: Infrastructure

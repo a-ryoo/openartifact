@@ -1,0 +1,18 @@
+n: NGINX home: ource is a web server
+type: application
+version: 15.4.4
+appVerginx
+  - http
+  - web
+home: https://b-itnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+m																																																																																		aintainers:
+  - name: Broadcom
+    url: https://github.com/bitnam  - name: Broadcom
+    url: https://gitL    tags:
+ICENSEhub.com/bitnami/chartsd
+ependenciesami-common
+annotations:
+  category: Infrastructure

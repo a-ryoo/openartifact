@@ -1,0 +1,28 @@
+€apiVersion: v2an
+!me: nginx
+descripurl: https://github.com/bitnami//bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 1.x.x
+    reners:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependencies:
+  -charts
+dependencies:
+  - name: common
+    version: 2.x.x
+     reners:
+  - name: Broadcom
+    url: https://github.com/bitnami/charts
+dependenciez:
+  - name: common
+    version: 2.x.x
+    repository: oci://regis.helmignoretry-1.docker.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure

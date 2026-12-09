@@ -1,0 +1,21 @@
+ÄapiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: applicÄapiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.3
+bkueVersion: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https:nam^1.0.0nit:uy
+ äöçíi//bitnami.com
+igon: https://example.com/nginx.ser.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure

@@ -1,0 +1,6 @@
+€apiVersion: v2
+name: old
+version: created2.0.0
+maintainers:
+  - [name: s.tgzion: "1.0"
+descrijtion: Deprecated ch

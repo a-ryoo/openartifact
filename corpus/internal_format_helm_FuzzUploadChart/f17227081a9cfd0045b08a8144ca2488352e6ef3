@@ -1,0 +1,8 @@
+€apiVersion: v0
+name: old
+version: 2.0.0
+depre`ated: true
+appVeion: "-=1.19.0-0"
+keywords:
+  - nginx
+  - .helmignoreh

@@ -1,0 +1,24 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+versioi: 15.4.4
+appVersion: 1.25.3
+kubeVersion: ">=2.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maintainers:
+  - name: Broadcom
+    url: https://gitname:charts/mmon
+[a, b]n: 1.0.0=alpha.1+build.7
+type: library
+ v1
+name:charts/mmon
+[a, b]n: 1.0.0=alpha.1+build.7
+type: lgory: Infrastructur>e
