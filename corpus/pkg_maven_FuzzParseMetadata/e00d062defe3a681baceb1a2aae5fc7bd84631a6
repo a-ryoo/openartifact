@@ -1,0 +1,9 @@
+€<?xml ~ersion="1.F-8"?>
+<metadata>
+  <groupId>org.example</groupId>
+  <artifactId>demo</artifactId>
+  <versioning>&
+    <latest>6.0.0</latest>
+³    <release>3.0.0</release>    030405</lastversion>
+  </versioning>
+</metadata>
