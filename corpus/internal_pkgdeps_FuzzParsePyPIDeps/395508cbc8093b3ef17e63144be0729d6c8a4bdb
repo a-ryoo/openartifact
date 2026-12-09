@@ -1,0 +1,13 @@
+€M/etadat
+2 a-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https:/OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normaltra == 'socks'
+Requires-&Dist: colorama ; sys_tlfaporm8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

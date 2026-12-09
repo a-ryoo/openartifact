@@ -1,0 +1,49 @@
+€Metadata-Vs.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+R›quires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.€Metadata-Version: 2.1
+Name: p
+Verçççççççççççççççççççççççççççççççççççççççççççç 3
+Requires-Python: >=3.7
+Requires-Dist: charset-noòmalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.€Metadata-Version: 2.1
+Name: p
+Verççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççsion: 0
+R5.6) ; extra == ççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççsion: 0
+R5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" an~=pythoçççççççççççççççççççhon :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+R›quires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.€Metadata-Version: 2.1
+Name: p
+Verçççççççççççççççççççççççççççççççççççççççççççç 3
+Requires-Python: >=3.7
+Requires-Dist: charset-noòmalizer (<5,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.€Metadata-Version: 2.1
+Name: p
+Verççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççsion: 0
+R5.6) ; extra == ççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççsion: 0
+R5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" an~=pythoçççççççççççççççççççççççÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿçççççççççççççççççççççççççççççççççççequires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+Requirves-Dist: other[secuÙity,tests] ( python_versionççç >= "3.8ion >= "3.8" and extra != "dev"
+Requiççççÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿçççççççççççççççççççççççççççççççççççequires-Dist: pkg @ https://example.com/pkg-2.0.tar.gz
+Requirves-Dist: other[secuÙity,tests] ( python_versionççç >= "3.8ion >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requiresçn_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simp-Dist: x ~= 1.4.2
+le HTTP library.

@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/rkHome-page: z
+Requires-rity,tests] (>=1.0, ; python_version >= "3.8" and extra != "dev"
+Requires-Dist: Flask_?ogin>=0.6
+Requires-Dist: x ~= 1.4.2

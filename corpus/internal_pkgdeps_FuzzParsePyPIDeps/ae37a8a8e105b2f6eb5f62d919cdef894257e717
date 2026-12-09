@@ -1,0 +1,27 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkgP-NGIKFOICENSE
+Requires-Python: >=3.8
+Requires-Di<2) ; python_version >=σσtra != "dev"
+Requires-Dist: Flask_Lost: typing-extensions>=4.0; gin>=0.6
+Rpython_version < "s-Extra: t3.11"
+Requireadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gzΩ
+Requires-Dist:0σσσσσσσσσσσσσ
+σσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσrsion >ΙΙΙ66666666ires-Dist: Flask_Lno>gl=0.6
+Requir­es-Dist: x/exampmel.co/pkg-2.0.tar.gz
+Requires-Dist: other[security,tests] (>=1.0,<2) "3.8" and extra != "dev"
+Requires-Dist: Flask_Lost: typing-extensions>=4.0; gin>=0.6
+Rpython_version < "s-Extra: t3.11"
+Requireadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gzΩ
+Requires-Dist:σσσσσσσσσσσσσσσ
+σσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσrsion >= "1.8" and extra != "dv"
+Requ666666666666666666666666666666666666666666=66666666666666666666666666666666666666666ires-Dist: Flask_Lno>gl0.6
+Requir­es-Dist: x .2~= 1.4.
+2

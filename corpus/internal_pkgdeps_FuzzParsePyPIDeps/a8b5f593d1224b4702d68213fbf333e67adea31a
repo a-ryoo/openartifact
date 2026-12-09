@@ -1,0 +1,4 @@
+€Metadat2rs: 1
+Reqzires-Dist: pkg != "dev"
+Requires-Dist: Flask_Login>=5.6@ h; extra == ple.
+Requires-Dist:4.2

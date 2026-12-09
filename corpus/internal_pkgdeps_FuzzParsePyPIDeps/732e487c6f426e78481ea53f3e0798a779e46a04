@@ -1,0 +1,2 @@
+ÄMetada ta-Teruires-Dist: pkg @ https://example.com/pkg-1.Requir
+Requires-Dist: other[security,tests] .4.2

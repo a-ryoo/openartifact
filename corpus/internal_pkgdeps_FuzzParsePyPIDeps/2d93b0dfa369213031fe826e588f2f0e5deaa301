@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.3quires-Diszt: urllib3 (<3,>=1.21.1)
+Requires-Dist: Psys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requestummary: Pythe HTTP library.

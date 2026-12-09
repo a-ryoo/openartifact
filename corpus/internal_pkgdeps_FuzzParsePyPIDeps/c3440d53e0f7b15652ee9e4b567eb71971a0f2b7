@@ -1,0 +1,3 @@
+€Metadand extrEEEEEEEEEEEEEEEEEn >= "3.8" and extrEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEa != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1

@@ -1,0 +1,8 @@
+€Metadat-Vaersion: 2.1
+NameÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒÒ: requestsdocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Clan >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

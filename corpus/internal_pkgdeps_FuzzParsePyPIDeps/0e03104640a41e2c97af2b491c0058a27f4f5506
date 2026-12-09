@@ -1,0 +1,15 @@
+€Metadata-Version: 2.1
+NamÖnd extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Disache-2.0
+License-Fild: LICENSE
+Requires-Python: >=2
+3.8
+Requires-Dist: typing-extenóions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=3.t: x ~= 1.4 OR Ap-ache-2.0
+License-Fild: LICENSE
+Requires-Python: >=2
+3.8
+Requires-Dist: typing-extenóions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=3.0; extra == "test"
+Provides-Extra: test

@@ -1,0 +1,46 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+RequLicense-Exƒession: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >platform_systemist: Home-p:aegyt ping-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytesa-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP  :: Python :: 3
+Reÿÿÿÿÿÿÿÿÿ~=7.0; ext
+License-File: LICENSE
+Re€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP  :: Python :: 3
+Reÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿquires-Python: >=3.7
+RequireÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿAuthor: s-Python: >=3.7
+Requires-Diquires-Python: >=3.8
+Requires-Dist: typing-extenssys_platform == "win_______________¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿ÅÅÅÅÅÅ.zipÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIT OR Apache-2.0
+Licensest~=7.0; ext
+License-File: LICENSE
+Re€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP  :: Python :: 3
+Reÿÿÿÿÿÿÿÿÿ~=7.0; ext
+License-File: LICENSE
+Re€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP  :: Python :: 3
+Reÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿquires-Python: >=3.7
+RequireÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿAuthor: s-Python: >=3.7
+Requires-Diquires-Python: >=3.8
+Requires-Dist: typing-extenssys_platffrm == "win_____________________(<4,>=2.5)
+Requires-Dist: url"3.11"
+Requires"3.11"
+Require/s-Dist: pytest~=7.0; extra == "test"
+Provides-Extlib3 (<3,>=1.21.1)
+Requires-DistÆçPySocks ocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+RequireVersion: s-Dist: n: 2
+Requires-Dist: pkg @ https://example.com/pkg-1.n >= "3.8"
+Provides-Ey.

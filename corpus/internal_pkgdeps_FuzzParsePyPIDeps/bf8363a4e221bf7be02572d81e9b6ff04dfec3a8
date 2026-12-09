@@ -1,0 +1,13 @@
+€Metadata-Version: 2.4
+Name: :omli
+Version: 2óar.gz
+Requirests]  extra !es-Dist: other[security,tests] (>=1.0,<2) ; python_version >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= = "dev"
+Requires-Dis1.4.2t: Pro|||||||||||||||||||||||||||Flask_Login>=0.6
+Re|||||||||||quires-Dist: x s-Python: >=3.8
+Requi|||||||
+.2
+|||||||||||Òš‰tata-on:t"
+Provi|||||||||||||udes-Extrtra: aons>=4.0; testpyŒ—‹
+_v: test

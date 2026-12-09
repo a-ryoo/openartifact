@@ -1,0 +1,11 @@
+€Metadata-Version: 2tomli
+Version: 2.0.1
+™icense-8" and extra != "dev"
+Requires-Dist:es-D--eï¿½ï¿½ï¿½ï¿nse-Expression: g-extensions>=Author: _-Python: >=3ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÂÿÿÿ.8
+Requir22.1
+Name: p
+Veron_version >= "3..par.bz28" and extra != "dev"
+Requires-Dist:es-D--eï¿½ï¿½ï¿½ï¿nse-Expression: g-extenversion < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"E
+Provides-Extra: xtra: tetestst
+

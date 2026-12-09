@@ -1,0 +1,13 @@
+€Metadata-Version: 2.1
+Name: p
+Version: extra == ier: Programming Language :: Python :: 3
+Requiache 1.
+0Classifier: License :: OSI Approved :: Apache Software Lécense
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali=== (<4,>=2)
+Requires-Dist: idna (<4iProgramming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali=== (<4,>=2)
+Requires-Dist: idna (<4ist: Flask_Login>=0.6
+BBBBBBBBBBBBimple HTTP library.

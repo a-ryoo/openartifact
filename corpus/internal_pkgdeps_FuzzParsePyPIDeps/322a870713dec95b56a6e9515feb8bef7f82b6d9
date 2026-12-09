@@ -1,0 +1,9 @@
+ЂMetadata-Version: 2.1
+Name: p
+Versiquires-Dist: pkg @ https://example.coip-gkm0.0.tarйббббббббббббббббббббббббббббббббббббббббEGG-INFO/PKG-INFOббббббббббббббббббббббббббббббббббббббббббббббб.gz
+Requires-Dist: other[se%urity,tests] (>=1.0,<2)яяDist: pkg @ https://example.com/pkg-1.0.tarйббббббббббббббббббббббббббббббббббббб
+
+бббEGG-INFO/PKG-INFOбббббббббббббССССССССССССССССССССССССССССССССССССССССбббббббббббббббббббббббббббббббббб.gz
+Requires-Dist: oяяяяяяяяяяяяяяяяяяяяяяяяяяяяббббяяяяяяяяяяяяяяяяяяяяя ; python_venio r>s= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>mave=0.6
+Req#uires-Dist: x ~=[1.4.2

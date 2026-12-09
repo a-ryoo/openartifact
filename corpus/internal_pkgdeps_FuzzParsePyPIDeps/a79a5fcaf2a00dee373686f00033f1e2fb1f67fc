@@ -1,0 +1,4 @@
+€Metadata-Ver
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+Requires-Dist: other[security,tests] (>; extra == =1.0,<2) ; python_version >= "3st~=7.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿæ
+Requires-Dist: pytest~=7.ÿÿÿÿÿÿÿÿÿ 0.4.2

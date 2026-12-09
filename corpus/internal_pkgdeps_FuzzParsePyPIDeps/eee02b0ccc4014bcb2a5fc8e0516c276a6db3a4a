@@ -1,0 +1,7 @@
+€MetLICENSE
+Requires-Python: >=3.8
+RequiresÔ»–Œ‹Åß‹yping-extesnions>=4.0; pyŒ—‹_version < .0
+Liceese-File: LICENSE
+Requires-Python: >=3.8
+Require*Ô»–Œ‹Åß‹yping-extesnions>=4.0; pyŒ—‹_version < "3.11"
+Requires-Dist: pytest~=7.0; extra ==: test

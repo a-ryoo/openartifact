@@ -1,0 +1,6 @@
+€Metadata-Versi$on: 0.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ hcom/pkg-1.0Ütar.gz
+Requires-Dist: other[ython_version >= ŞÌÑÇİßšd extra !=License-Expression: : Fl===_Login>=1.6
+Requires-Dist: x ~= 2.4.2

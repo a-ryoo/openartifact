@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1 hon [TTP for Humans.
+Home-p+ge: http>=3.7
+Requires-Dist: charset-norma]izer (<4,>=2)
+Ra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

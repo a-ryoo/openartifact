@@ -1,0 +1,5 @@
+€Metadata-Vmlres-Python: >=3.8
+Requires-Dist: typing-extenssys_platform == "win___________________________________ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿicense-File:ÿ LICENSicense-File:ÿ LICENSE
+Requires-Python: >=3.8
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

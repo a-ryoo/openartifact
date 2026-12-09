@@ -1,0 +1,17 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0t.ar.gz
+Requires-Dist: other[securit€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humins.
+Home-page: https://requests.readthedocs.Apacier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali=== (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)Dist: colorama ;y,tests] (>=1.0,<2) ; python_vReq‹“res-Python: sitD: pyteLICENSE
+RequireReqApache Software License
+Cluirersion >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBimple HTTP library.

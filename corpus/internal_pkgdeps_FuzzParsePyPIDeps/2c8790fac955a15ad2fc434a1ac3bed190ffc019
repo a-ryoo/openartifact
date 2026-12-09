@@ -1,0 +1,4 @@
+€Metadata-VersionameSE
+Requires-Python: >=3.8
+Requires-Dist: typing-exÞtensions>=0.0; python_^^^^^^^^^^^^^^^^^^^^^^^^^t:
+Provides-Extra: test

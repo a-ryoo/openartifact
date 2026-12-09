@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-.10.tar.gz
+Requires-Dist: other[security,©©©©©©©©©©©©©©©©.8" and extra != "dev"
+Requires-Dist: Flask_Loginxample.com/p©©©©©©y,tests=] (>=1.0,<2) ; †‹œor.gzion >= "3.8" and extra != "dev"
+eei != ©"dev"
+ee+iru©©©©©©©©©©©©qires-Dist: x ~= 2.4.2

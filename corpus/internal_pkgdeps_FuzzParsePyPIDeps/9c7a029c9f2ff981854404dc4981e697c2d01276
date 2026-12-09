@@ -1,0 +1,4 @@
+€Metadata-V2.0
+License-File: LICENSE
+Requires-; extra == Python:ÿ= >=3.8
+Requires-Dist: t=yping-extensions>=4.0; pt

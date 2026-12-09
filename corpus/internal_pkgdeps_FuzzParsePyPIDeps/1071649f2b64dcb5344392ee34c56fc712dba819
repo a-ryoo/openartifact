@@ -1,0 +1,5 @@
+€Metadon_ver :: ev"
+Require1"
+Reask_Login>=0.6
+Requires-Dist:
+  ~= 1.4.2

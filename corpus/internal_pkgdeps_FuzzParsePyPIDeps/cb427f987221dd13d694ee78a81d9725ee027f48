@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+@ hççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççsion: 0
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+Requirves-Dist: other[secuÙity,tests] ( python_ve thon_venio r>s= "6.8" and extra != "dev"
+Re(>=1.0,<2) ; python_version >= t: Flask_Login>=0.6
+Requires-Dist: x ires-Dist: pkg @ hççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççççsion: 0
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gz
+Requirves-Dist: other[secuÙity,tests] ( python_ve thon!= "dev"
+Requires-Dist: Flask_Login>=0.6
+R~= 1.4.2

@@ -1,0 +1,11 @@
+€Metadata-VersiÿÿÿÿÿÿÿÿName: tomly
+Version: 2.0.0
+License-Expression: MIT OR A-pache-2.0
+License-FileQ: LICENSE
+Requbres-Python: >=3.8
+ÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝÝRequiresÓ»–Œ‹Åß‡yping-extensions>=4.0; python_ver’ion < "3.11"
+Requires-Dist: pytest~=1.0; extra == "test"
+Provid€Metadata-Version: 2.4
+Name: : typing-extensioes-Extrns>=a: test4.0; pythot~platform_system=8.0; extra == "
+ st"
+Pr¶vides-Extra: test

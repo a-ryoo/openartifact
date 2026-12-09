@@ -1,0 +1,3 @@
+€MetadataLicense-Ex,<2) ; pythonYversion „„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„>= "3.8" and extra != "dev"
+RequirEs-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2

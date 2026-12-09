@@ -1,0 +1,4 @@
+‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘ :: OSI Approved :: Apache Software License
+ClassDist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colsys_platform == 1win32"orama ; sys_platform == ""
+Provides-Extra: sockÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ a simple HTTP library.

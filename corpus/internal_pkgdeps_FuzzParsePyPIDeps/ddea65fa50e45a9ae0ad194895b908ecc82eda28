@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Ner: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requ
+ires-Dcks -Dist: Flask_Login>=0.6
+Requires-Drsion >== 1.4.2

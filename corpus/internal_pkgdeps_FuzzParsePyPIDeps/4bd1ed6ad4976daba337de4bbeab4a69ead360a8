@@ -1,0 +1,3 @@
+€Metadata-Ve: 1
+Requires-Dist: pkg @ htcom/pkg-1.0.tar.gz
+Requires-Dist: other[secur-Dist: x ~= 1.4.2

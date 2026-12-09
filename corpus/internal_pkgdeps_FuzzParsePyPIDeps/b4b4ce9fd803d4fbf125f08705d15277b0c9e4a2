@@ -1,0 +1,5 @@
+€Meta MIT OR Apche-2.0
+License-1
+enLicense-Expression: se-AxÁÁÁÁssion: MIT OR Apache-2tra != "dev"
+Requires-Dist: Flask_Login>=1.6
+Requires-Dist: xt: x ~=& 1.4.2

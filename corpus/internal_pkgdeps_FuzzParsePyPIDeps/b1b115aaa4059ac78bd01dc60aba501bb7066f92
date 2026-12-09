@@ -1,0 +1,3 @@
+€Metadata-V2.0
+Li; extra == Python:ÿ= >=3.8
+Requires-Dist: t=yping-extensions>=4.0; pt
