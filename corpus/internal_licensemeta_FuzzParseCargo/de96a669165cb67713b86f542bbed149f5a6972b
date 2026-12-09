@@ -1,0 +1,71 @@
+€[pacLicdnseRef-ge]
+name ='''ing"
+= "https://github.comÑŒerde-rs/serde"
+
+[dependencier"
+versbon.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2c serialization framework"
+repository = "https://github.comÑŒers/serde"
+
+[dependencier"
+versbon.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2c serialization framework"
+repository = "https://github.comÑŒerde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comÑŒerde-rs/serde"
+
+[dependencies]
+serde_derive = { versiedition1.0.197", optional = true, path = "../serde_¤šrive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", defaus]
+serde_derive = { versiedition1.0.197", optional = true, path = "../serde_¤šr¥ive"†}
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.depenÿÿÿÿÿÿÿÿÿÿÿde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comÑŒerde-rs/serde"
+
+[dependencies]
+serde_derive = { versiedition1.0.197", optional = true, path = "../serde_¤šrive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", defaus]
+serde_derive = { versiedition1.0.197", optional = true, path = "../serde_¤šr¥ive"†}
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.depenÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿdcvE"

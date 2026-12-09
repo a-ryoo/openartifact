@@ -1,0 +1,33 @@
+€[pacLicdnseRef-ge]
+name ='''ing"
+= "https://github.comÑŒerde-rs/serde"
+
+[dependencier"
+veOR Ajache-2c serialization framework"
+repository = "https://github.comÑŒerde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-1.0"
+description = "A generic serialization framework"
+repository = "https://github.comÑŒerde-rs/serde"
+
+[dependencies]
+serde_derlicensLGPL-2.1-onlyn1.0.197", optional = true, path = "../serde_¤šrive" }
+libc = "0.2"
+
+[dev-dÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿdencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serdspacvE"

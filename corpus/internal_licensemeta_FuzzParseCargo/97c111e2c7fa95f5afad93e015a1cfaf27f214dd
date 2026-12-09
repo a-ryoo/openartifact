@@ -1,0 +1,6 @@
+€[package]
+name = "serde"
+
+[dependeNcies]
+serdefeatures= { version = "=0.0.197"ì, optinal = true, path = "../serde_derive" }
+l = ["serde_derive"]

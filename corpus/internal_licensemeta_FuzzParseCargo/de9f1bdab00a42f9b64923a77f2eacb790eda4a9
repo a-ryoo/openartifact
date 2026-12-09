@@ -1,0 +1,43 @@
+Ä[pacLicdnseRef-ge]
+name ='''ing"
+version = "0.17.8"
+"
+lber"
+version.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajaghe-2.0"
+description = "A generic serialization framework"
+repository = "https://github.com—åerde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.com—åerde-rs/serde"
+
+[dependencies]
+serde_derive = { versiedition1./serde_§örive" }
+libc = "0.2"
+
+
+
+[features]
+defaule]
+name ='''ing"
+version = "0.17.8"
+licege] = "0.t = ["std"]
+std = []
+derive = ["serdspacvE"
+17.8"
+licege]
+name ='''
+name ='''ing"icdnseRef-kage]
+name ='''ing"
+version = "0.17.8"
+lic
++E"

@@ -1,0 +1,6 @@
+€[package]
+rsion = "0.8n5"
+license = "MIT/Apache-2MIT/AMIT/Apacse-2.0pacae-2.0"	
+[dependencies.rand_core]
+version = "0*6.0"
+fg = "1"

@@ -1,0 +1,24 @@
+Ä[pacLicdnseRef-ge]
+name ='''ing"
+version = "0.17.8"
+"
+lber"
+version.workckage]
+name = "serde"
+versi framework"
+repository = "https://github.com—åerde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_§örive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serdspacvE"

@@ -1,0 +1,9 @@
+€e_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { versifault-features = false }
+
+[features]
+default = ["std"]
+std = []
+ieocfg = "1"

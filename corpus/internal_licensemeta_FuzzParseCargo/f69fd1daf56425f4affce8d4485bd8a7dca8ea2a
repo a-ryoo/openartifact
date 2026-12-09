@@ -1,0 +1,11 @@
+€[package]
+name = "serd018"
+license = "MIT OR Apacrde"
+
+[dependencies]
+serde_derive = { version = "=1.027", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

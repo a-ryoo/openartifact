@@ -1,0 +1,15 @@
+€[package]
+name = "serde"
+versrde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependFFFFFFFFFFFFFFFFencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features= false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derive"]

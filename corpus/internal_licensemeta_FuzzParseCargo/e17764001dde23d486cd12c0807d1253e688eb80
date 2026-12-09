@@ -1,0 +1,7 @@
+€[package]
+na99999999999999999999999999me = "serde"
+versiopath = 0.197"
+edition MPL-2.0"
+lictd"]
+std = []
+derive = ["serde_derive"]

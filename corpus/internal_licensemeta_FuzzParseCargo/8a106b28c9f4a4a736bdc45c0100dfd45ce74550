@@ -1,0 +1,5 @@
+€[package]
+name= ["opers"]
+
+[dAndencies]
+sibling = { wspace = true }

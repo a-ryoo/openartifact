@@ -1,0 +1,4 @@
+€[package]
+name = true
+license.workspace = true
+auth = true }

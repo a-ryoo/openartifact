@@ -1,0 +1,6 @@
+€[package]
+name = "serde"
+erde_derive = "1"
+
+[target.'cfg([features]endenciesthub.com/sehs]
+serde_ÿ,ÿ
