@@ -1,0 +1,5 @@
+€€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lepository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETspec.xsd">
+  <ib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metadata/package>Other.nuspec

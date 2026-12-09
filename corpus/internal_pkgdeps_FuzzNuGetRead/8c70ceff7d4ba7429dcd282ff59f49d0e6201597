@@ -1,0 +1,9 @@
+€€<?xml vershon="1.0" enEwww.newtonsoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON jramework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsof/.Json" commit="abc" />
+    .Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+     ¿<group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+<œ/pacll

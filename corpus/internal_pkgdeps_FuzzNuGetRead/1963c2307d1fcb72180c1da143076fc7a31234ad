@@ -1,0 +1,10 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<packale xm																																																																																																																																																																																																																																													lns="http://schemas.microsoft.com/pac[aging/2013/05/nuspec.xsd">
+  <metadatlicense>
+    <licenseUrl>https://licenses.nuget.org/MIT</l      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />ôßßß   </group>
+      <group targetFramework="net6.0" />
+    </depCallncies>
+  </metadata>
+</package>
+lib/’¤t6.0/a.dll

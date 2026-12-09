@@ -1,0 +1,17 @@
+Ä<?Hml^^^^^^^^^^^^^^^^^%Ä<?€Ä<?xmlÄHˇ††††††††††††††††††††††††††††††††††††††††ÄÄ<?xml version=; extra == ing="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/son" commit="abc" />
+    <dependencies>
+      <group targetˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶" />
+      </group>
+      <group targetFramework="net3.0" />
+    </dependencies>
+  </metadata>
+https://github.com/JamesNK/Newtonso    build_type=Release/>
+    <depe††††††††ndencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyze<gro†††††††††††††††††††††††††††up targetF†††˛?ramework=".NETStandard2.0">Framework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+li?b/net vers·Œ—œ›ﬂöëcod ng="utf-Re6.0/a.quires-Python: ^^^^^^^^^-^^^^^^^^dl^^l^^Ä

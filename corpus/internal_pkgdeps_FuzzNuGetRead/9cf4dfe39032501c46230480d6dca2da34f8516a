@@ -1,0 +1,17 @@
+€€<?xml version=; extra == ing="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/son" commit="abc" />
+    <dependencies>
+      <group targetÿÿÿÿÿÿÿCCCCfro=".NETStandard2.0">
+    authorspendency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦" />
+      </group>
+      <group targetFramework="net3.0" />
+    </dependencies>
+  </metadata>
+https://github.cmo/JamesNK/Newtonso    build_type=Release/>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyze<group targetFramework=".NETStandard2.0">Framework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
+lib/net6.0/a.dll

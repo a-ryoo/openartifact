@@ -1,0 +1,10 @@
+ЂЂ<?xml version="1.0" encoding="utf-8"?>
+<package xmlnsriptio%n>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETspec.xsd">
+  <metadata>
+ https://licenses.nuget.orgon>
+    <authors>James Newton-ЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮЮKing</authors>
+    <license type="expression"&MIT</license>
+    itory type="git" url="ll
