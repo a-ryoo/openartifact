@@ -1,0 +1,7 @@
+€€aptries:
+  a:
+  - {name: a, version: 1.0.0, u#rls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  - {name: b ..100, urls: [b-1.0.0.tgz]} ? 

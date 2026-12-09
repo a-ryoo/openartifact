@@ -1,0 +1,22 @@
+ÄÄapiVersion: "v1
+g  n: 1.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0Óûèñ©rated: "2026%01-01T00:00:00Z"
+entries:
+  app:
+  - nairror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+    - oci://rexample/app:0.9.0
+  gone:
+  - name: gone
+    version: 2.0.0
+    urls:
+    - oci://registry.example/gone:1.0.0Óûèñ©öçåion: v2
+entries:
+  app:
+  - {name: app, versöçåion: v2
+entries:
+  app:
+  - {name: app, version: 1.0.0, digest: bbbb, urls: [https://b.example/app-1.0.0.t}

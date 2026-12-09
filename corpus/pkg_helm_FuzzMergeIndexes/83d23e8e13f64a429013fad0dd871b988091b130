@@ -1,0 +1,13 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0, urls: [a-1.rls:
+    , app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.ta, version: 1.0.0, urls: [a-1.rls:
+    , app-1.0.0.tgz
+    - https://mirror.example/app  a:
+  - {name: a, version: 1.0.0, urls: [a-1.rls:
+    , app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.ta, version: 1.0.0, urls: [a-1.rls:
+    , app-1.0.0.tgz
+    -

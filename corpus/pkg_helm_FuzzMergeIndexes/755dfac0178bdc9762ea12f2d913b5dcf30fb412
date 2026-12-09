@@ -1,0 +1,11 @@
+€€apiVersion: v1
+entries:
+7  a:
+  - {name: a, version:rls: tgz_}
+apiVersion: v1
+entries:
+  b:
+  on: v1
+entries:
+  b:
+  - 0, urls:[[b-1.0.0.tgz]}

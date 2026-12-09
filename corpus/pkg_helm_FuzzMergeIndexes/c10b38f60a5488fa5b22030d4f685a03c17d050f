@@ -1,0 +1,18 @@
+€€apiainintainer {name: |#a, ons:
+      category: Test
+    ://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+  : versions:
+  : 0.1.0, urls: [other-0.1.0.p:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    ://mirror.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+  : 0.1.0, urls: [otgz]}

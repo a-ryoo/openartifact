@@ -1,0 +1,53 @@
+€€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.rls:
+    - #app-1.0.0.description:tgz
+    - https://mirro    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    -./ #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.rls:
+    - #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.0.tgz
+ pp:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.rls:
+    - #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.]]]]]]]]]]]]]]]]]]]]]]]]]]]]]
+    annotations:
+      category: Test
+    urls:
+    - #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.rls:
+    - #app-1.0.0.description:tgz
+    - https://mirro    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    -./ #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.rls:
+    - #app-1.0.0.description:tgz
+    - https://mirror.example/app-1.0.0.tgz
+ pp:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    aname: other, version: 1.1.0, urls: [other-0.1.0.tgz]}

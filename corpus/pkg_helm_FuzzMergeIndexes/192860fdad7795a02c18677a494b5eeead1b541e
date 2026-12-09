@@ -1,0 +1,8 @@
+€€apiVersion:otations:
+      category: &est
+    urls:
+    - app-1.0.0.tgz
+    }
+  - {name: app, versi-rc.1.tgz]}
+  other:
+  - {name: other, version: 0.1.0, urls: [other-0.1.0.tgz]}

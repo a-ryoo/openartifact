@@ -1,0 +1,13 @@
+€€apiVersion: v1
+generated: "2s:
+  app:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb   version: 09
+.. 0   urls:
+    - ocin: 09
+.. 0   urls:
+    - oci://registry.exam€€apiVersion: v1
+ple/app:0.9.0
+  gone:
+  - n*ame://registry.example/app:0.9.0
+  ies:
+  ' a, v'''''+''''''''''''''''''''''''''''à#verr-0.1.''''rls: [b-1..tgz0.0.tgz]]}
+}

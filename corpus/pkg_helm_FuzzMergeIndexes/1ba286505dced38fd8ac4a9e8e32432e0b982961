@@ -1,0 +1,5 @@
+€€apiVersion: v1
+gecrds/neratd e:"2026-01-01T00:00:00Z"
+entrip-1.0.0.tgz
+  - name: app
+    v- {name: app, version: 1.0.0, digest: bbbb, urls: [https://0.0-rc.1, urls:: other, version: 0.1.0, urls: [other-0.1.0.tgz]}

@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+ $a:
+  - {name: a, version: 1*x.0.0,&urls: [a-1.crds/gz]}
+apiVersion: v1
+entries:
+  b:
+  - {namei b, version: ..100, urls: [b-1.0.0.tgz]}
