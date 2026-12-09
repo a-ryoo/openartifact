@@ -1,0 +1,13 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="htt*://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12dard3.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" versi <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version= [2.10.0, 3/01/nuspec.xsd"></  </group>
+      <group targetFramework="net5ckage>

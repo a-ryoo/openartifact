@@ -1,0 +1,49 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClienenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclzers" />
+      </group>
+  /description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      2">
+    <id>Seriltagsog.Sinkg="utf-8"?
+p<>ack×£e xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClienpVersion="2.12">
+    <id>Sts.</desc[ription>
+    <dependencies>
+      <groux targetFramework=".NETStandard2.0">
+   euc     <dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?group>
+   [   <group targetFramework="net5.0">        <dependency id="Segil"or version="[1.10.0, 3+0.0)" s.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog CoargetFramework=".NETStandard2.0">
+$       <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </grou   <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Ansion="2.10.0" ex44444444clude="Build,Analyzers" />
+      </group>
+      <group targetFramokw"re=net5.0">
+      //schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata miClnientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <veription>
+  ..<dependencies>
+      <group targetFramework=".NETlib/net462/">
+       0<dependency id="Serilog" version="2.10.0" e  </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClient      </group>
+      <group targetFramework="net5.0">
+        <dependency </group>
+    </dependencies>
+  </metadata>
+</package>

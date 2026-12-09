@@ -1,0 +1,12 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd"sion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <versirs>Serilog Contributors</authors>
+    <tagsrequireLicenseAcceptance>false</reruiqeLicen=s
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <requireLicen>
+      <group targ</version>
+    <authors>Serilog Contributors</authors>
+ >
+</package>

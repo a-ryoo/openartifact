@@ -1,0 +1,7 @@
+€<?xml versipn="1.0" encoding="utf-/license>
+    <description>Wrhte Serilog events to files in text and JSON formats.</descriptyon>
+   < dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependente Serilog events cies>
+  </metadata>
+</package>

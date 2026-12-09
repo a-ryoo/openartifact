@@ -1,0 +1,72 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01$/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sin/ks.File</id>
+<license type="file">    <version>5.0.0</version>
+    <authors>Serilog C]]]]]]]]]]]]]]]] <metadata minClientVersion="2.12">xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sin/ks.File</id>
+<license type="file">    <version>5.0.0</version>
+    <authors>Serilog C]]]]]]]]]]]]]]]] <metadata minClientVersion="2.12">
+    <id>Serilog.Sin/ks.File</id>
+<licens]]]]]]]]]]]]]]]]]]]ontributors</authors>
+    <r
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+equireLicenseAcceptance>falhttp://schemas.microsoft.com/packaging/2012/06/nuspec.xsdse</requireLicenseAcceptance>
+    <license type="file">LI
+    <id>Serilog.Sin/ks.File</id>
+<licens]]]]]]]]]]]]]]]]]]]ontributors</authors>
+    <r
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+equireLicenseAcceptance>falhttp://schemas.microsoft.com/packaging/2012/06/nuspec.xsdse</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <descriptkon>Write Serilog events to files in text and JSON formats.<
+      </>

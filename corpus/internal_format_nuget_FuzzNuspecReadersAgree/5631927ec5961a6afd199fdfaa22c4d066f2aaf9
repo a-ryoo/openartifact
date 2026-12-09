@@ -1,0 +1,79 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClienenseAcceptance>
+    <iicense type="file">LICENSE</license>
+    <description>Write Serilog events t,Analyzers" />
+      </grou   <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,:nsion="2.10.0" ex44444444clude="Build,Analyzers" />
+      </group>
+      <group .0" encoding="utf-8"?>
+<package xgroup targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      2">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog CoargetFramework=".NETStandard2.0">
+$       <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </grou   <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Ansion="2.10.0" ex44444444clude="Build,Analyzers" />
+      </group>
+      <group .0" encoding="utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspLICENSE.txtec.xsd">
+  <metadata@ minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0<license type="file">hors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    
+      <group targetFramewortargetFramework="net5.0">
+      //schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata miClnientVersion="2.12">
+    <id>Ser+ilog.Sinks.File</id>
+    <veription>
+  ..<dependencies>
+      <group targetFramework=".NETlib/net462/">
+       0<dependency id="Serilog" version="2.10.0" ex44444444clude="Build,Analyzers" />
+      </group>
+      <group targetFraard2ndency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </grou)p>
+      <gro*up tar />)p>
+      <group tar />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClient      </grouggggggggggggggggggggggggggggp>
+      <group targetFramework="net5.0">
+        <dependquireLicenseAcceptance>
+    <license type="file">LICENSE</license>soft.com/packaging/2013/icon.png01/nuspec.xsd"PK>
+  <metadata minC(ientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLcnescAieceptakaging/2013/icon.png01/og Contributors</authonalyzers" />
+ ï»¿    iption>
+    <dependencies>
+      <group targetFramework=".NETStandard1.0">
+        <dependency id="Serilog" version="1.10.0" exclude=MIT OR Apache-2.0 />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" ver </group>
+      <group tarsion="[getFramework="net5.0">
+        <dependency id="Serilog" version=<license type="file">LICENSE</license>
+    <description>Write Sern>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptanext and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard1.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0":>
+        <dependency id="Serilog" verstributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcency </group>
+    </dependencies>
+  </metadata>
+</package>

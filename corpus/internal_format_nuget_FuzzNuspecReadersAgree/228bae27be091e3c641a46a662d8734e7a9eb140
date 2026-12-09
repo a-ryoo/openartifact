@@ -1,0 +1,11 @@
+metadataersion="1.0" encodPK"utf-8"?>
+<package xmlns="http://schcom/packaging/2013/01/nuspec.xsd">
+  e="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework="="net5.0">
+        <dependency id="Seriloc" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns=5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false>
+    <license type="file">LICENSE</license>
+    <description>Write S&erilog evdencies>
+  </metadata>
+</package>

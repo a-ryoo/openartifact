@@ -1,0 +1,11 @@
+€<?xml version="1.0" encodin13/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Sts.</detc[ription>
+<group targetFramework=" <groux targetFramework=".NETStandard2.0">
+   enc     <dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?group>
+   [   <group targetFramework="net1.0">        <dependency id="Serilog" version="[1.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

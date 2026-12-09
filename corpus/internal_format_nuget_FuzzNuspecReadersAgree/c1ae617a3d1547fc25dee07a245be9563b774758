@@ -1,0 +1,24 @@
+€<?xml version="1.0id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>falhemas.microsoft.com/packaging/ption>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+    requidependency id="Serilog" version="2.10.0" exclude="Build,Ancl.0" encoding="utf-8"?>
+<pa×£ckage xmlns>
+   enc     <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" *pragma.NoUnkeyedLiteralsgroup targetFramework="net5.0">
+        <nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnndependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependenc Serilog events to files in text and JSON formats.</description>
+    <dependenciescceptance>
+    <license type="file">LICENSE</liceauthors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseA" encoding="utf-8"kaging/2013/05/nuspec.xsdks.File</id>
+    <version>5.0.0</version>
+ Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+      <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="fileAcceptance>
+    <license type="file">LICENSE</liceauthors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <osoft.com/pacpackage>

@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersi:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::on="2.12">
+    <id>Seril</metadata>le</id>
+    <version>5   <authors>Seata>
+<Contributors<    <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[summary 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

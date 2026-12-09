@@ -1,0 +1,9 @@
+±€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.mirequireLicenseAcceptance>
+    <license type="mile">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+   :::::::::::::::::::::::: <dependencies>
+      <group targetFramework=".NETStandard3.0">
+        <dependency id="Sezrilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetckage>

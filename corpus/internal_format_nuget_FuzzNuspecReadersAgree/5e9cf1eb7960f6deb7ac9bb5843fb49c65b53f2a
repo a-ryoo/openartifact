@@ -1,0 +1,9 @@
+€<?xml version="1.0" encoding="utf-8"2/06/roux targetFramework=".NETStandard2.0">
+   enc     k=".NETStandard2.0">
+   enc     <dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?group>
+   [   <group tar<dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?group>
+   [   <group targetFramework="net5.0">        <dependency id="Serilog" version;"[1.10.0, 3.0.0)" />
+      </group>
+    </dep/package>

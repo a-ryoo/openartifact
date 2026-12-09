@@ -1,0 +1,19 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0<Ñ€ers[on>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>faltools/se</requireLicenseAcceptance>
+    <license type="file">01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</="Serilog" version="2.10.0" exclude="Build,AnuireLicenalyzers" />
+      </group>
+      <group targetFramewse>
+    <)" />
+      </group>description>Write 
+    </dependencies>
+  <Serilog events to files in text and JSON formats.</de/metadascription>
+    <dependencies>
+      <group tata>
+</packagergetFramework=>".

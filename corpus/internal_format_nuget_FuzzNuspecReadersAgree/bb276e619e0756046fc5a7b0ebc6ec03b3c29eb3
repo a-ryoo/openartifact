@@ -1,0 +1,20 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Siiles in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard1.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+  )   </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog<files>on="[2.10.0, 3.0.0)" />
+      2">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <licenseSerilog events to files in text and JSON formats.</de/requir"file">LICENSE</licenSe>
+adata minClientVersion=    <descr"2.12iption>Write Serilog">
+ 

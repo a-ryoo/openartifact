@@ -1,0 +1,34 @@
+€<?xml version=[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd[[[[[[[[[[[[[[[[[[[[[[["1.0" encodi!ng="utf-8"?>
+<package xmlns="http://schemas.micro1.0.0soft.com/packaging/2013/01/nBuild,Analyzers" />
+      </group>
+      <group <packageType name="t5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</pac0" encodi!ng=description>
+    <dependencies>
+      <group targetFramework=".NETStandard0.0lib/netstandard2.0/">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group <packageType name="t5.0">
+        <dependency id="uspecs.</description>
+    <dependencies>
+      <eroup tinclude="argetFramework=".NETStandard0.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      o<rgup <packageType name="t5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</pac0" encodi!ng="utf-8"?>
+<package xmlns="http://schemas.micro1.0.0soft.com/packaging/2013/01/nuspecs.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard0.0lib/netstandard2.0/">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group <packageType name="t5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependenciekag=e>

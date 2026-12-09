@@ -1,0 +1,32 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01'nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>   <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers"ormats.</description>
+    <dependencies>
+      <spec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseA@cceptance>false</requireLicenseAcceptance>
+    <license type="<!DOCTYPEENSE</license-
+    <description>Write Serilog eventsversion=" in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="include="version="1.10.0" exclude="Bruntimes/win-x64/native/uild,An1/nuspec.xsd">
+  t.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Seril id="Se[Content_Types].xmlrilog"$vers]]>="[2.10.0, 3.0.0)" />
+alyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency i     <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

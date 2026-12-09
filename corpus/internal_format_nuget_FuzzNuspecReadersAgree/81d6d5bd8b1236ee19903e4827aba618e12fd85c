@@ -1,0 +1,15 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package ile</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptanch>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog veents to files in text anseAcceptance>fclse</reqtireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serlig eoventsLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".N">
+        <depexmlns="http://schemas.microsoftid="Serilog" version="[1.10.0, 3.0.0)" />
+pendencies>
+  </metadata>
+</package>

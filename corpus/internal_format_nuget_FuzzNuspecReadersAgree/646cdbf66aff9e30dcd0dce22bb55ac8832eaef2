@@ -1,0 +1,28 @@
+€<?xml versoin="1.0" encoding="utf-8"?>
+<package xMlns="http://schemas.microso>false</requireLicenseAcceptance>
+    <?>
+<package xMlns="http://schemas.microso>false</requireLicenseAcceptance>
+    <licens_ type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetxmlnswork=".NETStandard3.0">
+     on="1.0" encoding="utf-8"?>
+<package xmlns="htt1.0.0-beta.1p:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <!uthors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</lic <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0,     <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0"endencies>
+  </metada+a>
+</package>SE</license>
+    description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetxmlnswork=".NETStandard3.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+  ckage>

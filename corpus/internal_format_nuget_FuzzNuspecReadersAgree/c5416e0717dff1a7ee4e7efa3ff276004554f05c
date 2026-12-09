@@ -1,0 +1,30 @@
+€<?xml version="1.0" encoding="utf-8"?
+p<>ack×£e xmlns="http://schemas.microsoft.com/packaging/4026/01/nuspec.xsd">
+  <metadata minClientVersion="2.1
+   [   <group tar<dependency id="Serilog" ver1.0.0-beta.1" excl  <group tar<dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?gro <group targetFram2">
+    <id<tags>>Sts.</desc[ription>
+    <dependencies>
+      <groux targetFramework=".NETStandard2.0">
+   enc     k=".NETStandard2.0">
+   enc     <dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?g
+uop>r   [   <group tar<dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?group>
+   [   <group targmas.microsoft.com/packaging/4026/01/nuspec.xsd">
+  <metadata minClientVersion="2.1
+   [   <group tar<dependency id="Serilog" ver1.0.0-beta.1" excl  <group tar<dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?gro <group targetFram2">
+    <id<tags>>Sts.</desc[riptionetFramework="net5.0"ude="Build,Analyzers" />
+      <?gro <group targetFram2">
+    <id<tags>>Sts.</desc[ription>
+    <dependencies>
+      <groux targetFramework=".NETStandard2.0">
+   enc     k=".NETStandard2.0">
+   enc     <depeWndency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?g
+uop>r   [   <group tar<dependency id="Serilog" ver1.0.0-beta.1" exclude="Build,Analyzers" />
+      <?group>
+   [   <group targetFramework="net5.0">        <dependency id="Serilog" version;"[1.10.0, 3.0.0)" />
+      </group>
+    </dep/package>

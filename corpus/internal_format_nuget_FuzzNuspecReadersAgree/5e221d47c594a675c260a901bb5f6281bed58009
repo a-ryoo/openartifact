@@ -1,0 +1,9 @@
+€<?xml version="1.0" enoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.comle</id>
+    <version>5.0.0</version>
+    <authori>Serilog Contributorrs>
+    <requireLicenseAcceptance>false</reency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>
