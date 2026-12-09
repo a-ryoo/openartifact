@@ -1,0 +1,1 @@
+€{"nr":1,"depends":["python >=3.8","numpy"],"constrains":["scipy <2"],"license":" MIT 1","license_es":"","track_features":["a","b"]}
