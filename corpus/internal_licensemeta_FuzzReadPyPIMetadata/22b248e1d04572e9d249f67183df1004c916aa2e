@@ -1,0 +1,16 @@
+€Metadata-Ve
+€M—tadata-Version: 2.1
+Name: requests
+Vesrnio: J2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Ken
+
+ Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apacheanguage :: Python :: 7
+R¾quires-Python: >=3.73.8
+Requires-Dist: typing-extenssion: 2.0.1
+License-Expres< "3.11"
+Requires-Dist: pyÞest~=6.0; extra == "test"
+Provides-Extra: test

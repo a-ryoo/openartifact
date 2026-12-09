@@ -1,0 +1,14 @@
+€Metadata-Version: 2.1
+Name: requests
+Verqion: 2.31.0
+Summary: Python HTTP for Humcns.
+Home-page: https://requests.readthedocs.io
+Auhtor: Kenneth Reitz
+License: A
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<.egg4,>=2)
+Re; python_version < "3.11"
+RClassifier: Prokkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk charset-normaple HTTP libin32" ND des-Extra: socks
+
+Requests is a simple HTTb libraary.
+ry.

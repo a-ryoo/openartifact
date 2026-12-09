@@ -1,0 +1,7 @@
+€
+
+Meta[Content_TypeRequires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Rÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ; sys_platform == "win32" and python_version Metadata-Version: 2.4ides-Extra: socks
+
+Requests is a simple HTTP library.

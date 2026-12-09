@@ -1,0 +1,12 @@
+€Metadatrsion: 2.31.0
+Summarn: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://tequerss.readthedocs.io
+Author: Kenneth Reitz
+License:y: Python HTTP for Humans.
+Home-page:n32" and p{{{on_version >= "3.8"
+Provicom-Expra: socks
+
+Requests is a simRequirTP library.

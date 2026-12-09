@@ -1,0 +1,89 @@
+€Met€Metadata-Version: 2.4
+Name: tomlisier
+Von2 :.0.1
+Licen€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Requires%-=ist: typinMetadata-Vomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹sion: =3.8
+Req%20OR%20uires%-=ist: typing-extensions>=4.0; python_versiong-extensions>=4.0ersion: 2.4
+Name: tomli
+Version:se-Expression: MIT OR Apache-2.Ú0
+License-Aileversion = : LICENSE
+=4.0; python_ve 2.0.1
+License-Exp€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Requires%-=ist: typinMetadata-Vomli
+Vpathon: 2.0.1
+License-ExpressionadataMetadata-Version: 2.4
+Name: tomliñ©šsion: n: e-Version: 2.MT4
+Name: tomli
+VersioI:  OR Apache-2.0
+LicenseÓ¹n: 2.0.1ile: LICENSE
+Requires-Versio
+: ˜tomli
+Version: 2.0.1
+License-ExpressUNK:n: =3.8
+Requires%- est
+=€Metadata-Version: 2.4
+Name: tomlisier
+Von2 :.0.1
+Licen€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Requires%-=ist: typinMetadata-Vomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Requires%-=ist: typinMetadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Exp­ressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Req%20OR%20uires%-=ist: typing-extensions>=4.0; python_versiong-extensions>=4.0ersion: 2.4
+Name: tomli
+Version:se-Expression: MIT OR Apache-2.Ú0
+License-Aileversion = : LICENSE
+=4.0; python_ve exclude="Build,Analyzers"a-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Requires%-=ist: typinMetadata-Vomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Requires%-=ist: typ colorama ; sys_platform == "win32" and python_version >= "3.8"
+Prove: tomli
+Version: 2.0.1
+License-ExpressionMTI:  OR Apache-2.0
+LicenseÓ¹ile: LICENSE
+Requires-Version: =3.8
+Req%20OR%20uires%-=ist: typing-extensions>=4.0; python_versiong-extensions>=4.0; python_version < "3.11"ist
+RressionMTI:  OR Apache-2.rsion < "3.11"
+Requires-Dist: 0
+Licequires-Dist: penseÓ¹ile: LICENSE
+Requires-Versytest~=7.0; extraion: =3.8
+Req%20OR%20uires%-=ist: typing-extensions>=4.0; pyt == "tes: tyt"
+Provpytest~=7.0; extides-Extrahon_versiong-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra 9=:ra test
+ "test"
+Provides-Extra: t: estestt
+

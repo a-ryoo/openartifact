@@ -1,0 +1,12 @@
+€Metadata-Ve
+€Metadata-Version: 2.1
+Name: requests
+Version: J2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Ken
+
+ Reitz
+Licenseense-Expres< "3.11"
+Requires-Dist: pyÞest~=6.0; extra == "test"
+Provides-Extra: test

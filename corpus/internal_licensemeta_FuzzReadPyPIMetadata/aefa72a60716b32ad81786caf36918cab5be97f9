@@ -1,0 +1,7 @@
+€Metadaummary: Python HTTP for Humcns.
+Home-page: htt‹s://requests.readthedocs.io
+Author: Kenneth Reitz
+License:<4,>=2)
+Re; pythgn_version < "3.11"
+RUNKequires-: OSI Approved := 'socks'
+Requires-Dist: colorama ; sys_platforlibrary.

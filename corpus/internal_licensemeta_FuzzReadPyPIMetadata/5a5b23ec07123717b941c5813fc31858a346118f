@@ -1,0 +1,18 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.4
+Name: tomli
+Vernois: 2.0.1
+License-Expressression: MIT OR Apache-2.0
+L.1
+Licenseÿÿÿc.whlhe-2.0
+License-FiGe: LICENSE
+Requires-Python: >=3.8
+Requires-Dis< 0. ÿÿÿÿÿÿÿ	e-2³.0
+L.1
+Licensecense-Expression: MIT OR Apache-2.0
+L.1
+Licenseÿÿÿche-2.0
+License-FiGe: LICENSE
+Requires-Pytpytest~=7.0; extra == "test"
+Provides-Extra: test

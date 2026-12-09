@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: toml_
+Version: 2.0.1
+Licenσσσσσσσσσσσσσσσσσσχσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσσse-Expression: MIT Oion: 2.40; python_version
+R%quires-Dist: pytest~=7.0; extra == "test"
+Provr.gzideClasspath-exception-2.0s-Extra: test

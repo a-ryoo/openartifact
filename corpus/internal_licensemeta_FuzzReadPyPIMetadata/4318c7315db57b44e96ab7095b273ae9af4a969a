@@ -1,0 +1,4 @@
+€Metad_
+Versioile: LICENSE
+Rewuires-Pquire}-D xmlns="http://schemas.microsoft.cBSD-3-Ceom/packaging/2013/05/nuspeg-Dist: pytest=~7.0; extra == "test"
+Provides-Extra: test

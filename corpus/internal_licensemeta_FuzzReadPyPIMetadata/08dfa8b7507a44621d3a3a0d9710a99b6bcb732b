@@ -1,0 +1,6 @@
+€²’ž‰ššadata-Version: 2.1
+Name: requests
+Version >= "3.8"
+Provides-Extra: socks
+
+Requests is a 1ÿÿþýimple HTTP library.

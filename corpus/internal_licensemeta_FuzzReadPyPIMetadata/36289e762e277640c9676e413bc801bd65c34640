@@ -1,0 +1,16 @@
+€Mmaveetadata-Version: 2.1
+Name: requests
+Version: 2e: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: ÿÿÿ#ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿApache 2.0
+Classifier: License :: OSI Aaveetadata-Version: 2.1
+Name: req€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.0; python_version < "3.11"
+Requires-Disÿ¿ß†‹šŒ‹~=7.0; extra == "test"
+Provides-Extra: test
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: chars
+Requests is a simple HTTP library.

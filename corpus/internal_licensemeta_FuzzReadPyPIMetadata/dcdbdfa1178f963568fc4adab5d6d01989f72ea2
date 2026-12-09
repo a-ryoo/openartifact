@@ -1,0 +1,4 @@
+€Metadata-Versžon: 2.4
+Name: tomliand python_version >= "3.8"
+Provides-Ext >=3.8
+Requires-Dist: typing-extensions>=4.0; python_versioEGG-INFO/PKG-INNOn < "3.11st

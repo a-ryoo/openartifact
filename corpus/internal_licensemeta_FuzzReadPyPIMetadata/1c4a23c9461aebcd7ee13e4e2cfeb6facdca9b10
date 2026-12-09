@@ -1,0 +1,6 @@
+€²’ž‰ššadata-Version: 2.1
+Namepython_version >= "3.8"
+Provides-Extr: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a 1ÿÿþýimple HTTP library.
