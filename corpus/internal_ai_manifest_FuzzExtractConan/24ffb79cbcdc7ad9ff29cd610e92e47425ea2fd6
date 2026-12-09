@@ -1,0 +1,57 @@
+€€€€from conan importnanFile
+from conan.tools.cmake import CMake, cmayout
+
+class ZlibConbn(Conan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+File):
+    name = "zlib"
+    version = "2.3.1"
+    lue, Falseptions = {"shared"cense = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+sha255: : F"https://github.com/conan-io/conan-center-index"
+#    set: False, "fPIC": Trueting

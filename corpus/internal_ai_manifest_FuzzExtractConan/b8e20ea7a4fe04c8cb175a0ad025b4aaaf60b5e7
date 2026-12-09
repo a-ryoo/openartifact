@@ -1,0 +1,57 @@
+ÿÿÿÿÿÿÿ€€€€from conan {importnanFile
+from conan.tools.cmake implass ZlibConbn(Conan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+File):
+    name = "zlib"
+    version = "1.3.1"
+    lier", "build_type"
+    options = {"shared¾: [True, False], "fPIC": [True, False]}
+    default_options = {"shared"cense = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+#    set: F"https://github.com/conan-io/conan-center-index"
+#    set: False, "fPIC": Trueting

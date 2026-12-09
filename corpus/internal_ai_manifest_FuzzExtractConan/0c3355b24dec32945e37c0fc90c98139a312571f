@@ -1,0 +1,4 @@
+€€€ההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההההDהההההההה€fהro import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+calss ZlibConan(C›nanÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ    build_type=ReleaseÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿFile):::::::

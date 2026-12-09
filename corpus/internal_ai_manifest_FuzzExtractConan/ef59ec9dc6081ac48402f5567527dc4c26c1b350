@@ -1,0 +1,5 @@
+€€€€from conan importnanFile
+from conan.tools.cmake import CMake, cmake_layout
+url = "https://github.com/conan-io/conan-center-index"
+sha256: : F"https://github.com/conan-io/conan-center-index"
+#    set: False, "fPIC": Trueting

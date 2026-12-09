@@ -1,0 +1,4 @@
+€€€€from conan iÿÿconanfile.pyst_reÿquires(onan.tools.cmake iNmport CMake, cmake_layout
+
+class ZlibConan(ConanFile):nanFile×ÅõÚ   name = lib"
+ "zl   ivb"

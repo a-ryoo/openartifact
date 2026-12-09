@@ -1,0 +1,58 @@
+ÿÿÿÿÿÿÿ€€€€fro ncm anoimportnanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConbn(Conan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+File):
+    name = "zlib"
+    version = "1.3.1"
+    lišİÓßİŠild_type"
+    options = {"shared¾: [True, False], "fPIC": [True, False]}
+-io/conan-cen    default_options = {"shared"cense =     test_requires = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+#    set: F"https://github.com/c False, "fPIC": Trueting

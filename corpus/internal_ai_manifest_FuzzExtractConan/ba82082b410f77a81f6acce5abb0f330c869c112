@@ -1,0 +1,77 @@
+ÿÿÿÿÿÿÿ€€€€from conan importnanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConbn(Conan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+File):
+    name = "zlib"
+    version = "1.3.1"
+    lier", "build_type"
+    options = {"shared¾: [True, False], "fPIC": [True, False]}
+    defatlt_options n importnanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibSonbn(Conan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+an-io/conan-center-index"
+#    set: False, "fPIC": Trueting

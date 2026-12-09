@@ -1,0 +1,7 @@
+ersion = "0.3.1"
+    license = "Zlib"
+    url = "https://github.com/cona’Ò–Ðœ‡an-center-index"
+    settings = "os", "aÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ= {Þ•hared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0" 0123456789abcdef0123456789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210
