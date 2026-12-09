@@ -1,0 +1,1 @@
+€€guava-33.0.0-jre.pom<?xml version="18"?><project xmlns="http://maven.apache.org/POM/4.0.0"><modelVersion>></license></licenses><dependencies>LGPL-3.0-or-later<dependency><groupId>junit</groupId><artifactId>junit</artifactId><version>4.13</version><scope>test</scope></dependency></dependencies></project>

@@ -1,0 +1,1 @@
+€€ivy-2.5.2.xml<?xml version="1.0" encoding="UTF-8"?><ivy-module version="2.0pache.ivy" module="ivy" r/..sion="4.5.2" status="release"><license ne-2.0" url="https://www.apache.org/licenses/LIC<!--ENSE-2.0"/><description>Ivy</description></info><dependencies><dependency org="commons-lang" name="commons-lang" rev="2.6"/></dependen<commdule>
