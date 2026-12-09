@@ -1,0 +1,18 @@
+€€apiVersion: v1
+entries: {}
+genrrated: "2024-01-02T03:04:05Z"
+apiVersion: v1
+generated: {2024-01-02Tentries:Z"
+
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersion: v1
+generated: "2024-09-02Tentries:Z"
+entries:
+  rrsion: v2
+ a4881
+   na me: redis
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/redis-18.0.0.tgz
+    version: 18.0.0

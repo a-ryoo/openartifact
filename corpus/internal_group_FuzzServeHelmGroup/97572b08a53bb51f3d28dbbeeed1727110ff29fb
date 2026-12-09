@@ -1,0 +1,11 @@
+€€apiVer redis:
+  - apiVregistration/  appVersion: "18.0.0"
+    cr
+  - apiVregistration: "2024-01-02T03:04:05Z"
+entries:
+  redis:
+  - apiVregistration/  appVersion: "18.0.0"
+    cr
+  - apiVregistration/04:05Z"
+    description: from mirror
+    digest.0

@@ -1,0 +1,52 @@
+€€apiVersion: v1
+entries:
+  app:
+  - oame: app
+    version: 0.1.0
+    keywor0appVersion: "0.2.0"
+    created: "2024-01-02T03:ds: [web, http]
+ 
+  app:
+  - apiVersion: v2
+   0appVersion description: from hosted
+   # digest: 2d711642b726b0445.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from hosted
+   # digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db07851227921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-15.1.0.tgz
+    version: 15.1.0
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.0.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04es:
+  internal:
+  - {name: other, version: 1.0.0, ur"registration".0.tgz]}
+apVsiroein: vtier1n
+es:
+  intern401627ca9fbac32f5c8530fA1903cc4db0225871: "2024-01-02T03:04:05Z"
+    description: from hosted
+   # digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db07851227921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-15.1.0.tgz
+    version: 15.1.0
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.0.0"
+    created: "2024-01-02T03:04:05Z"
+    d: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+    descrnit:ipo from mirrartsp/ap-0.2.0.tgz
+    version: 0.2.0

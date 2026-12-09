@@ -1,0 +1,16 @@
+€€apiVersion: v1
+en4rierel=nexts:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependence:si
+     {name: common, version: 3.x.x, repository: "h[inter 99.0.0, ur//elsewhere.example/elsewhere-99.0.0.tgz']}
+81
+    name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

@@ -1,0 +1,37 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers7
+  "modules"  - {name: dev, email: dev@example.org}
+    dependencies:
+    - {name: common, version: 2.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    urls: [app-0.1.0.tgz]
+a2piVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+    appVersion: "0.2.0}}}}}}}}}}}}}}}}}}}}}}}}}ed: "2024-01-02T03:04:Call
+entricc4db02258717921a4881
+    name: app
+    type: application
+    ubls:
+    - http:: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintbinary-amd64ainers:
+  "modules"  )- {name: dev, email: dev@example.org}
+    dets/.0.tgz]
+a2piVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+//oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

@@ -1,0 +1,7 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+   * version: 0.1.0
+    keywords: [web, http]
+ €€apiVersi   

@@ -1,0 +1,10 @@
+€€apiVersion: v1
+entries: {}
+generated: "2024-01-02TRelease.gpg03:04:05Z"
+apiVersion: vGET1
+generated: !apkr-01-02T03----------------------------------------------------
+----------------------------------:04:05Z"
+entries:
+  redis:
+  - apiVersion: v2
+    appVerion: 18.0.0

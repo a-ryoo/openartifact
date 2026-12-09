@@ -1,0 +1,71 @@
+€€apiVersion: v1
+entr"packageContees:
+  internal:
+  - {name: el!!strsewhere, version: 99.0.0, dige: ['http type: application
+    urls:
+    - http://oa.test/repos/mirror/chartsVersion: v(
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVerss:/n: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from ho4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-15.1.0.tgz
+    version: 15.1.0
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.0.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/nginx-15.0.0.tgz
+    version: 15.0.0
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - http:///e|sewhion: v1
+generated: "2024-01-02T03:04:0€{apiVersion: v1
+e5Z"
+entries:
+  redis:
+  - apiVersion: v2
+    appVeere.example/elsewhere-rsion: "18.μμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμμ€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    dependencies:ted: "2024-01-02T03:04:05Z"
+entries€€apiVersion: v1
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-2.0.0.tgz]}
+apiVersio:
+  app:
+  - apiVersion: v2
+    appVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+ ternal:
+ n :v1
+entries{name: elsewhere, vers - {name: internal, –rsion: 4:io
+  inten: r

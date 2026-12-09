@@ -1,0 +1,17 @@
+€€apiVersion: v1
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""": v1
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from ho4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/ch""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""": v3
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from ho4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-15.1.0.
+    appVersi.:"o02n 0.2.0

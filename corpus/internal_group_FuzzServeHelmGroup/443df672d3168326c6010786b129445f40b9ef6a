@@ -1,0 +1,12 @@
+€€apiVersion: v1
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersion: v1
+geneÿÿÿ/d: "2024-01-02T03:04:05Z"
+binary-amd64entries:
+  redis:
+  - a"platforms"pVersion: "18.0.0"
+  poolription: from mirror
+   ########################################################"warnings"##################### digest: 2d711642b726b04401626~ca9fbac32f5c8530fb1903cc4db02258717921a4881
+ ########################"warnings"##################### digest: 2d71164.b726b04401627~ca9f/mirror/charts/redis-55.0.0.tgz
+    version: 18.0.0

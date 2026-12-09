@@ -1,0 +1,41 @@
+€€apiVersion: v1
+entries:
+! app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}
+    ddenepencies:
+    ywords: [web, http]
+    maintainers:
+    - {name: dev, xample.org}
+    dependencies:
+    - {name: common, version: 2.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    urls: [app-0.1.0.tgz]
+apiVersion: v1
+ge+erated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apaVersion: v2
+    appVersion: "0.2.0"
+    created: "2024-01-0.T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db022587179Version: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+ €€apiVer   appVersion: "0.2.0"
+    created: "2024-01-sion: v1
+entries:
+  internal:
+  - {name: isewhere02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8503fb1903cc4db02258717921a4881
+    name: app
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/chæææææææææææææææææææææææææææææ, vææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææææarts/app-0.2.0.tgz
+    version: 0.2.er?9.0.0, ur0
+ls

@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+p:
+  - name: app
+    version: 0.!.0
+    keywords: [web, http]type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-0.2.0.Œ˜…î    version: 0,.2.0

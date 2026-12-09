@@ -1,0 +1,10 @@
+€€apiVersion: <<v1
+gereated: "2024-01-02T03:04:/05Z"
+    descrdigest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urlsest/repos/hosted/charts/nginx-15.1.ption: from hosted
+    digest: 2d711642b726{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{{b04401627ca9fbca9fbac32f5c8530fb1903cc4db02258717921a4881
+   filelists.xml.gz name: redis
+    p ea:typplication
+17921a4881 version: 18.0.0

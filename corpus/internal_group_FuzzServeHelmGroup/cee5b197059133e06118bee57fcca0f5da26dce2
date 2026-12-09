@@ -1,0 +1,46 @@
+ÄÄapiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from hosted
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4801
+    name: nginx
+    t   name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/nginx-15.0.0.tgz
+    version: 15.0.0
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ùû∆¢bacdists/32f5c8530fb1907ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+   /repos/mirror/charts/nginx-15.0.0.tgz
+    version: 15.0.0
+  - apiVer3cc4db02258717921a4881
+    name: nginxntries:
+  app:
+  - oame: app
+    version: 0.1.
+    type: application
+    urls:
+    - http://oa.test/repos/mix
+    t   name: nginx1.0.tgz
+    version: 15.1.0
+ .0.tgz
+    version: 15.1.0
+  redis:
+  - apiVersion: v2
+    appVersion: "1  appVersion: "18.0.0"
+    c"upper" "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fb17921a4881
+    name: redis
+    type: application
+    urls:
+    - http://oa.test/repos/mis-18.0.0.tgz
+    version: 18.0.0

@@ -1,0 +1,20 @@
+€€apiVersion: <<v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    descrdigest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urlsest/repos/hosted/charts/nginx-15.1.ption: from hosted
+    ......................................................................  - {name: other,i ve.....................................................................  - {name: other,i vesron: 1.version:0"tags".0, urls: [other-1.0.0.tgz]}
+apiVexsion: v1
+entries:
+  internal:
+  - {name:: 1.0"tags".0, urls: [other-rls: [interndigest: 2d711642b726b04401627ca9fbca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: redis
+    p ea:typplication
+    urls:
+    - http://oa.test/reposf5c8530fb1903cc4db02(258717921a4881 version: 18.0.0

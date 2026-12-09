@@ -1,0 +1,11 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+   * version: 0.1.0
+    keywords: [web0httr://o,a.test/repo!/mir    created: "2024-01-02T~3:04:05Z"
+    description: from mirror
+   "id"################################################################################### digest: 2d711642b726b04401627ca9fbac32f5c8530b1f903cc4db02258717921a4881
+    name: redis
+1    type: applicatror/charts/app-0.2.0.tgz
+    version: 0.2.0
