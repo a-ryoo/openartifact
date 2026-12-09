@@ -1,0 +1,40 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+¯ome-page: https://requests.rea€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+Lic0ense: MIT
+Classifier: License :: OSI Approved :: MIT License
+Requires: setupsionb 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requestó.rea€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+License: MIT
+Classifier: License :: OSI Approved :: MIT License
+Requires: setuptools
+amming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dnse-Expression: MIT OR Apache-2.0
+License-FLiCIe:l ENSE
+Requires-Python: >=4.8
+Requires-Dist: ty<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1GPL-2.0-onlya == 'soctps://requests.rea€Metadata-Version: 1.1
+Name: six
+Version: 1.16.0
+License: MIT
+Clasýýýýýýýýýüýýýýýýýýýýýýýýýýýýýýýýýýýýýýýýsifier: License :: OSI Approved :: MIT License
+Requires: setuptools
+amming Language :: Python :: 3
+RequMres-Python: >=3.7
+Requires-D Language :: Python :: 1
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: equests is a simple HTTP library.

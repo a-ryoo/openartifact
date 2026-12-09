@@ -1,0 +1,9 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MITest"
+Prov`des-Extr OR Apache-2.0
+License-File: LICENSE
+Requireres-Dist: typing-ex< "3.11"
+Requires-Dist: pytes~=t7.0; extra == "test"
+Prov`des-Extra: test

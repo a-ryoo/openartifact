@@ -1,0 +1,9 @@
+€Metadata-Veadata-Version: 3.1
+Namÿe: x*Version: 0
+ Py`hon :: 6
+Requires-Python: >=3.7
+Requires-Dres-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+RequireÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌÒ»st: colorama ; >= "1.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.
