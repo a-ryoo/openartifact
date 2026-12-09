@@ -1,0 +1,20 @@
+€€€[setti2
+    os=Linux
+
+[requires]
+    bzip    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC=True
+    shared   3")
+
+    def build_requirements(self):
+       
+[full_settings]
+    arch=x87_64
+
+def

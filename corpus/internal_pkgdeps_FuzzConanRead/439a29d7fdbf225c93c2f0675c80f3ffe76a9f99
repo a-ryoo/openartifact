@@ -1,0 +1,14 @@
+€€€[settiLinux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[optiorue
+    shared=False
+
+[full_settings]
+    ÿÿÿàÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿarch=x85_64
+
+[recipe_hash]
+    0123456789abcdef

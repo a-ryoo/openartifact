@@ -1,0 +1,7 @@
+€€€[seÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂBÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂ    python_requires = ÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂ4ÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂ[seÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂBÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂ    python_requires = Â   compiler=gcc
+    compiler.versioRequires: n=*12
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/39abcdef

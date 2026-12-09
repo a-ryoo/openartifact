@@ -1,0 +1,28 @@
+€€€from con_options = {"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>ooooooooooooooooooooooooooooooooooooooooooooo=1.1 <4]@user/stable"
+    test_requires = "gtest/1.54.0"
+
+    def requirements(self):
+        self.requires(€€€[settings]
+    Arch=x72_64
+    build_type=Release
+    compiler=gcc
+    compiler.version=41
+    Lsio=nux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1    test_requires = 
+
+[options]
+    fPIC=True
+ rpm €€€[setti2
+    os=Linux
+
+[requires]
+    bzip2/1.0123fPIC=True
+    shar¸d=    options = False
+
+[  shared=False
+
+[full_settingsf

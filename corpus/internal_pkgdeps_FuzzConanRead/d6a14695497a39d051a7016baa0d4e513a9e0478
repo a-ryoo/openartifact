@@ -1,0 +1,16 @@
+€€€from conan import ConanFile
+from conan.tools.cma?e import CMakÿÿÿÿÿÿÿe, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+     requires = "bz"2/ÏÑÏÑÇÝÓà"openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requime = "zlib"
+     requires = "bz"2/ÏÑÏÑÇÝÓà"openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    .1.tar.gz"
+   àŒ—žÍÊÉÁ "9aùùùùùùùùùùùùùùùùùùùùùùùùùùùù.Py: 01 0123f
+conandata.yml: fe9876543210fedcba9876543210

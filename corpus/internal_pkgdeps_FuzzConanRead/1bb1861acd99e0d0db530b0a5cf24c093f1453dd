@@ -1,0 +1,24 @@
+€€€[setti2
+    os=Linux
+
+[requires]
+    bzip    os=Linux
+
+[requetti2
+    os=Linux
+
+[requires]
+    bzip    os=Linux
+
+[00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+
+[options]
+    fPIC= shared=False
+
+[full_settings]
+    arch=x86_64
+
+[recipe_hash]
+    0123456789abcdef

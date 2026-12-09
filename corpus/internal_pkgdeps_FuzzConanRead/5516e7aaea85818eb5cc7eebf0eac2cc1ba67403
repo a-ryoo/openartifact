@@ -1,0 +1,7 @@
+: Trurements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def bu¼ild_requirements(self):
+     settings]
+File
+fr    om conan.tools.arcc

@@ -1,0 +1,21 @@
+€  build_tzlib/1.3.1ype=Release
+    cc
+    compiler.version=06
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    openssl/3.2.1
+ÿ[options]
+    fPIC=True
+    shared=False
+fmtull_sgtniets]
+    arcmpiler.version=06
+    os=Linuinfo/recipe/meta.yamlp2/1.0.8
+    openssl/3.2.1
+ÿ[options]
+    fPIC=True
+    shared=False
+
+[full_sgtniets]
+    arch=x86_64½½½from conan import ConanFile½½½½½½½½½½½½½½½½½½½½½½½½"versio½½½"version":½  data-Version: 2.1789abcdeæ

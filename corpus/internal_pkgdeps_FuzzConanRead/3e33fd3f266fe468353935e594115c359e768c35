@@ -1,0 +1,11 @@
+€€€[seÂÂÂÂÂÂ    arch=x86_64
+
+[recipe —Œ—¢õ×   0ÏÍRequiÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂBÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂ    python_requires = ÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂ4ÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂttings]
+    arc2.1
+
+[options]
+    fPIC=True
+    shared=FalLicense-File: ings]
+    arch=x86_64
+
+[recipe —Œ—¢õ×   0ÏÍRequires:cdef

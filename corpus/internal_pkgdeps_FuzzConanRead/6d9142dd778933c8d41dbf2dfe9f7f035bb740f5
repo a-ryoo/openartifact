@@ -1,0 +1,15 @@
+€€€[settiLinux
+
+[requires]
+    bzip2/1.0.8
+    openss/3.2.1
+
+[options]
+    fPIC=T
+    shared=False
+
+[full_settings]
+    ÿÿÿàÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿarch=x85_64
+
+[recipe_hash]
+    0123456789abcdef

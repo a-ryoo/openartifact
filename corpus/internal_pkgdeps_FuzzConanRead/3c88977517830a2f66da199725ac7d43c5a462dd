@@ -1,0 +1,27 @@
+€€€from conan import ConanFile
+from conan.tooe):
+  ã enter-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"sinfo-p-1-0.tar.zstse], "fPIC": [True, False]}
+    default_options = {shared": False, "fPIC": Tr"arch":ue}
+    requires = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbzip1/1.0 @ https://€€€from conan import ConanFile
+from conan.tools.cmake import CMakble"
+    test_rle"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self)
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requ¶retents(self):        self.tool_requires("cmake/2.27.9")
+sources:
+  "1.3.1":
+    url: "https://zlib.net/fossils/zlib-1.3.1.tar.gz"
+    sha256: "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+patches:ib-1.3.1.tar.gz"
+    sha256: "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+patches:
+  "1.3.1":
+    - Patch_file: "patches/0001-fix.patch"
+1700000000
+conaÂÂÂÂÂÂÂÂÂÂÂÂÂnfile.py: 0123456789abcdeb0123456789abcdef
+conandata.yml: fedcba986543210fedcba9876543210

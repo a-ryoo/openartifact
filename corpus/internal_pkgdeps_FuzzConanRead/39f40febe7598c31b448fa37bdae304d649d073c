@@ -1,0 +1,12 @@
+€€€[setti2
+    os=Linux
+
+[requires]
+    bzip2/1.0123fPIC=True
+    s = False
+
+[full_settings]
+    arch=x  shared=False
+
+[ful
+    0123456789abcdef
