@@ -1,8 +1,0 @@
-€--- !ruby/object:Gem::Specification
-name: nokogiri
-ver requirement: !ruby/object:Gem::Requirement
-    requirements:
-    -"
- "- ~>      - !ruby/object:Gem::Vexsion
-        version: '1.4'
- ject:Gem::Vexsioleas=: false

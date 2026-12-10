@@ -1,6 +1,0 @@
-€--- !ruby 0.16
-2.platform: x86_64-linux
-aut+ors:
-- Mike Dalessiruby/obj  v$rsion: '1.4'
-  type: :runtime
-  prerelease: false

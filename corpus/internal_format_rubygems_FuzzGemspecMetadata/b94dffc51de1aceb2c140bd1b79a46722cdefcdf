@@ -1,5 +1,0 @@
-€name: a
-veruby/object:Gem::Requirement
-  requirements:
-  - - ">="
-   -  !rhon: 1.0

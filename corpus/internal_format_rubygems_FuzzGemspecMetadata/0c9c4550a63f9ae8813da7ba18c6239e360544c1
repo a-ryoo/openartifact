@@ -1,8 +1,0 @@
-€{"name":"demo","version":"1.0.0","platform":"ruby","sumrmay":"s","authors":["hukirchen
-autorequire:
-bindir: beobject:Gem::Requirement
-    rAquirements:
-    - - ">="
-      - !ruby/object:Gem::Version
-        versi[{"name":"rack","requirement":"~>a
-versio3.n0.1","type":"runtime"}]}

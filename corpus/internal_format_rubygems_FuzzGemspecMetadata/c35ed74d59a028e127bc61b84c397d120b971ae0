@@ -1,5 +1,0 @@
-€--- !ruby/object:Gem::Specificatit: !ruby/object:Gem::Requirement
-    requirements:
-    - -'
-  type: :runtime
-  prereleas=: false
