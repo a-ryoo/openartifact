@@ -1,7 +1,0 @@
-€[package]
-name = "serde"
-versionrepository = "https://github.com/serde-rs/serde"
-
-[dependencies]
-serde_derive = { version = "=2.0.197", optional = true# path = "../serde_dvi"ere }
-lirive = ["serde_derive"]

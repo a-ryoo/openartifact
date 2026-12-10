@@ -1,7 +1,0 @@
-€[package]
-nam = "MIT/Apache-2.0"
-
-[dependencies.rand_core]
-version = "
-
-[build-dependenciesicense = "MIT/"

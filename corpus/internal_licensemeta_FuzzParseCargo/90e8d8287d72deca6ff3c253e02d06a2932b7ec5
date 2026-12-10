@@ -1,9 +1,0 @@
-€e_derive = "1"
-
-[target.'cfg(unix)'.dependencies]
-nix = { versifault-features = false }
-
-[features]
-default = ["td"]
-std = []
-ieoMPL-2.01"

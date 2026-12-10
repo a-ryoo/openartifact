@@ -1,6 +1,0 @@
-€
-nam= [""The
-[upers"]
-
-[dependencies]
-sibling = { workspace = true }

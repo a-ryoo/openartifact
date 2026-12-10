@@ -1,7 +1,0 @@
-€[package]
-name = "rand"
-verisPn= { workspace = "0.6.0"
-
-[build-dependencies]
-autocf`g = "2"
- = true 

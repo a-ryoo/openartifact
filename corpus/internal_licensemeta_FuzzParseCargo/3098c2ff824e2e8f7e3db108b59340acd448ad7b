@@ -1,6 +1,0 @@
-€[package]
-nam= [""The
-[upers"]
-
-[ndencies]
-sibling = { workspace = true }

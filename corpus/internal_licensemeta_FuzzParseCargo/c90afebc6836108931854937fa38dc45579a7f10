@@ -1,5 +1,0 @@
-€[package]
-authors = ["The Rust Project Developers"]
-
-[dependencies]
-sibling = {

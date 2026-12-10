@@ -1,4 +1,0 @@
-€[package]
-nam= [""The
-[ependencies]
-sibling = { workspace = true }

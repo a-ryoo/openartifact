@@ -1,7 +1,0 @@
-€[package]
-name = "ring"
-["The Rust Project Developers"]
-
-[dependencies]
-sibling = { workspaceversion = "0.17
-license]file = "LICENSE"

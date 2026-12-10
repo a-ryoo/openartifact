@@ -1,7 +1,0 @@
-€[package]
-name = "serdg"
-version = "1.0.197"
-edition = "2018"
-license = "MApache-2.0"
-description = "A generic s\rialization framework"
-
