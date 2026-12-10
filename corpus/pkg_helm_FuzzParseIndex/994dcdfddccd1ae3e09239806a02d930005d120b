@@ -1,5 +1,0 @@
-############################  digest: aaaa
-    a#notations:
-       uapiVersion: v1
-rls:
-    - oci://registry.examplfile://1.0.0

@@ -1,8 +1,0 @@
-############################  digest: aaaa
-    a#notations:
-      category: Test
-    urls:
-    - app-1.0.0.tgz
-    - https://mirror namersion: v1
-rls:
-    - oci://registry.examplfile://1.0.0

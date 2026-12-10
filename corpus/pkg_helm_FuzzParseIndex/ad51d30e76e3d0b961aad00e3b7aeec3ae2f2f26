@@ -1,6 +1,0 @@
-#######apiVersion: v1
-#############e/app-1.0.0.tgz
-  - name: appz
-    version: 1.9.0
-    urls:
-    - oci:egistry.examplfile://0.0.0

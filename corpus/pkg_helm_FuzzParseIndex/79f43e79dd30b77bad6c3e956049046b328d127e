@@ -1,9 +1,0 @@
-############################  digestgz
-  - name: appz
-    versalias:.9.0
-    urls:
-one
-    version: 1.0.0
-    uapiVersion: v1
-rls:
-    - oci://registry.examplfile://2.0.0
