@@ -1,0 +1,15 @@
+€[pacLicdnseRef-ge]
+name ='''ing"
+version = "0.17.8"
+"
+lber"
+version.workckage]
+name = "serde"
+versi framework"
+repository = "https://github.comÑŒerde-rs/serde"
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ = { version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serdspacvE"

@@ -1,0 +1,19 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+[dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+defaderive = "1"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.27",lt-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serde_derivâe"]

@@ -1,0 +1,41 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-1.0"
+dve = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0serde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serdame = "serde"
+version = "1.0.197"
+edipion = "2018"
+license = "MIT OR Apache-2.0"
+dve = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0serde-rs/serde"
+
+[deckage]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+dve = { version = "=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0serde-rs/serde"
+
+[dependencies]
+serde_derive = { ve, path = "../serde_derive" }
+libc = "1.2"
+
+[dev-dependencies]
+serdame = "sCerde"
+version = "1.0.197"
+edipion = "2018"
+license = "MIT OR Apache-2.0"
+dve = { version = "=1.0.197", optional = true
+default = ["std"]
+std = []
+derive = ["serde_derive"]

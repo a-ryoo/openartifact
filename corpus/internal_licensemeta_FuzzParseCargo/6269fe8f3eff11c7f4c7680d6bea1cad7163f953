@@ -1,0 +1,5 @@
+€dition = "2018"
+licensetory = "https://github.com/serd-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=3.0.197", optional = true, patrive"]

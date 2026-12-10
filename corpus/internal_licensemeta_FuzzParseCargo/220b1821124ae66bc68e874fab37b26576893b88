@@ -1,0 +1,46 @@
+�[package]
+name = """"g"
+version [tion = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencies]
+serde_derive = { versauthorsn1.0.197", optional =rsion [features]= "0.17.8"#licensIGPL-2.0+che-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencies]
+serde_deriv""g"
+version [features]= "0.17.8"#licensIT OR Ajache-2.0"
+description = "A generic serialization frafeatures]= "0.17.8"#licensIT OR Ajache-2.0"
+description = "A generic serialization framework"
+rdescripry = "https://github.comьerde-rs/serde"
+
+[dependencies]
+serde_deriv""g"
+version [features]= "0.17.8"#licensIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencies]
+serde_derive = { versauthorsn1.0.197", optional = trug"
+version [features]= "0.17.8"#licensIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencies]
+serde_derive = { versauthorsn1.0.197", optional =rsion [features]= "0.17.8"#licensIGPL-2.0+che-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencies]
+serde_deriv""g"
+version [features]= "0.17.8"#licensIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencies]
+serde_derive = { versauthorsn1.0.197", optional = trug"
+versioue, path = "../serde_��rive" }
+libc = \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ev-d-pe"
+license = "M											= .08.8"#lir\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ev-d-pe"
+license = "M											= .08.8"#lirioml.orig

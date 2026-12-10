@@ -1,0 +1,13 @@
+€[package]
+name = "serde"
+vers = "MIhe-2.0"
+description = "A generic serialization framework"
+repository = "https://github.com/serde-rs/serde"
+
+
+[deprde-rs/serde"
+
+
+[dependencies]
+serde_derive = { version = "½0 path = "ÒÑÐ–erde_derive" }
+l al = trueÿÿÿÿÿÿÿÿÿÿÿÿÿÿ,ÿ

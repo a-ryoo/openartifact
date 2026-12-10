@@ -1,0 +1,12 @@
+€[package]
+name = "serde"
+version = "1.0.19framework"
+repository = ["https://github.com/serde?-rs/serde"
+
+[dencies]
+sÏÏ }
+
+[feaüÿres]
+default = ["stlicense.workspace = trued"]
+std = []
+derive = ["serde_derive"]

@@ -1,0 +1,13 @@
+€[package]
+name = """"g"
+version [features]= "0 OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comÑŒerde-rs/serde"
+
+[dependencies]
+serde_derive = { versiedition1.0.197", optional = trutional = tru , path = "../serde_¤šrive" }
+li€[package]
+name = "member"
+0eace = tr
+									= .08.8"#lir\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\e,v-d-pe"
+license = "M											= .08.8"#lirioml.orig

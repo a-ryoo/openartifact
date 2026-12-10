@@ -1,0 +1,9 @@
+€[package]
+licW = "drna"
+verslicWWWWWWWWWWWWWWWWWWWWWense = "MIT/Apache-2.0"
+
+[dependencies.rand_core]
+version  = "A erde-rs/serde"
+
+[dependencies]
+serde_derive = { version = "=1.0.197", optional =

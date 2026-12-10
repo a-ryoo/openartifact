@@ -1,0 +1,10 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A generic serialization framework"
+repository = "ht999999GPL-2.0+99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999tion framework"
+repository = "ht999999999999999999999999999999999999999999999999999999999999999999999999999999999999999
+[dependencies]
+serde_derive = { versie"]

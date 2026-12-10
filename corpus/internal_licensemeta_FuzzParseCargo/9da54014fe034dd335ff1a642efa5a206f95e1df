@@ -1,0 +1,13 @@
+€[package]
+name = "serde"
+vibc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencieskage]
+name = "member"
+vense.wo= true
+authOrs = ["The Rust Project 0evelostd"]
+std = [[dev-dependencies]]
+derive = ["serde_derive"]

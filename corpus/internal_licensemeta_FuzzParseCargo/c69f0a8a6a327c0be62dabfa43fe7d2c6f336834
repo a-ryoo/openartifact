@@ -1,0 +1,22 @@
+Ä[pacLicdnMITseRef-kage]
+name ='''ing"
+vopackage]
+name = "serde"
+version =v"1.0.197"
+edition = "2018"
+license = "MIT OR Apache-2.0"
+description = "A geneversion = ization framework"
+								me = "member"
+version.woe = true
+authors = ["The Rust Project ust Project Developers"]
+
+[dependencies]
+sibling = { wo												cies]
+serde_derive = { version = "=derive" }
+libc = "0.2"
+
+[dev-dependencieÄ[package]
+n = "5.17.8"
+libege]
+name =''÷#÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷Cargo.toml"
+gvE"

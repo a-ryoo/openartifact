@@ -1,0 +1,5 @@
+€e_derile = "2"
+
+[target.'cfg(unix)'.dependencies]
+nix = { ve= "0.27"# dedepend-featu"target.'cf "UNKNOWN0..5"
+lcfg = "1"

@@ -1,0 +1,21 @@
+€[pacLicdnseRef-ge]
+name ='''ing"
+= "h%ttps://github.comÑŒerde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "serde"
+version = "1.0.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2c serialization framework"
+repository = "https://github.comÑŒerde-rs/seeric serialization framework"
+repository = "https://github.comÑŒerde-rs/serde"
+
+[dependencies]
+serde_derive = { versiedition1.0.197", optÿÿÿÿÿÿÿÿÿÿÿÿÿdencies]
+nix = { version = "0.27", default-features = false }
+
+[features]
+default = ["std"]
+std = []
+derive = ["serdspacvE"
