@@ -1,7 +1,0 @@
-€Metadata-Version: 2.1
-NaMe:.a
- :: Python :: 3
-Requires-Python: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: urllib3 (<3,Version: 1

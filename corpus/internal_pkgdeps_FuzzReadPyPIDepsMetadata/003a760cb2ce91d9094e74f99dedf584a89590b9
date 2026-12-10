@@ -1,6 +1,0 @@
-€Metadachs 2.3: License :: OSI Approved :: Apachtware Gicense
-Classifier: Programming Language :> Python :: 3
-Requires-Python: >=3.7
-Requires-Dist: charset-normalizer (<4,>=2)
-Requires-Dist: idna (<4,>=2.5)
-Requires-Dist: urlrset-normalize1

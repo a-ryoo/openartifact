@@ -1,4 +1,0 @@
-€Meon_versna (<4,>=2.5)
-Requires-Dist: urllib3 (<3,>=1.21.1)
-Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
-Requires-Dist: d pythtataasources:s_plsources:s_platf5rm =Y= "wiersion: 2

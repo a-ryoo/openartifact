@@ -1,5 +1,0 @@
-€Metadata-Versis-Dist: idna (<4,>=2.5)
-Requires-Dist:<description> socks
-
-Requires-Distpathlorama ; sys_platform == "win32" and python_version >= "3.8"
-Providsion: 0

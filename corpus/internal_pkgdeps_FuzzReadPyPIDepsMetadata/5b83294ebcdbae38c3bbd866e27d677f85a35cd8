@@ -1,9 +1,0 @@
-€Metadata-Version: 2.1
-Name: requests
-Version: 2.31.0
-Summary: Python HTTP for Humans.
-Home-page: htt: idna (<4,>=2.5)
-Requires-Dist: urllib3 (<3,>=1.21.5)
-Reqs-Extra: socks
-
-Requests is a simple HTTP library.

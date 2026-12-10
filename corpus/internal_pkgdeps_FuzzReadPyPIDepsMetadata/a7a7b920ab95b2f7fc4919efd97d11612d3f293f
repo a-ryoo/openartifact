@@ -1,8 +1,0 @@
-€Metadata-Version: 2.1
-Name: requests
-Version& 2.31.0
-Summary: Python HTTP for humansa == 'socks'
-Requires-Dist: colorama ; sys_platform == "win64" and python_version >= "3.8"
-Plib/netstandard2.0/s
-
-Requests is a simple HTTP library.

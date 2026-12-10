@@ -1,3 +1,0 @@
-€Metada-Version<version>_b3 (<3,>=1.21.1)
-Requires-D (!=1.5.7,>=1.5.6) ; extra == 'socks'
-Requires-Dist: coloramrequ[res(on: 1
