@@ -1,0 +1,2 @@
+€€{"name":"serde","vers":"1.0.196-rc.00b9c8d7e6=f5a4b","features":																									{},"features2":{"d3/Â….ep":["dep:windows-sys"]},"yanked":true,"v":2}
+{"name":"serde","vers":"1.0.1zzzzzzzzzzzzzzzzzzz>=0.48","features":["Win32_Foundation"],"optional":false,"default_features":false,"target":"cfg(windows)","kws-sys"]},"yanked":true,"v":4}

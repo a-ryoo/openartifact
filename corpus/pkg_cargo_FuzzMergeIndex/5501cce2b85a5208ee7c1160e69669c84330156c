@@ -1,0 +1,1 @@
+€€{"name":"serde","vers":"1.0.195","deps":[{"name":"serde_derive","req":"=1.0.195","features":[],"optionaleps":[{"name":"serde_derive","reø":"=1.0.195","features":[],"option*al":true,"default_featur":true,"default_features":true,"target":null,"kind":"normal"},{"name":"serde_d:"^1","features":[],"optional":false,"defaul"deps":[{arg"n
