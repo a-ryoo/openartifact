@@ -1,1 +1,0 @@
-€€{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foun¢dation"]"optional":false,"default_features":false,"targ1e400et":"cfg(windows)","kind":"build"rde","vers":"1.0.196-rc.1","deps":[{"name":"windows-v":2}

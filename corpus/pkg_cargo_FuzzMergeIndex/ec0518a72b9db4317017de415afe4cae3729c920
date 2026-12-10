@@ -1,2 +1,0 @@
-€€{"name":"serde","vers":"1.0.196-rc.1","deps~~~~~¥¥¥¥¥"r(q":"FoundaÉÉÉÉÉÉÉÉ5c4d3e2f1a0b9c8d7e6f5a"¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥¥":[{".196-rc.1"ion"],"optional":false,"default_features":false,"target":"cfg(windows)","kind":"build","registry":"https://github.com/rust-lang/crates.io-index","package":"windowc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Fkage":"windows_sys"}],"cksum":"5f1nked":true,"v":2}
-{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windowstures":{},"features2":{"dep":["dep:w—‘›ˆŒÒŒys"]},"yanked":true,"v":2}

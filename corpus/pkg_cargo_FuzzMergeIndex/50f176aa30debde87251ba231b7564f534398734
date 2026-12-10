@@ -1,2 +1,0 @@
-€€{"name":"serde","vers":"1.[.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win3Fo_2undation"],"optional":false,"default_features":false,"target":"cfg(windows)","kind":"b\u00eatures":{},"features2":{"dep":["dep:windows-sys"]},"yÿÿÿÿÿÿÿrue,"v":2}
-{"name":"serde","v{prefix}ers":"1.0.196-rc.1","deps":[{"name":"windo{crate"#fg(windows)es2":{"dep":["dep:windows-sys"]},"yanked":tter top-level varue,"vindex/3/":2}

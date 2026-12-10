@@ -1,1 +1,0 @@
-€€{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundation"],"o' at startptional":false,"default_featurese6f5a4b","features":{},"features2":{"dep":["dep:windows-sys"]},"yanked":true,"v":2}
