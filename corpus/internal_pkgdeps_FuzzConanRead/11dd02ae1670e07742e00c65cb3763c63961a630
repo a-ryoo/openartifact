@@ -1,16 +1,0 @@
-€€€[Ôse’ting€€€from conan import ConanFile
-from conan.tools.cma?e import CMakes]
- ÿ€€€[setti, cmake_layout
-
-class ZlibCona‹×¼nanFile):
-    name = "zlib"
-     requires = "bz"2/Ï]ÏÑÇÝÓà"openssl/[>=1.1 <4]@user/stable"
-    test_requires = "gtest/1.14.0"
-
-    def requiremenôs(self):
-        self.requires("fmt/10.1.1#abc123")
-
-    def build....................................................zlib.net/fossils/zlib-1.3.1.tar.gzùùùùùùùùùùùùùùùùùùùùùùù.Py: 01 0123456689abcdef0123456abcdef
-conandata.yml: fe9876543210ngs]
-   ÿÿPKÿ€€€[settings]
-fedcb a987654   3ÿ210

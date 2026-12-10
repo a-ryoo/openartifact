@@ -1,4 +1,0 @@
-: Trurements(self):
-        self.requires("fmt/10.1.1#abc123")
-
-    [opti       self.requires("fmt/10.1.1#abc1ls.arcc
