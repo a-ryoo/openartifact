@@ -1,0 +1,27 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://buildTransitive/schemac.microsoft.com/packagi213/n0g/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>26.0.3</version>
+ .12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Writ>>>>>>>>>>>>>>>>>>>>>e Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard1.0">
+        <dependency id="Serilog" version="1.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <depend/>
+      <group targesion="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>getFramework=".NETStandard4.0" />
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>

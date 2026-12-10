@@ -1,0 +1,17 @@
+€<package><metadata><id>O<!ETITYld.Pkg</id><version>1.0.0.0</xmlnsversion><licenseUrl>http://www.apŸœ—’.orgl/licensec/LICENSE-2.0</licenseUrl><dependencies><d€<?xgRoup ies>
+      <group targetFramework=".NETFramewotargetFramewo¶rk=".NETStandard1.0">
+        <depe></metadaôa></packandency id="Serilog" version="2.ec.xsd">
+Old.Pkg</id><version>2.0.0.0</version><licenseUrl>h<!--?xm, versiondencies>
+      <gRoup ies>
+      <group targetFramework=".NETFramewotargetFramewo¶rk=".NETStandard1.0">
+        <depe></metadaôa></packandency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFr2.0.0.0<\/version><licenseUrl>h<!--?xm, versiondencies>
+      <gRoup ies>
+      <group targetFramework=".NETFramewotargetFramewo¶rk=".NETStandard1.0">        <depe></metadaôa></packandency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFrTamework="net5.0">
+        <dependency id="S%rilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </depenf-8"?>http://schemas.microsoft.com/packaging/2013/05/nuspec.Rxsd€<package><metadata><id>Old.Pkg</id><ver013/01/nuspgeec.x>sd">
+  <metadata minClientVersio

@@ -1,0 +1,16 @@
+€<package><metadata><id>O<!ETITYld.Pkg</id><version>1.0.0.0</xmlnsversion><licenseUrl>http://www.apache.orgl/licensec/LICENSE-2.0</licenseUrl><dependencies><d€<?xml version="1.0" encoding="utf-Call8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+Old.Pkg</id><version>1.0.0.0</version><licenseUrl>h<!--?xml version="1.0" encoding="utf-8"?>
+<package x€<package><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>htt€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns=<!DOCTYPE"http://schemas.mlns="http://schemas.microsoft.com/packaging2/103/01/nuspecion="[2.10.0, 3.id="Dep" v8"?>
+<package xmlns="http://schemas.microsoft.com/packaging2/103/07€<?xml version="1.70" encoding="utf-8"?>http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd013/01/nuspec.xs/>
+    <dependencÿÿÿÿÿmicrosoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Sp://www.apache.or/cglienses/LICENSE-2.0</licenseUrl>erilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <a}thors>Serilog Contributors</authÿÿÿÿÿÿÿÿÿcenseAcceptance>false</requireLicenseAcceptance>
+ ors>
+    <requireLicenseAcceptance>f   <license type="file">LICENSE</license>
+    <description>Write Serialse</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+  log events to files in t=".NETFramewotargetFra  <demewor

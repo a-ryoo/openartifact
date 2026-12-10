@@ -1,0 +1,13 @@
+€<?xml versref/net6.0/ncoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com[/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LIC  <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text anD JSON formats.</description>
+    <dependencies>
+      <group targ  <version>ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ€<?xml</description>
+€<ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ5.0.?xt0VeLI

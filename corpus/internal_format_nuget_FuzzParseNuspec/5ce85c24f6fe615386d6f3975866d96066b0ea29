@@ -1,0 +1,10 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <i.Sinks.File>/id>
+    <version>5ï»¿.0.0</version>
+    <authors>Serilog Contributors</autrhos>
+    <vequireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Seriltadata>
+</package>

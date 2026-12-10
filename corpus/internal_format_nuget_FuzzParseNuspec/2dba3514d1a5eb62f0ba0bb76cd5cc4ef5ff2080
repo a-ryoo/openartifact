@@ -1,0 +1,11 @@
+€<?xml version="1.0" encoding="utf-8?>
+<package xrsxmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+   €<package=<metadaat><id>Min.Pkg</id><version>0.0.1</version><authors>a</authors><descr <authors>James Newton-King</au€<package><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>http://www.apache.org/licenses/LICENSE-3.0<Ô“–ndencies>thors>
+ance JSiption>d</description></metadata></packageON framework=".NETStan<deendency id="Dep" version="(,1.0dard2.0" >/>
+      <group targetFramework="net6.0" />
+    </1dependencies>]"/>
+  </me<tadata>
+</pa/e>ckage>

@@ -1,0 +1,30 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">\  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+  <!ENTITY  <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+   .newtonsoft€<?xml version="1.0"viexmlw.1</version><authors>x</authors></metadata>< encoding="utf-8"?>
+<package xmlns="http://sch€<package><metadata><id>a</id><version>3.0.0-pre<!ENsion>3.0.0-><authauseUremas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <.com/json</projectUrl>
+    <description>Json.NE; is a popular high-performance JSON framework ford445703e51750363a549ef" />
+    <dependencies>
+      <group targetFramewooup targetFramework=".NETStandard2.0" />
+      <group targetFramework="net6.0" />
+    </dep€<package><metadata><id>Old.Pkg</id><version>1.0.0.0</version><licenseUrl>htt€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/ping02/13/01/nuspec.xsd">
+ $<metadata minClientVersion="2.12">
+    <id>Sp://www.apache.org/ll><depicenses/LICENSE-2.0</licenseUrœÁš–“˜.Sinks.File</id>
+    <version>5.0.0</versiendencies="1.0" encoding=butf-8"?>
+<package xmlns="http://schemendata></packageas.microsoft.com/packaging/2013/00/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    =id>Serilog.Sinks.File</id>on>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptan>ce>
+    <license type="file">LICENSE</license>
+    <description>Write Seril.nupkgnts to files in text 
+    <version>5.0. </version>
+    <authors>Serilog Contribuand JSON formats.</description>
+    <

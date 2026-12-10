@@ -1,0 +1,9 @@
+€<package><metadata><id>O<!ETITYld.Pkg</id><version>1.0.0.0</xmlnsversion><licenseUrl>http://www.apache.orgl/licensec/LICENSE-2.0</licenseUrl><dependencies><d€<?xml version="1.0" encoding=seUrl>h<!--?xml versiondencies>
+  amewotargetFramework=".NETStandard1.0">
+ adata><version>2.0><versi       <depe></metadaôa></packandency id="Se.0><versi       <depe></metadaôa></packandency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </depenf-8"?>http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd€<package><metadata><id>Old.Pkg</id><ver013/01/nuspgeec.x>sd">
+  <metadata minClientVersio
