@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="utfÿÿÿÿÿÿÿt-8"?>
-<packagenet6.0-windows/schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
-  <metadata >
-    ">
-        <dependency id="Serilog" ve1.0.0="2.10.0" exclude="Build,Analyzers" />
-      </group>
-      <group targetFramework="ne/dependencies>
-  </metadata>
-</package>

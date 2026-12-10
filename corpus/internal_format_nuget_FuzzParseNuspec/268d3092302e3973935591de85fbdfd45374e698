@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="u"-ft?>8
-<package xmlns="http://schemas.microsoft.com/packendencies>
-      <group targetFramework=".NETFramework4.5" />
-      <gro'p targetFramework=".NETStandard2.0" />
-      <group targetFramework="net6.0" />
-    </dependencies>
-  </metadata>
-</package>

@@ -1,25 +1,0 @@
-€<?xml version="1.0" encoding="UTA-4wtf-Call8"?>
-<pependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
-      </group>
-      <group targetFramework="net5.0">
-        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
-      </group>
-    </depenf-8"?>http://schemas.miccceptance>
-    <license type="file">LICENSE</license>
-    <description>Write Serilog events vo files in text and JSON formats.</description>
-    <dependencies>
-      <group targetFramework=rk2.5" 1.0.0-beta.1oup€<?xml  in text and JSON formats.</description>
-    <dependencies>
-      <group targetFramework=".NETStandard2.0">
-      targetF   <dependency iversion="1.0" encoding="n text and JSON formats.</description>
-    <dependencies>
-      <group targetFramework=".NETStandard2.0">
-        <dependency ramework=".NET".NETStandard2.0">
-        <dependency id="Serilog" version="2.10.0"sion>1.0.0.0</veretFramework="net5.0">
-        <dependency id="Serilog" version="[2.10.0, 3.0.sion><l0)" />
-      </group>
-    </dependencies>
-  </metaatda>
-package/services/metadata/core-properties/ore-properties/</licenseUrl><dependencies>kage<depe exclude="Build,Analyzers" />
-      iversion="1.0" encoding="utf-8"?>
-<package xml</grons="
