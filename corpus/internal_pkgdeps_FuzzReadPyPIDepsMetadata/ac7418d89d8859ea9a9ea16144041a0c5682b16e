@@ -1,0 +1,15 @@
+€Metadata-Version: 2.1
+Name: requestsython :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: ython :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7cks'
+Requires-Dist: colorama ; sys_platforibrary.

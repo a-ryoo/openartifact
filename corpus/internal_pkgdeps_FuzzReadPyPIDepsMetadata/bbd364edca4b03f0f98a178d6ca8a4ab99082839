@@ -1,0 +1,13 @@
+�Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Home-page: https:/ == 'socks'
+Requires-Dist: cconanolorama ; sys_platpkg:ߞ
+f/requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: == 'socks'
+Requires-Dist: cconanolorama ; sys_platpkg:ߞ
+foform == "win32" and pythurequires-dist:le HTTP library.

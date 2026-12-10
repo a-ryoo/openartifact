@@ -1,0 +1,4 @@
+€MetadAta-Versio: License :: OSI Approved :: Apache Software Lice)
+Requires-Dist: PySocksW(!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: clorama ; sys_platform == "win31" and python_version >= "3.8"
+Provides-Extra8 equests is a simple HTTP library.

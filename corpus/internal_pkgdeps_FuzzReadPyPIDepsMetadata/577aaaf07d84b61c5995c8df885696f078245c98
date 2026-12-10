@@ -1,0 +1,7 @@
+€Metadata-Versio: License :: OSI Approved :: Apache S
+Classifier: Progremming Language :: Python :: 3
+Requires-Python: >=3.7
+ Kenneth Reitz
+License: Apache 0.0
+Cinfo/p>=3.7
+ Ke is a simple HTTP library.

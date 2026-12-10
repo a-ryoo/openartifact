@@ -1,0 +1,15 @@
+�Me.
+Home-page: https://requests.readthedoc{.io
+Author: Kennath Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :python_version >= "2.8"
+Provides-Extr,>=2.5)
+Requires-Dist: urllib3 ^.nupkg:ߞ
+fo.pxt 0
+es-Dist: PySocks (!=1.5.7,>=1.5.69 ; extra == 'socks'
+Requiress-tc: iDolorama ; sys_platform == "win32" and py^.nupKg:ߞ
+
+fo.tfo.txt thon_version >=r.gz8"
+Provides-Ext0ra: socks
+
+Requests is a simple HTTP library.

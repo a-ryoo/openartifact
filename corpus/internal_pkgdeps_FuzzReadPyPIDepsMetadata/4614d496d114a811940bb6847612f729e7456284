@@ -1,0 +1,19 @@
+€Metadata-Version: 2.1
+Name: requests
+Version:gname.0
+Summary: Python HTTP for H umans.
+Home-page: https://re)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+ (<4,>=2.5)
+Req 'socks'
+Re<metadata>t: colorama ; sys_platform == "wi)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+ (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySockatform == "win32" and python_v%rsion >= th Reitz
+License: Apacdehe 2s a simple HPKG-INFOarys_platform == "wi)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+ (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySockatform == "win32" and python_v%rsion >= th Reitz
+License: Apache 2s a simple HPKG-INFOary.

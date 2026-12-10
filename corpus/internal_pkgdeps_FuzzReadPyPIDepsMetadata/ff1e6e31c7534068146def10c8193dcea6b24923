@@ -1,0 +1,6 @@
+€Metadatae: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software LiceNse
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: atextra == 'socks'
+Require colHTTP library.

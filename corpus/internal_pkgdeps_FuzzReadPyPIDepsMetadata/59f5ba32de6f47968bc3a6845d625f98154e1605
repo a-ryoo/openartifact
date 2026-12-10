@@ -1,0 +1,50 @@
+€MetadVersion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved :: Apaca (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extr<dependency id="a == 'socks'
+Requires-Dist: coloramrllib3 (<3,>=1.21.1)
+Requires-Dx509usefallbackist: PySocks (!=1.5.7,>=1.5.6) ;.tar.gz== 'socks'
+Requires-Dist: colorama ;
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home- 2f
+Name: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifi.whler: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requires-Dist: idna :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requires-Dist: idna (<2,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1?
+Requires-Dist: oySPcks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platfothor: Kenneth Reitz
+License: Apache 2.0
+Classifiert: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra :: OSI Approved :: Apache Software License
+Classivier: Programming Language :: Python :: 3
+Requires-Python: >=3.u
+7Reqires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sysenneth Reitz
+License: Apache 2.0
+Cist: colorama ; sys_platform == "win32" and python_vers"3.8"
+Provides-Extra: socks
+
+Ruque
+
+Ruquests is a siBBBBBBBBBBBBBBBBBBmple HTTP library.

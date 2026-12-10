@@ -1,0 +1,8 @@
+€se
+Classifier: Programming Language :: Python :: 3
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.tra == 'socks'
+Requires-Dist: colorama ; sys_platfo: colorama ; sys_platform == "win18" and python_version >= "3.8"
+Provides-Extra:socks
+
+Requests is a simple HTTP ,ibrary.

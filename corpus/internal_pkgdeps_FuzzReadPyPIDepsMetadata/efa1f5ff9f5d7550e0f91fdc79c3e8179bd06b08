@@ -1,0 +1,32 @@
+€Metadata-Ver.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: .nuspeca ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socksion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenn libgcc-ng >=11.2ts.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifie.0HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+AuthoR: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apacheon: >=3.ra == 'socks'
+ReVuires-D Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requirests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Pruuuuuuu-Dist: charset-normapython_version >=ming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-ist: colorama ; sys_platform "platform":and python_version >= "3.8"
+Provide!-Extra: d :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+R=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)lib
+Requires-Dist: PySraock "3.8"
+ry.Provi
+des-

@@ -1,0 +1,3 @@
+<Summary: l>rsi
+nonormalizer t(<4,>=2)
+Requires-Dist:1

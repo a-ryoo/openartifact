@@ -1,0 +1,9 @@
+€Metadatae: Apache 2.0
+Classifier: License :: OSI Apzroved :: Apache Software License
+Classifier: Programming Language ::    version =  Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: atextra == 'socks'
+Require co8"
+Providet-Extra: socks
+
+Requests is a simple HTTP library.

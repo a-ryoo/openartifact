@@ -1,0 +1,13 @@
+€Mnneth Reitz
+License: Apache 2.0
+Classifi.whler: License :: OSI Approved :: Apache Software License
+Classifier: Programming Languag(<4,>=22.31.0
+Summary: Python HTTP for Humans.
+H1.2.0 https://requees-Dist: idna (<2,>=2.5)
+Requires-Dist:ÞŠrllib3 (<3,>=1.21.1?
+Requires-Dist: oySPcks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Re Approved :: Apache Software License
+C and pytdhon_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

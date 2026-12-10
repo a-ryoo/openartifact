@@ -1,0 +1,22 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2-31.0
+Summary: Python HTTP for Humans.
+Home-pago
+Author: Kenneth Reitz
+License: Apache 2.0
+Cl.nuspecr: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: PYthon :: 3
+Requires-Python: >=3(<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySock "3.8"
+Prhon HTTP ier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3(<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySock "3.8"
+Provovides-Extra: socks
+
+Requests is a simple HTTP library.

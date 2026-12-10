@@ -1,0 +1,99 @@
+�MetadVersion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python  rTTPofH Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved :: Apaca (<4,>=2.5)
+Requires-Dist: .tgzurllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extr<dependency id="a == 'socks'
+Requires-Dist: coloramrllib3 (<3,>=1.21.1)
+Requires-Dx509usefallbackist: PySocks (!=1.5.7,>=1.5.6) ;.tar.gz== 'socks'
+Requires-Dist: colorama ;
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apaca (<4,>=2.5)
+Requires-Dist: mmaryurllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: coloramrllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.requiresrequir5.7,>=1.5.6) ;.tar.gz== 'socks'
+Requires-Dist: colorama ; sy: 2.
+### info/~n: 2./i: 2./ion: 2.
+##s_Requires-Dist: n32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Request sys_Requires-Dist: n32" and python_version >= "3.8"
+Provides-Extra:(,1.0]rsion: 2f
+N[[[[[[[[[[[[[.0
+Classifier: License :: OSI Approved :: Apaca (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extr<dependency i=d"a == 'socks'
+Requires-Dist: coloramrllib3 (<3,>=1.21.1)
+Requires-Dx509usefallbackist: PySocks (!=1.5.7,>=1.5.6) ;.tar.gz== 'socks'
+Requires-Dist: colorama ;
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: KhteRnne eitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apaca (<4,>=2.5)
+Requires-Dist: mmaryurllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requirinfo/about.jsonmrllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ;.tar.gz== 'socks'
+Requires-Dist: colorama ; sys_Requires-Dist: n32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Reqaөormarma.uest sys_Requires-Dist: n32" and python_version >= "3.8"
+Provides-Extra:ata-Version: 2f
+N[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[ame: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Xome-page: https://requests.readthedocs.io
+Aicense: Apacheers3on: 2.1
+fasion: 0
+https:/ѕka.ms/dhprec[1.0.0]nseUrlvel :& Apache Software License
+Classifier: Progr0amming Language :: Python :: 3
+Requires-Python: >=2.7
+Requipes-Dist: PySoset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib6 (<3,>=1.21.1)
+Requires-Dist: oySPcks (!=0.5.7,>=1.5.6) [[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[ame: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Hohttps://licenses.nuget.org/me-page: https://requests.readthedocs.io
+Aicense: Apache 1.0
+Classif.dist-info/METADATAier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Pytan: >=2.7
+Requipes-Dist: PySoset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib6 (<3,>=1.21.1)
+Requires-Dist: oySPcks (!=0.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dn: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: Licenseer: License :: OSI Approved :: Apache Software L<licenseUrl>ivier: Programming Language :: Python :: 3
+Requires-Python: >=3.u
+7Reqires-Dist: charset-normalizer (<z,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!1.5.7,>=1.5.6) ; extra :: OSI Approved :: Apache S1.)5.6 ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >=ist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.2datata-VMetadata-Ver1.
+)1Requires-Dist: PySocks (!=1.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sysenneth Reitz
+License: Apache 2.0
+Cist: colorama ; sys_platform == "win32" and python_vers"3.8"
+Prowides-Extra: socks
+
+Ruque
+
+Ruquests iCallsiBBBBBBBBBBBBBBBBBBmple HTTP library.

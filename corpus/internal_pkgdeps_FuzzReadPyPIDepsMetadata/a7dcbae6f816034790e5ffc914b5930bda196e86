@@ -1,0 +1,5 @@
+�Metadata-Version: 2.1񱞒e:nse :: OSIܾpproved :: Apache Software License
+Classifier: Programming Langudata-Version: 2.1񱞒e:nse :: OSIܾpproved :: Apache Software License
+Classifier:rset-normalizer TP libraage :: Ppproved :: Apache Software Licenseython :: 3
+Requires-Python: >=3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.7
+Requires-Dist: charset-normalizer TP library.

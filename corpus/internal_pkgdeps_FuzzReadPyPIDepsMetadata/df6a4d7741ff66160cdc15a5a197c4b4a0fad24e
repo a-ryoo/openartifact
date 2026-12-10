@@ -1,0 +1,18 @@
+€Metadata-Versio: License :: OSI Approved :: Apache Software Lice)
+Requramming Language :: Python :: 3
+Requires-Python:= >3.7ra
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>r=2.5)
+Requires-Hist: urllib3 (<3,>=1.21.1)
+Requma ; sys_plaPython :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-nform ==y "win05" and python_version >= "3.8"
+P    compiler=gccrovides-Exormalizer (<4,>=2)
+Requirtform == "win32" and python_vetra: socks
+
+Requests is a sirsion >= "3.8"
+Provides-Extra: socks
+
+Reqmp2"uests .i
+s a simple HT HTTP$librTP liarbrary.y
+.

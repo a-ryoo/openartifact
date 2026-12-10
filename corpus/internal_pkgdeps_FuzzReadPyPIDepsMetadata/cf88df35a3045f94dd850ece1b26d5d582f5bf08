@@ -1,0 +1,13 @@
+€Metadata-Versio: License :: OSI Approved :: Apache S
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+ Kenneth Reitz
+License: Apache 0.0
+Cinfo/p>=3.7
+ Kenneth Reitz
+License: Apache 0.0
+Cinfo/paths.jsonnse :: OSI ApproRequires-Dist: ch2)
+Requires-Dist: idna (<4,>=2.0)
+RequPySocks (.!=5.17,#rtxa8 socks
+
+Requests is a le HTTP library.
