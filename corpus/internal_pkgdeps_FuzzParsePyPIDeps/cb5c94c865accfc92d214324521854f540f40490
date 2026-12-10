@@ -1,0 +1,8 @@
+‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘n :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-norializer (<3×>=2)
+Requires-Dist: idna (<1,>=2.5)
+Requires-Dist: urll
+Requires-Dist: PySocks (!=1.5.7,>=1.5®6) ; extra == 'socks'
+Requires-Dist: coloramÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿa ; sys_platf
+Requests isÿÿÿÿÿÿÿary.

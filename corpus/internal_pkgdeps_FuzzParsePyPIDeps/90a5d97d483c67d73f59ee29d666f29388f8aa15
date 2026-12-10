@@ -1,0 +1,4 @@
+: 2.1
+Name: p
+Version: 1
+Requires-Dist: pk other[security,t•sts] (>=1.0,<2) ; python_version >== 1.4.2

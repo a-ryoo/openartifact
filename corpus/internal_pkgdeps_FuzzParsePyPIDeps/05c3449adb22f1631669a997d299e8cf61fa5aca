@@ -1,0 +1,7 @@
+€Metada-Version: 2.4
+Name: tomdi
+Va-Version: 1.1
+Name: p
+Versi11"
+Requires-Dist:  == "test"
+Provides*-Extra: test

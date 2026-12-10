@@ -1,0 +1,3 @@
+.zipadon_ver !:: est:
+  ~= 1.4._version < "equires-Dist:
+  ~= 1.4.2

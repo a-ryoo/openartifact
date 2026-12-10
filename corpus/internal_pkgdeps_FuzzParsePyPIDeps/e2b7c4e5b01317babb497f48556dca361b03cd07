@@ -1,0 +1,18 @@
+€Metadata-Versio‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘ :: O OSI Approved :: Apache Software License
+Classif‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘‘ :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 2
+Requires-Python: >=1.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks ier: Progr\mming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: ormalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: Ping Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib(<3,>=1.21.1)
+RequiresP library.

@@ -1,0 +1,27 @@
+€Metadata-Version: 2.4
+Name: tomlhe-2.0
+License-File: LICENSE
+RequLicense-Exƒession: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >platform_systemist: Home-p:aegyt pi'g-extensions>=4.0; python_version < "3.11"
+es-Diquires-Python: >=3.8
+Requires-Dist: typing-extenssys_platform == "win______________1_¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿¿ÅÅÅÅÅÅ.zipÅÅÅÅÅÅÅÅÅÅÅÅÅÅÅ: MIT OR Apache-2.0
+Licensest~=7.0; ext
+License-File: LICENSE
+Re€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP  :: Python :: 3
+Reÿÿÿÿÿÿÿÿÿ~=7.0; ext
+License-File: LICENSE
+Re€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP  :: Python :: 3
+Reÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿquires-Pytho:3 >=n.7
+RequireÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿAuthor: s-Python: >=3.7
+Requires-Diquires-Python: >=3.8
+Requires-Dist: typing-extenssys_platffrm == "win_____________________(<4,>=2.5)
+vides-Extra: socks
+
+Requests is a simple HTTP library.

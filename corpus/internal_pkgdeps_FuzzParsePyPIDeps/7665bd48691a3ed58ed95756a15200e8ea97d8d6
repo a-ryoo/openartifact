@@ -1,0 +1,4 @@
+€Me >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Reqires-Drsion >== 1.4.2

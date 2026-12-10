@@ -1,0 +1,6 @@
+€Mon: 2.1
+Name: p
+Version: 1
+Requires-Dist: pk!= "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: x ~= 1.4.2

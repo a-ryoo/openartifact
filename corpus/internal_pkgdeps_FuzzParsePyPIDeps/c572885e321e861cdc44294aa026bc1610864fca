@@ -1,0 +1,48 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://examplMetadata-Version: 2.4e.com/pkg-1.0t.ar.gz
+Rsts] (>=1.0,<2) ; <3,>curit€Metadata-Version: 2.1
+Name: requests
+Version: 2.34,>=2)
+Requi‡šŒÒ»–Œ‹: idna (<4,>=2.-Python: >=3.8
+Requires-Dist: typing5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=155.7,>=1.5.-extensions>¼4.0A; pyŒ—‹_version < "3.11"
+Requires-Dist: pytest~=7.0; extra =.0
+License-File: LICENSE
+Requires-Python: >=1.8
+Reng LanguagLicense :: OSI Approved :: ython: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requi‡šŒÒ»–Œ‹: idna (<4,>=2.-Python: >=3.8
+Requires-Dist: typing5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=155.7,>=1.5.-extensions>¼4.0A; pyŒ—‹_version < "3.11"
+Requires-Dist: pytest~=7.0; extra =.0
+License-File: LICENSE
+Requires-Python: >=1.8
+Requires-Dist: typing-extensionsn: 3.4
+Name: tomli>=4.0; pyŒ—‹_version < "3.11"
+Requires1.0
+Summary: Python HTTP for Humins.
+Home-page: https://requests.readthedocs.io
+Author: KennetCallitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software Lécense
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0t.ar.gz
+Requires-Dist: other[securit€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP set-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra >=1.0,<2) ; python_version >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBimple HTTP library.

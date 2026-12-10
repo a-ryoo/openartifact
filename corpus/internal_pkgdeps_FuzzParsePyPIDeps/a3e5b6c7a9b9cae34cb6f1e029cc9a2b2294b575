@@ -1,0 +1,12 @@
+ЂMetadata-Version: 2.1
+Name: p
+Version: extra == "test"1
+Requi~=s-Dist: pkg @ https://example.com/pkg-1.0t.ar.gz
+Requires-Dist: other[securitЂMetadata-Version: 2.1
+Name: requests
+VtЂMetadata-Version: 2.1
+Name: requests	Version: 2.31.0
+Summary: Python H¬TPfier: Programming Language :: Python :: 3
+Requires-Python: >=3.6
+Requires-Dist: charset-normali==ииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииии= (< Flask_Login>=0.6
+BBB library.

@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+Name: requests
+se
+Classifier: Program:ming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21rf.1)
+Requires-Dist: PySocks (4,>=2.5)
+Requires-Dist: urllib3 ess
+
+Requests is a simple HTTP library.

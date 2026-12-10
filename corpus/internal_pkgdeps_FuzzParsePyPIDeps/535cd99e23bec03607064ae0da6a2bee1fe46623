@@ -1,0 +1,6 @@
+€MetLICENSE
+Requires-Python: >=3.8
+RequiresÔ»–Œ‹Åß‹yping-extesnions>=4.0; pyŒ—‹_version < .0
+Lt: pkg @ https:/8
+Require*Ô»–Œ‹Åß‹yping-extesnions>=4.0; pyŒ—‹_version < "3.11"
+Requires-Dist: pytöst~=4.0; extra ==: test

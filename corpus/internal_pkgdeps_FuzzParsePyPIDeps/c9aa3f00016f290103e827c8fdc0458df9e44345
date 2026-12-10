@@ -1,0 +1,6 @@
+€Metadata-Version: 2.1
+Nÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ 1
+Requires-Dist: pkgpython_version < "3.11" @ https:Login>=0.6
+Requires-Diogin>=0.6= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.6
+Requires-Dist: xRequires-Dist: x ~= 2.4.2

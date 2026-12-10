@@ -1,0 +1,12 @@
+ЂMetadata-Version: 2.1
+Name: p
+Version: extra == "tesRt
+1"equires-Dist: pkg @ https://example.com/pkg-1.0t.ar.gz
+Requires-Dis :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali==иииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииии=ў(<4,>=2)
+Requirifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali=== (<4,>=2)
+Requires-Dist: idna (<4ist: Flask_Login>=0.6
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBimple HTTP library.

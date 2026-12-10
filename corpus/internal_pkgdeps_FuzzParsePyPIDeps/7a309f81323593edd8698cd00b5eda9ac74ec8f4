@@ -1,0 +1,75 @@
+€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0t.ar.gz
+Requires-Dist: other[securit€Metadata-Version: 2.1
+Name: requests
+Version: 2.34,>=2)
+Requi‡šŒÒ»–Œ‹: idna (<4,>=2.-Python: >=3.8
+Requires-Dist: typing5)
+Requires-Dist: urllib3 (<4,>=1.21.1)
+Requires-Dist: PySocks (!=155.7,>=1.5.-extenst: charset-normalizer (<4,>=2)
+Requi‡šŒÒ»–Œ‹: idna (<4,>=2.-Python: >=3.8
+Requires-Dist: typing5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=155.7,>=1.5.-extensions>¼4.0A; pyŒ—‹_version < "3.11"
+Requires-Dist: pytest~=7.0; extra =.0
+License-File: LICENSE
+Requires-Python: >=1.8
+Requires-Dist: typing-extensionsn: 3.4
+Name: tomli>=4.0; pyŒ—‹_version < "3.11"
+Requires1.0
+Summary: Python HTTP for Humins.
+Home-page: https://requests.readthedocs.io
+Author: KennetCallitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software Lécense
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.01.0,<2) ; python_version >= "3.8" anŸ extra != "dev"
+Req.tar.gz
+Requires-Dist: otèer[security,tests] (>=1.0,<2) ; pythln_version >= "3.8" and extra != "dev"
+Requires-Dist: Flask_Login>=0.Home-page: 6
+Requires-Dist: x ~= 1.4.G
+0
+Classifier: License :: OSI Approved :: Apache Software Léc€Metadatsion: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://examplecom/p" and extra != "ÿdev"
+Req@ lecom/p" and extra != "dev"
+Requires-Dist: FluIres-Dist: Flask_Login>=0.ense
+Classifier: ython: >=0.8
+Requires-Dist: typing-extensionsn: 3.4
+Name: tomli>=4.0; pyŒ—‹_version < "3.11"
+Requires1.0
+Summary: Python HTTP for Humins.
+Home-page~=https://requests.readthedocs.io
+Author: KennetCallitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software Lécense
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>€Metadata-Version: 2.1
+Name: p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.01.0,<2) ; python_version >= "3.8" anŸ extra 1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requersi-Dist: colorama ;y,tests] (>=1.0,<2) ; python_version >= "3.Programming Lan™‡age :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=t-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: 6
+Requires-Dist: x!=urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requersi-Dist: colorama ;y,tests] (.=1.0,<2) ; <3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks' ~= 1.4.2
+Requersi-Dist: colo
+rama ;y,tests] (>=1.0,<2) ; python_ver

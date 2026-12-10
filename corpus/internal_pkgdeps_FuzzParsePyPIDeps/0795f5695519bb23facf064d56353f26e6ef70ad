@@ -1,0 +1,3 @@
+€Meÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ4
+ns>=4.0; python_version < "3.11"
+Requires-Ddes-Extra: test

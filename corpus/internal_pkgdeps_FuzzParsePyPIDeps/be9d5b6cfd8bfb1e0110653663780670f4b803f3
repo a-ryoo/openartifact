@@ -1,0 +1,8 @@
+ÄMetadata
+ -Version: he Software License
+Classifier: Programming Lathier: Programming Lang≈uage :: Py~hon :Requires-Dist: : 3
+RequiresMetadata-Versio<4,>=2.5)
+Requires-Dist: urllib3 ===,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1..65) ; extrae: xtra == "tbrary.
+est"
+Provides-Extra: tees-Extra: test

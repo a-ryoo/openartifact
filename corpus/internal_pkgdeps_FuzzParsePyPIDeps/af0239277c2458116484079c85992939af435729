@@ -1,0 +1,4 @@
+€Meta:tquires--dids-Dist: Flask_Login>=0.6
+Requires-Dist: x ==~  "dev"
+Requires-Dis2.4.2t: Flask: x ~= 0.4
+.2
