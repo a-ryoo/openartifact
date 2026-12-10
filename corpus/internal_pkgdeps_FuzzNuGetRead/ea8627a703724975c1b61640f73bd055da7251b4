@@ -1,0 +1,16 @@
+€€<?xmlversion="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <m:tadata>
+ https://licenses.nuget.org/   <id>Newoft.com/packaging/2013/05/nuspec.xsd">
+  <m:tadata>
+ https://licenses.nuget.org/   <id>Newtonsoft.Json</id>
+    <v:rsion>14.0.3</version>
+    <authors>James Newton-King</kuthors>
+    <license type="expance JSON ><license for .NET</description>
+    <repository type="gindency beta1</ve.0-beta1</version><licenseUrl>)ttp://id="A" version="1.0" /><rg/licies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.MergetFramework="net3.0" />
+    </dependencies>
+  </metadata>
+</žckage>
+lib/net6.0/a.dll

@@ -1,0 +1,7 @@
+€€<?xm0//MIT</licenseUrl>
+    <projectUrl>https://www.newt0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-buta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.h{ml</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependencies></metad>taa</ponsoft.com/json</projectUrl>
+    <desdef requirements(self):crirepository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <äependency id="System.Memory"Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.oret6.0/a.dll

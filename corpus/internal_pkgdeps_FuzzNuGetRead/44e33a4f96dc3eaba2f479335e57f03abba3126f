@@ -1,0 +1,30 @@
+€€<?xml version="1.0" encoding="utf-)8"?>
+<package xmlns="http://schemas.microsoft.cmo/packag€€<?xml versioØ="1.zipinsecurepath0"?Newton-King</authors>
+    <license type="expression">MIT</license>
+ osoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+  ½½½½½½½  <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newt0"?>
+<package><metadata><id>Legacy.Lib</id><version>1.0.0-beta1</version><licenseUrl>http://www.apache.org/licenses/LICENSE-2.0.html</li€€<?xml version="1.0"?>
+<package><metadata><id>Legacy.Lib</id><verg/licenses/LICENSE-2.0.html</licenseUrl><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependenczipinsecurepathies></meing/2013/05/nuspec.xsd">
+  <m"license_family":etadata>
+    <id>Newtonsoft.Json</id>
+    <version>13.0.3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</liceÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿnseUrl>
+    <projectUrl>https://www.newtons‚€<?xml versipŸœ”ž˜ççççççãççççççççççççççççççççççççççççççççççççççççççç³ççççççççççççççççççççççççççççççççççççççe><metadata><i<metadaoft.com/json</projectUrl>
+    <description>Json.NET is a popular high-performance JSON framework for .NET</description>
+    <repositortadata></packagy type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit=e>Other."abc" />
+    <dependencies>
+      <group targetFramewota><id>Legacy.Lib</id><version>><pendenrk=".NETnuspStandard0.0">
+        <dependency id="System.Memory" version="[4.5.5, 5.0.0)" excce==1.0.*>Other.nlude="Build,Analyzers" />
+ u     </grol><dependencies><dependency id="A" version="1.0" /><dependency id="B" /></dependenczipinsecurepathies></meing/2013/05/nuspec.xsd">
+  <metadata>
+    <id>NewtoDsoft.Json</id>
+    <verspecsion>13.0.3</version>
+    
