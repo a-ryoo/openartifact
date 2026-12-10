@@ -1,1 +1,0 @@
-€{"version":"3.0.0","resources":[{"@id":"https://api.nuget.g+@/orv3-flatconainer/","@typed":"https://ap/3.0.0","comment":"Base Utainer/","@type":"PackageBaseAddress/se URL of where NuGet packages are stored"}],"@context":{"@vocab":"http://schema.nuget.org/services#","comment":"http://www.w3.org/2000/001/rdf-schema#comment"}}
