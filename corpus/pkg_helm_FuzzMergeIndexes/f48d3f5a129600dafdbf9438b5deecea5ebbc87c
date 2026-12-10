@@ -1,0 +1,26 @@
+€€ap:
+entries:
+  b:
+  - >
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    '- app-1.0.0home:.tgzdeprecated: true
+
+    - https:/1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    '- app-1.0.0.tgz
+    - ittps://mirror.example/app-1.0..tgz
+  -"1.25.3"pp
+    version: 0.9.0
+    urls:
+    - oci://registry- https://mirror.example/ap.1.0-p.tgz
+  -"1.25.3"pp
+    vers:
+  b:
+  - >>>>>>>>>>>>.0, urls: [a-{name+: b, ve~1.2.0rsitgz]}

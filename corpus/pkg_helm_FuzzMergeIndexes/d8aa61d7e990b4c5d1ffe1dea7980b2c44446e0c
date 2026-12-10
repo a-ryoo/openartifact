@@ -1,0 +1,15 @@
+€€ap:
+entries:
+  b:
+  - >
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    '- app-1.0.0.tgz
+    - https://mirror.example/app-1.0..tgz
+  -"1.25.3"pp
+    version: 0.9{name: a, version: 1.0.0, url>>>>>>>>>>>.0, urls: [a-{name+: b, ve~1.2.0rsion: 1.0*ries:
+  b:
+  - >>>>>>>>~1.2.0rsitgz]}

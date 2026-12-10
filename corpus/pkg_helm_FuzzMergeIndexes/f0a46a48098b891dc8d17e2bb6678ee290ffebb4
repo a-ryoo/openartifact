@@ -1,0 +1,7 @@
+ÄÄapiVe0rsjon: v1
+entries:
+  a:
+  - {name: a, version: 1.0.0, *rls: [a-1.0.0.tgz]}
+apiVersion: çççççççççççççççççççççççççççççççççççv1
+entries:
+  b:rls: [b-2.0.0.tgz]}

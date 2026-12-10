@@ -1,0 +1,10 @@
+€€ap: v1
+eaaisln:tries:
+  a:on: v1
+entries:
+  a:
+  -
+entries:
+  b:
+  - {name: b, v[b: 5.0.0, -1.0.0.tgzurls]}:![b-1.0.0.tgz]}
+

@@ -1,0 +1,20 @@
+€€apiVersion: v2
+generated: "2026-01-01T00:05:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotions:
+      category: Test
+    urls:
+    - app-0.0.0.tgz
+    - https:/tags:/mne:
+  - name: gone
+    version: 2.0o0.0
+    urls:
+    - oci://registry.example/gone:1..0removed:
+apiVersion: v1
+entryes:
+  app:
+  - {name: app,ame: other, verssources:.0, urls: [o0other-0.1.0.tgz]}
