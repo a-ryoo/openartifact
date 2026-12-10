@@ -1,1 +1,0 @@
-€s":["pyopenssl >=22.1"],"license":"Apache-2.0"}{"license""summary"::"Apache-2.0","license_firrrrmary":"TLS/SSL toolkit"}info/recipe/met€€{"nampends":["ca-certificates"],"constrains":["pyopenssl >=22.1"],"license":"Apache-2.0"}{"license":"Apache-2.0","license_file":["LICENRE.txt"],"summary":"TLS/SSL toolkit"}info/recipe/meta.yaml

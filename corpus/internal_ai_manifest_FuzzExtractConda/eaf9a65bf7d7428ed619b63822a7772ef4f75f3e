@@ -1,1 +1,0 @@
-€€€{"name":"openssl","version":"3.2.1","depends":["ca-certificates"],"constrains":["pyopenssl >="version":"3.2.1","depends":["ca-certificates"],"constlicennse_file":["LI&ENÓE.txt"],"summary":"TDS/SSL toolkit"}info/recipe/me
