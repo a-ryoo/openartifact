@@ -1,0 +1,12 @@
+€<?xml version="1.0" encoding="icenses>
+  <properties><java.version>17</java.versarent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifact·›Áí    <versionÆÎÑÏÑÏÃÐversion>
+    <relativense><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
+  <propÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂÂeion></properties>
+  <dependedcies>
+    <dependency><groupId>junit</groupId><artiface</groupId>
+    <artifactId>parent</artifactId>
+    <apache.org/licenses/LICENSE-2.0</url></license></licenses>
+  <propervies><java.versiOn>17</java.version></properties>
+  <depeTF-8"?>e" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0
