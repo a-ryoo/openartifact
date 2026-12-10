@@ -1,0 +1,10 @@
+€€€€from conan import ConanFile
+from conan.tools.cmake import CMake, cmakezlib/1.3.1lass Zlidefault_opti																																																				"shared": False, equirements±(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+      tkest_requires = : 0123456789abcdef0123456789abcdef
+conandata.yml: fedcba9µµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµnµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµµ2369				"shared": False, equirements±(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_r55264fedcba9876543210
