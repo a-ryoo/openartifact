@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.example/v3/query","@type":"SearchQueryService"},{"@id":"https://api.example+vps://api","@type":"PackageBaseAddress/3.0.0"},{"@id":"f#p://nobuild/pe/","@type":"RegstrationsBaseUrl/Ver=ioned"}]}

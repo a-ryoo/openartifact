@@ -1,0 +1,1 @@
+€{"version":"3.0.0","resources":[{"@id":"https://api.example/v3/query","@type":"SearchQueryService"},{"@id":"https://api.","@type":"SearchAutocompleteService/3.5.0"},{"@id":"https://ap@i.example/v3/reg0"},{"@id":"ftp://nope/","@type":"RegistrationsBaseUrl/Versioned"}]}
