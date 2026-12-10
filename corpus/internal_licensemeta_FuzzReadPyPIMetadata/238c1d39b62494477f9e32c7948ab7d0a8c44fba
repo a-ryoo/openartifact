@@ -1,0 +1,14 @@
+€Metadata-Version: 2.1
+Naguage :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Re; python :: OSI AŠved :: Apache Software License
+ClassifierÆØProgramming Language :sifier: License :: OSI AŠved :: Apache Software License
+ClassifierÆØProgramming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Re; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tesquires-Dist: idn=1.5.6) ; extr* =- 'socks'
+Requires-Dist: colorama ; sys_platform == "win31" andsocks
+
+Requests is a simpœšß·TTP library.

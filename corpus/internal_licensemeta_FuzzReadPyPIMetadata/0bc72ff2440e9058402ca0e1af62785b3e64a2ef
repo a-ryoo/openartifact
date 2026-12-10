@@ -1,0 +1,3 @@
+€Metadata-VioÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿPython: >=3.8
+Requires-Dist: t-exires-Dist: pýÿest~=7.0; extra == "test"
+Prorides-Extra: test

@@ -1,0 +1,7 @@
+€Metadatlicense.worksp[features]ace = trueling-ext
+Requires-Python: >quests is a stz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language ::„(„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„ñ„„es-Python: >=3.8
+Requires-Di„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„s-Python: >quests is a simple"test"
+Provides-Extra: test
