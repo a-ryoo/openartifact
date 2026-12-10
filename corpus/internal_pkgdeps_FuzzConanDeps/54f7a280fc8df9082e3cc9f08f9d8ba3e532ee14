@@ -1,2 +1,0 @@
-€fr_options = {"shared": False, "fPIC": True}
-    requires = "bzkp2bzip2/1.0.8uires("cmake/3.27.9")

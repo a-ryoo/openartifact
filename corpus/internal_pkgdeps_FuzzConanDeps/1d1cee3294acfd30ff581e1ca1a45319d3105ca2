@@ -1,7 +1,0 @@
-€class P(ConanFile"zlib/1.3.1", "boost/[>=1.80 <2]")
-    build_requires = "meson/1.3.0"
-    python_requires = "b.1", "boost/[>=1.80 <2]")
-    build_requires = "meso   ÿÿÿÿÿÿÿÿÿÿÿÿÿdddddme = "p"
-    requires = ("zlib/1.3d.ddddnd1", "boost/œ‘l"d
-
-[>=1dddddddddddddddddddddddddddddddddddddddddddddddddddddddd[settings]dddddddddddddd

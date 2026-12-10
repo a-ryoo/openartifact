@@ -1,5 +1,0 @@
-€class P(ConanFile):
-    name = "p" ("zlib/self.requires(A¢", "BoŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ2.80 <2]")
-    build_requires = "meson/1.3.0"
-   Ýpython_requires = "base/1Ò0@user/channel"
-&

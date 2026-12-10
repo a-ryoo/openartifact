@@ -1,2 +1,0 @@
-€class P(ConanFile)2
-   python_requires = "bes[options]"

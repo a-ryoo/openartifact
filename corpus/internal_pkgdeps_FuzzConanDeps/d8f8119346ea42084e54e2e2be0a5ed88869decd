@@ -1,6 +1,0 @@
-€class P(ConanFile):s = "opens/1.):
- _requires = "base/Ò.0@use.3.0"
-    pyth*n_requires = "base/Ò.0@use.3.0"
-  n_requires = "base/Ò.0@use.3.0"
-    pyth*n_requires = "base/Ò.0@usen3.0"
-    python_requires = "base/1.0@user/chan"

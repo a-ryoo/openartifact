@@ -1,4 +1,0 @@
-Äclass P(ConanFile):
-    name = "p"
-    requires = ("zlib/Kbzip1conanmanifest.txt", "Boére} = "gtest/1.1
- def requirements(sel

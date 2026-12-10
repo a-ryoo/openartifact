@@ -1,4 +1,0 @@
-€class P(ConanFile+:
-    name = "p"
-    requires = ("zlib/", "Bo=1.80 <2]")
-    build_requires = "me"

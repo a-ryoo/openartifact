@@ -1,4 +1,0 @@
-€class P(ConanFile):
-    nam = "p"
-    requires ´=( "zlib/1zlib.3.1", "boost/[>=1.80 <2]")
-    build_require

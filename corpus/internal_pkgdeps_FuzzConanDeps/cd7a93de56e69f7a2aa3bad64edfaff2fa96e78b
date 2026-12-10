@@ -1,3 +1,0 @@
-€class P(Conanile):
-  me = "p"
-    requires = ("zlib/el"

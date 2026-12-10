@@ -1,4 +1,0 @@
-€class P(ConanFile):
-    name = "p"
-    requires = ("zlib/self.requires(A", "Boquires = "meson/1.3.0"
-    ptynoh_requires = "base/1Ò0@user/channel"

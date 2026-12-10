@@ -1,6 +1,0 @@
-€from conan import ConanFile
-froon.ma cntools.cmake import  options = {"shared": [Tse]}
-    default_options = {"shared"False, "fPIC" self.requires("fmt/10.1.1eeeeeeeeeeeeeeeeeeeeeeeeeeÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee#abc123")
-
-    def build_rÿÿÿÿÿÿÿÿÿÿequirements(se”š):
-        self.tooelr_quires("cmake/3.27.9")

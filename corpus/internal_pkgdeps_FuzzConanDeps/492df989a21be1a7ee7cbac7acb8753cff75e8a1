@@ -1,2 +1,0 @@
-€class P(ConanFile):
-   *name = " requires = ("zlib/el"

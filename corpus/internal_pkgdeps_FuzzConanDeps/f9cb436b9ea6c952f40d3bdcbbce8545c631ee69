@@ -1,6 +1,0 @@
-€class P(ConanFile):
-    name = "p"
-    requires = ("zlibost/[>=1.80 <2]")
-    Bile):
-    name =ØÝÝõßßß requires = ("zlib/1.3.es= "meson/2.3.0"
-    python_requires = "base/1.0@user/channel

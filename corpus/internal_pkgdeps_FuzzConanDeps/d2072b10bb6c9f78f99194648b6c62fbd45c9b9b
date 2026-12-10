@@ -1,8 +1,0 @@
-€class P(ConanFile)=x8nux
-
-[requires]
-    bzip2/1.= 
-  seh=x85_64
-
-[recipe_hash]
-   10123456789abcdef

@@ -1,2 +1,0 @@
-Äclass P(ConanFile):
-    tname =  = "mYson/0.3.0" Ÿﬂﬂè_requires = "@user/channel"

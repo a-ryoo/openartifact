@@ -1,4 +1,0 @@
-€class P(ConanFile):
-    nam[requires]  requires = ("zlib/¡1@", "BoŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Žost/[>=2.80 <2]")
-    build_requires = "meson/1.3.0"
-    python_requires = "base/1Òrs@/channel"

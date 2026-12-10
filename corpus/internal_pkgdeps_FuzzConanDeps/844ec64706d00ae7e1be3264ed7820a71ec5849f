@@ -1,9 +1,0 @@
-€class P(Con€cla©ss P `boost½½½½½¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼½½½½½½½½½½½½ÿ&;½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½½ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ½½½½½½½½ÿÿilanFile):
-    name = "p"
-    requires = ("zlib/#abc123")
-
-  ents(sel
-uild_requires = "meson/1.3.conaninfo.txt0"
-    python_requires = "base/1Ò0@user,cha•nel"
-_requires = "meson/1.3.conaninfo.txt0"
-    python_requires = "base/1Ò0@user,channel"

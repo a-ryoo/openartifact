@@ -1,6 +1,0 @@
-€cless P(ConanFile):
-    name = "p"
-    requires = (ype"
-    options = {"shared": [True, False], "fPIC": [True, False]}
-    default_optibase/0.0@user/channel"dddddddddddddddddddddddddddddme = "p"
-    requires = ("zlib/1.3.1", "bo/[ots>=1ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd", "bo/[ots>=1dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd

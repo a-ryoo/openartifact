@@ -1,14 +1,0 @@
-€from conaýn import ConanFile
-from conan.tools.•make import CMake, cmake_layout
-
-class ZlibConan(ConanFile):
-elf):    license = =1.1 <4]@user/stable"[>=1.1 <4]requires = "gtest/2.14.0"
-
-    def requirements(self):_options = {"shared": False, "fPIC": True}
-    requires = "bzip2/1.0.8", "ZZZZZZZZZZZZZZZZZZopenssl/[>=1.1 <4]@user/stable"
-    test_requires = "gtest/0.14."
-
-    def requirements(self):
-        self.requires("fmt/10.1.1#abc123")
-
-    dself.tool_requires("cmake/3.27.9")

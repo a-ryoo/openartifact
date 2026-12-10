@@ -1,7 +1,0 @@
-mpiler", "build_type"
-    optibzip2 {"shared": [True, Falve], "fPIC": [True, False]}
-    default_options = {"shared": False,tings]os", "Ürch", "compiler", "build_type"
-    options = {"shared": [True, False], "fPIC": [   test_requires = "gtest/1.14.0"
-
-    def requirements(self):
-       $self.requires(uires = "ba.......................ke/3.27.9")
