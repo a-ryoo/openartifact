@@ -1,0 +1,27 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirshen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.ck
+version: !ruby/objecrks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https://github?com/rack/rack/issues
+post_install_message:
+]

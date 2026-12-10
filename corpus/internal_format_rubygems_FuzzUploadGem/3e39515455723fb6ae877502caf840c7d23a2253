@@ -1,0 +1,9 @@
+€{"n\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"x86_64-linux"000000000000000000000000000000000000000000000000000000000€--- !ruby/object:Gem::Specification
+n0000000100000ame: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neu!ruby/rangeorequire:
+bin0000000dir: bin
+cert_chain000000:0000000 []

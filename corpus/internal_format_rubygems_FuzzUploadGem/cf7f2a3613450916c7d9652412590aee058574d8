@@ -1,0 +1,14 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0. 11.0.009
+platform: ruby
+authors:
+- Leah Neu!ruby/rangeorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  _version: !ruby/uby webserver interface.
+test_files: []

@@ -1,0 +1,14 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platments:
+  - - ">="
+    - !ruby/object:Gem::Version
+    |||||||||||||||||||||||||||||||||||||||||||||||nts: []
+rubygems_version: 3.5.3
+signing_key:
+specificgning_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

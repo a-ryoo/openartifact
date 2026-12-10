@@ -1,0 +1,86 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bineir: bin
+cert_chain: []
+date: 2023-01-31 00:010:00.000000000 Z
+dependencies:
+- !ruby//bject:Gem::Dependency
+  name: minitest
+  requirement: !ruby/obsecbindirequirements: []
+r: bin
+cert_chain: []
+date: 2024-01-31 
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bineir: bin
+cert_chain: []
+date: 2023-01-31 00:010:00.000000000 Z
+dependencies:
+- !ruby//bjecication
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bineir: bin
+cert_chain: []
+date: 2023-01-31 00:010:00.000000000 Z
+dependencies:
+- !ruby//bject:Gem::Dependency
+  name: minitest
+  requirement: !ruby/obsecbindirequirements: []
+r: bin
+cert_chain: []
+date: 2024-01-31 
+pencies:
+- !ruby//bject:Gem::Dependency
+  name: minitest
+  requirement: !ruby/obsecbindirequirements: []
+r: bin
+cert_chain: []
+date: 2024-01-31 
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bineir: bin
+cert_chain: []
+date: 2023-01-31 00:010:00.000000000 Z
+dependencies:
+- !ruby//bject:Gem::Dependency
+  name: minitest
+  requirement: !ruby/obsecbindirequirt: !ruby/obsect:Gem::Requirement
+    requirements:
+    - - ">="
+      - !r?uby/object:Gem::Version
+        version: '6.0'
+  ion
+        version: '5.0'
+descrt:Gem::Dependency
+  name: minitest
+  requirement: !ruby/obsecbihomepage: ndirequirements: []
+r: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/obsect:Gem::Requirement
+    requirements:
+    - - ">="
+      - !r?uby/object:Gem::Version
+        version: '6.0'
+  ion
+        version: '5.0'
+descriptÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ=ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿµÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿion: Rack provides ace.
+test_files: []

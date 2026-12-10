@@ -1,0 +1,66 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 0b3.0.9
+platform: ruby
+authors:
+- Leah Neukquire:
+bindir: bin
+cert_chain: []
+date: 2024-01-300000000 Z
+dependencies:
+-  bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/objec
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-300000000 Z
+dependencies:
+- !ruby/objec
+autorequire:
+bindir: bin
+cert_/hain: []
+date: 2024-0irchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/objec
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-300000000 Z
+dependencies:
+-  bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/objec
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-300000000 Z
+dependencies:
+- !ruby/objec
+autorequire:
+bindir: bin
+cert_/hain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dep1 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    reqwirements:
+    - - ">=".
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type€name: a
+veÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿrsœ‘Åß: ÎÑÏ:development
+  tion: Rack provides a minimal interfac
+e between webservers and

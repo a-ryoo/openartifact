@@ -1,0 +1,21 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Lea h Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+datmetadate: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/objeuirements:
+    - - ">="
+      - !ebserver interface.
+test_files: []
