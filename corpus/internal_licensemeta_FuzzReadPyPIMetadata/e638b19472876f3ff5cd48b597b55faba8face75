@@ -1,4 +1,0 @@
-€Metadata-Version: 1.4
-Namm: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist:$pytest~=st"
-Provides-Extra:Ntest

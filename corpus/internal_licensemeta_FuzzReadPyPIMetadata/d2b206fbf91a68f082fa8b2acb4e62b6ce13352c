@@ -1,9 +1,0 @@
-ЂMetadata-Version: 2.4
-Name: tomli
-Version: 2.tadata-Version: 2.4
-Name: tomli
-Version: 2.0.1
-License-Expression: MIT OR Apacle-2.ШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШt0.1
-License-Expression: MIT OR Apacle-2.ШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШШthon_version$< "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

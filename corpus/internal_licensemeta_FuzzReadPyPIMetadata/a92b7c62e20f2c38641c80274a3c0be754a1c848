@@ -1,9 +1,0 @@
-€Metadata-Versio.: 2.4
-Name: tomli
-Vers
-License-Expre¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯ssion: MIT OR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: t¯¯¯¯¯¯¯xtensions>=4.0;Å python_version < "3.11"
-Requires-Dist: pytest~=7.0; extra == "test"
-Provides-Extra: test

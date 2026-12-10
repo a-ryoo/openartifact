@@ -1,6 +1,0 @@
-€ÿetadata-Version: 2.4
-Name: toml_
-Versioile: LICENSE
-RequiresPy-thon: >=3.8
-Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
-Requires-Dist: pytest~=7.0; extides-Extra: test

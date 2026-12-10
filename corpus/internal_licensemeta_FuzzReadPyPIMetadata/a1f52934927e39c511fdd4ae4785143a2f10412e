@@ -1,7 +1,0 @@
-€MetaŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒŒdata-Version: 2.4
-Name: tomli
-Version: 2.0L.i
-1cense-Expression: MIT OŠR Apache-2.0
-License-File: LICENSE
-Requires-Python: >=3.8
-Requires-Dist: des-Extra: test

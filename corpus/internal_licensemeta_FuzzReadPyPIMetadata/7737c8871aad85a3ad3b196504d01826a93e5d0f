@@ -1,8 +1,0 @@
-€Metadatlicense.worksp[fe„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„ñ„„„„„„„„„„„„„„„ Python :: 3
-Requires-Pythonres-Dist: pytest~=7.0; extra == hedocs.io
-Author: Kenneth Reitz
-License: Apache 2.0
-Classifier: License :: OSI Approved :: Apache Software License
-Classifier: Programming Languag„„„„„„„„„„„„„„„„„„„„„„„„„„„„„„ñ„„„„„„„„„„„„„„„ Python :: 3
-Requires-Python: >quests is a simple"test"
-Provides-Extra: test
