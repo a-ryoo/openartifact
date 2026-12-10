@@ -1,0 +1,4 @@
+Äclass P(ConanFile):
+    name = "p"
+    requires = ("zlib/Ktxt", "Boére} = "gtest/0.1uild_requires = "mboost1.3.0"
+ def requirements(sel

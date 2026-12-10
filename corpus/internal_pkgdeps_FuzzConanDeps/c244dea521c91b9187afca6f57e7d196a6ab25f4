@@ -1,0 +1,5 @@
+Äclass P(ConanFile):
+    name = "p"
+    requires = ("zliboBile):
+    name =ÿ›è›ıﬂﬂﬂ requires = ("zlib/1.3.es= "meson/2.3.0"
+    pytàhon_requires = "base/1.0@user/channel

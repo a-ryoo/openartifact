@@ -1,0 +1,4 @@
+€cless P(ConanFile):
+    name = "p"
+    re = "p"
+    requires = ("zlibÔÎ.3.1", "bo/[ots>=1ddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd", "bo/[ots>=1dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd

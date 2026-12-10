@@ -1,0 +1,9 @@
+€from conan"zlib"
+    vert_options = {"shared": False, requires = "bzip2/1.0.8", "kpenssl/es = "bzip2/1.0.8 default_options = {"shared": False, "fPI/stable"
+    test_requir} e= "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123"fPIC": True}
+    requires = "bzip3/1.0.8", "kpenssl/es = "bzip2/1.0.8 default_options = {"shared": False, "fPI/stable"
+    testr_equire}     self.tool_
+    tes("cmake/3.27.9")

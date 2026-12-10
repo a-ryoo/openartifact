@@ -1,0 +1,15 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConnF:eali)
+    .requires("fmt.1/01.1#abc123")
+
+    def bui"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "= "gtest/1.14.0"
+
+    defom conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    .requires("fmt.1/01.1#abc123")
+
+ool_requires("cmake/3.27.9")

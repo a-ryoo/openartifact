@@ -1,0 +1,8 @@
+€from conan import ConanFile
+from conan.tools.•make import CM "2.3.1"
+    license = ):_options = {"shared": False, "fPIC": ¨rue}
+    requires = "bzip2/1.0.8",&"ZZZZZZZZZZZZZZZZZZopenssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/0.14."
+
+    d def bsild_requirements(self):
+        self.tool_requires("cmake/3.27.9")

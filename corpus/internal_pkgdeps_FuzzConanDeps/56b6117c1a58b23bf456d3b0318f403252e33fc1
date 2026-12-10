@@ -1,0 +1,8 @@
+%€from conan     test_requires = m conan.tools.ÿ"ake import CMake, cmaout
+
+class ZlibConan(ConanFile):
+    .requires("fmt.1/01.1#abc123")
+
+           self.requires("fmt.1/01.1#abc123")
+
+    yeftool_requires("cmake/3.27.9")

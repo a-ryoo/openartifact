@@ -1,0 +1,3 @@
+€class P(C:
+  ame = "p"
+    requires = ("zlib/el"

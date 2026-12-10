@@ -1,0 +1,7 @@
+€from conan import ConanFile
+from conan.tools.ÿ"ake import CMake, cmake_laylass ZlibConan(ConanFile):
+    .requires("fmt.1/01.1#abc123")
+
+           self.requires("fmt.1/01.1#abc123")
+
+    deftool_requires("cmake/3.27.9")

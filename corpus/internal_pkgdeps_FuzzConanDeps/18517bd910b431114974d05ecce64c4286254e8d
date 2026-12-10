@@ -1,0 +1,3 @@
+€class P(ConanFile):
+    name = "p"
+    resuires = ("zlib/Kύτττττττ",ild_requires = "mbooannel"

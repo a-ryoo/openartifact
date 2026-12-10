@@ -1,0 +1,22 @@
+€class P(ConanFile    settings =     name = "p"
+    regs = ):
+    name = "le    settings = ):
+    name = "p"
+    regs = ):
+      options =  settings = ):
+    name = "p"
+    regs = ):
+   name = "p"
+    requires = ("zlib/ÏÑÌÑÎÝÓà"boosÿ~[>=1.80 <2]")
+    build_requires = ires 9 "base/1.):
+    name = "p"
+    regs = ):    name = "p"
+    requires = ("zlib/ÏÑÌÑÎÝÓà"boost/[>=1.80 <2]")
+    build_requires = ires 9 "base/1. name = "p"
+    requires = ("zlib/1.3.1", ):
+    name = "p"
+    requires = ("zlib/ÏÑÌÑÎÝÓà"boost/[>=1.80 <2]")
+    build_requires = ires 9 "base/1. name = "p"
+    requires =conaninfo.txt ("zlib/1.3.    requires = ("zlib/ÏÑÌÑÎÝÓà"boo "p"
+    requires = ("zlib/1.3.1", "boost/[>=1.80 <2]")
+    bui[full_settings]res # "base/1.0@user/channel"

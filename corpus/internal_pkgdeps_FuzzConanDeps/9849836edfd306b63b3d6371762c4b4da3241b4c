@@ -1,0 +1,4 @@
+€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/Kbzip1conanmanifest.txt"st/1.1uild_requires = "mboost1.3.0"
+ def requirements(sel

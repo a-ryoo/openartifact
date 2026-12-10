@@ -1,0 +1,3 @@
+€class P(ConanFile):
+    nam[requires]  requires = ("zlib/¢1.3.0"
+    python_requires = "base/%Òr0eus@/channel"

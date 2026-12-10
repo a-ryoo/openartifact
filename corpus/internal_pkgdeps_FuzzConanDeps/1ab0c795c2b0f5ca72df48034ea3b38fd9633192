@@ -1,0 +1,14 @@
+€class (ConanFile):
+    name = "p"
+    requires = ("zlib/", "BoŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽŽ/10.1.1#abc123")
+
+  ents(sel
+uild€class P(ConanFile):
+    name = "p"
+    requires = ("zlib/ŽŽ/10.1.1#abc123")
+
+  ents(sel
+uild_requires = "meson/1.3.conaninfo.txt0"
+    python_requires = "base/1Ò0@user,channel"
+_requires = "meson/1.3.conaninfo.txt0"
+    python_requires = "base/1Ò0@user,channel"

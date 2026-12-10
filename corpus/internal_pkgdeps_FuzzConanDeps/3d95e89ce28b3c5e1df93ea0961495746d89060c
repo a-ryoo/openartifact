@@ -1,0 +1,10 @@
+€fro@user/stablert Conaonan(ConanFile):
+    .requires("fmt.1/01.1#abc123")
+
+    def bui"shared": False, "fPIC": True}
+    requires = "bzip2/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest€c
+    requires =ê×…“Ý–Ð2.3.w1", "ild_requires = s"puires1/01.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/1.27.9")
