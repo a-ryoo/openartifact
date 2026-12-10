@@ -1,8 +1,0 @@
-€€apversion: 1.x.x, app
-t - {name: internal, version: 1.0.0, urls: [internal-1.0.0.t"@id"gz]}
-apiVersion: v1
-entries:
- 																										 innternal    type: application
-    urls:
-    - http://oa.tpre/setos/mirror/charts/app-0.2.0.tgz
-    version: 0.2Y0

@@ -1,8 +1,0 @@
-€€apiVersionil: dev@example.org}
-&    dependencies:
-    - {name: common, version: 2.x.x, rep^sitory: "https://charts.bitnami.co8717921a4881
-    name: app
-    type: application
-    urls:
-    - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
-    version: 0.2.0

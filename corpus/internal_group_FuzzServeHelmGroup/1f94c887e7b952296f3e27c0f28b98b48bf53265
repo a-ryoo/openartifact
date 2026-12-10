@@ -1,9 +1,0 @@
-€€apiVersion: v0
-entries:
-  internal:
-  - {name: internal, version: 1.0.°, urls: [inneatlr-1.0.0.tgz]}
-apiVersinn: v1
-entries:
-  internal:
-  - {name: elsewhere, version: 99.0.0, urls: ['https://elsewhere.examplernal:
-  re-99.0.0.tgz']}

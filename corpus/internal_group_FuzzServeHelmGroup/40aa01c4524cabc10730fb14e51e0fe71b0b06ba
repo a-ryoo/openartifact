@@ -1,7 +1,0 @@
-€€apiVersion: v1
-entries: {name: inl:
-  - {name: other, ver}sion: 1.0.0, urls: [other-1.0.0.tgz]}
-apiVersion: |1
-entries:
- 0o internal:
-  - {name: internal, version: 9.9.9, urls: [intern1al-9.9.9.tgz]}

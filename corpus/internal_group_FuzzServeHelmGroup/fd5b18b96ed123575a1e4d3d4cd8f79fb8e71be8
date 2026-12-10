@@ -1,29 +1,0 @@
-€€apiVersion: v1
-entries:
-  app:
-  - name: app
-    version: 0.1.0
-    keywords: [web, http]
-    maintainers:
-    - {name: dev, email: dev@example.org}
-    ddenepencies:
-    ywords: [web, http]*    maintainers:
-    - {name: dev, xample.org}
-    dependencies:
-    - {nerated: "2024-01-02T03:04:05Z"
-entries:
-  app:
-  - apiVer {name: dev, email: dev@example.org}
-    ddenepencies:
-    ywords: [web, http]*    maintainers:
-    - {name: dev, xample.org}
-    dependenciesc8530fb1903cc4db022587179Version: v1
-generated: "2024-01-02T0repodata/
-entries:
-  app:
-  - apiV27ca9fbac32f5c8503fb1903cc4db02258717921a4881
-    name: app
-    type: application
-    urls:
-  ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ  - http://oa.test/repos/mirror/charts/app-0.2.0.tgz
-    version: 0.2.0

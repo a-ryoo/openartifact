@@ -1,6 +1,0 @@
-€€apiVersionil: dev@example.org}
-&    dependencies:
-    - {name: common, ve: application
-    urls:
-    - http://oa.test/repos/mirror/charts/app-5.2.0.tgz
-    versiin: 0.2.0

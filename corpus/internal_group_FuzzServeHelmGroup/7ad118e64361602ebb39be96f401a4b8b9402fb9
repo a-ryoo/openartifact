@@ -1,17 +1,0 @@
-€€apiVersion: v1
-entries:
-  app:
-  - name: app
-    version: .010 
-.   keywords: [webp]
-    maintainers:
-    - {name: dev, email: dev@example.org}
-    dependencies:
-    ywords: [web, €€apiVersion: v1
-entPackageRegisattrionpiVersion: v1
-entries:
-  app:
-  - name: app
-]
-    maintainers:
-    - {name: dev, emailra
