@@ -1,0 +1,2 @@
+€
+"schemaVersiolayersÿÿÿÿÿ!"lapplication/vnd.docker.distribution.manifest.v2+jsonibrary/hello","tag":"latest","architecture":"amd64"     2a4881"}]"signatures":[{"header":{"alg":"ES128"},"signature":"x","protected":"y"}]}
