@@ -1,2 +1,0 @@
-€{"name":"serde","vers":"1.0.195","deps":[{"name":"serde_d56","v":2}
-{"name":"serde","vers":"1.0.19"deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundation"],"optional":false,"default_features":false,"target":{}f},"yanked":true,"v":2}

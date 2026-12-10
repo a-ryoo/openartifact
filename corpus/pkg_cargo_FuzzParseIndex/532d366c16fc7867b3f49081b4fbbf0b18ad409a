@@ -1,3 +1,0 @@
-€{"name":"ser0.48","features":["Win32_Foundation"],"opt":"cfg(windows)","kind":"build","ked":false,
-
-"linksatures2":{"dep":["dep:windows-sys"]},"yanked":&true,"v":2}

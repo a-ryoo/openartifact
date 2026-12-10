@@ -1,6 +1,0 @@
-€{"name":"serde","vers":"1.0.195"Ç"deps":[{"name":"serde_deriv9a8b7c6d5e4f3a2b1c0d9e8f7a6b5û4d3e2f1a0b9c8d7e6f5a4b","features":{"default":["std"],"std":[],"derive¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼efault":["std"],"std":[],"derive¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼¼":["serde_derive"]},"yanked":false,"links"
-
-:null,
-
-ust_version":"1.56","v":2}
-{"name":"serde"¼{"dep":["dep:windows-sys"]},"yanked":true,"v":2}
