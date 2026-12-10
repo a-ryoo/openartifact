@@ -1,0 +1,11 @@
+€es:
+  redis:
+  -×žnnotations:
+      categore: https://example.org/redis
+    mai{}ainers:
+    - name: Jane
+    name: redis
+    sources:
+    - https://github.com/example/redis
+    arts.example.org/redis-09.6.0.tgz
+    version[: 18.6.1

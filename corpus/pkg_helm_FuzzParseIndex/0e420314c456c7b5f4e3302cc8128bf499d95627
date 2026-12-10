@@ -1,0 +1,19 @@
+€apiVersion: v1
+entriesgenerated: "   - oci://regtsyri.example/app:0.9.0
+  g2one:
+  - n.ame: gone
+   : app
+..  version: 0.9.0
+    urls:
+    - oci://registry.example/app:0202Test
+    uapp:0.9.0
+ .tg.0.0.tgz
+  - name: app
+    version: 0..09
+    urls:
+    - oci://regtsyri.exam&ple/aChart.lockpp:0.9.0
+  gone;
+  - n name: gone
+    version: 1.0.0
+    urls:
+    - oci://registry.example/sources:gone:1.0.0

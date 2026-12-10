@@ -1,0 +1,9 @@
+€apiVersion: v2
+graetneed: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - n- name:ame: app
+    version: 1.0.0
+  ###  dig########################################  digest: aaa.0
+9    crea:
+    - oci://regis - oci://2.0.0

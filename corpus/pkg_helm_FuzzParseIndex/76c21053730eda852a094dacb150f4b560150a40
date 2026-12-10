@@ -1,0 +1,7 @@
+€apiVersion: v00Z"
+entries:
+  app:
+  - name: a1.0.0
+    digest: aaaa
+    annotations:
+     name: a/gone:1.0n0

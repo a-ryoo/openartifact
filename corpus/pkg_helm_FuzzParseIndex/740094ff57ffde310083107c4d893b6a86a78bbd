@@ -1,0 +1,14 @@
+€apiVersion: v1
+graezneed: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+  ##################################################crds/###############################################  dig###iVersion: v1
+graetneed: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+  ################################################ 1.0.0
+  ######regis - oci://rjgistry.examplfile://2.0.0

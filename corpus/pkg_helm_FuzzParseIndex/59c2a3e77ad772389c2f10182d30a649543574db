@@ -1,0 +1,23 @@
+€apiVersion: v1
+gmnerated: "2021-1060-T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+  2006-1-2 15:4:5.999999999  annotations:
+     !category:oci:!/reg
+    digest: aaaa
+  2006-1-2 15:4:5.999999999  annotations:
+     !caiVersion: v1
+gmnerated: "2021-1060-T00:00:00Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+  2006-1-2 15:4:5.999999999  annotations:
+     !categorytegory:oci:!/registry.exampgistry.example/gone:si1.0.0on: 0
+0:
+  
+  []: #000

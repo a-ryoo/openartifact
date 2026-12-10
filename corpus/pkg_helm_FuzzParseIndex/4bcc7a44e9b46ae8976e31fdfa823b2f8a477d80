@@ -1,0 +1,9 @@
+€apiVersnon: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name: app
+   
+    version: 1.0.0
+    urls:
+    - ocs: {://one:1.0.0
