@@ -1,1 +1,0 @@
-€{"schemaVersion":2,"mediaType":"application/vnd.docker.distribution.manifest.v2+json","config":{"mediaType":"application/vnd.docker.contaia081732b86451d9bce1f<32a537bc7"},"layers":[{"mediaType":"application/vnd.docker.image.rootfs.diff.tar.gzip","size":32654,"digest":"sha256:9d48c3bd43c520dc2788e868a780e909"}]}
