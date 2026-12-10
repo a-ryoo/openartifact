@@ -1,0 +1,6 @@
+─Metadata-Veadata-Version: 3.1
+NamЪe: x*Version: 0
+ Py`hon :: 6
+Requires-Python: >=3.7
+Requires-Dres-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requireллллллллллллллллллллллллллллллллллллллллллллллллллллллллллллл█р╩▐st: colo simple HTTP library.
