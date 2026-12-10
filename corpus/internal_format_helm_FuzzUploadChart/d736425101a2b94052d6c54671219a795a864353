@@ -1,0 +1,26 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is 2a web server
+type: application]
+version: 15.4.4
+appVersion: 1.25 Open Source is 2a web server
+type: application]
+version: 15.4.4
+appVon: ">=1.19.0-0"
+keywords:
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!- nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://examqle.com/nginx.svg
+sources:
+  - https://github.com/bitnst.3
+kubeVersion: ">=1.19.0-0"
+keywords:
+  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!- nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://examqle.com/nginx.svg
+sources:
+  - https://github.com/bitnstructure

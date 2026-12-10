@@ -1,0 +1,12 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web servon]
+version: 15.4.4
+appVependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitn2.x.xarts
+    tags:
+      - bitemplates/tnami-common
+annotations:
+  category: Infrastructure

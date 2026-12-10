@@ -1,0 +1,19 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application]
+version: 15.4.4
+appVependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry=1.docker.io/bitn2.x.xarts
+    tags:
+      - bitnami-coversion: 30.4.4
+appVependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://regis    - bitnami-common
+annotations:
+  category: Infrastrucmmon
+annotations:
+  category: Infrastructure

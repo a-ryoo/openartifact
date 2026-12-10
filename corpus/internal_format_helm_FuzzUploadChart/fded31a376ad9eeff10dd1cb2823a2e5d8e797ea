@@ -1,0 +1,19 @@
+€ap0iVersion: v2
+namesion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keyworkubeVersion: #ds:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+icon: https://example.com/nginx.svg
+sources:
+  - https://github.com/bitnami/charts
+maion: 1.25.3
+kubeVersion: ">=1.19.0-0"
+keyworkubeVersion: #ds:
+  - nginx
+  - http
+  - web
+home: htt   version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicastructure

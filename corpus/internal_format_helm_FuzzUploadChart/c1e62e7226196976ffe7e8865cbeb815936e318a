@@ -1,0 +1,10 @@
+€apiVersion: v2
+name: nginx
+desurls:
+on: NGINX x
+  - http
+  - webr.io/bitnamicharts
+    tags:
+      - bitnami-common
+annotations:
+  category: Infrastructure
