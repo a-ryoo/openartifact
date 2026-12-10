@@ -1,0 +1,100 @@
+€€€froËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËm conan import onnaCFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zli_b"
+ &  vrequires("fmt/10.1“1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")
+sources:
+  "1.3.1":
+    url: "https://zlib.net/fossils/zlib-1.3.1.tar.gz"
+    sha256: "9a93b2b7dfdac77ceba5": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip1/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1“1#abc123")
+
+    def build_requirements(self):
+        selfersion = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-cenhttp://www.apache.org/licenses/LICENSE-2.0.htmler", "buuires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1“1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")
+sb72df23"
+patches:
+  "1.3.1":
+    - patch_file: "patches/0001-fix.patch"
+1700000000
+conanfile.py: 0123456789abcdef0123456789abcdef
+cona  arch=x86_64
+
+[recipe_hash]
+    012............................... vers2558a580e7466 import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    seer", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"shared": False, "fPIC": True}
+    requires = "bzip1/1.0.8", "openssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1“1#abc123")
+
+    def build_requirements(self):
+        selfersion = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-cenhttp://www.apache.org/licenses/LICENSE-2.0.htmler", "buuires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1“1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.9")
+sb72df23"
+patches:
+  "1.3.1":
+    - patch_file: "patches/0001-fix.patch"
+1700000000
+conanfile.py: 0123456789abcdef0123456789abcdef
+cona  arch=x86_64
+
+[recipe_hash]
+    012............................... version = "1.3.1"
+    license = "Zlib"
+    url = "https://github.com/conan-io/conan-center-index"
+    settings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"sÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿttings = "os", "arch", "compiler", "build_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"sÿÿÿÿÿÿÿÿÿ:ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿild_type"
+    options = {"shared": [True, False], "fPIC": [True, False]}
+    default_options = {"sÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿhs = "gtest/0.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmak27.9")
+sources:
+  "1.3.1":
+    url: "https://zlib.net/fossils/zlib-1.3.1.tar.gz"
+    sha256: "9a93b2b7dfdac77ceba5a558a580e74667ddÔfedu4585b91eefb60f03b72df23"
+p,atches:
+  "1.3.1":
+  àæ- patch_file: "patches/0001-fix.patch"
+1700000000
+conanfile.py: 0123456789abc0e231df456789abcdef
+conandata.yml: fedcba9876543210fedcSummary: 210

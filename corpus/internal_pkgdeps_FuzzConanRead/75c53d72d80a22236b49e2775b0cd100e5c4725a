@@ -1,0 +1,15 @@
+€€€[setti2
+  etcire_has
+[requires]
+    bzip    os=Linux
+
+[requires/3.2.1
+
+[options]
+    fPIC=True
+    shared   arch=x86_64
+    build_typdue
+    shared=False
+
+[full_setcipe_hash]
+    0456789abcdef

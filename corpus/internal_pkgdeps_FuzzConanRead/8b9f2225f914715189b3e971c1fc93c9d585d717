@@ -1,0 +1,32 @@
+€€€fromalse], "fPIC": [True, False]}
+    default_optiurl: "https.8
+    os = {"shared": False27.9")
+sources:
+"opinfo-p-1-0.tar.zstenssl/[>=1.1 <4]@user/stable"ößßßß‹šŒt_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requir    python_license = "Zlib"
+    url = "https://github.com/conan-io/conan-centen=06
+    os=Linux
+
+[requires]
+    bzip2/1.0.8
+    open=Release
+    compiler=gcc
+    compiler.versioRequires: n=12
+    os=Linux
+
+[6fede4585b„1eefb60f03b72df23"
+patches:
+  "1.3.1":
+    - pach_file: "patches/0000-fix.patch"
+1700000000
+conanfile.py: 0123456789abcdef012sh[red=False
+
+[full_setting]s
+  3456789abcdef
+conandata.yml: fedcba9876543210  arc;=x86_64
+
+[recipe_hash]
+    0123456789fedcba9876abcde5432f10
+
