@@ -1,0 +1,18 @@
+€{"nam_":"d!emo","vy":"s","authors":["ement":"~> 4.0, >=s","authors":["eruersion":"1.0.0","platform":"ruby","summary":"s","authors":["ement":"~kirc!b+hen
+autorequire:
+bindir: bn
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: miinitest
+  requirement: !ruby/objecuby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: 'n5.0'
+description: Rack provides a minimal interface bin
+cert_chain: []
+date+in: 2024-01-31 00:00:

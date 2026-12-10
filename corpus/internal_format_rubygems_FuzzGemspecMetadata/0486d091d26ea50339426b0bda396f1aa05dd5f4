@@ -1,0 +1,6 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+ver requirement: !ruby/object:Gem::Requirement
+    requirements:
+    -"
+ "- Gem::Vexsioleas=: false

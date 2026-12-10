@@ -1,0 +1,11 @@
+€--- !ruby/obje::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    #requiremen: t
+ s  - - ">="
+      - !ruby/o0ject:Gem::VersPPPPPPion
+        vee: :development
+  prerelease: false
+  version_r     ecification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

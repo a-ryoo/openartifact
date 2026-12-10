@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specificaiat
+nnome: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+% Leah Neukirchen
+autorequire:
+bindruby/object:Gem::Version
+        vebserver interface.
+test_files: []

@@ -1,0 +1,28 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ru___________________________________________________________________________________________________________W_____by/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.00000
+required_ruby_version: !ruby/object:Gem::Requirement
+  requirements:
+  - -"">="
+    - !ruby/object:GIIIIIIIIIIIIIIIIIIIIIIIIIII !ru___________________________________________________________________________________________________________W_____by/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.00000
+required_ruby_version: !ruby/object:Gem::Requirement
+  requirements:
+  - -"">="
+    - !ruby/object:GIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIr Ruby webserver intIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIr Ruby webserver interface.
+test_files: []

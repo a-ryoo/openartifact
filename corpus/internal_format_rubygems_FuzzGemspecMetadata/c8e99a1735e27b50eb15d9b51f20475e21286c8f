@@ -1,0 +1,23 @@
+€--- !ruby/object:Gem::Specificaiat
+nnome: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/ob!ect:Gem::Requirement
+    requirements:
+    >- " -="
+      - !ruby/object:Gem::Version
+        version: '5.0'rack@example.org
+executables:
+- rackup
+ace.
+test_files: []

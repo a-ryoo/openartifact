@@ -1,0 +1,27 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-3 00:100:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !r0by/object:Gem::Requirement
+    requirements:
+    - - ">="
+       -bur!y/object:Gem::VersPPPPPPion
+        version: '4.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/objec_uri: https://github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+- lib
+requ

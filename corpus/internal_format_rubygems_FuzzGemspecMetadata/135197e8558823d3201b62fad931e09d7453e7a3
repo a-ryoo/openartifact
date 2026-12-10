@@ -1,0 +1,6 @@
+€{"name":"demo","version":"1.0.0","platform":"ruby","sumrmay":"s","authors":["hukirchen
+autorequire:
+bindir::Requirement
+    requirements:
+    - - ">="
+      - !rub"version"y/object:Gem::Versiountime"}]}

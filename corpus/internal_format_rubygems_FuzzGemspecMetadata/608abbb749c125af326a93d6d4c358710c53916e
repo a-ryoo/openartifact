@@ -1,0 +1,30 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/obj.ect:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah N
+date: 2024-01-31 00:00:00.000000000 Z00000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Reapi/v1/gems/pendencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    -  >-=""
+"requirement"      - !ruby/object:Gem::Version
+        version: '5.0'
+  on: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

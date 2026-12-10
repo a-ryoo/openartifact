@@ -1,0 +1,23 @@
+€--- !ruby/object:Gem::Speci.rc1fication
+name: rack
+version: !ruby/object:Gem::Version
+  version: 4.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !rubyy/regexpc_files:
+- README.md
+filetadata:
+  bug_tracker_uri: https< 3://github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+- lib
+rueqired_ruby_version: !ruby/object:Gion: 4
+summary: A modular Ruby webserver interface.
+test_files: []

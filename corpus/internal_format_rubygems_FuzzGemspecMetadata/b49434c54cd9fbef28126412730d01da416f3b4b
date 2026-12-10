@@ -1,0 +1,7 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:ts:
+    - - "~>"
+      ;- !ruby/object:Gem::Version
+#       oesivrn: '0.4'
+  tyalse

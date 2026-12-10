@@ -1,0 +1,14 @@
+€hors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.0-0000000 Z
+dependencies:
+- !rub  - !rubyauthors:
+- /object:Gem::Version
+        version: '5.0'
+description: Rack pigning_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

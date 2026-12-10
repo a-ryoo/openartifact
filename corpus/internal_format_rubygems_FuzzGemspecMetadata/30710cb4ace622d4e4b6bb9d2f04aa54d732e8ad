@@ -1,0 +1,37 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequiorequire:
+bindieigning_key:
+..0~ 02>.atf:
+..0~ uby","ssu]muT}}r: bin
+cert_chain: []
+github.com/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: 2.4.0
+rmquired_rubygems_version: !ruby/object:Gem::Rencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem:ent
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requiremen    - - ">="
+ts: []
+homepagerubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

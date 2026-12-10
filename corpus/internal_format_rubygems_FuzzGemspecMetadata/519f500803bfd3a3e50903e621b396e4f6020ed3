@@ -1,0 +1,28 @@
+€amn;autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dep
+  name: minitest
+  requirement: !rGGGGprerelease_specs.4.8.gzGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGuby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  versionng_key:
+specificationgversion: 4
+summary: A modular Ruby webs3
+signing:%a
+%a
+men:%a
+verver"Email".0
+;:%a
+mne:%a
+verver"Emne:%a
+verver"Email".2
+;:%a
+%a
+verver"Email".0

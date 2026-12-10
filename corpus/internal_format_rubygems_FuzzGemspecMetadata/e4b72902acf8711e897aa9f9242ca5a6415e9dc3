@@ -1,0 +1,17 @@
+€--- !ruby/objectGem:::SpecificatIon
+name: nokogiri
+version: !:uby/object:Gem::Version
+  version: 2.16.2
+platfJJJJJJJJJJJJJJJJJJJJJJJorm: x86_64-linux
+authors:
+- Myke Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement:uthors:
+- Mike  requirement: !ruby/obement
+   
+  prerelease: false

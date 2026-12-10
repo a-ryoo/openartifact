@@ -1,0 +1,6 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Ge::Requirement
+[    requirements:
+    - pe: :runtime
+  prereleas=: false

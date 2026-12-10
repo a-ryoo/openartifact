@@ -1,0 +1,10 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/cies:
+- !ruby/object:Gem::Dependency
+  ement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: '1.4'
+  type: 'runtime0  prerelease: false

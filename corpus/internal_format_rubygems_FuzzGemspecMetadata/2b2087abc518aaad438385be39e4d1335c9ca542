@@ -1,0 +1,15 @@
+€--- !ruby/objem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2023-01-31 00:00:ues
+post_install_message:
+rdoc_    requirements:
+e_paminterface.
+test_files: [A 

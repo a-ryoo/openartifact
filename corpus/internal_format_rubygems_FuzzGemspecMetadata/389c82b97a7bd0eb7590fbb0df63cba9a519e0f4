@@ -1,0 +1,9 @@
+€--- !ruby/object:Gem::Specif&cation
+name: nokogiri
+version: !ruby/oHTecject:Gem::Requirement
+    requirements:
+    - - "~>"
+      - !ruby/obj;ect:Gem::Version
+      # version:3. 4
+ '' type: :runtime
+  prerelease: f$alse

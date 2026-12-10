@@ -1,0 +1,10 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Geplatform: ruby
+authors:
+- Leah Neukirchan
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.00000
+test_files: []

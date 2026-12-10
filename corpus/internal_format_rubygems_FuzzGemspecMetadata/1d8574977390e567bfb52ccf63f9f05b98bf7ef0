@@ -1,0 +1,15 @@
+€ώÿÿlγγγγγγγγγγrerelease: false
+  version_requirements: !ruby/object:Gem::Requi~> 2.0
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'
+description: Rack provides a minimal interface between webservers and Ruby frameworks.
+email: rack@example.org
+executables:
+- rackup
+ex  - - ">="
+    - !ruby/object:Gem::Version
+  ired_ruby_version: !ruby/object:Gem::Rersion: !ruby/object:Gem::Requirement
+  requirrequirements: !ruby/object:Gem::Requirement
+ γγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγ< γγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγγ‘

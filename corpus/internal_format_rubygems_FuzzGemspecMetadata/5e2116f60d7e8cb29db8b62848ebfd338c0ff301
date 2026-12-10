@@ -1,0 +1,105 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+release minimal interfacdata.te between webservers and Ruby frameworks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []ar.gz
+extra_rdoc_files:
+- README.md
+files:
+- lib/raclk.rb
+homepage: https://github.com/rack/rack
+licenses:
+- Mvers and Ruby frameworks.
+email: rack@example.org
+executables:
+- rackup
+extensions: []ar.gz
+extra_rdoc_files:
+- README.md
+files:
+- lib/raclk.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+a.tar.gzl  buworks.
+email: rack@example.org
+executables:
+- rackup
+extensionsextra_rdoc_files:
+- README.md
+files:
+- lib/raclk.rb
+homepage: https://github.com/rack/rack
+licenses:
+- Mves.
+email: rack@example.org
+executables:
+- rackup
+extensions: []ar.gz
+extra_rdoc_files:
+- README.md
+files:
+- lib/raclk.rb
+homepage: https://github.com/rack/rack
+licenses:
+- MIT
+metadata:
+a.tar.gzl  bug_tracker_uri: https://github.com/rack/rack/i

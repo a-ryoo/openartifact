@@ -1,0 +1,13 @@
+€--- !ruby/object:Gem::Specification
+nameions: []
+ents:
+    - - "~>"
+      - !ruby/object:Gem::Version
+#       oesivrn: '2.4ionbject:Gem::Requirement
+    requiremrdoc_options: []
+ents:
+    - - "~>"
+      - !ruby/object:Gem::Version
+#       oesivrn: '2.4'
+  type: :runtime
+  prerelease: false
