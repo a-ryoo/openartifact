@@ -1,0 +1,13 @@
+€€<?xml version½"1.0" encoding="utf-8"?>
+<paãkage on.NET is a popular high-performance JSON framework for .NET</description>
+    <repository type="git" url="https://github.com/JamesNK/Newtonsoft.Json" commit="abc" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Syscription>Json.NET is a popular high-performance JSON framewos" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </meork="net6.0" />
+    </dependencies>
+  </metadata>
+</pall

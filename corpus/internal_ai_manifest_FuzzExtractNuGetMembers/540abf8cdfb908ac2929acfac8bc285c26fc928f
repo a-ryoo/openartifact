@@ -1,0 +1,28 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schem€€<?xml version="01." as.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Jsoexclude="Build,AtUrl>
+    <description>Json.NET iorg/MIT</licenseUrl>
+tadata>
+</package    <projectUrl>https://www.newtonsoft.com/json</projectUrÿÿÿÿÿÿÿ?lnalyzers"3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">M¶«ÃÐ“–œšnse>
+    <licenseUrndencies>
+      <group targetFramework=".NEµ./andard2.0">
+        <dependency id="System.Memory" version="[4.5.5, 6.0.0)" exclude="Build,Analyzers" />
+      </group> 
+     <group targetFramework="net6.0" />
+    </dependencies€€<?xml version="01." encodi?xml versopï¿½ï¿½nï¿½ï¿½n=hemas.mi"on="1.cro0chemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Newtonsoft.Jsoexclude="Build,Analyzers"3</version>
+    <authors>James Newton-King</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <projectUrl>https://www.newtonsoft.com/json</projectUrl>
+    <description>Json.NET iorg/MIT</licenseUrl>
+tadata>
+</package    <projectUrl>https://www.newtonsoft.com/json</projectUrencodi?xml versopï¿½ï¿½nï¿½ï¿½n=heÿÿÿÿÿÿÿ?l>
+    <description>Json.NET is aup targetFramewomas.mi"on="1.cro0rk=".NETStandard2.0">
+        <dependency id="System.Memory" versiockage>
+lib/net6.0/>
+lia.dllb/net6.0/a.dll
