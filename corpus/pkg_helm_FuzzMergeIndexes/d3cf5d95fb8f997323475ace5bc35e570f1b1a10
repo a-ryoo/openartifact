@@ -1,8 +1,0 @@
-€€apirsion: v1
-generated: "2s:
-  app:
-  - name: app
-    version: 1.0.0
-    digest: aaaa
-    annotations:
-   urs: [other-0.1.0.tgz]}

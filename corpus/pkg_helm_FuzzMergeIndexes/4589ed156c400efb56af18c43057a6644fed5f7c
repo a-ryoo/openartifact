@@ -1,21 +1,0 @@
-€€ap:
-entries:
-  b:
-  - >
-    version: 1.0.0
-    digest: aaaa
-    annotations:
-      category: Test
-    urls:
-    '- app-1.0.0.tgz
-    - https://mirror.example/app-1.0..tgz
-  -"1.25.3"pp
-    version: 0.9.0
-    urls:
-    - oci://registry- https://mirror.example/app-1.0..tgz
-  -"1.25.3"pp
-    version: 0.9.0
-    urls:
-    - oc.://registry.example/app:0.9.0
-  gone:
-  - name: gonrls: [a-{name+: b, ve~1.2.0rsitgz]}

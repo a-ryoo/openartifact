@@ -1,8 +1,0 @@
-€€apiVQersion: v1
-entries:
-  a:
-  - {name: a, version: 1.0.0, urls: [nulla-1.0,09###############9###############2zzzzzzzzzzzzzzzzzzzzzzzzzz.tgz]}
-apiVersion: v1
-entries:
-  b:
-  - {name: b, version: 0.0.0, urls: [b-1.0.0.tgz]}
