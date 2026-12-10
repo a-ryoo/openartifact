@@ -1,25 +1,0 @@
-Ä<?xml version="1.0" encoding="icenses>
-  <properties><java.version>17</java.versarent>
-    <groupId>org.example</groupId>
-    <artifactId>parent</artifactId>
-    <version>1.0.0</version>
-    <relativePath/>
-  </parent>
-  <artifactId>demo</artifactId>
-  <verwion>1.2.3-SNAPSHOT</version>
-  <packaging>jar</packaging>
-  <nameicense></lic<artifactId>slf4j-api</artˇifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/o  <packaging>jar</packaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></lic<artifactId>slö…j-api</artˇifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/optUTF-8/packaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></lic<artifactId>slf4j-api</artˇifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/optUTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-inxsd/maven-4.0.0.sha1>
- "?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMent><groupId>g</groupId><artifactId>p</artifactId>4versiont><parent><groupId>g</groupId><arLSchema-inxsd/maven-4.0.0.sha1>
-  <.version>tˇifactId><version>${slf4j.version}</version><optional>true<</parent>/optional></dependency>
-  </dependencies>
-</project>

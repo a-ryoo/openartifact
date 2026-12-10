@@ -1,4 +1,0 @@
-€<?xml versiontp://maven.apache.org/xsd/maveon><scope>test</scope></dependency>
-   <!DOCTYPEdependency><groupId>org.slf4j</groupId><artifactId>slf4j-api</artÿifactId><version>${slf4j.vers)on}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>

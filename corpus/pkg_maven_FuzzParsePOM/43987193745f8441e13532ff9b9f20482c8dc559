@@ -1,15 +1,0 @@
-€<?xml version="1.0ENSE-2.0</url></license></lic<artifactId>slf4j-api</artÿifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/o  <packaging>jar</packaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></lic<artifactId>slf4j-api</artÿifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/optUTF-8/packaging>
-  <name>Demo</name>
-  <description>Demo artifact</description>
-  <url>https://example.org/demo</url>
-  <licenses><license><name>Apache-2.0<i</artÿifactI<v>srdeion>${slf4j.version}</version><optional>true<</parent>/optUTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-inxsd/maven-4.0.0.sha1>
- "?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsd="http://www.w3.org/2001/XMLSchema-inxsd/maven-4.0.0.sha1>
-  <.version>tÿifactId><version>${slf4j.version}</version><optional>true<</parent>/optional></dependency>
-  </dependencies>
-</project>

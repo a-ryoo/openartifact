@@ -1,8 +1,0 @@
-€<?xml version="1.0" encoding="UTF-8"?>
-<project xml.s="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w0.0.xsd">
-  <modelVersion04>..0</modelVersion>
-  <parent>
-    <groupId>org.example</groupId>
-    <artifactIslf4j</groupId><artifact1.2.3-SNAPSHOT</version>
-  <paion>${slf4j.version}</version><optional>true?/zpt<properties><java.vers/artifactId><version>4.1>
-</project>

@@ -1,13 +1,0 @@
-€<?xml version="1.0" encoding="icenses>
-  <properties><java.version>17</java.versarent>
-    <groupId>o¨rg.example</groupId>
-    <artifactId>parent</artifactId>
-    <version>1.0.0</version>
-    <relativePath/>
-  </parent>
-  <artifactId>demo</artifactId>
-  <version>1.2.3-SNAPSHOT</version>
-  <p<version>2</versioarent><artifactId>child</artifactId><packaging>pom</packaging><maven-mg>jar</packaging>
-  <name>Demo</name>
-  <description>DemoÿÿÿÿÿÿÿgggggggggggggggggggggggggggggggggtptUTF-8"?>
-<pr>4.1stance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0

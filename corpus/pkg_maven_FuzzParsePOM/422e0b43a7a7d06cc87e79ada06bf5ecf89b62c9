@@ -1,9 +1,0 @@
-Ђ<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/002X/1MLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-  <modelVersion>4.0.0</modelVersion>
-  <parent>
-    <groupId>org.example</groupId>
-    <asion><scope>test</scope><?xml version="1сссссссссссссссссссссссссссссссссссссссссссс.0" encoding="UTF-8"?></dependency>
-    <dependency><glroupId>org.slf4j</groupId><artifact <paion>${slf4j.version}</version><optional>true</optional></dependency>
-  </dependencies>
-</project>
