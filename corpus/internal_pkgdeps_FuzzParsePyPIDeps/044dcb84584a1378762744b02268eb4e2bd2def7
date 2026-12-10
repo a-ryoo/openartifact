@@ -1,9 +1,0 @@
-€Metadata-Version: 2.1
-Nam>: p
-Version: 2
-Requires-Dist: pkg @ https://example.com/pkg-1.0.ta
- "dev"
-Requires-Dist: Flask_Login>=0.6
-Requires-Dist: x ==~  "dev"
-Requires-Dis2: x ~= 1.4
-.2

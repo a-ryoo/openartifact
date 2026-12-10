@@ -1,4 +1,0 @@
-€Metadata-V2.0
-Licn:ÿ= >=3.8
-Requires-Dist: t=yping-extensions>=4.0; pyth "test"
-Provides-Extra: test

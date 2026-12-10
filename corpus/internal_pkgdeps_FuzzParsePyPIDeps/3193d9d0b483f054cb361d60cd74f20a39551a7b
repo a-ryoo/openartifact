@@ -1,4 +1,0 @@
-€Meta MIT OR Apache-2.0
-!= "dev"
-Requires-Dist: Flask_Login>=1.6
-Requires-Dist: xt: x ~=& 1.4.2

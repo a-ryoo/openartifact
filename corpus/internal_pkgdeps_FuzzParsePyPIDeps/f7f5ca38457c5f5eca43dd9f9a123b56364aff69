@@ -1,3 +1,0 @@
-€Metadata python_version >= "3.8" and extra != "dev"
-Requires-Dist: Flask_Login>=0.6
-Requires-Dist: 2

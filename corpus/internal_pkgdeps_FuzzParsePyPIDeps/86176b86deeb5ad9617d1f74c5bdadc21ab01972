@@ -1,5 +1,0 @@
-€Metadata-Version:-File: LICENSE
-Reqexdensions>=4.0; python_version < "3.11"
-Rešuires-Dist: pytes=3.8
-Requires-Dist: tt"
-Provides-;xtra: test

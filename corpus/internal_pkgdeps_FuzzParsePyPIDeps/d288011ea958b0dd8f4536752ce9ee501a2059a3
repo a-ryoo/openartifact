@@ -1,5 +1,0 @@
-€Metadarequires-pythota-Version: 2.1
-.tar.gz.1
-Requires-Dist: pkg != "dev"
-Requires-Dist: Flask_Login>=0.6                               0                            
-Requires-Dist: xetadar4.ï

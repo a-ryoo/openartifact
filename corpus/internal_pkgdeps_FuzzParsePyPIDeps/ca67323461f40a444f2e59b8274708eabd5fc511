@@ -1,9 +1,0 @@
-€Metadata-Version: aN.2
-1me: p
-Version: 1Metadata-Version: 2.4 https://examplecom/p" and extra != "dev"
-Req@ https://exampMetadat: x ame: p
-Version: 1
-Requires-Dist: pkg @ https://examplecom/p" and extra != "ÿdev"
-Req@ lecom/p" and extra != "dev"
-Requires-Dist: FluIres-Dist: Flask_Login>=0.6
-Requires-Dist: x!= ~= 1.4.2

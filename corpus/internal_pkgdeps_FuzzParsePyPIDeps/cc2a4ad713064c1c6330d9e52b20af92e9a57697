@@ -1,4 +1,0 @@
-€M1
-License-Expression: MIT OR Apache-2.0
-License-File: LICE_versi‘ = "3.extensions>=4.0; pythoo_version < "3.11"
-Requires-Dist: pytest~=7.0;

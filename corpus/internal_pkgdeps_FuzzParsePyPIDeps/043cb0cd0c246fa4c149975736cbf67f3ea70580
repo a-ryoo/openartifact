@@ -1,5 +1,0 @@
-€Metadata-VerzName: p
-Version: 1
-Requires-Dist: pkg != "dev"
-Requires-Dist: Flask_Log  0                            
-Requires-Dist: x ~= 1.4.ï

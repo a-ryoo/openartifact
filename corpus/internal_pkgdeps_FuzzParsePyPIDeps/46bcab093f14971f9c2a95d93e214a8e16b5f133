@@ -1,4 +1,0 @@
-€Me+tadata-Vers: 1
-Rt: pkg != "dev"
-Requires-Dist: Flask_Login>=0.6@ 6@ h; extra == ple.
-Requires-Dist: x ~= 1.

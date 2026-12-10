@@ -1,6 +1,0 @@
-€Metadata-Version: 2.1
-ier: License :: OSI ACres-Dist: urllib3 (<3,>=1.21.1)
-Requires-Dist: Psys_platform == "wi’ÌÍÜ and python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a simple HTTP library.

@@ -1,8 +1,0 @@
-€Metadatt: urllib3 (<3,>=1.21.1)
-Requires-Dist: PySocks ython :: 3
-Re)
-Requires-Dist: urllib3 (<3,>=1.21.1)
-Requires-Dist: Psys_platform == "win32" and python_version >= "3.8"
-Provides-Extra: socks
-
-Requests is a simple HTTP library.

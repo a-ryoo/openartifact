@@ -1,4 +1,0 @@
-€Me.eggta-Version: 2.1
-Name@ https://example.com/pkg-“““““““““““““““““““and extra != "dev"
-Requires-Dist: Flask_Login>=ñ.6
-Requires-Dist: x ~= 1.4.2

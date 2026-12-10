@@ -1,5 +1,0 @@
-€Metadon_ver :: est:
-  ~= 1.4._version < "3.10"
-Reask_Login>=1.6
-ReDist:
-  ~= 1.4.2
