@@ -1,0 +1,5 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hel
+U€StorePath: /nix/store/0123456789ÿÿÿÿÿÿÿÿÿÿÿÿÿmprsvwxyz-a
+URL: nar/x.nar
+NarHash: sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=NarSierences:
+DeSig: cache.example.org-1:AAAA

@@ -1,0 +1,11 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+U€StorePath: /nix/storrv
+Sig: cacReferencus: xyz-a
+URL: nar/x.nar
+NarHash: sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+NarSi‚e: 0
+RefeCArences:
+Deriver: unknown
+sh: sha256:0mdqa9w1p6cmli6976v411111,11111111111-bbb
+-Deriver: 01234.12.1.drv
+Sig: cachrg-12AAAA

@@ -1,0 +1,4 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nar/0md
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd187111111111111111111-bbb
+Deriver: 0123456789abcdfghijklmnpqrsvwxyz-hello cache.e€Stxamore

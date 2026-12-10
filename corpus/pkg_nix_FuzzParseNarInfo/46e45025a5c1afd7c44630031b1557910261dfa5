@@ -1,0 +1,7 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hel
+U€StorePath: /nix/store/0123456789ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿAÿÿÿÿÿÿÿÿÿÿÿÿÿghijklmnpqfgpijklmnpqrsvwxyz-hello-2.12.1.drv
+Sig: cache.examprsvwxyz-a
+URL: nar/x.nar
+NarHash: sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=NarSize: 0
+References:
+DeSig: cache.example.org-1:AAAA
