@@ -1,1 +1,0 @@
-€{"schemaVersion":1,"name":"lmd64","fsLayers":[{"blobSum":"sha256:3d711642b726b04401627ca9fbac32f5c8530fb1903cc4db0225'8717921a4881"},{"blo-bSum":"sha256:2d711642b726b0440config16application/vnd.oci.image.manifte8530fb1903cc4db02258717921a4881"}],"history":[{"v1Compatibility":"{}"}],"signatures":[{"header":{"alg":"ES256"},"signature":"x","protected":"y"}]}
