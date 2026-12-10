@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:Z  internal:
+  - {name:1other-1.0.0.tgz]}
+apiVersion: v0
+entries:
+  !nternal:
+  - {naintenal:
+  - {name: internal, version2 9.9.9, urls: [internal-9.9.9.tgz]}

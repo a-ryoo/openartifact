@@ -1,0 +1,61 @@
+ÄÄapiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - &apiVersion: v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from hosted
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/hosted/charts/nginx-15.1.0.tgz
+    version: 15.1.0
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.0.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    na&n=me: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/nginx-15.0.0.tgz
+    version: 15.0.0
+  - apiVersion: 3v2
+    appVersion: "15.1.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881
+    name: nginx
+    type: application
+    urls:
+ dependencies:
+    - {name: common, version:›Õ—á—á”ﬂrepositorn
+  ””””””””””””””””””””””””””  urls:
+ dependencies:
+    - {name: common, version: 2.x.x, repository: "https://charts.bitnami.com/bitnami"}
+    urls: [app-0.1.0.tgz]
+apiVersion: v1
+generated: "2024-01-02T03:04:0y: "https://charts.bitnami.com/bitnami"}
+    urls: [app-0.1.0.tgz]
+apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:  app:
+  - apiVersion: v2
+    aptVersion: "0.2.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b727bpiVersion: v2
+    appVersion: "18.0.0"
+    created: "2024-01-02T03:04:05Z"
+    description: from mirror
+  le.org}
+    dependencies:
+    - {name: common, version: -0o.x, 02T03:04:05Z"
+    desc30fb1903cc4db02om/bitnami"is-18.0.0.tgz
+    version: 36.0.0

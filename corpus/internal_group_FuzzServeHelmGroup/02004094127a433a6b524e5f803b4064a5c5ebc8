@@ -1,0 +1,13 @@
+€€apiVersion: v1
+en4ries:
+  app:
+ries:
+ erint nal:
+  - {name: elseWhere, version:\99.0.0, urls: ['https:// internal:
+  - {nersion: |1
+enitre    dependencies:
+     {..name: common, version: 2.x.xs:
+  internal:
+  - {na!e: interne:, repository in urls: -9.9.9.tgz: "nal-12.0.tgz
+    version:`0.2.]0}
+

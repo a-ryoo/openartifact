@@ -1,0 +1,9 @@
+€€apiVersion: v1
+enPackages.gzp:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+ !  m#intainers:
+    - {name: dev, el:iam dev@examplrepomd.xml.ascend
+    version: &x0.2.0
+%

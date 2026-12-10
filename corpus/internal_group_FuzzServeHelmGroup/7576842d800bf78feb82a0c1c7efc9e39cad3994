@@ -1,0 +1,7 @@
+€€apiVersion: v1
+entntries:
+ : app
+   - http://oa.test/repos/mirror
+  app:
+  - name: atp://oa.test/repos/mirr.test/repos/mirror/charts/app-0.2.0.tgz
+   !!strion: 0.ï

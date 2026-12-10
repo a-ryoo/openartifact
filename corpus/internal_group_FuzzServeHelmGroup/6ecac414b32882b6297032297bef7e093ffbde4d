@@ -1,0 +1,6 @@
+€€apaVersion: v1
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersion: ~1
+generated: !<<apkr-01-02T03:r/chartr/redis-17.0.0.tgz
+    version: 18.0.0

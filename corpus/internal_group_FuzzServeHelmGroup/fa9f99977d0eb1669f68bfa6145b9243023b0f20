@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+    version: .010 
+.   keywords: [webp]
+    maintainers:
+    - email: dev@example.orgme: dev, emailra

@@ -1,0 +1,5 @@
+€€apiVersion: v1
+entries: {}
+generated: "2024-01-02T03:04:05Z"
+apiVersion: "parent"####################### urls:
+  ? - http://oa.test/rep://oa.test/repos/mirror/charts/redis- version: 18.0.0

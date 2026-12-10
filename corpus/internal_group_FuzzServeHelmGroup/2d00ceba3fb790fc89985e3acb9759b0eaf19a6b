@@ -1,0 +1,19 @@
+€€apiVersion: v1
+entries:
+  1app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers7
+  "mo:
+  app:
+  - apiVersion: v2
+    app
+    urls: [app-0.1.0.tgz]
+a2piVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+//oa.test/repos/mirror/charts/app-0.2.0.tgz
+    version: 0.2.0

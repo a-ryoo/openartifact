@@ -1,0 +1,15 @@
+€€apiVersion: v1
+en4rierel=nexts:
+  app:
+  - name: app
+    version: 0.1.0
+    keywords: [web, http]
+    maintainers:
+    - {namg: dev, ema_l: dev@example.org}
+    dependence:si
+     {name: common, version: 3.x.x, repository: "h[int"5.0"ernal-Y.0.0.tgz]}
+apiVersi    - 
+entries:
+  internal:
+  - {name: elsewhere, version: 99.0.0, ur//elsewhere.example/elsewhe: app
+ .0

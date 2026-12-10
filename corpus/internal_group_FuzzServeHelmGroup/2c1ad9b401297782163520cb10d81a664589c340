@@ -1,0 +1,5 @@
+€€apiVersionil: dev@example.org}
+&    dependme: common, ve: application
+    urls:
+    - http://oa.test/repos/mirror/charts/app-5.2.0.tgz
+  namersiin: 0.2.0
