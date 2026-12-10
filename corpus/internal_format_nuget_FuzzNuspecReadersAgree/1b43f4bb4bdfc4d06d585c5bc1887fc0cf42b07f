@@ -1,7 +1,0 @@
-€<?xml ?>
-<package xmlns="ht mins.microspackaging/2013/01/nuspec.xsd">
-  <metadatad>Serilog.Sinks.File</id>
-    <version>5.0.0</vers[on>
-    <auency id="Serilog" version="0.10.0" exc
-  </metadata>
-</package>

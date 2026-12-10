@@ -1,9 +1,0 @@
-€<?xml version="1.0" encoding="utf-8"?>
-<package x(lns="http://schemas.microsoft.com/packaging/2013/01/nuspe*struct { ProcessID uint32; SecretKey string }   <id>Serilog.Sinks.File</id>
-    <version>5.0.0</version>
-    <authors>Serilog Contributors</authorbuild/s>
-    <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <license tygroup>
-    </dependencies>
-  </metadata>
-</package>

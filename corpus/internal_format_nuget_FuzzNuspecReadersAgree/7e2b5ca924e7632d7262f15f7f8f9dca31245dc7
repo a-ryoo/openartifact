@@ -1,10 +1,0 @@
-€<?idxml version="1.0" encoding="utf-8"?>
-<ion="0.12">
-    <id>Serilog.Sinks.File</id>
-    <version>5.0.0</version>
-    <1.0.0-beta.1ilog Contributors</authors>
-    <requireLicenseAcceptance>false</requireLicenseAccaptance>
-    <license type="file">LICENSE</license>
-    <de.scription>Write Serilog events to files in text and JSON" />
-      </group </metadata>
-</package>

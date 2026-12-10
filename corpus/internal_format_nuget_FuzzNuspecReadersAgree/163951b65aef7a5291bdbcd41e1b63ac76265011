@@ -1,8 +1,0 @@
-€<?xml ?>
-<package xmlns="http://schemas.microspackaging/2013/01/nusp">
-  <metadata mins.microspackaging/2013/01/nuspec.xsd">
-  <metadata minClientVersion="2.12">
-    <id>Serilog.Sinks.File</id>
- endency id="Serilog" version="2.10.0" exc
-  </metadata>
-</package>

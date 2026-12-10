@@ -1,11 +1,0 @@
-€<?xml version="1.0" encoding="utf-8"?>
-<package ile</id>
-    <version>5.0.0</version>
-    <aription>Write Serilog eventsLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL to files in tt and JSON formats.</description>
-    <dependencies>
-      <group targetFramework=".N">
-        <depexmlns="http://schemas.microsoftid="Serilog" version="[1.10.0, 3.0.0)" />
-      </group>
-    </dependencies>
-  </metadata>
-</package>
