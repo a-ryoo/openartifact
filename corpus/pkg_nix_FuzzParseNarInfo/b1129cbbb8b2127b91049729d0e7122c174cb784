@@ -1,6 +1,0 @@
-€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
-URL: nar/0m77wk11c9c73.nar.xz
-Compression: xz
-FileHash: sha2
-FileSize: 1234
-NarHash: sha256:0.example.org-1:AAAA
