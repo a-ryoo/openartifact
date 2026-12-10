@@ -1,1 +1,0 @@
-Ä[{"name":"serde","version_req":"^1.0","featuresü":["derive"],"l","registry":null},{"name":"criterion","version_req":"^0.5","featur":"cfg(windows)","kind":"build"}]

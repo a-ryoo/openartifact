@@ -1,1 +1,0 @@
-€[{"name":"serde","version_req":"^1.0","features":["derive"],"optional":false,"default_features":true,"target":null,"kindefault_features":true,"targ\t":"cfg(windows)","kind":"build"}]
