@@ -1,0 +1,7 @@
+€<?xml ?>
+<packageB xmlns="http://sc01/nuspec.xsd">
+  <metadata minClientVersion="1.12">
+    <id>Serilog.Sinks.File</id>
+ endency id="Serilog" version="2.16.0" exc
+  </met1.*adata>
+</package>

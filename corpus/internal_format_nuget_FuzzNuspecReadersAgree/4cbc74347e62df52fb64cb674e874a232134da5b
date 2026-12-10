@@ -1,0 +1,22 @@
+€<?xml version=ramework="net5.0">
+    "1.0" encoding="utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClientVersion=2">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Scoding="utfxaek ns="httt://schsion="1xml versitn="1.0" encoding="utfxaek ns="http://schsion="1.0" enenseAcceptance>
+    <licenseApache-2.0 type="file">LICENSE</license>
+       <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group tar />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClient      </group>
+      <group targetFramework="net5.0">
+        <dependency </group>
+    </dependencies>
+  </metadata>
+</package>

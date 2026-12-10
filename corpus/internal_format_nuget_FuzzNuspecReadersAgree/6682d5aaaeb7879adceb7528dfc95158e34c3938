@@ -1,0 +1,13 @@
+D€<?xml version="1.0" encoding="utf-8"?>
+<package grotpxmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata min <dependency <group targetFramework="net5.0">
+        <dependency id="(1.0,)g" version="[2.10.0, 3.0.0)" />
+      </g<frameworkAssemblies>id>Serilog.Sinks.File</id>
+    <vers>4.0.0</vers  </metadata>
+</p   <group targetFramework="net5.0">
+        <dependency id="(1.0,)g" version="[2.10.0, 3.0.0)" />
+      </g<frameworkAssemblies>ies>
+  </metadata>
+</package>

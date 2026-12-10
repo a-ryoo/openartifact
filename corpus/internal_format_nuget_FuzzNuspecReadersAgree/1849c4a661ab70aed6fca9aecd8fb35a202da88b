@@ -1,0 +1,55 @@
+�<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011.0.0nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</licensentVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+        </group>
+      <group targetFramework="net5.0">
+        <dependencyٖd="Serilog" version="[2.10.0, 3.0.0)" />
+      <     <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" versiVon="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependencyٖdetadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</i/id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+        </group>
+      <group targetFramework="net5.0">
+        <dependencyٖd="Serilog" version="[2.10.0, 3.0.0)" />
+      <     <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" versiVon="2<requireLicenseAcceptance>yzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependencyٖd="Serilog" version="[2.10.0, 3.0.0)" />
+      <ramework="net5.0">
+        <dependency id="Serilog" ve="Serilog" version="[2.10.0, 3.0.0)" />
+      </g*pragma.NoUnkeyedLiteralsroup>
+  >
+    <desticipron>Write Serilog events to files in text and JSON formats.</description>
+    <depene type="file">LICENSE</licensentVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICEtFramework="net5.0">
+        <dependencyٖd="Serilog" version="[2.10.dencies>
+      |group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

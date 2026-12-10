@@ -1,0 +1,8 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="h<!EN-ITYhem.amsicrosoft.com/packaging/2013/01/nuspec.xsd">
+  <ms.</descriptnet5.0">
+        <ependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

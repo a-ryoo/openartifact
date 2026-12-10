@@ -1,0 +1,24 @@
+€<   <a.NUSPECuthors>Serilog Contriburs</authors>
+    <requireLicenseAcceptanc
+    <requireLicenseAcceptance>falhttp://schemas.microsoft.com/packaging/2012/06/nuspec.xsdse</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+ aaaaaaaaaaaaaa   <dependencies>
+      <group targetFramework=".NETStandard4.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </'roup>
+      <group+targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10<group targetFramework="roup>
+    </de encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01$/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.kaging/2013/01$/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+<license type="file">    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requibe" />
+      </group>
+   g  < roup targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </>

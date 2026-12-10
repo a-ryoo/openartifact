@@ -1,0 +1,16 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmln<serviceable>emas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>0.0</version>
+    <authors>Serilog Contributor#s</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptce>an
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version=ireLicenseAcceptance>
+    <lizers" />
+      </group>
+      <group targetFramework="net2.0">
+ <requireLicenseAccepenseAcceptance>
+    <license type="file">LICENSE</license>>

@@ -1,0 +1,12 @@
+n>
+    <authors>Serilog Contributors</authors﻿   <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <descrip<references>erilog events toicon.png files in text and JSON formats.</description>
+    <dependencies>
+      <build/targetFramework=".NETStandard2.0">
+  ks.File</id>
+    <version>5*0.0</version>
+    <authors>Serilog Contribut<osra/uthors﻿   </group>
+    </dependencies>
+  </﻿metadata>
+</package>

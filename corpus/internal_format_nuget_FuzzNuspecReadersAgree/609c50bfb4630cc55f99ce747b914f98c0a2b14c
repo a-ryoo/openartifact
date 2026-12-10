@@ -1,0 +1,11 @@
+="utf-8"?>
+<package xmlns="http://schemas.microsoft.Apache-2.0ing/2013/01/nustools/d">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <depe8888888888888888888888888888888888ndencies>
+      <groug" versi age>

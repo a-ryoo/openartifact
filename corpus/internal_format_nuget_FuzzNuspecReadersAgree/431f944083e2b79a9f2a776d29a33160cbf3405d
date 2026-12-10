@@ -1,0 +1,17 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/n/description>
+    <dependencies>
+      <group targetFramework=".NETStpackage xmlns="http://schemas.microsoft.com/packaging/2006/01/nJSON formats.<nalyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" veaaaaaaaaaaaation>
+    <dependencies>
+      <group targetFrwmreoak=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+" />
+      </group>
+      clude="Build,Analyzers" />
+" />
+      </group>
+      <group ta</package>rgetFramework="net5.0">
+        <depkage>

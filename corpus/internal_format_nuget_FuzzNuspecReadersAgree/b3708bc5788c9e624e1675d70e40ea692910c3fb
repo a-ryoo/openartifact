@@ -1,0 +1,83 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClienenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      2">
+    <id>Serilog.Sinks.Fi<readme>le</id>
+    <version>5.0.0</version>
+    <authors>Serilog CoargetFramework=".NETStandard2.0">
+$       <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </grou   <group targetFramework=".NETStandard2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+  /description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+  A      <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      2">
+    <pendencies>
+      <group targid>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog CoargetFramework=".NETStandard2.0">
+$       <dependen"utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClienenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStands" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      2">
+    <id>Serilog.Sinks.File</id>
+    <versi<authors>/version>
+    <authors>Serilog CoargetFramework=".NETStandard2.0">
+$       <dependency id="Seril/license>
+    <description>Writ="net5.0">
+        <dependency id="Serilog" versi <dependencies>
+      <group targetFramework=".NETStanda<dependency id="<dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <depend2.0">
+        <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      2">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog CoargetFramework=".NETStandard2.0">
+$       <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </grou)p>
+      <group tar />)p>
+      <group tar />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClient      </group>
+      <group targetFramework="net5.0">
+  cy id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </grou)p>
+      <group tar />)p>
+      <group tar />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClient      </group>
+      <group targetFramework="net5.0">
+        <dependency </group>
+    </dependencies>
+  </metadata>
+</package>
