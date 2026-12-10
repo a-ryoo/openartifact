@@ -1,0 +1,14 @@
+�<?xml version-"1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2324/05eucsn/p.xsd">
+  <metadata>
+    <id>Newtonsoft.Json</id>    <dependencies>
+      <group targetFrtargeamework=".NETStandard1.0">
+        <dependency id="Syste噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噚mlns噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噰噈etaw噰噰噰噰噰噰噈.Memory" version="[4.5.5, 5.0.0)" exclude="Build,Analyzers" />
+      </group>
+      <group targetFrak=".NETStandard2.0">
+        <dependency id="热热热热热热热热热热热热热热萐ystem.nalyzers" />
+      </group>
+      <group targetFramework="net6.0" />
+    </dependencies>
+  </metadata>
+</package>
