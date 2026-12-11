@@ -1,8 +1,0 @@
-€<?xml version="ÏÚ0" encoding="utf-8"?>
-<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
-  <metadata>
-    <id>Newtonsoft.Json</id>
-    <veoup targetFramework=".NETStandamework="net6.0" />
-    </dependencies>
-  </metadata>
-</package>
