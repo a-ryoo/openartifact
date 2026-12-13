@@ -1,0 +1,5 @@
+€apiVersion: 0
+etries:
+  app:
+  - name: app
+    vers {trs: {[0]}

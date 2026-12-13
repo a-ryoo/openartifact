@@ -1,0 +1,76 @@
+€apiVersion: >
+  maintainers: crs1
+i*xrsion: >
+  maintainers: crs1
+0:0:
+  !!.vvvvvvvvvvvvvvvvvvvvvvvvvvvviVersion: >
+  maintainers: crs1
+i*xrsion: >
+  maintainers: crs1
+0:0:
+  !!.vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv
+i*xrsion: >
+  maintainers: crs1
+0:0:
+  !!.vvvvvvvvvvvvvvvvvvvvvvvvvvvviVersion: >
+  maintainers: crs1
+i*xrsion: >
+  maintainers: crs1
+0:0:
+  !!.vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:]  !pp:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - app-1.0.0.tg
+    - https://mirror.exagz
+  - name: app
+    version: 0.9.0
+    urls:
+    - oci:/urls:
+    - app-1.0.0.tgz
+    - https://mp   version: 1.0.0
+    urls:
+    - oci://re  urls:
+    - #oci://rn: 1.0.0
+    digest: aaaa
+    annotationrls:
+    - oci:/urls:
+    - app-1.0.0.tgz
+     v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvnries:]  !pp:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotations:
+      category: Test
+    urls:
+    - app-1.0.0.tg
+    - https://mirror.exagz
+  - name: a€apiVersion: v1
+generated: "2026-01-01T00:00:00Z"
+entries:
+  app:
+  - name:~app-00-01T01.0.0.tgz
+    - https://mirror.example/app-1.0.0É‹gz
+  - name: app
+    version: 0.9.0
+    uvalues.schema.jsonrls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    versiondependencies:rls:
+    - oci://begistry.example/gole:1.0.0
+0.9.0
+    urls:
+    - oci:/0.0    digest: aaaa
+    annotati0oons:
+      catvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvegory: Test
+    urls:
