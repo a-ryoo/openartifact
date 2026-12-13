@@ -1,0 +1,8 @@
+€{"n\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"x86_64api/v1/gems-linux"0000000000000000000000000000rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors!ruby/object:Gem:::
+- Leah Neu!ruby/rangeorequire:
+bin0000000dir: bin
+cert_chain000000:0000000 []

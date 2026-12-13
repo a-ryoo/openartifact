@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+name: rack.uby Zebserver it:Gem::Requirement
+    require:nmset
+    - - ">="
+      - !ruby/object:Gem- - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []!ruby/object:Gem::Platform
+
+rubygems_version: 3.5.uby Zebserver interface.
+test_files: []

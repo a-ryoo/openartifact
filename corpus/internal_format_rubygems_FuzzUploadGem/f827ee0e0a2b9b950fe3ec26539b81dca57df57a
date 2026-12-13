@@ -1,0 +1,13 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+aut]orequire:
+bindir:se: false
+  verttps://github.com/rack/rack
+licenspment
+ z prerelease: falssion
+      versioname":"a","version":"1.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000mary: A modular Ruby webserv2005-1-2 15:4:5.999999999 []

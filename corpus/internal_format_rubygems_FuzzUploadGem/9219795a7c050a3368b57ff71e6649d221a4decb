@@ -1,0 +1,34 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Lme":"a","version":"1","dependencies":"x","licenses":"MIT","authors":[1,"b"]eah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: '5.0'bject:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        version: - ">="ößßÙ - !ruby/object:Gem::Version
+      version: 2.4.0
+requiauthors:
+- red_rubygems_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []tadata:
+  bug_tracker_uri: https://github.com/rack/rack/issues
+post_install_messa Ruby webserver interface.
+test_files: []

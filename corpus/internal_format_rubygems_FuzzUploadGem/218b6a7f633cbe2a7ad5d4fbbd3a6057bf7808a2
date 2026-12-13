@@ -1,0 +1,8 @@
+€--- !ruby/ol: rack@example.org
+executables:
+- rackup
+extensioues
+post_install_message:
+rdo"version"c_options: []
+require_paths:
+-"java"equired_ruby_version: ruby","summary":!!str"s","authors":["a"],"licenses":["MIT"],"depend

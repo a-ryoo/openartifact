@@ -1,0 +1,18 @@
+.ge_chain: []
+date: -0o2024-01-310 0:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">=gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg"
+      - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/object:Cem::Requirement
+    requirements:
+  ' - - ">="
+      - !ruby/object:Gem::i: https://github.com/rack/rack/issues
+post_install_message:
+rdoc_options:m-

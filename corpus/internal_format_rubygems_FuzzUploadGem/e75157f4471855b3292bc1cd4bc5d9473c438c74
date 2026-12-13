@@ -1,0 +1,29 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+#latform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bithub.com/rack/rack
+licenses:
+- MIT
+metadata:
+  bug_tracker_uri: https://githu.bcom/rack/rack/issues
+post_install_message:
+rdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !:Requirement
+  requirements:
+  - - ">="
+    - !!binaobject:Ge!ruby/sion
+      version: 2.4.0
+required_rubygems_version: !ruby/objversion: '0'
+requirements: []
+rubygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A mOdular Ruby webserver interface.
+test_files: []

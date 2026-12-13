@@ -1,0 +1,17 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gesect:Gem::Requirement
+    requirements:
+    -&- ">="
+      - !ruby/object:Gem::Version
+!ruby/object:Gem::Platform
+        version: '5.0'
+  type: :development
+  prerelease: falsxe
+  verslicensesion_requirements: !ruby/obje!ruby/object:Gem::Platform
+ct:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        vegning_key:
+speciles: []

@@ -1,0 +1,16 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+versiOn: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01api/v1/search.json?query=-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::DependencyZ  name: minitest
+  requiremenrt: !ruby/object:Gem::Requirement
+    requinterface.
+test_files: []

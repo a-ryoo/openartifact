@@ -1,0 +1,27 @@
+€--- nruby/object:G!ruby/object:Gem::Version
+ck
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: m_nitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">=gggggggggggggggggggggggggggggggggggggggssues
+post_install_message:
+rdoc_options: []
+require_paths:
+- lib
+ra:equired_ruby_version: !:Requirement
+  requir																																																																																	€{"name":"a"ygems_version: 3.5.3
+signing_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_biles: []

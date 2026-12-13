@@ -1,0 +1,24 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:0data.tar.gz.sigZ
+dependenc&es:
+- !ruby/object:Gem::Dependency
+  name:   name: minitest
+  requts:
+  - - ">="
+    - !ruby/object:Gem::Version
+      veexecutables:
+- irements: []
+rubygems_version: 3.5.3
+si.gemg_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []
