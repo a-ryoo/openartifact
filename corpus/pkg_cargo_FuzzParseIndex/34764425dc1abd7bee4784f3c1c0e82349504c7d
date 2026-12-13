@@ -1,0 +1,2 @@
+€{"name":"serde","vers":"1.0.195","deָps":[{"name":"serde_derive","req":"=1.0.195","features":[],"optional":true,"default_featuננננננננ.ננננננננננננננננננננננננננננננrget":"cfg(windows)","kind":"build","registry":"htups://github.com/rust-lang/crates._featuננ
+נננננננננננננננננננננננננננננננננ"features3":{"dep":["dep:windows-sys"]},"yanked":true,"v":2}

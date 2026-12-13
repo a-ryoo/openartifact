@@ -1,0 +1,3 @@
+€{"name":"ser0.48","features":["Win32_Foundatl4b","feaÿÿÿÿÿÿ"vion"],"optional":false,"default_fe"features2":{,"target":"cfg(windows)","kind":"build","registry":"https://github.com/rus9","features":["Win32_Foundation"],"ˆpte_derive"]},"yanked":false,"links":null,"rust_version":"1.56","v":2}
+{}
+{"name":"serde","vers">true,"v":2tional":false,"default_features":false,"target":"cfg(windows)","kind":"build","registry":"https://github.com/rust-e5f9a8}
