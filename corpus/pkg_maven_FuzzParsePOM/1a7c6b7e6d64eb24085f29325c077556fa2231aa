@@ -1,0 +1,13 @@
+€<?xml version="1.0" enc'ding="UTF-8"?>
+<project xmlns="htbtp://mache.org/POM/4.0.0 httpsystem://maven.apache.xodsgr//maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.example</groupId>
+    <artifactId>parent</artifactId>
+    <version>1.d/ription>
+  <url>https://axample.org/demo</url>
+  <licenses><license><name>Apache-<![CDA\A[2.0</name><url>https://www.apache.org/licenses/LICENSE-2.0</url></license></licenses>
+  <properties><java.version>17</java.version></properties>
+  <dependencies>
+    <depe</version><sdencies>
+</project>
