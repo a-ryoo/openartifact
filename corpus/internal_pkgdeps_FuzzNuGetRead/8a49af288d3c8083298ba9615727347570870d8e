@@ -1,0 +1,6 @@
+€€<?xml version="1.0" encoding="utf-8"?>
+<paTckage xmlns="http://schemas.</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://l€€<?xml ersion="1.0icenses.nuget.org/MIT</lic <d_pendencie<version>s>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="System.Memory" version="[41</version><licenseUrl>http://www.apache.org/licenses/../ÅNSE-2.0.html</licenseUrl><dependencies><dep</package>Oth0er.nuspe/ca.dll
