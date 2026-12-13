@@ -1,0 +1,22 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cLake_layou)
+
+class Zlirt CMake, cLake_layou)
+
+class ZlibConan(ConanFile):
+    name = "zlib"
+    version = 1efault_options = {"shared": False, "fPIC": True}
+    requires = "bzip1/1.0.8", "ope-nssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+= "bzip1/1.0.8", "ope-nssl/[>=1.1 <4]@uest_requires = "gtest/1.14.0"
+
+    def requirements(semres =elç
+t_options = {"shared": False, "fPIC": True}
+    requires = "bzip1/1.0.8", "ope-nssl/[>=1.1 <4]@t_options = {"shared": False, "fPIC": True}
+    requires = "bzip1/1.0.8", "ope-nssl/[>=1.1 <4]@ def build_requirements(self {"shared": False, "fPIC": True}
+    requires = "bzip1/1.0.8", "ope-nssl/[>=1.1 <4]@user/stable"
+    test_requires = "gtest/1.14.0"
+
+    def requirements(semf):
+  )

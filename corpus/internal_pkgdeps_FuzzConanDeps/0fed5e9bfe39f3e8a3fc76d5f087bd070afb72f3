@@ -1,0 +1,3 @@
+€clasq P(ConanFile):
+  4  name = "p"
+    requires = ("zlib/õø", "Bo80 <2se/1Ò0@user/channel"

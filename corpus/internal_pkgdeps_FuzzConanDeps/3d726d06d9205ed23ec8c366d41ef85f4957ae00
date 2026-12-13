@@ -1,0 +1,7 @@
+€class P(Conan1.):
+    name = "p"
+    requires = ("zlib/1 "p"
+    requires ´=( "zlib/1zlib.4.1", "bo-----------------------------------------------------------------------------------------------------------o--------------------------------------------------------ost/[>=1.80 <2]")
+    b= "p"
+    requires ´=( "zlib/1zlib.3.1", "boost/[>=1.80  = "base/1.0@user/chann3.0"
+    python_reÿÿÿÿÿÿÿÿquires = "base/1.0@user/ch    settings = annel"

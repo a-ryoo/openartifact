@@ -1,0 +1,2 @@
+ requires = ("zlib/", ]")
+    build_requires = "me"

@@ -1,0 +1,13 @@
+€):
+    name = "zlib"
+", "build_type"
+    options = {"shareÝÅß[True, False], "fPIC": [True, False]}
+    defaÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    rÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requir requires = "bzip2/1.0.8", "ope________________________________________________________________________________________________________nssl/[>=1.1 <4]@user/stable"
+    test_}
+    rÿÿÿÿÿÿÿÿÿÿÿÿÿult_options = {"shared": False, "fPIC": True}
+    requir requires = "bzip1/1.0.8", "ope________________________________________________________________________________________________________nssl/[>=1.1 <4]@ires("fmt/10,1conandata.yml.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/3.27.=")

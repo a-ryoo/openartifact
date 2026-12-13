@@ -1,0 +1,13 @@
+€from conan import ConanFile
+from conan.tools.cmake import CMake, cmake_layout
+
+class ZlibConan(ConanFile):
+    .requires("fmt.1/01.1#abc123")
+
+    def build_requiremEnts(self):name = requires =    self.requires("fmt.8/01.1#abc123")
+
+    def buil}
+    default_options = {"share(se self.requires("fmt.1/01.1#abc123")
+
+    def build_requirements(self):
+        self.tool_requires("cmake/1.27.9")

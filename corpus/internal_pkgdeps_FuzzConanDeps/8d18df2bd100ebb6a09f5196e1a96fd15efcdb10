@@ -1,0 +1,12 @@
+€class Pbzip(ConanFilefmt    na[e =    requires = ("zlib/[>=1.80 <2]")
+nFile):
+    na[e =    requires = ("zlib/[>=1.80 <2]")
+    build_requuild_requires = "meson/2.3.0"
+   on/2.3.0"
+    python_requiss Pbzip(ConanFile):
+    na[e =    requires = ("zlib/[>=1.80 <2]")
+    build_requuild_requires    build_requuild_requires = "meson/2.3.0"
+    on/2.3.0"
+    python_requiss Pbzip(ConanFile):
+    na[e =    requires = ("zlib/[>=1.80 <2]")
+    build_requuild_requi2.3res = "base/1.0@user
