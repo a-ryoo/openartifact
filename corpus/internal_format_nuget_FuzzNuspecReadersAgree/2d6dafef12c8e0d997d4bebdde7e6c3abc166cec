@@ -1,0 +1,61 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributoml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xscom/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog   <description>Writicense>
+    <description>Write Serilog<!ENTITY events to files in text and JSON formats.</description>
+    <depende!ncies>
+      <group targ*etFramework=".NETStandard2.0">
+   tadrs</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LI<!--CENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id=",Analyzers" />
+      </group>
+      <group targetFramework=&net5.0">
+        <dependency id="Serilog" version="[f-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <versiSer22222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222-22ilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>
+      <groNETStandard2.0">
+        <delns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xscom/packaging/2013/0runtimes/win-x64/native/ta minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog   <description>Writicense>
+    <description>Write Serilog<!ENTITY events to files in text and JSON formats.</description>
+    <depende!ncies>
+      <group targ*etFramework=".NETStandard2.0">
+   tadrs</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LI<!--CENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandaenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LI<!--CENSE</license>
+    <description>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id=",Analyzers" />
+      </group>
+      <group targetFramework="net5.0">
+        <dependency id="Serilog" version="[f-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File</id>
+    <versiSer22222222222222222222222222222222222222 version="[2.-->10.0, 3.0.0)" />
+      </group>
+    </dep1.0" encoding="utf-8"?>
+<package xmlns="ht2r2222222222222222222ilog" version="2.10.0" exclude="Build,Analyzers" />
+      </grendencies>
+  </metadata>
+</package>

@@ -1,0 +1,9 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<paccage xmlns="http://schemas.microsoft.com/packaging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+    <id>Serilog.Sinks.File<wo!k="net5.5">
+        <dezpendency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

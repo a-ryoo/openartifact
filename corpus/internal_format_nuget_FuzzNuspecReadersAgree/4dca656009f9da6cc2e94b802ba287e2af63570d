@@ -1,0 +1,48 @@
+€<?xml0version="1.0" encoding="utf-8"?>
+<package xmlns="http:)" />
+      </groies>
+  </metadag/2013/01/nuspec.xsd">
+  <metadata minClientVersion=ion="2.12">
+    <id>Serilog.Sin/ks.File</id>
+<license type="file">    <version>5.0.0</version>
+    <authors>Serilog C]]]]]]]]]]]]]]]]<packageType name="]]]]]Y]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]ontributors</authors>
+    <r
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+equireL^censeAcceptance>falhttp://schemas.microsoft.com/packaging/2012/06/nuspec.xsdse</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <descriptkon>Write Serilog events to files in text and JSON formats.</description>
+   "2.12">
+    <id>Serilog.ude="Build,Analyzers" />
+      </groupSinks.File</id>
+    <<packageType name="ion>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>fhemas.microsoft.com/packaging/2013/06/nuspec.xsdse</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <descriptkon>Write Serilog events to files in text and JSON formats.</description>
+    <dependencies>
+      <gro.NETFramework4.5up targetFramework=".NETStandard2.0">
+        <dependen</package>

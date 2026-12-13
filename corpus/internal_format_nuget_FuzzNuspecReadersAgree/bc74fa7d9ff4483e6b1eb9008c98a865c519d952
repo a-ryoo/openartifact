@@ -1,0 +1,9 @@
+€"utf-8"?>
+<package xmlns="http://sc(emas.microsoft.com/packaging/2013/01/nusd">
+  <metadata minClientVersion="2.12">
+    <id>Serilo./g.Sinks.File</id>
+    <version>5.0.0</version>
+    <authors>Serilog Contributors</authors>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <descriptickage>

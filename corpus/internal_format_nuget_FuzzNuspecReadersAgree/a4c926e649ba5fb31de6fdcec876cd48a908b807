@@ -1,0 +1,6 @@
+€<?xml v<![CDATA[.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packalib/net8.0/ging/2013/01/nuspec.xsd">
+  <metadata minClientVersion="2.12">
+Contributor<?xml version="1. ndo0e"cing="utf-8"?>nce>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <description>Write Serilog events to files in text argetFramework="net5ckage>

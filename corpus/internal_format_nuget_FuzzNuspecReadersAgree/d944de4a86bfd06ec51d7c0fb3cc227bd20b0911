@@ -1,0 +1,5 @@
+€<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="httppec.xsd">
+  <metadatA minClientVersion="2.12">
+   <id>Serilog.Sinks.File</id/metadata>
+</package>
