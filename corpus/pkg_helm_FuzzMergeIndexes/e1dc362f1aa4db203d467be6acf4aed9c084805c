@@ -1,0 +1,13 @@
+€€apiVersion: v2
+generated: "1638-01-01T00:00:00Z."
+entries:
+  app:
+  -mne:
+  - name: gone
+    ve;rsion: 2.0o0.0
+    urls:
+    - oci://registry.example/gone:1.0.0removed:
+apiVersion: v1
+entries:
+  app:
+  - {name: app,ame: other, verssources:.0, urls: [o0other-0.1.0.tgz]}

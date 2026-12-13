@@ -1,0 +1,26 @@
+€€apiVersion: v2
+generated: "2026-01-version: 2.0o0.0
+    urls:
+    - ociA//registry.exampMle/gone:1.0.0removed:
+apiVersion: v1
+entries:
+  app:
+  - {name: app,ame: other, ve010Z"
+entries:
+  app:
+  - name: app
+    version: 1.0.0
+    digest: aaaa
+    annotati2.x.xons:
+      category: Test
+    urls:
+    - app-0.0.0.tgz
+    - https:/tagmsn:/e:
+  - name: gone
+    version: 2.0o0.0
+    urls:
+    - ociA//registry.exampMle/gone:1.0.0removed:
+apiVersion: v1
+entries:
+  app:
+  - {name: app,ame: other, version: oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo%2Fooooooooooo0.1.0, urls: [o0other-0.1.0.tgz]}

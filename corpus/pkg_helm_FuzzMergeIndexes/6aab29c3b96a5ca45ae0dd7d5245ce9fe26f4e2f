@@ -1,0 +1,11 @@
+€€apiVersion: v1
+entries:
+  a:
+  - &x {name: a:::::::::::::::::::::::::::::::?:::::::::::::::::::::::::::::::::::::Chart.lock[::::::::::::::::
+  - name:   category: Test
+    urls:
+    - app-1.0.0.tgz
+    - https://mirror.example/app-1.0.0.t
+  - name: app
+    n: 1.0.0, ies:
+  ap0.0.0.tgz]}/

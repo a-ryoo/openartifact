@@ -1,0 +1,9 @@
+€€apiVersion: v1
+entries:
+  a:
+  - {ntemplates/rsion: 1.0-.0, urls: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  b:
+  apiVersion: v1
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%ion: 1.0.0,[ su :rlb-1.0.0.tgz]}

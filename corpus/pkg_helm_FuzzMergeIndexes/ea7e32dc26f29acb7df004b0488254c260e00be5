@@ -1,0 +1,14 @@
+€€apiVersion: v1templates/
+entries:
+  a:
+  -rsion: v1templates/
+entries:
+  a:
+  - {naaem  :,version: 1.0.0, uros: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  _: {naaem  :,version: 1.0.0, uros: [a-1.0.0.tgz]}
+apiVersion: v1
+entries:
+  _:
+  - {name: b, version: 1.0.0, urls: [b-1.0.0.tgz]}

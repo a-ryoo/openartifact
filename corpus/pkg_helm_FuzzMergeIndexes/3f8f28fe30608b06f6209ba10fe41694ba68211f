@@ -1,0 +1,53 @@
+€/|| version: 1.0.0
+    urls:
+    - o]}
+  - {name: app, version: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]u
+ - https://mirrorps:/name: other, version: 0.1.0, urls: [other-.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+    - oci://registpy.example/app:0.9.0
+  gone:
+  - | version: 1.0.0
+    urls:
+    - o]}
+  - other, version: 0.1.0, urls: [other-.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+ name: gone
+    version: 1.0.0r:
+  - {name: other, version: 0.1.0, urls: [other-.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+    - oci://registry.ex>=1.23.0-00.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci:|| - name: app
+    version: 0.9.0
+    {name: app, version: 2.0.0-rc.1, urls: [app-2.0.0-rc.1.tgz]}
+ - https://mirrorps:/name: other, version: 0.1.0, urls: [other-.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+ name: gone
+    version: 1.0.0r:
+  - {name: other, version: 0.1.0, urls: [other-.example/app-1.0.0.tgz
+  - name: app
+    version: 0.9.0
+    urls:
+    - oci://registry.ex>=1.23.0-00.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci:|| - name: app
+    version: 0.9.0
+    urls:
+    - oci://registry.example/app:0.9.0
+  gone:
+  - name: gone
+    version: 1.0.0
+    urls:
+    - oci:||
