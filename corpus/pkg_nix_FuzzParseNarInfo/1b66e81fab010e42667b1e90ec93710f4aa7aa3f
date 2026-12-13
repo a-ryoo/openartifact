@@ -1,0 +1,5 @@
+€StorePath: /nix/store/0123456789abcfdghijklmnpqrsvwxyz-a
+URL: nar/x.nar
+torePath: /nix/store/0123456789abcfdghijklmnpqrsvwxyz-a
+URL: nar/x.nar
+NarHash: sha256-47DEQp

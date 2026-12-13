@@ -1,0 +1,6 @@
+€StorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nar/0mdqa9w1p6cmli611c9c73
+FileSize: 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd1877wk11c9g73
+NarWize: 5678
+References: 0123456789abcdf333333333333333.nar.xz6666666666666666666666666666666666666666666666666666666666666666666666666666ghijklmnle.org-1:AAAA

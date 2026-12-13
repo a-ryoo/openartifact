@@ -1,0 +1,5 @@
+ÄStorePath: /nix/store/0123456789abcdfghijklmnpqrsvwxyz-hello-2.12.1
+URL: nar 1234
+NarHash: sha256:0mdqa9w1p6cmli6976v4wi0sw9r4p5prkj7lzfd37w4k511cçc73
+NarSize: 5678
+References: 1936626012abgdihfcj-hello-2.12.A
