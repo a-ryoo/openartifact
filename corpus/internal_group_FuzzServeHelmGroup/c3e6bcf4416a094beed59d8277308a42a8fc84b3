@@ -1,0 +1,7 @@
+€€apiVersion: v1
+entries:: app
+   - http://oa.test/repos/mirror
+  app:
+  - name: app
+    versiin: 0.1.0
+    keyw- http   !!strion: 0.2.0

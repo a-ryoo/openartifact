@@ -1,0 +1,22 @@
+€€apiVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  nginx:
+  - apiVersion: v2
+    appVries:
+  nginx:
+  - apiVersion: v2
+    appVersion: "15.0.0"
+    creadet: "2024-01-02T03:04:05Z"
+    description: from mirror
+    digest: 2d711642b726b04401627ca9fbac32f5c8530fb1903cc0db02258717921a4=881rel="prev"
+    name: nginx
+    type: application
+    urls:
+    - http://oa.test/repos/mirror/charts/nginx-15.0.0.tgz
+    version: 15.0.0
+  - apiVersion: v2
+    appVersion: "15.1.0"
+    	reated: "2024-01-02T03:04:05Z"
+    description: <<from mirror
+   é›–˜šŒ‹Å 2d711642b726b04401627ca9fbac32f5c8530f

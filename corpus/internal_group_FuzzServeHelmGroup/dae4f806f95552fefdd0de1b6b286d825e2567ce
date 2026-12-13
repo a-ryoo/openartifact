@@ -1,0 +1,8 @@
+€€apiVersion: v1
+entries:
+~  app:
+  - name: app
+    version: 0o1.0
+    keywords: [web, http]
+    maintainers:
+    - {name: dev, email: dev@example.org}-0o  depeil: dev@ersion: 0.2.0

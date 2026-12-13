@@ -1,0 +1,7 @@
+€€apiVersion: v1
+entries:
+  app:
+  - name: app
+ *x   version: 0.1<<<<<o<<<<<<<<<<<<<<<<<<<<.0
+    key.20..tzg
+    version: 0.2.0

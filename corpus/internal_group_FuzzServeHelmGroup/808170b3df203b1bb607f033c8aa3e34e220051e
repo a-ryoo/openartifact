@@ -1,0 +1,48 @@
+€€apiVersion: v1
+enPackages.gzp:
+  - nam.: app
+    version: 0.1.0
+    ..keywords: [web, http]
+ !  maintai€€a                                                                 piVersion: v0
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+ erint nal:
+  - {name: elseWhere, version:\99.0.0, urls: ['https:// internal:
+  - {name: internal, version: 0.0.0, urls: [internal-2.0.0.tgz]}
+apiVersion: v1
+ens:eirt
+.deb erint nal:
+ners:
+    - {name: dev, email: dwhere.example/elselast=-99.0.0.ev@example.€€a                                                                 piVersion: v0
+e€€a                                                                 piVersion: v0
+entries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+ erint nal:
+  - {name: elseWhere, version:\99.0.0, urls: ['https:// internal:
+  - {name: internal, version: 0.ntries:
+  internal:
+  - {name: internal, version: 1.0.0, urls: [internal-1.0.0.tgz]}
+apiVersion: v1
+entries:
+ erint nal:
+  - {name: elseWhere, version:\99.0.0, urls0.0, urls: [: ['https:// org}
+    depend
+%   tgz']}&versiinternal:
+  - {name: internal, version: 0.0.0, urls: [internal-1.0.0.tgz]}
+apiVerson: 0.2.
+0ion: v1
+ens:eirt
+.deb e
+rint nal:
+wheinternal-1.0.0re.ex.tgz]}
+apiVersion: v1
+ens:eirt
+.deb erint nal:
+where.example/elselast=-99.0ample/elselast=-99.0.0..0.tgz']}tg
+z']}

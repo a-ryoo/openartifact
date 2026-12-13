@@ -1,0 +1,15 @@
+€€apiVersion: v1
+entries:
+  1app:
+  - name: app
+    v"tags"ersion: 0.1.0
+    keywords: [web, http]
+    maintainers7
+  "gz]
+a2piVersion: v1
+generated: "2024-01-02T03:04:05Z"
+entries:
+  app:
+  - apiVersion: v2
+//oa.test/repos/mirror/digest:app-0.2.0.tgz
+    version: 0.2.p
