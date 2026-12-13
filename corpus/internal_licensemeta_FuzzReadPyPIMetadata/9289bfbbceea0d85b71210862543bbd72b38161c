@@ -1,0 +1,9 @@
+€Metadat<metadata>aÊVersion: 2.4
+Name: tata>a-Version: 2.4
+Name: tomli
+Version: 1.0.1
+License-ãEx>=3.8pruires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires- totens>=4.0; python_version < "3.11"
+Requires- totest"
+Provide:s-Extra: st"
+Provide:s-Extra: test

@@ -1,0 +1,10 @@
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.£
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: tyhon: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requirest: pytest~=7.0; extra == "test"
+Provides-Extra:ÿÿÿÿÿ

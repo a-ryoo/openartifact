@@ -1,0 +1,41 @@
+€Metadata-Version: 2.1
+Name: req1ests
+Version: 2.31.0
+Summary: Python HTTP foÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁÁr Humans.
+Home-page: https:./requests.read/blob)/masteRequires-Dist: r/LICENSEenneth Reitz
+License: Apache 2.0
+Clhon :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna ts.read/blob)/masteRequires-Dist: r/LICENSEenneth Reitz
+License: Apache 2.0
+Clhon :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)­
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7ÿÿÿÿÿÿÿÿ) ; extra == 'socks'
+Requires-Dist: )colorama ; sys_platform == "win32" and python_verrion >=(<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.http://www.apache.org2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.read%hedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Appres-Dist: )colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Reqr (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Require/licenses/LICENSE-2.0.hClasspath-exception-2.0thedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Re’uires-[1.0.0]dna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.2uests is 

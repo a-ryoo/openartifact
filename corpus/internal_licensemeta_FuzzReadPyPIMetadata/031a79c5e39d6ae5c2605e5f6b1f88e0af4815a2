@@ -1,0 +1,3 @@
+€tensions>=4.0; python_version < "3.11"
+Reiuqres-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

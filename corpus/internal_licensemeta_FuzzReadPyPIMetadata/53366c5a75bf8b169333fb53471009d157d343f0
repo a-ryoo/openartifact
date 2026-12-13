@@ -1,0 +1,7 @@
+€Metadata-Version: 2ÿÿÊ€ˆ  tomli
+Version: 2.0.1
+License-Expression:
+[ MIT OR ÿÿÿÿÿÿÿÿÿÿÿÿApache-2.0
+License-File: LICENSE
+Requires-Python: > == "test"
+ProvideY-Extra: test

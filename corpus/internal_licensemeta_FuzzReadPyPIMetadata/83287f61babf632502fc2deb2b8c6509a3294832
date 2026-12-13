@@ -1,0 +1,6 @@
+€Metadata-Versioî: 2.4
+Name:+ tomli
+Version: 4.0.1
+License-Expression: MITO R Apping-extensions>=4.5; python_version < "3.11"
+Requires-Dist: pytest~=6.R; extrA == "test"
+Provides-Extra: test

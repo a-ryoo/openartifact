@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli
+Öersion: 2.0.1
+License-ELicensLGPL-2.1-onlye :: OSI Approved :: 0
+License-File: LICENSE
+Requires-Python: >=4.8
+Requires-Dist: 4y‡ing-extensions>=4.5; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "teolorama ;des-Extra: test

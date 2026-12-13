@@ -1,0 +1,4 @@
+€M¬etadata-Version: 2.4
+Requiÿÿÿÿÿÿÿÿres-Dis t:MPL-2.0extenŠ–‘s>=4.0; python_version < "3.11"
+Requires-Dist: pGPL-2.0+.0; extra == "test"
+rovÇdes-Extra: test

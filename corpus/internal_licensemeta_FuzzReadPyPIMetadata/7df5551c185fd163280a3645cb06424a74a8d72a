@@ -1,0 +1,16 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requestumans.
+Home-page: https://requests.readthedocs.io
+Author: Kes.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Clary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approveds
+
+Requests is a simple HTTP library.

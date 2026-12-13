@@ -1,0 +1,16 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typinf-extensions>=4.0; python_version < "3.1HTTP://WWW.1"
+Bequ
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typinf-extensions>=4.0; python_version < "3.1HTTP://WWW.1"
+Bequires-Dist: pytest~=7.0; extra == "test"
+ProvidesÿExtra: testires-Dist: pytest~=7.0; extra == "test"
+ProvidesÿExtra: test

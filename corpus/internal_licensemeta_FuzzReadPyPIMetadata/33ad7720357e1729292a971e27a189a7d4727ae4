@@ -1,0 +1,26 @@
+€Metadata-Version: 2.1
+Name==1.0.*: rer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: OySocks (!=1.5.7,>=1======================umans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression:: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: OySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests  MIT OR is aApache-2.0
+License-Fil=3.8
+Requires-Dmst: typing-extensions>=5ÏÏÄßpython_version < "3.11"
+Requ simpires-Dist: pytestle H~TT=7.0;P e library.xtra 
+== t

@@ -1,0 +1,8 @@
+€M(,1.0]a-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OP]Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_vedition = ersion < "3.(1"
+Requires-Dist: pytest~=7.0; extra == "teolorama ;des-Extra: test

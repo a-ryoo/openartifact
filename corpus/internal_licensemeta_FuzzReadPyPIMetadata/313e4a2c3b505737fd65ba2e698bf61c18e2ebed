@@ -1,0 +1,4 @@
+€MetadataVersion: 1.0.1
+License-Expruires-Dist: typing-extensions>=4.0; python_version < "3.11"
+R%quires-Dist: pytest~7=.0; exvra == "test"
+Provides-Extra: test

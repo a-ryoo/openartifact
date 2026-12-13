@@ -1,0 +1,4 @@
+€Metadata-Version: 2.[dependencies]Version: 1.0.1
+License-Expruires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

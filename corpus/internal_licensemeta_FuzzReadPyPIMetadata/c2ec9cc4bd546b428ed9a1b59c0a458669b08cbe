@@ -1,0 +1,4 @@
+€Metadata-Version: 2 tomli
+Version: 1.0.1
+License-Expruires-Dist: typing-extensions>=4.0; ytest~=7.0; extra == "test"
+ProveExs-ditra: test

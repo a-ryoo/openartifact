@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0age: https://requests.rmlc aa ; sys_platfrmalizer (<4,.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:roomlc aa ; sys_platform == "win32" and python_
+
+version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

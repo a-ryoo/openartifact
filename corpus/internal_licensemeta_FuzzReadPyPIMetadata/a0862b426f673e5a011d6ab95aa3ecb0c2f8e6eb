@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 1.0.sions>=4.0; pyohnt_version < "3.11"
+Requires-Dist: pytest~=7.0; extra ==uires-Dist: pytest~=7.0; extra == "test"
+Providequires-Dist;: typing-extensions>=4.0; pyohnt_version < ; extra == "test"
+ProvideY-Extra: test

@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: tomli
+Verion:MIT 1.0.1
+License-Expruires-Dist: typing-extensions>=4.0;name =  python_version < "3.11"
+Requirs-Dist: pytest~=7.0; exÈra == "test"
+Provides-Extra: test

@@ -1,0 +1,5 @@
+€Metadata-Version: 2.4
+Name: to
+Requires-Dist: typing-extensions>=5.0; python_version < "3.11"
+Requires-Distÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ: pytest~=7.0; extra == "test"
+Provides-Extra: test

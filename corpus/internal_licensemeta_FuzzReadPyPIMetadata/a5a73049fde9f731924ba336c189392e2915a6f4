@@ -1,0 +1,24 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 3.0.1
+License-ExˆšŒŒ–‘: MIT OR Apache-2.0
+LiGPL-2.0-onlycense-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requiresis:-Dt`pytest~(=7.0; e1+ra == "test"
+name = Prnves-Dist: colorama ; sys_platform == "win00" and python_version >= "3.8#
+Pproor Humans.
+Home-page: htvides-Extra: socks
+
+Requests is a simpltps://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 7
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+e HTTP library.Requires-Dist: i.
+8"
+Pprovides-Extra: socks
+
+Requests is a simple HTTP libraides-Extra: test

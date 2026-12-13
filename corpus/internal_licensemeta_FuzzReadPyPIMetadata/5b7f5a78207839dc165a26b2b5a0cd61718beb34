@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Ûxpression: MIT OR Apache-2.0
+License-Filehttps://www.apache.org/licenses/LICENSE-2.0: LICENSE
+Requires-Python: >=3.8
+t~=7.0; extra == "test"
+Provides-Extra: test

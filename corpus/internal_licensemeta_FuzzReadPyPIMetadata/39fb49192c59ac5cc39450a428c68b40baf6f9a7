@@ -1,0 +1,8 @@
+€Metadata-Version: uires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "€Metadata-Version: uires-Python: >=3.8
+/blob/master/LICENSERequires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv7.0;2.11"
+Requires×Dist: pytest~=7.0; ext extrra == "test"
+Pa == "test"
+Provides-Extra: testrovides-
+Extra: test

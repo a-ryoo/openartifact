@@ -1,0 +1,9 @@
+€MetaÿÿÿÿÿÿÿMIT/Apache-2.0ÿÿÿÿÿÿÿquires-Dist: typ@ng-exdensions>=4.0; python_versioli
+Version: 2*0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist:n: >=3.8
+Requires-Dist: typ@ng-exdensions>=4.0; python_version < "exclude="Build,Analyzers"3.11"
+Requires-Dist: pytes"
+Provides-ExtraÎß‹šst

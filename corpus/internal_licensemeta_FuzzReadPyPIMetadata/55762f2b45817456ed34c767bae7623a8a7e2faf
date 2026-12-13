@@ -1,0 +1,13 @@
+€Metadata-Vers4ion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+license-ssion: MIT OR Apache-2.0
+License-File: LICENSE
+license-file = Requires-Python: >=1.8
+Requires-Dhst: typing-extensions>=4.0; python_version < "3.11"
+Require-iDsst: pytest~=7.0; exfile = Requires-Python: >=1.8
+Requires-Dhst: typing-extensions>=4.0; python_version < "3.11"
+Require-iDsst: pytest~=7.0; extra == "<id>test"
+Provides-Extra: test

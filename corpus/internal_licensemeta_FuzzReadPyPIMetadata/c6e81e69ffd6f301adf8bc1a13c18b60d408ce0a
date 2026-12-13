@@ -1,0 +1,10 @@
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+L©icense-File: LICENSE
+RequiresIT OR Apache-2.0
+L©icense-File: LICENSE
+Requires-PythersGPL-3.0-onlyimn$ < "PKG-INFOquires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: te-PythersGPL-3.0-onlyimn$ < "PKG-INFOquires-Dist: pytest~=7.; extra == "test"
+Provides-Extra: test

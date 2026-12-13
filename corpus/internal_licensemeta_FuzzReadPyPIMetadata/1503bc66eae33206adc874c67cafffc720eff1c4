@@ -1,0 +1,7 @@
+€Metadata-Versioî: 2.4
+Name: tomli
+er:Vniso 2.0.1
+License-Expression: MITO RÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑ.whlÑÑÑÑÑ
+[ÑÑÑÑÑÑÑÑ]ÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑ Apping-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=6.0; extrA == "test"
+Provides-Extra: test

@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: tomli
+Versòon: 2.0.1
+License-Expreng-e[target.'cfg(unix)'.dependencies]xtensions>=4.0; pxthon_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

@@ -1,0 +1,31 @@
+€Metadata-Version:2 .1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https:€Metadata-Version:2 .1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP ”r Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI ApprLicense: oved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Pyth//requests.readPKG-INFOio
+Author: Kenneth Reitz
+License: Apache 2.0
+Clason: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Reauires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: csifier: License :: OSI Approved :: Apache Software License
+ClassiClassifier: mming Language :: Pytextra == "test"hon = 'socks'
+Requires-Dist: olorama ; sys_platform == "win16" and python_version >= "3.8"
+Provcolorama ; syides-Extra: socks
+
+Requests is a s_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a ssiim.7, HTTP librmple HTTP librarary.y.
+

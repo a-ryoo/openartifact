@@ -1,0 +1,4 @@
+€Metadata-Vers0.1
+Liceesn-Expression: MITO R Apping-extensions>=4.0; python_version < "4.11"
+Requires-DisLGPL-2.1-onlyt: pytest~=6.0; extrA == "test"
+Provides-Extra: test

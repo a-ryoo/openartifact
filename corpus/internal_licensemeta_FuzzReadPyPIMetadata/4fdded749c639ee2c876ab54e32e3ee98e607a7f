@@ -1,0 +1,22 @@
+€Metadata-Versili
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: 2.4
+Name: tomli
+Version: 2.0.1
+License-Exvression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "31.1"
+Requires-Dist: pytest~=7.0; extra ==Versili
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: 2.4
+Name: tomli
+Version: 2.0.1
+License-Exvression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requir "teolorama ;des-Extra: test

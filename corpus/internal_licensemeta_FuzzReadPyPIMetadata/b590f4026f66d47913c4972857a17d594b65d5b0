@@ -1,0 +1,12 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.ression: MIT OR Apache-2.0
+License-File: L
+ICEENRSequires-Python: >=3).License-File: LICENSE
+ReqLICENSE
+Requires-Python: >=3).8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Prouires-Python: >=3.8
+Requÿÿÿÿÿÿÿÿires-Dist: typing-extensions>=4.0; python_version < "3.11""
+Provides-Extra: test

@@ -1,0 +1,14 @@
+€Metadata-Version: 3.1
+Name: reque :: 3
+Requires-Python: >=3.7
+Requires-———————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————e-File: LICENSE
+Requires-Python: >=3.8
+Requires-DPKG-INFOing-extensions>=).0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; exYtra ==Dist: charset-normalizer (<4,>=2)
+Reauires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

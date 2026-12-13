@@ -1,0 +1,15 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+€Metadata-Author: Kenneth Reitz
+License: Ap xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspecre License
+Classifier: Programming LaVersion: 2typing-extensions>=4.0; python_version < "3.11"
+Requires-nguage :: Python :: 3
+Requires-Pyrm == ?win32" and python_version >= "3.8"
+Provides-ExtrDist: pytest~=7.0; exa: stra == "test"
+Pocks
+
+Requests is a simple HTTP rovides-libraExtÿÿÿÿÿÿÿÿra:ry.
+ test

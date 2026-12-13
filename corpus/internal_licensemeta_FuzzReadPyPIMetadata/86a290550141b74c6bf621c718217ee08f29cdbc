@@ -1,0 +1,19 @@
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lic¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡¡ense-Expression: MIT OR Apache-2.0
+LicensRequires-Python: >=3).8
+Requires-Dist: typing-extension
+Requires-Dit:s typing-extensions>=4.0; python_version < "3.11"
+ReqHTTP://WWW. pyÿs>=4.0; python_version < "3.11"
+Requiÿÿÿÿres-Dist: pytest~=7.0; extra == "test"
+Prouires-Python: >=3.8
+Requÿÿÿÿextension
+Requires-Dit:s typing-extensions>=4.0; python_version < "3.11"
+ReqHTTP://WWW. pyÿs>=4.0; python_version < "3.11"
+Requiÿÿÿÿres-Dist: pytest~=7.0; extra == "test"
+Prouires-Python: >=3.8
+Requÿÿÿÿÿÿÿÿires-Dist: typing-extensions>=4.0; python_version ÿÿtest~=7.0; extra == "t< "3.11""
+Provides-eExtra: tst"
+Providese-Exura: tste
+st

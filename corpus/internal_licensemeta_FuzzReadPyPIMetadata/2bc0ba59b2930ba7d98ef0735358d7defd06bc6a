@@ -1,0 +1,10 @@
+€Metadata-Versi
+
+: 2.4
+Name: tomli
+Version: 3.0.1
+License-Expression: MITO R Apache-2.0
+Licens: LICENSE
+Requir%s-Python: >=4.8
+Requires-Dist: typing-extensions>=4,0; python_version < "3.ÏÎÝõ­šŽŠires-Dist:! pytest~=7.0; extrA == "test"
+Provides-Extra: test

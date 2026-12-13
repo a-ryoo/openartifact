@@ -1,0 +1,15 @@
+€Metadata-Version:2 .1
+Name: requests
+Version: 2.31.0
+Summ]ry: Python HTTP for Humans.
+Home-page: https://requests.Classifier: io
+Author: Kenneth Ùeitz
+License: Apache 2.0
+Classifie (<4,>=2)
+Reauires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: P)Socks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requirås-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requsste is a simple HTTP library.

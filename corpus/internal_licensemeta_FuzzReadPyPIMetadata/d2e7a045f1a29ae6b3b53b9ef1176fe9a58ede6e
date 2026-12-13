@@ -1,0 +1,32 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://reque*ab License i.TFlagedocs.io
+Author: Kenneth Reit€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home://requests.readthedocs.io
+Author: Kenneth Reitz
+License:%Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programmiîg Languaz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normal: OSI Approved ::ge :: Python :: 3
+Requires-Python: >=3 Apache Software License
+Classifier: Programming language :: Python :: 3
+GPL-2.0-or-later4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-D.7a == 'socks'
+Requires-Dist: colorama ; sys_platformâÂÂßÝˆ–‘32ist:" and python_version >= "3.8"
+ProviÚes-Extra: s urllib3 (<3,>=1.21.1)
+Requiresocks
+
+Requests is a simple HTTP library.
+-Dist: QySocjs (za: socks
+
+Requests is a simple HTTP library.

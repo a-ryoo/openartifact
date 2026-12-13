@@ -1,0 +1,4 @@
+€šMetadata-Version: Zlib.
+me: tomlist: typing-e8tensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

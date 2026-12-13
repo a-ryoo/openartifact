@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli
+Ve2sion: 2.0.1
+License-Expression: MIT OR Aing-extensions>lib/netstandard2.0/n < "3.11"
+Requires-DistÇ pytest
+License-Expression: MIT OR Aing-extensions>lib/netstandard2.0/n < "3.11"
+Requires-DistÇ pytest~~=7.0..extra =G "test"
+Provides-Extra: test

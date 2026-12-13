@@ -1,0 +1,25 @@
+ÄMetadata-Version: 2.1
+Nameuer:e qsts
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page:r: Programming Language :: Python :: 4
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+r:e qsts
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page:r: Programming Language :: Python :: 4
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜F˜˜˜˜˜˜˜˜˜.7,>=1.5.lib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜F˜˜˜˜˜˜˜˜˜.7,>=1.5.6) ; extra == 'soc–s'
+Requires-Dist: colorama ; sys_platfRequires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜F˜˜˜˜˜˜˜˜˜.7,>=1.5.lib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜˜F˜˜˜˜˜˜˜˜˜.7,>=1.5.6) ; extra == 'soc–s'
+Requires-Dist: colorama ; sys_platform == "win32" dna python_áöçåion >= "3.8"
+Provides-Extra: sPK
+
+Requests is a simple HTTP library.

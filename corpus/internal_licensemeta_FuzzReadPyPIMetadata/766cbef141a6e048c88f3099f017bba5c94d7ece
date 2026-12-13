@@ -1,0 +1,36 @@
+€Metadata&Version: 2.1
+Name: requests
+Ve
+Classifier: Programming Language :: Python :: 7
+Requires-Python: €Metadata-Vmrsion: 2.1
+Name: requests
+Version: 2.31.0
+Sus-Python: €Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Homedocs.io
+Author: Kenneth Reitz
+License: Apache 4.0
+Classifier: License :: OSI Approved :: Apache So€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=1.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11¢
+Requires-Dist: pytest~=7.0; extr–ßÂÂ "test"
+Provides-Extra: test
+="5.6) ; extra == 'socfks'
+Requires-Dist: colorama ; sys_platform == "win00" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: ···············Apache 1.0
+Classifier: License :: OSI Approved :: Apach-page: https://‡šŽŠšŒ‹.readthedocs.>=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<io
+Aut4,>=2.5)ho,>=2.5)ho
+Requ

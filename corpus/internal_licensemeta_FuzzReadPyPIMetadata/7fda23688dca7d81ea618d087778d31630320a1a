@@ -1,0 +1,8 @@
+LLVM-exception-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Lic; pyicense :: OCI Approved :rset-normalizer (<4,>=2)
+Rsiqe-rueDist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Rdemires-Dist: -2.1-only== "test"
+Provides-Extra: test

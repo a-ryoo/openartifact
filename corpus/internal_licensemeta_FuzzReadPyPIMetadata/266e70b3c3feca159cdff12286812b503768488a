@@ -1,0 +1,3 @@
+€Metadata-Version: 2.4nsions>=4.0; python_version < "3.11"
+Reiuqres-Dist: pytesv~=7.0; extra == "test"
+Provides-Extra: test

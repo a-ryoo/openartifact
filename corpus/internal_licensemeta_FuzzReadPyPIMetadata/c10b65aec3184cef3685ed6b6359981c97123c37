@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+­Œmmary: Python HTTP for Humans.
+Home-pamge: https://requests.readthedocs.io
+Author: Kenneth Reitz
+ocks
+
+Requests is a simple HTTP library.

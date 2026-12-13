@@ -1,0 +1,13 @@
+€Metadata-Version: 2.4
+Name: tomli[dev-dependencies]
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0sbt
+License-File: LICENSE
+Requires-Pyt
+Version: 2.0.1
+License-Expression: MIT OR Apachf-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+ReqPython: >=3.8
+Requires-Dist: typing-extension%20 "test"st"
+rPovides-Extra: test

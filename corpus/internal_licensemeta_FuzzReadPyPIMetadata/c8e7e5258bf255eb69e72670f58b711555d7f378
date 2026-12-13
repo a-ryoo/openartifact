@@ -1,0 +1,9 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Licensesion: 2.0.1
+License-Expression: MIT OR ApacheÚÍÑ-Expression: MIT OR ApacheÚÍÑÏ
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dhst: typextra == "test"
+Provides-Extra: test

@@ -1,0 +1,6 @@
+€Metadata-Vers0.1
+License-Expression: MITO R Apping-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=6.0; extrA == extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=6.0; extrA == "test"
+Provid"test"
+Provides-Extra: test

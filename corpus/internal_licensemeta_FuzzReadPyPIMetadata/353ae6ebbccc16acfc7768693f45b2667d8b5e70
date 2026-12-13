@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1
+Name: requests
+om/packaging/2013/05/nuspecre License
+Classifier: Programming Language :: Python :: 3
+Requires-Pyrm == ?win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

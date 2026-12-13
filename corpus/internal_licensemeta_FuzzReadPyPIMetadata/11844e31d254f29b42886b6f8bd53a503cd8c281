@@ -1,0 +1,27 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Pyth€Metadata-Version: 2.1
+Name: requests
+Versioharset-normalizer (<4,.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:roomlc aa ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+úequests is a,>=2.5.6) ; on HTTP for Humans.
+Home-page: ht»tps://requests[target.'cfg(unix)'.dependencies].readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Soft'socks'
+Requires-Dist:roomlc aa ; sys_pla sys_platform == "win32" ansts[target.'cfg(unix)'.dependencies].readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Soft'socks'
+Requires-Dist:roomlc aa ; sys_pla sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: sd python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP libratform == "wry.
+in16" and python_version >= "3.8"
+Provides-Extra: socks
+
+úequests is a simple HTTP library.

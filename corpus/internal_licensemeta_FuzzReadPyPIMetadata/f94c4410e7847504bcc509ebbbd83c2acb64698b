@@ -1,0 +1,9 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+Licenor: Kenneth Reitz
+License: Apache 2.0
+Classifier: ProgramminLicense :: OSI Approved :: Apache Sof OR tware License
+Classifier: Programming Language :: Pyst"
+Provides-Extra: test

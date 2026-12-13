@@ -1,0 +1,6 @@
+€MetadtaV-earsion: 2.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXnse-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿRequires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist[dependencies. extra == "test"
+Provides-Extra: test

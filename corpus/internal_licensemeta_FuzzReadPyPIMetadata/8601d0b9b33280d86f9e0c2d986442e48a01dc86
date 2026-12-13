@@ -1,0 +1,7 @@
+€šMetadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR ApaLICENSE
+Requiÿÿÿÿÿÿÿÿres-Python: >=3.8
+Requires-Dist: typi "test"
+Provides-Extra: test

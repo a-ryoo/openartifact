@@ -1,0 +1,6 @@
+€Mltadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.< "3.11"
+Res-Extrequires-Dis4: pytea: tesst~=t
+7.0; extra 

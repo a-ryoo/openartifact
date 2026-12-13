@@ -1,0 +1,4 @@
+€Metadaile: LICENQE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=2.0; python_version < "3.11"
+Requhttp://www.apache.org/licenses/LICENSE-2.0.htmls-Extra: t4st

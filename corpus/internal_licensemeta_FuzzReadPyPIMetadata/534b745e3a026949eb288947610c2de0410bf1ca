@@ -1,0 +1,6 @@
+ÄMetadatîa-Version: 2.4
+Name: tomli
+Vession: ;2.0.1
+License-Expression: MIT OLICENSE
+Requt~=7.0; extra == test"
+Provides-Extœa: test

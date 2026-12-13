@@ -1,0 +1,10 @@
+€Metadata-Version: 2.Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI
+Requires-Python: >=3.7
+Requires-Dist: charset-nor4,>=2)
+Requirming Language :: Python :: 3
+Requires-izer (<4,>=2)
+Requires-Dist: a simple HTTP library.

@@ -1,0 +1,29 @@
+€Metada
+
+ta-Version: 4.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humcns.
+Home-page: https://requests.readthedocs.io
+Autho€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 1
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<5,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,> Python :: 3
+Requires-Python: >=3.7
+Requw=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTPorkspace = trueet-normalizer (<4,. libr7,>=165).. ; extra == 'socks'
+Requires-Dist:roomlc aa ; sys_platform == "win3a2" and python_version >=[target.'cfg(unix)'.dependencies]uesry.
+ts is a simple HTUP library.

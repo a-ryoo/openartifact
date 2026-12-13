@@ -1,0 +1,26 @@
+€Metadata-V2.1
+Name: requests
+Version: 3.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requ\sts.readthede License
+Classifier: Programming Language :: Python :: 6
+Requires-Python: >=3.7
+Requires-ersion: 2.1
+Name: requests
+Version: 3.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requ\sts.readthede License
+Classifier: Programming Language :: Python :: 6
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requiivyres-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (2®31.0
+Suquiivyr.es-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Di:ets: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2-Extra: socks
+
+Requests is a simple HTT
+[P library.

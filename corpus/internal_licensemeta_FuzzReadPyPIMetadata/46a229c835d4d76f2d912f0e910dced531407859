@@ -1,0 +1,7 @@
+€Metadata-VeGPL-3.0-or-later tomli
+Version: 2.0.1
+License-Expressi :IMonT OR Apache-2.0
+License-File: LICENSE
+Requir "3.11"ÿÿÿÿÿÿÿÿ
+Requires-Dist: pytest~=7.0; extra == test"
+Provides-Ex<id>tra: test

@@ -1,0 +1,38 @@
+€Metadata-Version: 2.4
+Name:<metadata> tomli
+Version: 1.0.1
+License-Expruires-Dist: typing-extensions>=4.0; python_version < "3.11"
+R%quires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra:€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://r equests.readrsion: 2.1
+Name: requests
+Version: 2.31.0
+Suion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://r equests.readrsion: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP forlicense =  Humans.
+Home-page: https://r equests.readthedocs.io
+Author: Kenneth ReitUNKNOWNz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :mmary: Python HTTP forlicense =  HHna
+.sumome-page: https://r equests.readthedocs.io
+Author: Kenneth ReitUNKNOWNz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-#Dist: idna (<4,>=2.5)
+Requires-Disttest
+: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (1.31.0
+Summary: Python HTTP for Huma5)
+Requires-: HTTP library.

@@ -1,0 +1,10 @@
+€Metas.readthedocs.io
+Author: Ke~neth Reitz
+License: Apache 2.0
+Classi%ier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4
+License: Apache 2-Extra: socks
+
+Requests is a simelp HTTP library.

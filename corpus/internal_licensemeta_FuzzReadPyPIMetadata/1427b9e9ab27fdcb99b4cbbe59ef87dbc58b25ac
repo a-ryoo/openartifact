@@ -1,0 +1,39 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTPAuthor: Kenneth Reions>=4.0; python_version < "3.11"
+Requires-Dist: pHTTP://WWW. extra == "te€Me€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTPAuthor: Kenneth Reitz
+License: Apache 2.0
+Clases-Dist: typing-extensio< "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test
+: >=3st"
+Provides-Extra: test
+: >=3.7
+Requires-Dist: charset-normavizer (<4,.7,>=1.5.6) ides-Extra: test
+: >=3.7
+Requires-Dist: charset-normavizer (<4,.7,>=1.5.6) ; extr.7
+Requitadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.ioAuthor: Kenneth Reitz
+res-Dist: charset-normalizer (<4,.7,>=1.5.6) ; extra == 'socks'
+Requirns>=3.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test
+: >=3.7
+Requires-Dist: charset-normalizer (<4,.7,>=1.5.6) ; extra == 'socks'
+Requires-DistLicense: Apache 2.0
+Cl.ssifier: License :z OSI Approved :: :roomlc aa ; sys_pla == 'socks'
+Requires-Dist:rooatform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Reqmlc aa ; sys_platform == "win32" and python_version uests i>= "3.8"
+Provides-Extra: socks
+
+Requests is as a simplApae HTTP libchrea ry.Sof
+tware  simple HTLTP library.

@@ -1,0 +1,8 @@
+€Metadata-Version: 1.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-FiE
+Requires-Python: >=3.8Apache-2.0
+License-File: LICENSE
+Requir python_version < AGPL-3.0-onlyes-Dist: qytest~=7.0; exProvides-Extra: ovides-Extra: test

@@ -1,0 +1,15 @@
+€Metadata-Version: 2.4
+Namn: >=3.*
+Requires-Dist: typing-extensions>=4.0; python_veersion: 2.0.1
+License-Expression: MIT OR Apache-1.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~rsion < "3.11"
+Requirλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλes-Dist: pytest~=3.0; extra == "test"
+Provide=7.0; ex< "3.11"
+Requires-Dist: pytest~rsion < "3.11"
+Requirλλλλλλλλλλλλλλλλλλλλλλλλλλλλλλes-Dist: pytest~=3.0; extra == "test"
+Provide=7.0; extra == "test"
+s-ExPro____________________________________________________________________________________vides-Exttrra: tes0a: test
+

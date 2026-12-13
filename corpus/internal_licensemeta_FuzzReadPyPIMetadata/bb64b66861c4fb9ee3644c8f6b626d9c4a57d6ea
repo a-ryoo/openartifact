@@ -1,0 +1,37 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version:Meÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ BZh9he-2.0
+License-File: LICENSE
+Requires-Python: >=7.8
+Requires-Dist: typing-extensions>=4.0; python_versiression: MIT OR Apache-2.0
+LicenICENSE
+Requires-Pdescription  ht=yon: >=3.8
+Requi£res-Dist: typing-extensions>=4.0; pyth t-File: LIests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocso.Ait
+uhor: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3vRequires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.54
+Namþÿe: tomli
+Version: 2.0.1
+License-Expression: MIT ORÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ<license)
+requires-Dist: urllib3 type="expression">ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ BZh9he-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+RequClasspath-exception-2.0ires-Dist: typing-ex (<tensions>LICENSE
+Reon_versiression: MIT OR Apach3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷e-2.0
+LicenICENSE
+eqRuires-Pdescription = ython: >=3.8
+Requires-Dist: typing-extensions>=4.0; LicenICENSE
+eqRuires-Pdescription = ython: >=3.8
+Requires-D÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷.÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷÷.7,>=1.5.6) ; extra == 'socks'
+Requi(1.0,)res-Dist: coloÿÿÿÿÿÿÿÿrama ; yss_platford == "win32" and python_version >= "3.ÿÿþý8"
+Provides-Extra: socist: tyks
+
+Requests is a simple ping-extensions>=HTTP libra4.0; pyth t-Filry.e: 
+LICENesS

@@ -1,0 +1,22 @@
+€Meata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-FiE
+Requires-Python: >=3.8Apache-2.0
+License-File: LICENSE
+Requir python_version < "3.11Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Re‡Š–es-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_versiost: typing-exten"
+Requires-Dist: qytest~=7.0; exProvides-Extra: ovides-Etadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-FiE
+Requires-Python: >=3.8Apache-2.0
+License-File: LICENSE
+Requir python_version < "3.11"
+Requires-Dist: qytest~=7.0; exProvides-Extra: ovides-Extra: test

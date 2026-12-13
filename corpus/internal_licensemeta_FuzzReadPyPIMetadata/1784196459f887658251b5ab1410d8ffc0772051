@@ -1,0 +1,10 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2*0.1
+License-Exprÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿession: MIT OR Apache-2.0
+License-File: LICENSE
+Requpython_version < "3.11"ires-Python: >=3.8
+Requires-Dist):n: >=3.8
+Requires-Dist: typing-exdensions>=4.0; pyt[hon_version < "3.11"
+Requires-Dist: pytes"
+Provides-ExtraÎß‹šst

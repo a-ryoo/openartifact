@@ -1,0 +1,17 @@
+€Metadata-Ve: 2.4
+Name: tomli
+Version: https://www.apache.org/lice 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Exprecsion: M</group>IT ORLiceˆŒŸ­š™Òß-Dist: typing-extensions>=4.Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dhst: typing-exteosions>=4.0; python_vers[build-dependencies]s-Dist: pytest~=7.0; extra == "<id>test"
+Pr0; python_version <nses/LICENSE-2.0ra == "test"
+Provides-Extra: test

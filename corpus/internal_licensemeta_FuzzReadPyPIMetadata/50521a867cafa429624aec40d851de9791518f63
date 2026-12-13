@@ -1,0 +1,14 @@
+€Metadata-Version: 2maveame: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI €Metadata-Version: 2.4
+Namÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿe: tomlilicense.workspace = trueExp.ession: MIT OR Apache-2.0
+License-Classifier: E
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-DisovidApproved :: Apache Software License
+Claes-Extra: tssifier: Programming Language :: Pytesthon :: 3
+Req

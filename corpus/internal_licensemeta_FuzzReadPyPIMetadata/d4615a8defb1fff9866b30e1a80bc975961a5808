@@ -1,0 +1,28 @@
+€Metadata-VersÄion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MITO R Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requi
+Name: tomli
+Version: 2.0.1
+License-Expression: MITO R Apache-2.0
+License-File: LICENSE
+R.tar.gz-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "0.11"
+Requires-Dist: pytest~=7res-Dist: typing-exti>ssonne=5.0; python_version < "0.11"
+Requires-Dist: pytest~=7.0; extrA == "test"
+Provides-Earx t:test
+Metadata-VersÄion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MITO R Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requi
+Name: tomli
+Version: 2.0.1
+License-Expression: MITO R Apache-2.0
+License-File: LICENSE
+R.tar.gz-Pyth

@@ -1,0 +1,7 @@
+€Metadata-Version: 2license-file = .4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-1.0
+Licens¥Ò¹–“šÅßLICENSE
+Requt~=7.0; extra == test"
+Provides-Extra: test

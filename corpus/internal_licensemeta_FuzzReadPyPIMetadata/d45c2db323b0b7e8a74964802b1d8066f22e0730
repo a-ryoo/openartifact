@@ -1,0 +1,16 @@
+€Metadata-Version: 2.4
+NamHome-page: e: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apachf-2.0
+License-FiLe: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7$$$$$$$$$$$$$adata-Version: 2.4
+NamHome-page: e: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apachf-2.0
+License-File: LICENSmavE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0;) python_version < "3.11"
+Requires-Dist: pytest~=7$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$.0; extra == ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"$$$$$$$$$$$$$$$$$$$$$$$$$$$$$<id>$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$.0; extra == ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ"test"
+Provides-Extra: test

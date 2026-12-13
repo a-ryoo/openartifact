@@ -1,0 +1,4 @@
+€:etadata-Version: 2.4
+NaÍm LICEPKG-INFOires-Python: >=3.8
+Requireshel-Dist: typin$$$$$$$$$$$$.0; extra == "test"
+Provides-Extra: test

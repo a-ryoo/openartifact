@@ -1,0 +1,10 @@
+€Metadata-Version: 24
+Nase :: OSI Approved :: Azache Software License
+Classifier: Programming Language :: Python :: 2
+Requires-Py`s-Dist: idna (<4,>=2.5)
+Re
+Requires-Dist: colorama ; sys_platform == "win32" and python_versionsions>=4.0; python_version < "3®11"
+RequËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËhttps://licenses.nuget.org/ËËËËËËËËËËËÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿirtşÿÿÿÿÿÿÿ >=3.8
+Requires-DisËËËËËËËËËËËËÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿp WITH ython_version < "2.11"
+RequËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËires-Dist: pytesP"
+rovides-ExtraÎß‹šst

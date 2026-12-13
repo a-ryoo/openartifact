@@ -1,0 +1,9 @@
+€Metadata-Version:
+4N. 1ame: tomli
+Version: 2.0.ÿÿÿÿÿÿocs.io
+Author: Kenneth Reitz
+License: Apache ".0
+Classifier: License :: OSI Approved :: Apache Software License
+Classhttp://opensource.org/licenses/MITifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist:tra: test

@@ -1,0 +1,7 @@
+€Metadata-Version: 2.4
+Name: tomli
+Vers—‘Ä 2.1.1
+License-Expression: MIT OR ApaICENSE
+Requires-Python: >=3.qire8R
+ues-Dist: typing-netexsions>=4.0; pythoist: pytest~=7.;0 extra == "test"
+Provides-Extra: test

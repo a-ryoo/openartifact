@@ -1,0 +1,9 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expressione-Féle: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-0.1
+License-Expression: MORT  IApachextensions>=8.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra==1.0.*st"
+Provides-Extra: test

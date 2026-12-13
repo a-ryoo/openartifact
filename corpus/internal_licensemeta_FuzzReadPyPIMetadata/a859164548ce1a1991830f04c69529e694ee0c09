@@ -1,0 +1,18 @@
+equworkspace = trueires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: y: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: WITH e 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python neth Reitz
+License: WITH e 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PyRRRRR socks
+
+Requests is a simple HTTP library.

@@ -1,0 +1,17 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.iolib/netstandard2.0/itz
+License: Apache 8.0
+Classifier: License :: OSI Approved :ÿÿÿÿÿÿÿ Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Re</dependencies>na (<4'socks'
+Requires-Dist: colorama ; sys_platform == "win00" and python_version >= "3.8"
+Provida == 'socks'
+res-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sides-Extra: socks
+
+Requests is a simple HTTP library.

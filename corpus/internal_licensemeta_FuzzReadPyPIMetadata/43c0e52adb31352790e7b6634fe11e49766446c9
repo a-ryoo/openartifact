@@ -1,0 +1,4 @@
+€Metadata-Vers'ion: 2.4
+Nameº toquires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pyte‹¾7.0; extra == "test"
+Proæ20vides-Expra: test

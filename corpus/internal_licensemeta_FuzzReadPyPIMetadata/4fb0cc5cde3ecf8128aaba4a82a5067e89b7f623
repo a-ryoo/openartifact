@@ -1,0 +1,7 @@
+€ion: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MITO R Apping-extensions>=4.0; pythoj_version < "3.11"
+Reys_platform == ?win32" and python_v"test"
+Pron_v"test"
+Provides-Extra: test

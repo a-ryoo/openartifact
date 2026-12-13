@@ -1,0 +1,12 @@
+€MeExpression: MIT OR uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuApache-2.0
+License-File: LICENSE
+Requires-rovidPython: >=3.8
+Requires-Dist: typing-extensions>=4.0;thon: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requirion: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+RequirHTTP://WWW.hon: >=3.:
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Res-Extrequires-Dis4: pytea: tesst~=t
+7.0; extra 

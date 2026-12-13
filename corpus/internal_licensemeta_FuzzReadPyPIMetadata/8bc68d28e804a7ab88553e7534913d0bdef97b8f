@@ -1,0 +1,8 @@
+€Metadata-Versi
+
+: 2.4
+Name: tomli
+Version: 3.0.1
+License-Expression: MITO R Apache-2.0
+Aicense-ytest~=7.0; extrA == "test"
+Provides-Extra: test

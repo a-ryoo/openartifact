@@ -1,0 +1,5 @@
+€Metadata-Version: 2.4'''e: tomli
+Version: 1.0.1
+License-Expressio:InM T OR Aicense-File: LICENSE
+Requt~=7.0; extra == test"
+Provides-Extra: test

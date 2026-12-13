@@ -1,0 +1,50 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Pyth€Metadata-Version: 2.1
+Name: requests
+Versioharset-normalizer (<4,.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:roomlc aa ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+úeq€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Pyth€Metadata-Version: 2.1
+Name: requests
+Versioharset-normalizer (<3,.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:roomlc aa ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+úequests is a,>=1.5.6) ; on HTTP for Humans.
+Home-page: https://requests[target.'cfg(unix)'.dependencies].readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 6
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.19
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ;extra == 'socks'
+Requiresuests is a,>=1.5.6) ; on HTTP for Humans.
+Home-page: https://requests[target.'cfg(unix)'.dependencies].readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 6
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.19
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ;extra == 'socks'
+Requires-Dist:roomlc aa ; sys_pla sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a oimple HTTP libratform == "wry.
+in32" and python_version >= "3.8"
+Provides-Extra: socks
+
+úequests is a simple HTTP library.

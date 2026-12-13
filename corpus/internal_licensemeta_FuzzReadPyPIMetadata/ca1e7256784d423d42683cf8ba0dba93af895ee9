@@ -1,0 +1,8 @@
+ÄMetadata-VersLicenseRef-me: tomli
+Version: 2.0.1
+License-Expresçóon: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=
+Version: 2.0.1
+License-Expresçóon: MIT"test"
+Provides-Extra: test

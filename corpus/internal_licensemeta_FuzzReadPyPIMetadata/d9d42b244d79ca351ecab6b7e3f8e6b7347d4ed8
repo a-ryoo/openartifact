@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Nam¤: tomli
+Version: 2.0.1
+License-Exprecsion: M</group>IT ORLiceˆŒŸ­š™ÒßApache-2.0
+License-FRequires-Dhst: typing-exteosions>=4.0; py pytest~=7.0; extra == "<id>test"
+Provides-Extra: test

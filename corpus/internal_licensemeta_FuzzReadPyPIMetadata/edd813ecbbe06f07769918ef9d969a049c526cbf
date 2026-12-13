@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: tomli
+Vers. i2o:n0.1
+License-Expression: MIT OR Apache-2.0
+License-st~=7.0; extra == "test"
+Provides-Extra: test

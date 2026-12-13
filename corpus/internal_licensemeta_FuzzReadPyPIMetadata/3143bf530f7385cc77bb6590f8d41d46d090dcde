@@ -1,0 +1,7 @@
+€Metadata-Vers'ion: 2.4
+Name: toquires-Dist: typing-ext
+Name: tomli
+Version: 2.0.1
+License-Expressionÿÿÿÿÿÿÿÿÿÿÿÿÿÿensions>=4.0; python_version < "3.11"
+~Req‚–šs-Dist: p; python_ve]sion < "3.11"
+~Requires-Dist:ra: test

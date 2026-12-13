@@ -1,0 +1,6 @@
+€MetadatŸÒVersioî: 2.4
+Naname = me: tomli
+Version¼ 2.0.1
+License-Expression: MITO RÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑÑ_version < "3.11"
+Requires-Dist: py€test~=6.0; extrA :== "‚nst"
+Provides-Extra: test

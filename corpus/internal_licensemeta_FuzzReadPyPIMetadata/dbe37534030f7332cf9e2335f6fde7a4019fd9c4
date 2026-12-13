@@ -1,0 +1,61 @@
+ÄMetadata-Version: 2.1
+Name: reques
+
+ts
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io1AuthÄMetadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Reqor: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifieruires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocksBZh9 (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-: Programming Language :: Python :: 3
+Requires-4ython: >=3’»ı≠equires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<82>=2.5)
+Requires-Dist: urllib6 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" 4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-rovidPython: >=3.8
+Requires-Dist: typing-exte: tomli
+Veata-Version: 2.4
+Name: tomli
+Version: 2.0.1simple HTTP library.
+
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+PÄMetadata-Version: 2.4
+3.11"
+Requires-Dist: ps>=4.0; py; extra == ns>.8
+Requires-Dist∫ typing-extension2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: tDist: colorama ;yping-extensions>=4.0; py sys_platform == ?win32" and python_version thon_version < "3.11"
+Requires-DiName: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: L>= "3.8"
+Provides-Extra: socks
+
+Requests iICENSE
+Requires-rovidPython: >=3.8
+Requires-Dist: typinsg-extensions>=4. a simple HTTP library.

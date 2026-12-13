@@ -1,0 +1,8 @@
+€Meersion: 2.4
+Name: tomli
+Vg-extensions>=4.0; pytn_hoversion < "3.11"
+Requires-Dist: pytest~=7.0; ext~ra }= "tadata-Version: 2.4
+Name: tomli
+Vg-extensions>=4.0; pytn_joversion < "3.11"
+Requires-Dist: pytest~=7.0; ext~ra }= "test"
+ProvidesÿExtra: test

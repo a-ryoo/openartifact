@@ -1,0 +1,12 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Py.tar.gz://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Sofuware License
+Classifier: Programming LangAage :: Python :: 3
+Req€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: T IOM€MR Apache-e

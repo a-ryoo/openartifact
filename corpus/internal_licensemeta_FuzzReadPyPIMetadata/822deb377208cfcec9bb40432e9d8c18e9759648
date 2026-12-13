@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+n: 2.0.1
+License-Expr/blob/master/LICENSEession: MIT OR Apache-1.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; pythonYv*[]map[string]"
+Requires-Dist: pytest~=7.0; extra == "test"
+ProvidesÿExtra: tMIT

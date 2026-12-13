@@ -1,0 +1,26 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifÿer: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Require€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ1
+License-Expression: MIT OR Apache-2.0
+License-Fil=3.8
+Requires
+Requires-7.0; exDist: pytest~=7.0; exs-Dist: urllib3tra == "test"
+Provides (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.ÿExtra: test
+5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP libÿÿÿÿÿÿÿÿÿÿÿrary.

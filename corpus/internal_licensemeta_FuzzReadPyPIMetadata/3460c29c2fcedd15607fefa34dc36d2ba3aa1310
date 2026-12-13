@@ -1,0 +1,7 @@
+€Metadata-Version: 2.1
+Name: requests
+Ve/sion: 2.31.0
+Summary: Python HTTPÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿming Lanuggae :: Pyth" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

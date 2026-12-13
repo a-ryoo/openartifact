@@ -1,0 +1,5 @@
+€Metadata-Version: 2.4
+Name: tomli
+Veÿrsion: 2.0.1
+License-Expression: MIT: pyt.0; extra == "test"
+Provi..des-Extra: test

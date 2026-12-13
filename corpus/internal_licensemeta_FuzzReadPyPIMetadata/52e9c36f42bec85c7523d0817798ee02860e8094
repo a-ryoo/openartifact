@@ -1,0 +1,12 @@
+€Metadata-Version: 2.4
+Nase :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 2
+Requires-Pyes-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_versionsions>=4.0; python_version < "3®11"
+RequËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËirthon: >=3.8
+Requires-Dist:n: >=3.8
+Requires-Dist: typing-extensions>=4.0; p WITH ython_version < "3.11"
+RequËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËËires-Dist: pytes"
+Provides-ExtraÎß‹šst

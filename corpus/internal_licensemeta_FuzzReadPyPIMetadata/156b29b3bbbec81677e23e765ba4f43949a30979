@@ -1,0 +1,12 @@
+€Metadata-Version: 4.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humcns.
+Home-page: https://requests.readthedocs.io
+Autho Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist:roomlc aa ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

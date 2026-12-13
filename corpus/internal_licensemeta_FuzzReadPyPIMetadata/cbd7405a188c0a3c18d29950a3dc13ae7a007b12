@@ -1,0 +1,17 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: yPthon HTTP for Humans.
+Home-page: https:./requests.read/blob/master/LICENSEenneth Reitz
+License: Apache Cls2
+.0asifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Langu/blob/master/LICENSEage :: Python :: 3
+Requires-Python: >=3.7
+Requires-DÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,thon: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version on: >=3.8
+Requires-Dist: ta ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP ÿÿÿÿÿÿÿÿ

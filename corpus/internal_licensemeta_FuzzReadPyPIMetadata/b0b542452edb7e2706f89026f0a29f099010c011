@@ -1,0 +1,8 @@
+€Metadata-Veion: 2.0.1
+License-Expression: MIT OR Èache-3.0
+LicSion: MIT OR Apache-3.0
+LicSummary: ense-File: LICENSE
+Reqerius-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < 23.11"
+Requires-Disÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°°ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿt: pytest~=7.0; extra == "test"
+Provides-Extra: test

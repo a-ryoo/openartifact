@@ -1,0 +1,8 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=1.8
+Req’–res-Dist: 4yping-extensio=>;0.4sn python_version < "3.11"ÿ`
+Requires-Dist: pytesName = t~=7‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚‚åååååååååååååååååååååååååååååååååååååååååååååååå‚‚‚‚‚.0; extra == "teolorama ;des-Extra: test

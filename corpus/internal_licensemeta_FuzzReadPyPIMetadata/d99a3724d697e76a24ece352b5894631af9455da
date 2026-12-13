@@ -1,0 +1,13 @@
+€Metadata-Version: 2.4
+Name: tomli
+Versionsion: ².4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Anguage :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-norÿÿÿÿÿ: 2.0.1
+License-Expression: MIT OR Anguage :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-norÿÿÿÿÿÿÿÿmal: OSI Approved :: Apache Software License
+Classifier: test~=7.0; extra == "test"
+Provides-Extra: test

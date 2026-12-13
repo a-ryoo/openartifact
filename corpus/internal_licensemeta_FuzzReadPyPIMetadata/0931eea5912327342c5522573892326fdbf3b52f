@@ -1,0 +1,25 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.ression: MIT OR Apache-2.0
+License-File: ¸
+ICßEENRSequires-Python: >=3).8
+Requires-Dist: typing-extensions>=4.0; python_version < adata-Version: 2.4
+Name: tomli
+Version: 2.ression: MIT OR Apache-2.0
+License-File: ¸
+ICßEENRSequires-Python: >=3).8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requi(µ/ýres-Dist: pytest~=6.0; extra == "test"
+Provides-Extra: test"3.11"
+Requi(µ/ýres-DVersion: ist: pytest~=tomli
+Version: 2.ression: MIT OR Apache-2.0
+License-File: ¸
+ICßEENRSequires-Python: >=3).8
+Requires-Dist: typing-extensions>=4.0; python_version < adata-Version: 2.4
+Name: tomli
+Version: 2.ression: MIT OR Apache-2.0
+License-File: ¸
+ICßEENRSequires-Python: >=3).8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requi(µ/ýres-Dist:6.0; extra == "test"
+Provides-Extra: test

@@ -1,0 +1,23 @@
+€Meta-normalize€Metadata-Version: 2.4
+Name%r (<4,>=2)
+Req: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-Fil=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requireus-Dist: pytest~=7.0; extra == "test"
+Providesÿires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1).tar.bz2
+RequExtra:ires-Dist: PySoc ks (!=1.5.7,>=1.5.6) ; extra == 'sion: 2.4
+Name%r (<4,>=2)
+Req: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-Fil=3.8
+Requires-Dist: typing-extensions>=4.0;  License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3ts is a simple H
+TTP library.

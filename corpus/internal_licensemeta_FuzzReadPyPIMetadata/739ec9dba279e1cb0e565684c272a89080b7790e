@@ -1,0 +1,22 @@
+€Metadata-Version: 2.1
+Name: reqÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ+++++++++++++++++++++++++ÿÿÿÿÿÿÿÿÿÿÿÿÿÿuests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: hÿÿÿÿÿÿÿttps://requestquires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: ÿÿnsions>=4.0;$ python_version < "3.11"
+RequirÊes-4
+Name: tomli
+Version: 2.0.1
+License-Expression:Dist: pytest~(=7.0; extra == "test"
+Provide MIT OsR Apa(=?.0; extra == "test"
+Provides-Ees-Extra: so?cks
+
+Requests is est"
+Provides-Extra: a simple HTTP ltestibr
+ary.

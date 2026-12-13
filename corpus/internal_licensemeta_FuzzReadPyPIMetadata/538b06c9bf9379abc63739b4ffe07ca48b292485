@@ -1,0 +1,8 @@
+€Metadata-Versili
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: 2.GPL-2.0-or-later4
+Name: tomli
+Version: 2.0.1
+License-= "teolorama ;des-Extra: test

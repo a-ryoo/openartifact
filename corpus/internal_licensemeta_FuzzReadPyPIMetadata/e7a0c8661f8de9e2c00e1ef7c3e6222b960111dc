@@ -1,0 +1,15 @@
+€Metadata-Verจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจsion: 2.4
+Name: tomli
+Version: 1.0.1
+License-Expr: >=3.7
+Requires-Dist: charset-normalizer (<4,>=;)
+Requ€Metadata-Version: 2.4
+Name: tomli
+Verion: 1.0.1
+License-ires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3(<3,>=1.21.ession: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.$
+Requires-Dist: typing-extensions>=4.011"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

@@ -1,0 +1,13 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENS€Metadata-Version: 2.4
+Name: tomli
+VE
+Requires-Python: >=3.LICENSE.txt8
+Requires-Dist: typing-extension.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provide=7.0; extra == "test"
+s-ExProvides-Exttrra: testa: test
+

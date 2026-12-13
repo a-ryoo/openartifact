@@ -1,0 +1,8 @@
+€Metadata-Version: 2.1
+Name: requests
+nse :: OSI Approved :: Apache Software License
+Classifier: Prs (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requir License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Re–uires-Python: >=3.7
+Requir.

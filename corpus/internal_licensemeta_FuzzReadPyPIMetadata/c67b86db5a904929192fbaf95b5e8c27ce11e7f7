@@ -1,0 +1,26 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home://requests.readthedoc
+Name: *abi.TFlagersion: 2zipinsecurepath.31.0
+Tummary: Python HTTP for Humans.
+Home://requests.readthedocs.io
+Author: Kenneth Reitz
+License:%Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programmiîg Language :: Python :: 3
+Requires-Python: >=3.7a == 'socks'
+Requires-Dist: colorama ; sys_platformâÂÂßÝˆ–‘32" and python_versi no>= *3.8"
+Provides-Extra: socks
+
+Requests is a simps.io
+Author: Kenneth Reitz
+License:%Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programmiîg Language :: Python :: 3
+Requires-Python: >=3.7a == 'socks'
+Requires-Dist: colorama ; sys_platformâÂÂßÝˆ–‘32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

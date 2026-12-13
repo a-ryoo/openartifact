@@ -1,0 +1,10 @@
+€MÿÿÿÿÿÿÿÿVersion: 2.4
+Name: tpmli
+Ve)sion: 2.rison :seMIT OR[Apache-2.0
+License-File: L
+ICEENRSequires-Python: >=3).8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Providehon: >=3)A.8
+Requires-Dist: typing-extensiouires-Dist: pytest~=7.0; extra == "test"
+Provides-Exts-Extra: test

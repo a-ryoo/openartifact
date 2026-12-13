@@ -1,0 +1,66 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://reque*ab License i.TFlagedocs.io
+Author: KennetP€Metadata-Version: 2.4
+N2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home://requests.readthedocs.io
+Author: Kenneth Reitz
+License:%Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programmiîg Languaz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requir€Metadata-Version: 2.4
+Name: tomli
+Veata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+P€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-rovidPython: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Res-Extrequires-Dis4: pytea: tesst~=t
+7.0; extrarsion: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extees-Python: >=3.7
+Requires-Dist: charset-normal: OSI Approved ::ge :: Python :: 3
+Requires-Python: >=3 Apache Software License
+Classifier: Programming language :: Python :: 3
+GPL-2.0-or-later4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-D.7a == 'socks'
+Requires-Dist: colorama ; sys_platformâÂÂßÝˆ–‘32ist:" and python_version >= "3.8"
+ProviÚes-Extra: s urllib3 (<3,>=1.21.1)
+Requiresocks
+
+Requests is a simple HTTP library.
+-Disnsions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+P€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENSE
+Requt: QySocjs (za: socks
+
+Requests is a simple HTTPires-rovidPython: >=3.8
+Requires-Dist: typing-extensions>=4.0; library python_version.
+ < "3.11"
+Res-Extrequires-Dis4: pytea: tesst~=t
+7.0; extra 

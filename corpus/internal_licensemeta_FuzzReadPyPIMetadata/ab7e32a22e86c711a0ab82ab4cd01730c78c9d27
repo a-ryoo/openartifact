@@ -1,0 +1,27 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Cl€MetaCargo.tomlda-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License.0; extra =จจจจจจจจจจจจจจจจจจจจจจจจจจจจLicense :: OSI Approveassifier: License :: OSI Approved :: Apache Softward :: จจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจHumans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 1.0
+Cl€MetaCargo.tomlda-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License.0; extra =จจจจจจจจจจจจจจจจจจจจจจจจจจจจLicense :: OSI Approveassifier: License :: OSI Approved :: Apache Softward :: จจจจจจจจจจจจจจจจจจจจจจจจจจจจจจจe License
+Classifier: Programming Lanจจจจจจจจจ= "test"
+ProvideY-guage :: Python :: 3
+Requires-Pyrm == ?win32" and python_version >= "3.Ext8"
+Provides-Extra:ra: te socks
+
+Requests is as simple HTTP library.
+t

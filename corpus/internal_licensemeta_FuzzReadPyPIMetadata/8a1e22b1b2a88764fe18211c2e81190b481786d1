@@ -1,0 +1,16 @@
+€Metadata-Version: 2.4
+Nam“: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-ÿile: LICENSE
+Requires-Python: >=3.8
+Reqhe-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: tyn: >=3.8
+Reqhe-2.0
+License-File: LICENSE
+Requires-Python: >=3"ÿÿÿÿÿÿÿÿ
+Requires-Dist: pytest~=7.0; extruires-Dist: typing-extensions>=4.0; python_veping-extensions>=4.0; pyths>=4.0; python_version < "3.11"ÿÿÿÿÿÿÿÿ
+Requires-Dist: pytest~=7.0; extruires-Dist: typing-extensions>=4.0; python_versiRequires-Dist: pytest~=7.0; extra ==&test"
+Proùides-Extra: test

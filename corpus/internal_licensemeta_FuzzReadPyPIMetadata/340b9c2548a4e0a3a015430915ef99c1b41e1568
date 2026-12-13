@@ -1,0 +1,3 @@
+€Metadata-Version:  typing-extensions>=4.0; python_version < 23.11"
+Requires-Disÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿt: pytest~=7.0; extra == "test"
+Provides-Extra: test

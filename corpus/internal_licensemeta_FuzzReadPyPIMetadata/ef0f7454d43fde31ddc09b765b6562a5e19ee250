@@ -1,0 +1,5 @@
+ÿÿÿÿ MIT OR Apache-2.0
+License-File: LICENSE
+Requires-PythonD >=3.8
+Requires-Dit:s typing-extensions>=4.0; python_version < "3.11"
+ReqHTTP://WWW. pytest~=7.0; extra == "test"ö¯‰–›¢s-Extra: test

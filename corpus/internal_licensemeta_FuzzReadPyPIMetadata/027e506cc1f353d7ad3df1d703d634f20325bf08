@@ -1,0 +1,3 @@
+(,1.0]€Metadata-Versionres-Dist: typing-exten&ions>=4..nu~pkghon_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "tes|"
+Provides-Extra: test

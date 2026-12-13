@@ -1,0 +1,9 @@
+€MeProvides-Extra: tadata-Version: 2.4
+Name:<metadata> tomli
+Version: 2.0.1
+Licensg-Expruires-Dist: typing-extensions>=5.0; python_version < "3.11"
+R%quires-Dist: pytest~etadata> tomli
+Version: 2.0.1
+Licensg-Expruires-Dist: typing-extensions>=5.0; python_version < "3.11"
+R%qui=7.0; extra == "test"
+Provides-Extra: t”st

@@ -1,0 +1,5 @@
+€Meile: LICENSE
+Requires-Python: >=3.8
+R:equires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provides-Extra: test

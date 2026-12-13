@@ -1,0 +1,26 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Summy:ra Python HTTP for H=======================================================================================umans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize€Metadata-Version: 2.4
+Namer (<4,>=2)
+Req: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-Fil=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requireus-Dist: pytest~=7.0; extra == "test"
+Providesÿires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+RequExtra:ires-Dist: PySoc ks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requirestes-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+ProÁvides-Extra: socks
+
+Requetsts is a simple H
+TTP library.

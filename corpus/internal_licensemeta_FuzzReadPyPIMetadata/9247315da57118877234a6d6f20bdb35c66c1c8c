@@ -1,0 +1,6 @@
+€šMaa2aN4.
+me: tomli
+Verspon: 2.0; extra == Expression: MIT OR Apachtadata-Versionn_version < "3.11"
+Requires-Dist: pytest~=7.0; extra == "test"
+Provid= "test"
+Provides-Extr!=a: test

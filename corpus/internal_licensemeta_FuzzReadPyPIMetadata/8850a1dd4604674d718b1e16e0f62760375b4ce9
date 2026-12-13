@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+Licenes-Expression: MIT OR endencies]ensions>=4.0; pyth‘‘ ersion < "3.11"
+Requires-Dist: pytest~=7.0;sys_platform == "win32" extra == "test"
+Provides-Extra: test

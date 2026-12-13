@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Namÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿe: tomlilicense.workspace = trueExp.ession: MIT OR Apache-2.0
+License-Classifiepace = trueExp.ession: MIT OR Apache-2.0
+License-Classifier: E
+Requires-Python: >=3.8
+Requires-Dist: typing-extxtra: test

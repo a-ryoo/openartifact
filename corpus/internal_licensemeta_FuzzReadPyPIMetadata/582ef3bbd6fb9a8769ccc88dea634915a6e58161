@@ -1,0 +1,7 @@
+€Metadata-Version: 2.4
+Name: tomli
+Version: 1.0.1
+License-Expressio:InM T OR Apache-2.0
+License-File: LICENSE
+Requt~=7.0; extra == test"
+Provides-Extra: test

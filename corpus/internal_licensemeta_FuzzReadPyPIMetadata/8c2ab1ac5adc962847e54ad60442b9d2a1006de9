@@ -1,0 +1,33 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0
+Sr: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<6,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: MITur: 2.31.0
+Sr: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<6,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: MITurllib3 (<3,1.5.6) ; extra == 'socks'
+Re>=1.21.1)
+Requires-Dist: PySocks (!=IT OR Apache-2.
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensionKs>=4.0; python_version < "3.11"
+Requires-Di<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-llib3 (<3,1.5.6) ; extra == 'socks'
+Re>=1.21.1)
+Requires-Dist: PySocks (!=IT OR Apache-2.
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensionKs>=4.0; python_version < "3.11"
+Requires-Di<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySolibrary.

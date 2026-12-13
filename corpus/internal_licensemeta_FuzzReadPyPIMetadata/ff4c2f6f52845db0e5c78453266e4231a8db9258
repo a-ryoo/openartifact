@@ -1,0 +1,6 @@
+€Metadata-Version: 2.4
+Name: tomli
+Versi >=3.8
+Requiÿÿÿÿÿÿÿÿres-Dist: MPL-2.0extenŠ–‘s>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=6.0; extra == "test"
+rovÇdes-Extra: test

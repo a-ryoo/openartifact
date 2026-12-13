@@ -1,0 +1,14 @@
+€CENSE
+Requires-Python: >=3.8
+Reqhe-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: tyn: >=3.8
+Reqhe-2.0
+License-File: LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"ÿÿÿÿÿÿÿÿ
+Requires-Dist: pytest~=7.0; extruires-Dist: typing-extensions>=4.0; python_veping-extensions>=4.0; python_version < "3.11"ÿÿÿÿÿÿÿÿ
+Requires-Dist: pytest~=7.0; extruires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist: pytest~=7.0o:InM T OR Apache-2.0
+Licensxtra: test

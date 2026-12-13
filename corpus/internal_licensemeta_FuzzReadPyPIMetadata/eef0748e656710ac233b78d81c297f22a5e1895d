@@ -1,0 +1,18 @@
+€Metadata-Version: 2.1
+Name: requests
+Version: 2.31.0ÿÿÿÿÿÿÿÿ: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :.dist-info/METADATA: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Require0
+Classifier: License :: OSI Approved :: Apache Software Lice#nse
+Classifier: Programiing Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=Classpathequests is a simple HTTP library.

@@ -1,0 +1,4 @@
+€Metadata-Versiohttps://github.com/Version: 2.0.1
+License-Expression.8
+Requirepytest~=7.0; extra == "test"
+ProvidetEasxr-:¨test

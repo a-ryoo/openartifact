@@ -1,0 +1,33 @@
+€Metadata-Version: 2.1
+Name: rÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿequests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Clquests
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming L== 'socks'
+Requires-Dist: coloram(a ; sys_platfor€Me“adata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+License-Expression: MIT OR Apache-2.0
+License-File: LICENS€Metadata-Version: 2.4
+Name: tomli
+VE
+Requires-Python: >=3.LICENSE.txt8
+Requires-Dist: typing-extension.11"
+Requires-Dist: pytest~=ÓÑ0; extra == "test"
+Provide=7.0; extra == "test"
+s-ExProvides-Exttrrm == "win32" and python_version >= "3.8"
+Provides-Extra: soca: testa:ks
+
+Requests i ts a simple HTTP libraryest
+.
+
