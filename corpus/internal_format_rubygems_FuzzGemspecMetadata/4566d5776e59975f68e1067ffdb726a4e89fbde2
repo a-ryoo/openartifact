@@ -1,0 +1,14 @@
+ß66666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666.6666666666666666666666666€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ry/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version:prerelease_specs.4.8.gzs_version: !ruby+object:Gem::Requirement
+  requirrequirements: !ruby/gbject:Gem::Requireÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version:prerelease_specs.4 version: '5.0'
+de666666666scription: Rack provides a minimal interface between w66Þ–uebsiervers an

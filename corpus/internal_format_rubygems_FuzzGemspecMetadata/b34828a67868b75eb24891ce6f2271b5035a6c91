@@ -1,0 +1,12 @@
+€--- !ruby/object:Gem::Specnfication
+name: nokogiriCTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem:/Requir:Specificy
+  name: racc
+  requirement: !ruby/obement
+   
+  prerelease: false

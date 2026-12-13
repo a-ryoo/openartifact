@@ -1,0 +1,19 @@
+€--- !ruby/object:Gem::ack
+version: !ruby/object:Gem::Version
+  version: 1.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+dependencuirements:
+    - - ">="
+      - !rub2.ï¿½ï¿½ï¿½ï¿½ïABI½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿!ruby/object:Gem::Version
+  versiack@example.org
+executables:
+- rning_k]y:
+specification_version: 4
+msumary: A modular Ruby webserver interface.
+test_files: []

@@ -1,0 +1,21 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Versinr 
+veo sion: 1U.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !rgems/bject:Gem::Dependency
+  name: rabc
+ pe: :runtime
+  prerelease: false

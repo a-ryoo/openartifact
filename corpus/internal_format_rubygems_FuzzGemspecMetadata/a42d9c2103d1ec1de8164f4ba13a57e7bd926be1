@@ -1,0 +1,16 @@
+!#!ack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- !ruby/object:Gem::Dependency
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-09-31 00:00:00.00000000uby/object:Gem::Version
+  version: 30000000 Z
+dependenc !ruby/object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version: z3.5.3Lm

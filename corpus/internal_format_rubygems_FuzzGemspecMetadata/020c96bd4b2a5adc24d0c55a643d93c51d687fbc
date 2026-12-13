@@ -1,0 +1,79 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: -0b2024-01-15 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+   "  - !ruby/object:Gem::Version
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/ob
+dependencies:
+- !ruby/object:Gem::Depend,ncy
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    re    - - "~>"
+   - - "~>" 
+     - !ruby/object:Gem::Version
+         '2.4untime
+  rtimeem::Requirement
+    re    - - "~>"
+   - - "~>ruby/object:Gem::Version
+        version: '5.0'
+description: Rack provides a minimal int:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: -1b2024-01-31 00:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Ver!!nullsion
+        version: '5.0'
+  type: :development
+  prerelease: false
+  version_requirements: !ruby/object:Gem::Requirement
+    reirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      " 
+     - !ruby/object:Gem::Version
+         '2.4'
+  type: :runtime
+  rtime
+  rrereleaversion: 2.4.0
+required_rubygems_version: !ruby/ose: falsebject:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem:
+:Version
+      version: '0'
+requirements: []
+rubygems_versioA modular Ruby web"authors"server interface.
+test_files: []

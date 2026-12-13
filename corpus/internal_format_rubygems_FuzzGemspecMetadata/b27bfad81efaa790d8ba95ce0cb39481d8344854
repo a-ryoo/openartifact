@@ -1,0 +1,16 @@
+€{"name":"a","  type: :runtime--- !ruby/object:Jem::Specification
+namobject:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !rject:Gem::Version
+  version: 1.16.2
+platform: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HM?T","authors":[1,"b"]}

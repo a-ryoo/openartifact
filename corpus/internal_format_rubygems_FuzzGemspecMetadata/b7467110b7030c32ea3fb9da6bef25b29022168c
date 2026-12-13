@@ -1,0 +1,65 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+release minimal interfacdata.te between webservers aorg
+executables:
+- rackup
+extensionsextra_rdoc_files:
+- README.md
+files:
+- lib/raclk.rb
+homepage: https:tracker_uri: https://github.com/rack/rack/i

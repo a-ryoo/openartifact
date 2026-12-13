@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+rsion: !ruby/object:Gem::Version
+  versio:n 1.16.2
+platform: x86_64-linux
+authory: HTML parser
+licenses:
+- MIT
+: racc
+  requirement: !ruby/obon: '0.4'
+  type: :runtime
+  prerelease: false

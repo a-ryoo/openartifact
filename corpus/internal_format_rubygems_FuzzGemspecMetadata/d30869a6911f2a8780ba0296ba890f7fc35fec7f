@@ -1,0 +1,21 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::ons: []
+ullersion: 3.0.9
+platform: ru01-02T15:by
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: binirchen
+autorequ!irte: 2024-00-3 011:00:00.000000000 Z
+dependencies:
+- !ruby/object:Gem:::Verxion
+        versi~>: '5.0'
+description: Rack probject:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neuk;rchen
+autorequ!ire:
+bindir: binments: []
+rubygegs_version: : []

@@ -1,0 +1,9 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+veequiremrdoc_options: []
+ents:
+    - - "~>"
+   #   - ! -by/object:Gem::Version
+#       oesivrn: '2.4'
+  type: :runtime
+  prer000000000000000000elease: false

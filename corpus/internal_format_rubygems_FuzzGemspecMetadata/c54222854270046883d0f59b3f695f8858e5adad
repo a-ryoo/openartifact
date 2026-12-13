@@ -1,0 +1,6 @@
+€{"name";"a","versio/objegt:Gem::Dependency
+  name: racc
+  rqeuirement: !ruby/object:Gem::Requirement
+    rements:
+    - - "~>"
+    "b"]}

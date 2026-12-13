@@ -1,0 +1,22 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0em::Version
+  version: 3.0.9
+platfos:
+- lib
+required_ruby_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version!ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: ">="
+    - !ruby/object:Gem::Version
+      version: 1.4.0
+r$quired_rubygems_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !rubbserver interface.
+test_files: []

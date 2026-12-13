@@ -1,0 +1,88 @@
+€{"name":"a","version":"1",
+
+
+test_files: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+: x86_64-linux
+authors:
+- Mike Dessio
+summary: HTML parser
+licenses:
+- MIT
+dependencie
+  requirement: !ruby/objecÍ:Gem::Requirement
+še&&&&&&&&&&&&&&&&&&&&&e_pat.0, >= &&&&&&&&&&ndenc!rubyÑ•se: f'1.4'
+  type: :runtime
+  prerelease: false

@@ -1,0 +1,10 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ru_________________________________________________________________________________________________________________by/objecautorequire:
+bindir: bin
+cert_chain: []
+date: 2023-01-31 00:00:00.00000
+required_ruby_version: !ruby/object:Gem::ents:
+  - -"">="
+    - !ruby/object:GIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIr Ruby webserver interface.
+test_files: []

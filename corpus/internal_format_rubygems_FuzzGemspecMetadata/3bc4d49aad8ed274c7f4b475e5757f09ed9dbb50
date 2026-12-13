@@ -1,0 +1,15 @@
+€--- !ruby/object:Gem::Specificati!ruby/object:Geficati!ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+  # - - "~>"
+      - !ru     version: '1.4'
+  type: :runtime
+  prerelease: fam::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+  # - - "~>"
+      - !ru     version: '1.4'
+  type: :runtime
+  prerelease: false

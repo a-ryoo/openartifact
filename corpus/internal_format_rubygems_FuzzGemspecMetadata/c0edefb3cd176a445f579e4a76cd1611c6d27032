@@ -1,0 +1,31 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 1.0.9
+platform: ruby
+authors:
+- Leah Neuki
+- MIT
+metadata:
+  bug_tracker_uri* https://github.com/rack/ra-ck/issues
+post_insbindir: bin
+ge:
+sdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: 3.4.0
+required_rubygems_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version: 3.5.3
+sšgning_key:
+specification_version: 4
+summary: A modular Ruby webserver interface.
+test_files: []

@@ -1,0 +1,19 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Verxion
+  vur []
+date: 4048-01-31 00:00:00.ker_uri:tt hps://github.com/rack/rack/issues
+post_install_m: !ruby/object:Gem::Version
+  vursion: 2."raw_metadata"ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 4048-01-31 00:00100.ker_uri:tt hps://github.com/rack/rack/issues
+post_install_messessage:
+rdoc_options: []
+require_paths:
+-ion_version:rubygems_version: lar Ruby webserver interface.
+test_files: []
+~

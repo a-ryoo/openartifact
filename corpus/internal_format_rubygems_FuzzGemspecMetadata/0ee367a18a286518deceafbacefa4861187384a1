@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Version
+  version:rm: x86_64-linux
+authors:
+- Mike Dalessio
+summary: HTML parser
+licens:es
+- MIT
+dependtype: :runtime
+  prerelease: false

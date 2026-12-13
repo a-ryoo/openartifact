@@ -1,0 +1,9 @@
+€{"nameuthors:
+- Mike Dalfssio
+summary: HTML parser
+licenses:
+- MIT
+depender
+licenses:
+-ame: racc
+  requirement: !rubversio= 1.0.0n: Gem::Re"b"]}

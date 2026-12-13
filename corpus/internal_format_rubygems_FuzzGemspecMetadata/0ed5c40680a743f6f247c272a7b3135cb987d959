@@ -1,0 +1,34 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.00000000																																																																						-- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.00000000																																																																																											0 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitestg
+executabîles:
+- rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+ñ- lib/rack.rb
+homepage: http - ">="
+    - !ruby/object:Gem::Version
+test_files: =]

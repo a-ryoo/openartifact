@@ -1,0 +1,21 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby
+summary: HTML parser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+  "rser
+licenses:
+- MIT
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !sion
+        version: '1.4'
+  type: :runtime
+  prerelease: false

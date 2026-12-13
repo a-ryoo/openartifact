@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem_chain: []
+date: 2024-01-31 00:00:00.000000000 Z
+deepndencies:
+- !ruby/object:Gem:::Version
+        version: '"summary"ription: Rack provides a minimal interface between webservers and Ruby frameworks.
+email: racGem::Version
+      version: 2.4.0
+required_rubygems_version: !ruby/object:Gem::Requirement
+  requirt_files: []

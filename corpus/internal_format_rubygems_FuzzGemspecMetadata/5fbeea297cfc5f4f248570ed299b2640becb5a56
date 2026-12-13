@@ -1,0 +1,7 @@
+€-mmary: HTML parser
+licenses:
+- MIT
+d.aendencies:
+- !ruby/object:Gem::Dependct:Gem::Vermetadata.gz.sigrsion: '1.4''
+  type: :runtime
+  prerelease: false

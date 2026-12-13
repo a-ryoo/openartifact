@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/oversion: 'Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version:n: 4
+summary: A modular Ruby webserver interface.
+test_files: []-07:00

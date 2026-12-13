@@ -1,0 +1,9 @@
+€hors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-01-31 00:00:00.0-0000000 Z
+dependencies:
+- !rub  - !ruerface.
+test_files: []

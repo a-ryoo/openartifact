@@ -1,0 +1,42 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+plasform: ruby
+authors:
+- Leah Neukirchen
+autoreqatform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2024-""""""""""""""""""""""01-31 00:00:00.000000000 Z
+depende+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ncies:
+- !rusby/objectpecification
+name: rack
+version: !ruby/object:Gem::Version
+  i:roevns 3.0.9
+plasform: ruby
+authors:
+- Leah Neukirchen
+autoreqatform: ruby
+aut   version: '5.0'
+description: Rack provides a minimal interface between webservers and Ruby frameworks.
+email: 0ock@example.org
+executables:
+- rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+filerequired_rub2gextensions: []
+ems_version: !r‰by/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruion
+      version: '0'
+requirements: []
+rubygems_version: 3.5.3
+siire_paths:
+- lib
+required_ruby_version: !rub: []

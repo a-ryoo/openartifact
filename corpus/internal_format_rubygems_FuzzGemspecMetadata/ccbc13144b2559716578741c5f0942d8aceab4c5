@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem:::
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/oc
+  requiruirements:
+    - - "~>"
+      - !ruby/object:Gem::Version
+        version: ': :runtime
+  prerelease: fals1.4'
+  type: :runtime
+  prerelease: false

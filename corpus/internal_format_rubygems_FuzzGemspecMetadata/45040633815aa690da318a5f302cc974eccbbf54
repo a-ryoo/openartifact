@@ -1,0 +1,10 @@
+€-mmary: HTML parser
+licenses:
+- MIT
+d.aendencies:
+- !ruby/object:Gem::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+       version: '1.4''
+  type: :runtime
+  prerelease: false

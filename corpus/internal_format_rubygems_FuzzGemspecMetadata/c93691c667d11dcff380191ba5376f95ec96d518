@@ -1,0 +1,17 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/ob
+dependenc2006ies:
+- !ruby/object:Gem::Depend,ncy
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    re    - - "~>"
+   - - "~>" 
+     - !ruby/object:Gem::Version
+         '2.4untime
+  rtimeem::Requirement
+    re    - - "~>"
+   - - "~>" 
+     - ! type: :runtime
+  rtime
+  rrerelease: false

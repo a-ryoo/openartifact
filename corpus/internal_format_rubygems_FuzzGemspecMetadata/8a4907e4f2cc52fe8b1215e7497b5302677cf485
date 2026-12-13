@@ -1,0 +1,86 @@
+€{"name":"a","version":"1",
+
+
+test_files: []
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+: x86_64-linux
+authors:
+- Mike Dessio
+summary: HTML parser
+licenses:
+- MIT
+deer}sion: '1.4'
+  type: :runtime
+  prerelease: false

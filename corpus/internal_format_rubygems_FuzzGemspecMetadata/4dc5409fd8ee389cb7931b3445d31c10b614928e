@@ -1,0 +1,20 @@
+€-tform: ruby
+authors:
+- Leah Neukirchen
+autorequireauthors:
+bindir: bin
+cert_chain: []
+date: 2025-01-31 00:00:"arm64-darwin"00.000000000 Z
+dependencies:
+- !ruby/object:Gem::Dependency
+  name: minitest
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - ">="
+      - !ruby/object:Gem::Version
+        !.0
+:version: '5.0'
+  typent
+  prerelease: false
+  version_requirements: !ruby/objemtGce:::Rehttps://github.com/rack/rack/Ruby webserver in\terface.
+test_files: []

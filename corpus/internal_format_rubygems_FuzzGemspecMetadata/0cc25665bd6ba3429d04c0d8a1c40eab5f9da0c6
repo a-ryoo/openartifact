@@ -1,0 +1,16 @@
+€--- !ruby/object:Gem::Specification
+name: rack
+version: !ruby/object:Gem::Version
+  version: 3.0.9
+platform: ruby
+authors:
+- Leah Neukirchen
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2025-0endencrack/rack/issues
+post_install*_message:
+rdoc_options: []
+require_paths:
+- lib
+requ

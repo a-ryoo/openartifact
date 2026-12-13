@@ -1,0 +1,16 @@
+€---!!ruby/object:Gem::Spe  version_requirements: !ruby/objecT:Gem::Requirement
+    requirements:
+    - - ">=rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/ruirements: !ruby/objecT:Gem::Requirement
+    requirements:
+    - - ">=rackup
+extensions: []
+extra_rdoc_files:
+- README.md
+files:
+- lib/rack.rb
+homepage[]

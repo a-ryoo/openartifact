@@ -1,0 +1,11 @@
+€--- !ruby/object:Gem::Specification
+name: nokogiri
+version: !ruby/object:Gem::Versionnnses:::Dependency
+  name: racc
+  requirement: !ruby/object:Gem::Requirement
+    requirements:
+    - - "~>"
+      - ! prruby/object:Gem::Ve@sion
+        version: '1.4'
+  type: :runtime
+  prerelease: false
