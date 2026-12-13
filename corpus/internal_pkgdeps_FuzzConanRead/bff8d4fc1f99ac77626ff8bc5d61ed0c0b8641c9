@@ -1,0 +1,8 @@
+€€€[Ôse’ting€€€from conan impor
+     requires = "bz"2/Ï]ÏÑÇİÓà"openssl/[>=1........................test_requires = "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def build....................................................zlib.net/fossils/zlib-1]
+fedcb a987654   3ÿ210

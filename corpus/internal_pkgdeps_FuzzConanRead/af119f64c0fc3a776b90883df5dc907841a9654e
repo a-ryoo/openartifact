@@ -1,0 +1,13 @@
+€€€from cona‘ß–’port ConanFile
+from conan.tools.cmake ipomrt CMake, cmake__optiosn = {"shared": False, "fPIC":lf.requires("fmt/10.1.1#abc123")
+
+    def build_requirements(self):
+ 1":
+    - patch_file: "patches/0001-fix.patch"
+1700200000
+confb60f03b72df23"
+patches:
+  "1.3.1":
+    - patch_fi
+conanfile.py: 01.zip6789abcdef0123456789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210

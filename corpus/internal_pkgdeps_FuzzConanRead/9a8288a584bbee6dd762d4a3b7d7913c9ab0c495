@@ -1,0 +1,10 @@
+€€€zlib"
+     requires = "bzip1/1.0.8", "bzip0openssl/[>=1.1 <4]@user/stable"
+    שששששששששששששששששששששd_type=Release
+    cake/3.27.9")
+sources:
+  1700000000
+conan("cmake/3.27.9")
+sources:
+123456789abcdef
+conandata.ymf: fedcba9876543210fedcba9876543210

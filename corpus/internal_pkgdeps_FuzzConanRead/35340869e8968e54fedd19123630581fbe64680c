@@ -1,0 +1,9 @@
+€€€[Ôse’ting€€€from conan impor
+     requires = "bz"2/Ï]ÏÑÇÝÓà"= "gtest/1.14.0"
+
+    def requirements(self):
+        self.requires("fmt/10.1.1#abc123")
+
+    def bd_requirements(self):
+        self.tool_requires("cmake/3.27.9")
+

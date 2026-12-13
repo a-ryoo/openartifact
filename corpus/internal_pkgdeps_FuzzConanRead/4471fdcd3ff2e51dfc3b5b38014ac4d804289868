@@ -1,0 +1,7 @@
+€€€zlib"
+     requires = "bzip1/1.0.8", "bzip0openssl/[>=1.1 <4]@user/stable"
+    שששששששששששששששששששששd_type=Release
+    compil
+  1700000000
+conanfile.py: 0123456789abcdef0123456789abcdef
+conandata.yml: fedcba9876543210fedcba9876543210
