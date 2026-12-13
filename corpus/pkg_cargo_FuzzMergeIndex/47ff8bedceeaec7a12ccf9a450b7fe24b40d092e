@@ -1,0 +1,2 @@
+€€{"name":"serde","ve\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\erde€€{"name":"serde","vers":"1.0.196-rc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundation"],"optional":false,"default_features":false,"targe%t":"cfg(ÿÿÿÿÿÿÿÿÿÿÿÿÿÿwindows)","kind""ive":["serde_derive"]},"yanked":false,"links":
+null,"rust_version":"1.56","v":2}

@@ -1,0 +1,1 @@
+€€{"naal":false,"default_features\":false,"target":"cfg(wdoinws).com/rust-lang/crates.ioindex","package":""frc.1","deps":[{"name":"windows-sys","req":">=0.48","features":["Win32_Foundati,"v":2}
