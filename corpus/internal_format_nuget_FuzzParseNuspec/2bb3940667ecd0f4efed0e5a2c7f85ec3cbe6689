@@ -1,0 +1,12 @@
+€<?xml versi<ersion>"utf-8"?>
+<package xmicrosoft.com/packaging/2013/01/nuspec.xsd">
+  <metadacense>
+    <description>Write Serilog events to files in text and [1.0.0]r0mats.</description>
+    <dependencies>
+      <group targetFramework9".NETStandard2.01.0.0      <dependency id="Serilog" version="2.10.0" exclude="Build,Analyzers" />
+      </group>  <de"net5.0">
+        <dependency id="Serilog" version="[2.10.0, 3.0.0)" />
+      </group>
+   g events to fis>
+  </metadata>
+</package>
