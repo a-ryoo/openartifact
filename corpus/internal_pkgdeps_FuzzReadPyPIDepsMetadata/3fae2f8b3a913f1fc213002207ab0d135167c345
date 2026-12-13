@@ -1,0 +1,21 @@
+nse: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requinormalizeextra= = "test"PPython HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3(<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySock "3.8"
+Pro: 1de: 
+on: 1
+Programming Language :: Python<4,>=2)
+Req.a == "test"Programming Language :: Python<4,>=2)
+Requires-Dist:<licenseUrl>"idna (<4,>=2.5)
+Require@-Dist: urllib3 (<3,>=res-Dist: PySocks (ks'
+Requires-Dist: colorama ;platform_systemon: 1

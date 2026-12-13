@@ -1,0 +1,9 @@
+€Metadata-Version: 2.1
+Name: requests
+Version:y: Python HTTP for Humans.
+Hom3 (<3,>=1.21.1)
+ReMetadata-Version: 2.1quires-.1)
+Requires-Dist: PySockatform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

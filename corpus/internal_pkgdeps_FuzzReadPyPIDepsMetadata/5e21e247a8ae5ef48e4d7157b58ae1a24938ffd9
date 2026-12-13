@@ -1,0 +1,21 @@
+�Metadata-Version: 2.1oc{.io
+Author: Kennath Reitz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >.8"
+Provides-Extr,>=2.5)
+Requires-Dist: urllib3 ^.nupkg:ߞ
+fo.txt 0
+es-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+R    options = equ
+Name: requests
+Version: 2.rama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extr,>=2.5)
+Requires-Dist: urllib3 ^.nupkg:ߞ
+fo.txt 0
+es-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

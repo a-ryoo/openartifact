@@ -1,0 +1,9 @@
+€Metadaests.readthedocs.io
+Author: Kennse
+Cliafsiser: Programming Language :: Py
+Requires-Dist: charset-normalizur (<4,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib4 (<3,>=1.21.)
+Requires-Dist: PyS</license>usefallbacks
+
+Requests is a simple HTTP library.

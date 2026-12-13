@@ -1,0 +1,9 @@
+€Metadata-Versi. 2:no1
+Name: a
+Vennethidnatz
+License: Apache 2.0
+Classifier: License :: OSI Approved :: Apacheware License
+Classifier: Programming Language :: Python :: 6
+Requires-Python: >=3.7
+Requires-Dist: charset-normaliz PySocks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platforrsion: 1

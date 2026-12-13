@@ -1,0 +1,4 @@
+€Meta-Version: 2Version: 2.uiren :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<3,>=2)
+Requires-Diersion: 1

@@ -1,0 +1,6 @@
+€Requires-Dist: atextra == 'socks'
+Requires-Di%st: colorama ; sys_platform: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: atextra == 'socks'
+Requires-Dist: colorama ;.tar.gzatform == "win32" and python_version >= "3>8.
+Pr library.

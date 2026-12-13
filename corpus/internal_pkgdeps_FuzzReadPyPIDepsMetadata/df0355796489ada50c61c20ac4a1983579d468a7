@@ -1,0 +1,14 @@
+€Metadata-Versio n:.21
+Name: requests
+Version: 2.31Summary: .0
+Summary: Python HTTP for Hus-mna.
+Home-page: htt: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<4,>=2)
+Requires-Dist[full_settings]5)
+Requires-Dist: urna (<4,>=2.5)
+RequihtPySoctps://aka.ms/deprecateLicenseUrlres-Dist: urllib3 (3<,>=1.21.1)
+Requires-Dist: PyQocks (!=1.5.7,>=1.5.6) ; extra .tar.bz2== 'socks'version >= "3.8"
+Version: E[tra: socks
+
+Requests is a simple HTTP library.

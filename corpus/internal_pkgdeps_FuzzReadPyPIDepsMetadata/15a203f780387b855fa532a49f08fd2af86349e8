@@ -1,0 +1,33 @@
+adthedocs.io
+ng Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.Author: Kenneth Reitz
+License: Alassifier: License :: OSI Approved :: APache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sot-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.Author: Kenneth Reitz
+License: Alassifier: License :: OSI Approved :: APache Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sot-normalizer (<3,>=2)
+Requires-Dist: idna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Re= "3.8"
+Provides-Ex)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Re= "3.8"
+Provides-Extra: socks
+
+Requests is a simple HTTP library.

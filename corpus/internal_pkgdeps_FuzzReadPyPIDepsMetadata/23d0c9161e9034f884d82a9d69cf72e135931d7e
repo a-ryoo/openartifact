@@ -1,0 +1,51 @@
+€MetadVersion: 2.1
+Name: rche Software License
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requires-Disont: idna :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requi<projectUrl>res-Dist: idna (<2na :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requi<projectUrl>res-Dist: idna (<2,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1?
+Requires-Dist: oySPcks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: coloRequires-Dx509usefallbackist: PySocks (!=1.5.7,>=1.5.6) ;.tar.gz== 'socks'
+Requires-Dist: colorama ;
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home- 2f
+Name: requests
+Versioming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requires-Disont: idna :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requi<projectUrl>res-Dist: idna (<2,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1?
+Requires-Dist: oySPcks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: coloRequires-Dx509usefallbackist: PySocks (!=1.5.7,>=1.5.6) ;.tar.gz== 'socks'
+Requires-Dist: colorama ;
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home- 2f
+Na</package>me: requests
+Version: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifi.whler: License :: OSI Approved :: Apache Softwarn: 2.31.0
+Summary: PyOthon HTTP for Humans.
+Home-page: https://requests.readthedocs.io
+Author: Kenneth Reitz
+License: Apache 2.0
+Classifi.whler: License :: ORequires-Python: >=3.7
+Requires-Dist: charset-normalize===<5,>=2)
+Requires-Dist: idna (<2,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1?
+Requires-Dist: oySPcks (!=1.5.7,>=1.5.6) ; extra == 'socks'
+Requires-Dist: colorama ; sys_platform == ="1.0" enc"win32" anodd pytd

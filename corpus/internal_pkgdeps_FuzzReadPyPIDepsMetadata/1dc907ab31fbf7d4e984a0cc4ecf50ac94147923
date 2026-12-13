@@ -1,0 +1,17 @@
+€Metadata-Version: 2.1
+Name: requtess
+Version: 2.31.0
+Summary: Python HTTP for Humans.
+Home-page: https://rnse
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requir~=_s-Dist: charset-normalizer (<4def buIld_requirements(self):,>=2.5)
+Rinfo/filesst: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1.5.6) ; extra == 'sosifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requir~=_s-Dist: charset-normalizer (<4def buIld_requirements(self):,>=2.5)
+Rinfo/filesst: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>cks'
+ReVuires-Dist: colorqma ; sys_platform == "win32" and python_ve[full_settings]Provide!-Extra: socks
+
+Request2.is a simple HTTP library.

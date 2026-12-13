@@ -1,0 +1,12 @@
+ License :: OSI Approved :: Apache Software License
+Classifier: Prograna (<4,>=2.5)
+Requires-Dist: urllib3 (<3,>=1.21.1)
+Requires-Dist: PySocks (7
+Requires-Dist: atextra == 'socks'
+Requires-Dist: colorama ; sys_platform: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: atextra == 'socks'
+Requires-Dist: colorama ; sys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+R.tgzsts [s a simple HTTP library.

@@ -1,0 +1,8 @@
+ÄMetadata-VeRsion: 2.1
+Na HTTP for me: requests
+Version: 2.31.0
+Summary: Python HTTP for Hus    <version>name =     options = age: https://requests.readthedocs.io
+Author: Kenneth Reming Language :: Python :: 4
+Requires-Python: >=3.7
+Requires-Dist: charset”åormalizer (<1,>=2)
+Requires-D
