@@ -35,7 +35,7 @@ env:
 jobs:
   api-fuzz:
     name: api-fuzz
-    runs-on: &runner [self-hosted, Linux, X64, openartifact-release]
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
       # pr: small fixed-seed budget; everything else: the nightly budget.
@@ -109,7 +109,7 @@ jobs:
     name: tracking issue
     needs: [api-fuzz]
     if: ${{ always() && github.event_name == 'schedule' }}
-    runs-on: *runner
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: read

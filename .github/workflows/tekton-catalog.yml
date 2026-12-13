@@ -36,7 +36,7 @@ env:
 jobs:
   lint:
     name: Validate catalog
-    runs-on: &runner [self-hosted, Linux, X64, openartifact-release]
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -55,7 +55,7 @@ jobs:
     name: Publish image and catalog bundles
     if: github.event_name != 'pull_request'
     needs: lint
-    runs-on: *runner
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
       contents: read

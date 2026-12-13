@@ -27,7 +27,7 @@ permissions:
 jobs:
   batch:
     name: batch fuzzing
-    runs-on: &runner [self-hosted, Linux, X64, openartifact-release]
+    runs-on: ubuntu-latest
     # The run is sized to end inside this ("Fuzz budget" below), not left to be
     # cancelled by it: the build takes 15 to 55 minutes and the run about 80.
     # Keep JOB_TIMEOUT_MINUTES in the first step equal to it.
@@ -135,7 +135,7 @@ jobs:
     name: corpus pruning
     needs: batch
     if: ${{ !cancelled() }} # a crash found by the batch run must not skip pruning
-    runs-on: *runner
+    runs-on: ubuntu-latest
     timeout-minutes: 180
     permissions:
       contents: write
@@ -184,7 +184,7 @@ jobs:
     name: coverage report
     needs: prune
     if: ${{ !cancelled() }}
-    runs-on: *runner
+    runs-on: ubuntu-latest
     timeout-minutes: 90
     permissions:
       contents: write
@@ -219,7 +219,7 @@ jobs:
     name: tracking issue
     needs: [batch, prune, coverage]
     if: ${{ always() && github.event_name == 'schedule' }}
-    runs-on: *runner
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: read
