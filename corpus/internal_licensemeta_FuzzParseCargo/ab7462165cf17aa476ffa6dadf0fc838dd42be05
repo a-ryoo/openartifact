@@ -1,0 +1,18 @@
+€
+name =""#"
+ arvna1mame =""#"
+ arvname =""#"
+ a€[package]
+name = "serde"
+version = "10.197"
+edition = "2018"
+license = "MI//giendencies]
+serde_derive = "1eers"
+
+[target.'cfg(unix)'.dependencies]
+nix = {i. version = "0.27", default-features = fa[lse }
+
+[features]
+default = ["std"]
+std = []
+deriv›ßÂŞ["ser"de_derive"]

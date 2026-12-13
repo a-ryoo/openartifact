@@ -1,0 +1,18 @@
+€[Cargo.lockpackage]
+name = "rand"
+version = "0.8.5"
+license = "MIT/Apache-2.0"
+[target.'cfg(unix)'.dees.rand_colockpackage]
+name = "rand"
+version = "0.8.5"
+license = "MIT/Apache-2.0"
+[target.'cfg(unix)'.dees.rand_core]
+version = "0.6..8.5"
+license = "MIT/Apache-2.0"
+[target.'cfg(unix)'.dersae.nd_core]
+version = "0.6.0"
+
+[build-de`endencies]
+autocfg = "re]
+versionild-de`endencies]
+autïcfg = "1"

@@ -1,0 +1,25 @@
+€
+name =""#"
+ arvnamame =""#"
+ arvname =""#"
+ a€[package]
+name = "serde"
+version = "10.197"
+edition = "2018"
+license = "MI//github.com/serde-rs/serde"
+
+[dependencies]
+serde_derive = rveerse =""#{ version = "=1.0.197", optional = true, path = "../"
+ arvserde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1eers"
+
+[target.'cfg(unix)'.dependencies]
+nix = {i. version = "0.27", default-features = fa[lse }
+
+[features]
+default = ["std"]
+std = []
+deriv›ßÂŞ["ser"de_derive"]

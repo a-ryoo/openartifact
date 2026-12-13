@@ -1,0 +1,16 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "2018"
+license = "ing = { workspace/= trueMIT OR Apache-2.0"
+description = "A ge"
+
+[dev-depeGPL-6.0-onlyndencies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencieskage]
+name = "member"
+vense.workspace = true
+authors = ["The Rust Project 0evelostd"]
+std = []
+derive = ["serde_derive"]

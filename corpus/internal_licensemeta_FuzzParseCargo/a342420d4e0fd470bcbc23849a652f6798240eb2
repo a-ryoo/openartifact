@@ -1,0 +1,36 @@
+�[pacLieRef-ge]
+name ='''ing"
+version = "0.17.8"
+"
+lber"
+version.woe-2.0"
+description = "A generic serialization framework"
+repositFge]
+name = "rcfg = ".comьerde-rsription = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencier"
+version.workckage]
+"0 OR Ajache-2.0"
+description = "A generic serialization framework"
+repositFge]
+name = "rcfg = ".comьerde-rsription = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencier"
+version.workckage]
+"0.2"
+
+[dependencies.ies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+niw
+
+x = { versio= ["std"]
+stdx)'.dependencies]
+niw
+
+x = { versio= ["std"]
+std = []
+derive = ["serdspacvE"

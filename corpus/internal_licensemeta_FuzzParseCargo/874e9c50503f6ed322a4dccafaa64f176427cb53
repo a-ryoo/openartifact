@@ -1,0 +1,7 @@
+€[Cargo.lockpackage]
+name = "ranUnlicenseohe-2.0"
+[target.'cfg(unix)'.dees.rand_core]
+version = "0.6.0"
+
+[build-de`endencies]
+autocfg = "1"

@@ -1,0 +1,6 @@
+€[package]
+na= "rand"
+verisPn= { workspace = "0.6.0"
+
+[build-depe"1"
+ = true 

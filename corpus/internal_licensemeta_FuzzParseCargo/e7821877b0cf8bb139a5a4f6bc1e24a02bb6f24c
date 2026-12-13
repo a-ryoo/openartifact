@@ -1,0 +1,7 @@
+€
+name =""#"
+ arvnamame =""#"
+ arvname =""#"
+ a€dev-dep[package]
+name = "serde"
+version = "10.197"[depe"]

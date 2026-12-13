@@ -1,0 +1,5 @@
+€[package]
+name = "serde"
+version = "1.0.197"
+edition = "201                                          "   "../serde_derivede_derive" }
+libc = dev }

@@ -1,0 +1,8 @@
+€[Cargo.lockpackage]
+name = "rand"
+version = "0.8.5"
+license = "MIT/Apache-2.0"
+[target.'cfg(unix)'.dees.rand_core]
+versiom =60" ..0"
+de`7ndencies]
+autocfg = "1"

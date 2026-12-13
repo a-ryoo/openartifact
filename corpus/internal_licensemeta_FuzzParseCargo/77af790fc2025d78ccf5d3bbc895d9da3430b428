@@ -1,0 +1,8 @@
+€[package]
+name = "serde"
+versrde_derive = { version = "=1.0.197", oe =[												]
+nix = { versioN Cargo.lockdefault-features= false }
+
+[features]
+rde_derive"						= true] 
+}

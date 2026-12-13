@@ -1,0 +1,21 @@
+€[package]
+name = "serd018"
+license = "MIT OR Apacrde"
+
+[dependencies€[package]
+name = "serd018"
+license = "MIT OR Apacrde"
+
+[dependencies]
+serde_derive = { version = "=1.027", default-features = false }
+
+[features]
+default = ["std"]
+std = บบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบ[]
+derive = ["se]
+serde_derive = { version = "=1.027", default-features = false }
+
+[features]
+default = ["std"]
+std = บบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบบ[]
+derive = ["serde_derive"]

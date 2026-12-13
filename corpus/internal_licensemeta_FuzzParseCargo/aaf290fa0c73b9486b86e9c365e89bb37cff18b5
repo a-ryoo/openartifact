@@ -1,0 +1,102 @@
+�[pacLieRef-ge]
+name ='''ing"
+version = "0.17.8"
+"
+lber"
+version.workckage]
+name = "serde"
+version = "1.0.097"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "serde"
+version = "1.0.197.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repositFge]
+name = "rcfg = ".comьerde-rsription = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencier"
+version.workckage]
+"0.2"
+
+[dependencies.ies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+niw
+
+x = { versio= ["std"]
+std = []
+derive = ["serdspacepositFge]
+name = "rcfg = ".comьerde-rs/serde"
+
+[dependencies]
+serd=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dependencie"1"
+
+[target.'cfg(unix)'.dependencies]
+niw
+
+x = { versio= ["std"]
+std = []
+derive = ["serdspacepositFge]
+name = "rcfg = ".comьerde-rs/serde"
+
+[dependencies]
+serd=1.0.197", optional = true, pation = "1.0.197.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repositFge]
+name = "rcfg = ".comьerde-rsription = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencier"
+version.workckage]
+"0.2"
+
+[dependencies.ies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+niw
+
+x = { versio= ["std"]
+std = []
+derive = ["serdspacepositFge]
+name = "rcfg = ".comьerde-rs/serde"
+
+[dependencies]
+serd=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dependencie"1"
+
+[target.'cfg(unix)'.dependencies]
+niw
+
+x = { h = "../serde_derive" }
+libc = "0.2"
+
+[dependencies.ies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+s.ies]
+serde_derive = "1"
+
+[target.'cfg(unix)'.dependencies]
+niw
+
+x = { versio= ["std"]
+std = []
+derive = ["serdspacvE"

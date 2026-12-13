@@ -1,0 +1,13 @@
+Cargo.toml.on = "2018"
+lice OR = "MIT OR Apache-2.0"
+description = "/A generic ser"
+repository = "https://github.com/serde-rs/serde"
+
+[dependencise]
+serde_derive = { version = "=1ÿ.0.197", optional = true, path " .=./serde_derive" }
+libc = "0.2"
+
+[dev-dependencies]
+serde_derive = "1"
+
+[target.'cfgorig[

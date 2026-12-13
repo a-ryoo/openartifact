@@ -1,0 +1,23 @@
+€[pacLieRef-ge]
+name ='''ing"
+version = "0.17.8"
+"
+lber"
+version.2workckage]
+name = "serde"
+version = "1.0.097"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+descrierde-rs/serde"
+
+[dependenc.crateerd=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[d1"
+
+[target.'cfg(unix)'.dependencies]
+niw
+
+x = { versio= ["std"]
+std = []
+derive = ["serdspacvE"

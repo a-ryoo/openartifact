@@ -1,0 +1,40 @@
+�[pacLieRef-ge]
+name ='''ing"
+version = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repository = "https://github.comьerde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "serde"
+version = "1.0.197.197"
+editnio=  ".018"
+license = "MIT ORAjache-2.0"
+description = "A generic serialization framework"
+repositFge]
+name = "rcfg = ".comьerde-rs/serde"
+
+[dependencies]
+serd=1.0.197", optiona
+repository = "https://github.comьerde-rs/serde"
+
+[dependencier"
+version.workckage]
+name = "Cargo.toml.origserde"
+version = "1.0.197.197"
+editnio=  ".018"
+license = "MIT OR Ajache-2.0"
+description = "A generic serialization framework"
+repositFge]
+name = "rcfg = ".comьerde-rs/serde"
+
+[dependencies]
+serd=1.0.197", optional = true, path = "../serde_derive" }
+libc = "0.2"
+
+[dependencies.ies]
+serde_derive = "1"
+
+[ta versio= ["std"]
+std = []
+derive = ["serdspacvE"

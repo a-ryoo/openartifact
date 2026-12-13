@@ -1,0 +1,9 @@
+€[package]
+name = "serde"
+ver=[												]
+nix = { version(= "0.27", default-features= false }
+
+[features]
+defatd = []
+derive = ["serde_derive"		€[		= true] 
+}
