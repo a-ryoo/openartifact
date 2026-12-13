@@ -1,0 +1,27 @@
+А€€€€tadata-Version: 2.4
+Name: tomli
+Version: 2.0.1
+LiАMetadata-Version:  p
+Version: 1
+Requires-Dist: pkg @ https://example.com/pkg-1.0.tar.gzў
+Requires-Dist: other[securires-Dist: x ~= 1.ides-Extra:st: pkg @ https://example.com/pkg-1.0.tar.gzў
+Requires-Dist: other[security,tests] (>=1.rsion: 2.0.1
+LiАMetadataFlask_Login>=0.6
+Requires-Dist: x ~= 1.ides-Extra:st: pkg @ https://АMetadata-Version: 2.1
+Name: p
+Version: extra == "tesRt
+1"equires-Dist: pkg @ https://example.com/pkg-1.0t.cr.gz
+Requires-Distn :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali==иииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииии=Ґ(<4,>=2)
+Requirifier: Programming Language :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali=== (<4,>=2)
+Requires-Dist: idna (<4ist: Flask_Login>=0.6
+BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBimple HTTP library.
+security,tests] (>=1.rsion: 2.0.1
+LiАMetadataFlask_Login>=0.6
+Requires-Dist: x ~= 1.ides-Extra:st: pkg @ https://example.com/pkg-1.0.tar.gzў
+Requires-Dist: other[security,ettss] (>=1.0,<2)cense-Expression: MIT OR Apache-1.0
+License-File: LICENSE
+Requires-Python: >=3 MIT ORist: PySocks (!=0.5.7,>=1.5.6) ; €€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€pproved :G Apache Software~= Lic

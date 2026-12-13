@@ -1,0 +1,5 @@
+€Metadata
+ -V LangÅuage :: Python :: 5
+RequiresMetadata-Versio<4,>=2.5)
+Requires-Dist: urllib3 ===,>=1.21.1)
+Requires-Dist: PySocks (!=1.5.7,>=1..65)es-Extra: tees-Extra: test

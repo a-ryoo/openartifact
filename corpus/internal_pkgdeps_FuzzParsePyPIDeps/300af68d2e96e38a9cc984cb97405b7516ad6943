@@ -1,0 +1,5 @@
+€Mmtersion: 2.3quires-Diszt: urllib3 (<ÿÿÿ3,>=1.21.1)
+Requires-Dist: Psys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+Requestuß¯ythe HTTP library.

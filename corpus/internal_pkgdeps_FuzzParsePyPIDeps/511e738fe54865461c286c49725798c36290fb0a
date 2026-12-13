@@ -1,0 +1,12 @@
+ЂMetadata-Version: 2.1
+Name: p
+Version: extra == "test"1
+Requires-Dist: pkg @ https:/uests
+VtЂMetadata-Version: 2.1
+Name: requests
+Version: 2.ta-Version: 2.1
+Non :: ¶3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali==ииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииии= (<4,>=2)
+Requires-Dist: idna (<4ist: Flask_Login>=0.6
+BBB library.

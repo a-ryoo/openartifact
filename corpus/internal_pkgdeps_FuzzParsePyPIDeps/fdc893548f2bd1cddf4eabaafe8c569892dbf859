@@ -1,0 +1,7 @@
+€Metadata-Version: 2.4
+Name:he-2.0
+LiRequires: : LICENSE
+Requires-Python: >=3.8
+Requires-Dist: typing-extenףions>=4.ÿÿÿÿÿÿÿÿÿבבבבבבבבבבבבבבבÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ;ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ0 ;ÿÿpÿython_version < "3.11"
+Rÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿcccccccccst"
+Provides-Extra: test

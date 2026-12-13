@@ -1,0 +1,23 @@
+€Metadata-Version: 2tomli
+Version: 2.0.1
+™icense-Expression: MIT OR Apache€Metadata-Version: 2.Lequires-Python: >=3.8
+Requirus-sion: 2.1s-Python: >=3e-0.se-Ecen-Metadata-Version: 2.1s-Python: >=3.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist:.2-0
+--eï¿½ï¿½ï¿½ï¿nse-Expression: g-extensions>=Author: _Login>=0.6
+Requires-Dist: pytest~=7.0; extra == "te x ~= 1.4.2
+0; p'ythonst"
+Provides-_version < "3.11"
+Requi.8
+Requires-Dist: typing-extensions>=4.0; python_version < "3.11"
+Requires-Dist:.2-0
+--eï¿½ï¿½ï¿½ï¿nse-Expression: g-extensions>=Author: _Login>=0.6
+Requires-Dist: pytest~=7.0; extra == "te x ~= 1.4.2
+0; p'ythonst"
+Provides-_version < "3.11"
+Requires-Dist: pytest~=7.0; extraÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ.8
+Requir22.1
+Name: p
+Veron_version >= "3..par.bz28" and extra != "dev"
+Requires-Diwt:es-ra: xtra: tetestst
+

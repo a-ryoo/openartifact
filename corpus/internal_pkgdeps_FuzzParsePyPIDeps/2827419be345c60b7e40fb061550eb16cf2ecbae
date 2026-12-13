@@ -1,0 +1,8 @@
+ЂMetadata-Veequires-Dist: pkg @ https://example.com/pkg-1.0t.ar.gz
+Requires-Dist: other[securitЂMetadata-Version: 2.1
+Name: requests
+VtЂMetadata-ge :: Python :: 3
+Requires-Python: >=3.7
+Requires-Dist: charset-normali==ииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииииии= (<4,>=2)
+Requires-Dist: idna (<4ist: Flask_Login>=0.6
+BBB library.

@@ -1,0 +1,20 @@
+€Metadata-Version: 2.4
+Name: tomli
+VersioDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDion: 2.4
+Name: tomli
+VersioDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDÄDDDDDDDDDDDDDDDDDDDDDDEGG-INFO/PKG-INFODDDDDDDDDDDDDDDDDDDDDDDn: 2.0.1
+Lcie"
+Requires-Dist:Û†‹est~=7
+Requires-Dist: typing-eˆ‹š‹sions>=4!Home-page: 0; pyŒ—ice"
+Requires-Dist:Û†‹est~=7
+Requires-Dist: typing-eˆ‹š‹sions>=4!0; pyŒ—‹_ver_versiïn < "3.11"
+Reuuires-Dist: pytest~=7.0; extra }=: tesDDDDDDDDDDDDDDDDDDDDDDDDDDDÄDDDDDDDDDDDDDDDDƒDDDDDDDDDDDDDDDDDDDDDDDDDDDDDn: 2.0.1
+Lice"
+Requires-Dist:Û†‹est~=7
+Requires-Dist: typing-extensions>=4!0; pyŒ—‹_ver_version < "3.11"
+Reuuires-Dist: pytest~=7
+ DDDDDDDDDDDDDDDDDDDDDDDDDDDÄDDDDDDDDDDDDDDDDƒDDDDDDDDDDDDDDDDDDDDDDDDDDDDDn: 1.0.1
+Lice"
+Requires-Dist:Û†‹est~=7
+Requires-Dist: typing-extensions>=4!0; pyŒ—‹_ver_version < "3.11"
+Reuuires-Dist: pytest~=7.0; extra }=: test

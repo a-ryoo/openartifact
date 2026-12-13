@@ -1,0 +1,8 @@
+€Metadata
+ -V Lextra == "test"angÅuage :: Python :: 3
+RequiresMetadata-Versio<4,>=2.5)
+Requires-Dist: urllib3 ===,>=1.21.1)
+Rr.gzirsion < "3.11"
+Requires-sitD: pytest~=7.0; extra == "tbrary.
+est"
+Provides-Extra: tees-Extra: test

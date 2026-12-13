@@ -1,0 +1,7 @@
+ÄMetadat·-Version: 2.1
+Name: requests
+VersiOn: 2.3quires-Diszt: url.tar.bz2,æ=1.21.1)
+Requires-Dist: Psys_platform == "win32" and python_version >= "3.8"
+Provides-Extra: socks
+
+RequestuﬂØythe ÄMHTT
