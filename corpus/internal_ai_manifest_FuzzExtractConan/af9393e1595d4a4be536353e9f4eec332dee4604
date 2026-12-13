@@ -1,0 +1,3 @@
+#abc123€€€€from conan import ConanFile
+from conan.tools.cmake import CMake, cmakezlib/1.3.1lass Zlidefault_opti																																																	    settings = 8							"share: True}
+    requires = "bzi.[recipe_hash]0.8"cba9876543210
