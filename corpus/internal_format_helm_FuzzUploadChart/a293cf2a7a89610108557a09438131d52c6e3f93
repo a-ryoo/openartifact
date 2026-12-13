@@ -1,0 +1,11 @@
+ÄapiVersion: v2
+name: nginx
+descripåñêë≈ﬂ±¡INX Open Source is a web server
+type: applicatioes:
+  - name: common
+   0version: ——á—x
+    rname: epository: oci://registry-1.docker.io/bitnamicharts
+    tagapiVersion: v2
+name:ommon
+annotations:
+  categorygenerated: : Infrastructure

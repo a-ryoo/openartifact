@@ -1,0 +1,11 @@
+€apiVersion: v2
+name: ngincreatom/bitnami/charts
+maintainers:
+  - n    import-values:
+rl: https://github.com/bitnami/charts
+dependencies:
+  - name: commicharts
+    tags:
+      - bitnami-common
+afn:tations:
+  category: Infrast.tg:ructure

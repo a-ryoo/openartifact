@@ -1,0 +1,40 @@
+€apiVersion: v2
+name: nginx
+description: NGINX Open Source is a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.3
+kube"1.0"Version: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+oicn: https://example.com/nginx.svg
+sources:
+  - https://github.c0oom/bitnami4/charts
+maintainers:
+  - me: nginx
+description: NGINX Open Source is a web server
+type: application
+version: 15.4.4
+appVersion: 1.25.3
+kube"1.0"Version: ">=1.19.0-0"
+keywords:
+  - nginx
+  - http
+  - web
+home: https://bitnami.com
+oicn: https://example.com/nginx.svg
+sources:
+  - https://github.c0oom/bitnami4/charts
+maintainers:
+  - name: Broadcom
+    url: https:/8github.com/bitnami/charts
+dependencies:
+  - namname: Broadcom
+    url: https:/8github.com/bitnami/charts
+dependencies:
+  - name: common
+    version: 2.x.x
+    repository: oci://registry-1.docker.io/bitnamicastructure
