@@ -32,7 +32,7 @@ jobs:
   # is published until the CI workflow succeeded on exactly that commit.
   ci-gate:
     name: CI succeeded on the tagged commit
-    runs-on: &release-runner [self-hosted, Linux, X64, openartifact-release]
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       contents: read
@@ -54,7 +54,7 @@ jobs:
   verify:
     name: verify (VERSION matches tag, tests)
     needs: ci-gate
-    runs-on: *release-runner
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
       contents: read
@@ -112,7 +112,7 @@ jobs:
   binaries:
     name: binaries (GoReleaser)
     needs: [ci-gate, verify]
-    runs-on: *release-runner
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
       contents: write # create the GitHub release and upload archives
@@ -172,7 +172,7 @@ jobs:
   image:
     name: container image
     needs: [ci-gate, verify]
-    runs-on: *release-runner
+    runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
       contents: read # checkout

@@ -49,7 +49,7 @@ jobs:
   e2e:
     name: e2e
     if: github.event_name == 'pull_request' || github.event_name == 'push'
-    runs-on: &runner [self-hosted, Linux, X64, openartifact-release]
+    runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
       CHROMIUM_NAME: oa-e2e-chromium-${{ github.run_id }}-${{ github.run_attempt }}
@@ -203,7 +203,7 @@ jobs:
   monkey:
     name: monkey
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-    runs-on: *runner
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     services:
       postgres:

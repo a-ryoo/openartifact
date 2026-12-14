@@ -17,7 +17,7 @@ permissions:
 jobs:
   analysis:
     name: scorecard analysis
-    runs-on: [self-hosted, Linux, X64, openartifact-release]
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: read
@@ -32,7 +32,6 @@ jobs:
         with:
           results_file: results.sarif
           results_format: sarif
-          # OpenSSF publication requires a GitHub-hosted runner.
           publish_results: false
 
       - uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
